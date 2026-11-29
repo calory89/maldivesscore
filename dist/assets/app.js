@@ -173,20 +173,36 @@ document.addEventListener('keydown',e=>{if(e.key!=='/'||/INPUT|TEXTAREA|SELECT/.
 $$('form.news').forEach(f=>f.onsubmit=e=>{e.preventDefault();f.innerHTML='<span style="color:#9be7df;font-weight:600">You\'re in. Watch your inbox 🌊</span>'});
 })();
 /* batch 4: gallery lightbox, sticky price bar, section nav */
-(()=>{const g=document.querySelector('.gal');if(g){const ims=[...g.querySelectorAll('img')];let i=0,last=null;
-const lb=document.createElement('div');lb.className='lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','Photo gallery');
-lb.innerHTML='<button class="lx" aria-label="Close gallery">×</button><button class="lp" aria-label="Previous photo">‹</button><img alt=""><button class="ln" aria-label="Next photo">›</button><div class="lc" aria-live="polite"></div>';document.body.appendChild(lb);
-const big=lb.querySelector('img'),cnt=lb.querySelector('.lc');
-const show=n=>{i=(n+ims.length)%ims.length;big.src=ims[i].currentSrc||ims[i].src;big.alt=ims[i].alt;cnt.textContent=(i+1)+' / '+ims.length+' · Photos: Booking.com'};
-const open=n=>{last=document.activeElement;show(n);lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.lx').focus()};
-const close=()=>{lb.classList.remove('open');document.body.style.overflow='';last&&last.focus()};
-ims.forEach((im,n)=>{im.tabIndex=0;im.setAttribute('role','button');im.setAttribute('aria-label','Open photo '+(n+1)+' of '+ims.length);im.onclick=()=>open(n);im.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(n)}}});
+/* batch 6: one shared lightbox for every photo set (resort gallery, vs, atoll tour, card photo buttons) */
+(()=>{let L=[],i=0,last=null,lb=null,big,cap,thumbs,cta,rev,spin;
+const build=()=>{if(lb)return;lb=document.createElement('div');lb.className='lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','Photo gallery');
+lb.innerHTML='<button class="lx" aria-label="Close gallery">×</button><button class="lp" aria-label="Previous photo">‹</button><div class="lstage"><span class="lspin" aria-hidden="true"></span><img alt=""></div><button class="ln" aria-label="Next photo">›</button><div class="lfoot"><div class="lc" aria-live="polite"></div><div class="lact"><a class="btn btn-ghost sm lrev" href="#">Full review</a><a class="btn btn-primary sm lcta" href="#" rel="nofollow sponsored noopener" target="_blank">Check prices</a></div><div class="lth" role="group" aria-label="Thumbnails"></div><small class="lcr">Photos: Booking.com</small></div>';
+document.body.appendChild(lb);big=lb.querySelector('.lstage img');cap=lb.querySelector('.lc');thumbs=lb.querySelector('.lth');cta=lb.querySelector('.lcta');rev=lb.querySelector('.lrev');spin=lb.querySelector('.lspin');
+big.onload=()=>lb.classList.remove('loading');big.onerror=()=>lb.classList.remove('loading');
 lb.querySelector('.lx').onclick=close;lb.querySelector('.lp').onclick=()=>show(i-1);lb.querySelector('.ln').onclick=()=>show(i+1);
-lb.onclick=e=>{if(e.target===lb)close()};
-document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();else if(e.key==='ArrowLeft')show(i-1);else if(e.key==='ArrowRight')show(i+1);else if(e.key==='Tab'){const f=[...lb.querySelectorAll('button')],a=f.indexOf(document.activeElement);e.preventDefault();f[(a+(e.shiftKey?-1:1)+f.length)%f.length].focus()}});
-const ga=document.querySelector('.gall');if(ga)ga.onclick=()=>open(0);const gc=document.querySelector('.gcount');if(gc)g.addEventListener('scroll',()=>{gc.textContent=(Math.round(g.scrollLeft/g.clientWidth)+1)+' / '+ims.length+' · swipe'},{passive:true});
-let x0=null;lb.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)show(i+(dx<0?1:-1));x0=null});}
-const mb=document.getElementById('mbar'),hero=document.querySelector('.dhero');
+lb.onclick=e=>{if(e.target===lb||e.target.classList.contains('lstage'))close()};
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();else if(e.key==='ArrowLeft')show(i-1);else if(e.key==='ArrowRight')show(i+1);else if(e.key==='Tab'){const f=[...lb.querySelectorAll('button,a')].filter(x=>x.offsetParent),a=f.indexOf(document.activeElement);e.preventDefault();f[(a+(e.shiftKey?-1:1)+f.length)%f.length].focus()}});
+let x0=null;lb.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)show(i+(dx<0?1:-1));x0=null})};
+const pre=n=>{const it=L[(n+L.length)%L.length];if(it){const im=new Image();im.referrerPolicy='no-referrer';im.src=it.src}};
+function show(n){i=(n+L.length)%L.length;const it=L[i];if(big.getAttribute('src')!==it.src){lb.classList.add('loading');big.src=it.src}big.alt=it.alt||'';cap.textContent=(it.cap||'')+(L.length>1?'  ·  '+(i+1)+' / '+L.length:'');
+cta.hidden=!it.aff;if(it.aff)cta.href=it.aff;rev.hidden=!it.rev||location.pathname===it.rev;if(it.rev)rev.href=it.rev;
+[...thumbs.children].forEach((t,k)=>{t.classList.toggle('on',k===i);t.setAttribute('aria-current',k===i)});const t=thumbs.children[i];t&&thumbs.scrollTo({left:t.offsetLeft-thumbs.clientWidth/2+t.clientWidth/2,behavior:'smooth'});pre(i+1);pre(i-1)}
+function open(items,n){build();L=items;last=document.activeElement;thumbs.innerHTML='';
+L.forEach((it,k)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Photo '+(k+1));b.innerHTML='<img alt="" loading="lazy" referrerpolicy="no-referrer">';b.firstChild.src=it.src;b.onclick=()=>show(k);thumbs.appendChild(b)});
+thumbs.hidden=L.length<2;lb.querySelector('.lp').hidden=lb.querySelector('.ln').hidden=L.length<2;show(n||0);lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.lx').focus()}
+function close(){lb.classList.remove('open');document.body.style.overflow='';last&&last.focus()}
+window.MSLB=open;
+document.querySelectorAll('.lbset').forEach(set=>{const ims=[...set.querySelectorAll('img')];const items=ims.map(im=>({src:im.currentSrc||im.src,alt:im.alt,cap:im.dataset.lb,aff:im.dataset.aff,rev:im.dataset.rev}));
+ims.forEach((im,n)=>{im.tabIndex=0;im.setAttribute('role','button');im.setAttribute('aria-label','Open photo '+(n+1)+' of '+ims.length+(im.dataset.lb?' — '+im.dataset.lb.split(' · ')[0]:''));im.onclick=()=>open(items,n);im.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(items,n)}}});
+const wrap=set.closest('.gal-wrap');const ga=wrap&&wrap.querySelector('.gall');if(ga)ga.onclick=()=>open(items,0);const gc=wrap&&wrap.querySelector('.gcount');if(gc)set.addEventListener('scroll',()=>{gc.textContent=(Math.round(set.scrollLeft/set.clientWidth)+1)+' / '+ims.length+' · swipe'},{passive:true})});
+let PJ=null;const getP=()=>PJ||(PJ=fetch('/assets/photos.json').then(r=>r.json()));
+document.addEventListener('click',e=>{const b=e.target.closest('.phbtn');if(!b)return;e.preventDefault();b.classList.add('busy');getP().then(P=>{const d=P[b.dataset.ph];b.classList.remove('busy');if(!d)return;
+open(d.p.map((src,k)=>({src,alt:d.n+' photo '+(k+1),cap:d.n+' · MaldivesScore '+d.s+(d.g?' · guests '+d.g.toFixed(1)+'/10':''),aff:d.a,rev:'/resorts/'+b.dataset.ph+'/'})),0)}).catch(()=>{b.classList.remove('busy');location.href='/resorts/'+b.dataset.ph+'/'})});
+document.addEventListener('pointerover',e=>{if(e.target.closest&&e.target.closest('.phbtn'))getP()},{passive:true});
+/* broken remote photo -> clean placeholder instead of a broken-image icon */
+document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG'||!/bstatic/.test(im.src)||im.dataset.dead)return;im.dataset.dead=1;im.style.visibility='hidden';const p=im.parentElement;p&&p.classList.add('nophoto')},true);
+})();
+(()=>{const mb=document.getElementById('mbar'),hero=document.querySelector('.dhero');
 if(mb&&hero){const on=()=>mb.classList.toggle('show',window.scrollY>hero.offsetHeight+200);addEventListener('scroll',on,{passive:true});on()}
 const sn=document.querySelector('.secnav');if(sn&&'IntersectionObserver' in window){const links=[...sn.querySelectorAll('a')];const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>{const on=l.getAttribute('href')==='#'+e.target.id;l.classList.toggle('on',on);if(on)sn.scrollTo({left:l.offsetLeft-20,behavior:'smooth'})})}}),{rootMargin:'-140px 0px -60% 0px'});
 links.forEach(l=>{const t=document.querySelector(l.getAttribute('href'));t?io.observe(t):l.remove()})}})();

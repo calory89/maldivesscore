@@ -145,3 +145,38 @@ Other page types:
 - Guides: photo hero with description + reading-progress bar
 - Blog index: instant guide search with live count, read time on every guide card
 - Methodology: worked example (the #1 resort's full score calculation) and a score-distribution histogram
+
+## Batch 6 — 2026-11-29
+Theme: photos everywhere + Booking.com guest scores, gallery lightbox, image performance. Audit (1366 + 390 px, every page type) found: lightbox only on resort galleries; no way to see photos from a card; compare, vs index, blog index, methodology, when-to-go, atolls/best indexes and 404 had plain heroes; guest scores from tiny samples (2–15 reviews) looked as solid as 1,000-review scores; no guest-score context anywhere; vs pages had text-only heroes; atoll pages had one photo; social shares all used the same og image; most guides were 120–600 words; methodology didn't show how our score relates to guest scores; vs cards overflowed at 390 px on long names.
+Theme (photos, guest scores, lightbox, image performance):
+- One shared lightbox for every photo set on the site: thumbnail strip, caption, counter, "Check prices" (CJ) and "Full review" buttons, loading spinner, preloading of the next/previous photo, swipe, arrows, Esc and focus trap
+- "📷 5" photo button on every resort card (home, best-for, atolls, similar resorts) opens that resort's Booking.com photos in the lightbox; photos load on demand from a new /assets/photos.json (prefetched on hover)
+- Resort galleries open in the new lightbox with a CJ Check prices button; resorts not on Booking.com now show a clearly labelled illustration, an explanation (we never borrow photos) and a search link
+- Small-sample flag: Booking.com guest scores from fewer than 20 reviews are marked everywhere (card badge, gallery badge, mobile price bar, ranking tables, compare tool, vs pages)
+- Resort pages: new "Guest score in context" panel — score bar vs the average of the 35 resorts we track, position among them, review count, small-sample warning, and how it relates to our editorial rank
+- New ranking: /best/guest-favourites/ — highest Booking.com guest scores with at least 30 reviews, with its own "how we rank", table, FAQ and schema
+- Home: "What guests rate highest" module (top 6 guest favourites with photos, review counts and our score side by side; swipeable on mobile)
+- Ranking tables on best-for and atoll pages: new "Guests" column with small-sample asterisk and a legend
+- Compare tool: Booking.com guest score row (score, review count, small-sample flag)
+- vs pages: split photo hero with both resorts, "Booking.com guests" row in the table, and a "Photos side by side" section that opens in the lightbox
+- Atoll pages: "Photo tour" grid of every resort's photos in the atoll, opening a single lightbox across all of them (lighter on mobile)
+- Photo heroes on compare, best-for index, atolls index, vs index, blog index, when-to-go, methodology, about and 404 (each a different resort, credited)
+- vs index: "Most-compared match-ups" photo cards and an instant filter over all head-to-heads
+- Methodology: scatter chart of MaldivesScore vs Booking.com guest score for 35 resorts (dot size = reviews, small samples hollow), correlation, and the biggest disagreements both ways; new "Photos" policy section
+- Image performance: preconnect to the Booking.com image host on every page, LCP photo preloaded with fetchpriority=high on resort, best-for, atoll and guide pages, decoding=async on galleries, soft skeleton background while photos load, and a clean placeholder if a remote photo ever fails
+- Per-page social images: og:image/twitter:image now use the page's own Booking.com photo on resort, best-for, atoll, vs, guide and when-to-go pages; image sitemap entries (image:image) for every resort photo
+- Blog index: featured "Start here" guide with a large photo; when-to-go season blocks (mantas, surf, whale sharks) now use photo mini-cards with CJ Check prices
+Other page types:
+- Resort pages: "Is it right for you?" quick-fit chips (couples, families, snorkellers, food, fitness, late arrivals, value, surf) from sub-scores and verified facts
+- Resort pages: "Where it ranks" — the resort's position in every trip-type ranking it appears in, linked
+- Resort pages: 12-month "Best months to go" strip (dry/transition/wet, lower-price months, Baa manta season, South Ari whale sharks, surf season) linking to each month in the planner; section nav gains "Right for you?" and "Guest score"
+- Best-for pages: five new data-driven FAQs (most affordable pick, shortest transfer, adults-only, kids' clubs, what guests say) in FAQPage schema
+- Best-for pages: "Best pick at every budget" ($$$ / $$$$ / $$$$$) with photo mini-cards and CJ buttons
+- Atoll pages: transfer-time chart for every resort in the atoll, quickest first
+- vs pages: on-page FAQ (overall, transfer, couples, families, snorkelling, guest scores) and "Also compared" photo cards linking the other head-to-heads of either resort
+- When-to-go: colour-coded year strip (season colour + price level on every month button) with legend
+- Guides: Maldives honeymoon guide rewritten as a 1,300+ word pillar (10 sections, live resort picks for privacy/food/reef/no-seaplane/value, budget and checklist)
+- Guides: best time to visit rewritten as a ~1,200 word pillar (monsoons explained, all 12 months, best month by priority, green-season tips, Ramadan note, quick answers)
+- Methodology: public update log generated from this file
+- Home FAQ: "Which resorts do guests rate highest?" and "Why is your score different from Booking.com's?" (FAQPage schema)
+- Compare (mobile): sticky first column so labels stay visible while scrolling across resorts; vs pages: fixed horizontal overflow on long resort names at 390 px
