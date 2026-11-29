@@ -236,3 +236,6 @@ document.querySelectorAll('table.rankt').forEach(tb=>{const body=tb.tBodies[0];i
     document.querySelectorAll('.atable tbody tr').forEach(r=>r.hidden=!ok(r));
     document.querySelectorAll('.aregion').forEach(g=>g.hidden=![...g.querySelectorAll('.acard')].some(c=>c.style.display!=='none'));
     if(cnt)cnt.textContent=n+' atoll'+(n===1?'':'s')})})();
+// Batch 11: guide ToC active section + sticky guide price bar
+(()=>{const links=[...document.querySelectorAll('.gside .toc a')];if(links.length&&'IntersectionObserver' in window){const m=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.remove('on'));const a=m.get(e.target.id);a&&a.classList.add('on')}})},{rootMargin:'-80px 0px -70% 0px'});m.forEach((a,id)=>{const el=document.getElementById(id);el&&io.observe(el)})}
+const bar=document.querySelector('.gpbar'),ar=document.querySelector('.article');if(!bar||!ar)return;const ft=document.querySelector('footer');const on=()=>{const r=ar.getBoundingClientRect();const f=ft?ft.getBoundingClientRect().top<innerHeight:false;bar.hidden=!(r.top<-300&&!f)};addEventListener('scroll',on,{passive:true});on()})();

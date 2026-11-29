@@ -317,3 +317,38 @@ Other page types:
 - Search: all 227 head-to-heads are searchable ("soneva vs" finds them), with their score and closeness
 - 404: "Or settle a head-to-head" grid; sitemap: vs pages now carry both resorts' Booking.com photos
 - Build: internal link checker — the build now fails if any page links to a page that does not exist
+
+## Batch 11 — 2026-11-29
+Theme: Pillar guides — honeymoon, families, budget, all-inclusive. Audit (1366 + 390 px, every page type, no JS errors or horizontal scroll) found: the budget guide was only ~410 words with no table of contents, there was no all-inclusive guide at all, five guides were under 450 words (gym 125, restaurants 128, adults-only 242, house reefs 251, seaplane 360), no guide had an FAQ, FAQ schema or a shortlist with prices, and best-for, resort, atoll, vs and compare pages never pointed travellers to the guides. New facts were checked against official sources: the ratified Maldives tax amendments (T-GST 17% from 1 Jul 2025, green tax US$12 per guest per night at resorts from 1 Jan 2025 with infants exempt, US$50 economy departure tax from 1 Dec 2024) and the resorts' own all-inclusive plan pages (Lily Beach Platinum Plan, Siyam World WOW! Premium All-Inclusive, OZEN RESERVE Bolifushi's RESERVE Plan).
+Theme (pillar guides):
+- Budget guide rewritten as a ~1,900-word pillar: where the money goes, every tax and charge (verified), the five levers (month, transfer, meal plan, villa, offers), best value by price band, a 12-resort value table, the local-island alternative and a checklist
+- New pillar guide: "All-inclusive Maldives resorts: the complete guide" — what plans cover and exclude, three named plans with verified inclusions and sources, 10 questions to ask, when it saves money, family/couple/no-seaplane picks and a table of every all-inclusive resort we score
+- Honeymoon guide: 10-resort comparison table (villas, service, dining, adults-only, transfer, price band) and the best honeymoon resort at every budget, including all-inclusive
+- Families guide: comparison table of every confirmed kids' club with family villa categories, transfer and all-inclusive flag, plus shortcuts (no seaplane, all-inclusive, best value) and the green-tax rule for children
+- Meal plans guide: how service charge and T-GST change the maths, and a "who should pick which plan" decision table
+- Every guide can now carry an FAQ section with FAQPage schema — 10 guides have one (42 questions)
+- "Key takeaways" box at the top of the four pillar guides
+- Desktop guides get a sticky sidebar table of contents that highlights the section you are reading; on phones the contents stay at the top
+- "Your shortlist from this guide": photo cards with score, atoll, price band, Check prices (CJ, sid guide-shortlist) and a one-click "compare the top 3"
+- "The MaldivesScore planning series": pillar badge in the hero and cards linking the four pillar guides at the end of every guide
+- Sticky guide price bar (top pick + CJ Check prices + quiz) that appears after the intro and hides at the footer; tuned for 390 px
+- Article schema enriched with image, word count, section, language and publisher logo; reading-time line now shows word count and links to how we pick resorts
+- Blog index: "The planning series" row of the four pillar guides above all guides; the featured guide is now the longest non-pillar guide
+- Home: new "The planning series" module with the four pillar guides
+- Search: every guide section and guide FAQ is now searchable and deep-links to its anchor
+Other page types:
+- House reefs guide expanded (what makes a great reef, a 12-resort table of what each resort says about its reef, mantas & whale sharks, safety)
+- Gym & wellness guide expanded (what separates a wellness resort, a 12-resort facilities table, training tips)
+- Food guide expanded (why dining matters, restaurants named by resort for the top 12, meal-plan caveats)
+- Seaplane vs speedboat guide expanded (trade-off table, shortest transfers we score, top seaplane resorts, budget impact, FAQ)
+- Adults-only & couples guide: comparison table of adults-only and couples-leaning resorts plus FAQ
+- Resort pages: "Is it right for your trip?" panel — rank and verdict in the honeymoon, families, value and all-inclusive rankings, with links to each pillar guide
+- Resort pages: verified all-inclusive plan line and an "Is it all-inclusive?" FAQ for Lily Beach, Siyam World and OZEN RESERVE Bolifushi
+- Best-for pages: pillar-guide callout under the hero and a "read the full guide" box before the FAQ (9 rankings mapped to their guide)
+- Atoll pages: "Plan a <atoll> trip by trip type" panel — romance, kids' club, budget band and all-inclusive options in that atoll, each linked to its guide
+- Compare tool: quick-start chips that load the top 3 for honeymoon, families, value, all-inclusive, no-seaplane and snorkelling
+- vs pages: "Better for which trip?" table — both resorts' places in the four trip-type rankings with the winner of each
+- When-to-go: "Timing tips from our pillar guides" section for honeymoon, families, budget and all-inclusive
+- Methodology: new "How our guides pick resorts" section with the exact honeymoon, family, value and all-inclusive formulas and the tax sources
+- 404: "Or start with a planning guide" pillar cards
+- Print stylesheet hides the sticky bar, sidebar and series cards on guides; guide tables use scoped headers and swipe on phones

@@ -297,3 +297,6 @@ POSTS += [
   desc="No seaplane, no night in Malé: every speedboat resort we score with transfer times, scores and the best pick for families, snorkelling, value and surf.",
   body=_near),
 ]
+
+from pillar import apply as _apply
+_apply(POSTS)
