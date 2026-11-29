@@ -285,3 +285,35 @@ Other page types:
 - Blog index: "New resort reviews" grid
 - Methodology: new "How we add a new resort" section (shortlist, fact check, rebrands, Booking.com photos, scoring) listing the latest additions
 - 404: "Or browse our newest reviews" grid
+
+## Batch 10 — 2026-11-29
+Theme: Compare & vs pages — verdicts, photos. Audit (1366 + 390 px, every page type) found: 69 broken internal links (the resort-page "3 closest rivals" table linked to head-to-heads that were never generated), vs pages with a template-only verdict and no bottom line, no visual of the score gaps, no price/value or late-arrival comparison, only one resort column visible in the vs table at 390 px, small square photos on the vs cards, no sticky price bar on vs pages; the compare tool had no photo for resorts without Booking.com photos, no suggestions, no "differences only" view and no link to existing head-to-heads; the vs index was one long list with a name filter only.
+Theme (compare & vs):
+- Fixed 69 broken head-to-head links: every resort's 3 closest rivals, every ranking's #1 vs #2 and the top 3 of each atoll now get a vs page (142 → 227 head-to-heads)
+- vs pages: "The bottom line" box — winner, margin, how many of the 7 criteria each side takes, a Near tie / Close call / Clear winner label and a Check prices button for each
+- vs pages: "Score by score" mirrored bar chart for the seven sub-scores, winner of each line highlighted
+- vs pages: "Which one is for you?" — a photo card per resort with "pick this if you want…" reasons (criteria won, shorter transfer, lower price band, late arrivals, adults-only, kids' club, verified pros) and CJ buttons
+- vs pages: comparison table extended — atoll, price level, villa count, overwater villas, restaurant count, adults-only, late-arrival access and best months, with winners highlighted where it makes sense
+- vs pages: new "Price and value" panel (price bands + value score, honest note that bands are not live rates) with live-price buttons for both
+- vs pages: "Neither quite right? Consider" — a higher-scoring alternative that shares both resorts' traits and a best-value alternative, picked from our data
+- vs pages: sticky dual price bar (both resorts, both CJ links) after the hero, on desktop and mobile
+- vs pages: big photo resort cards, closeness pill in the hero, dynamic intro and meta description naming the margin, "Which is cheaper?" FAQ, ItemList schema
+- vs pages: trust line — update date, link to the new head-to-head method, "no resort can pay", and the official sources the facts were checked against
+- vs pages, mobile: both resort columns now fit at 390 px (no hidden column), tighter table type; accessible table with caption and row/column header scopes
+- vs index: "The closest calls" and "Same-atoll showdowns" sections, every tile labelled Near tie / Close call / Clear winner, higher score first
+- vs index: filter the full list by atoll, "same atoll only" and "close calls (≤ 2 pts)" with a live count; ?atoll= and ?q= deep links
+- Compare tool: illustration + score/rank/atoll line in the header for every resort, sticky row names when swiping on phones, "Clear all"
+- Compare tool: "Add a close rival" suggestions when fewer than three resorts are picked, and links to the full head-to-head pages for the selected pairs
+- Compare tool: new rows (late arrival, adults-only, overwater villas, villa count, restaurant count, best months), "Show only the differences" toggle, smarter winners (shorter transfer, lower price), and a verdict with the biggest difference plus a "pick this if" card per resort
+Other page types:
+- Resort pages: "Every head-to-head for <resort>" photo grid (all its vs pages) replaces the one-line list
+- Best-for pages: "#1 vs #2: the decider" panel with both resorts, where each wins and the head-to-head link
+- Atoll pages: "Head-to-heads in <atoll> Atoll" panel plus a link to every match-up involving that atoll
+- Home: new "Settle it head to head" module with the closest calls
+- When-to-go: each month's picks get a "Compare these 3 side by side" button
+- Guides: "Head-to-heads for resorts in this guide" box on every guide
+- Blog index: "Torn between two resorts?" closest-calls grid
+- Methodology: new "How we decide a head-to-head" section (tie rules, closeness thresholds, which rows are won, how alternatives and pairs are chosen)
+- Search: all 227 head-to-heads are searchable ("soneva vs" finds them), with their score and closeness
+- 404: "Or settle a head-to-head" grid; sitemap: vs pages now carry both resorts' Booking.com photos
+- Build: internal link checker — the build now fails if any page links to a page that does not exist
