@@ -3,7 +3,7 @@ Static site. Edit source (data.py, posts.py, build.py, assets/), run `python3 bu
 Cloudflare Pages serves `dist/` (no build command). Push to `main` = live deploy on maldivesscore.pages.dev.
 Rules: English site. Facts about resorts must be stable/verifiable — never invent awards, prices or numbers; scores are editorial.
 Resort photos: ONLY the Booking.com photos in booking.json (Booking affiliate content, credited "Photos: Booking.com"); never other hotlinked photos. Keep the design system in assets/style.css. Test with headless Chrome before pushing.
-Log every batch in IMPROVEMENTS.md.
+Log every batch in IMPROVEMENTS.md. Follow ROADMAP.md: every batch must improve EVERY page type against its quality bar, not just add new things.
 
 ## Booking.com affiliate (live)
 - All "Check prices" buttons go through CJ, same setup as Happy Low Cost / Top3Hotels: https://www.kqzyfj.com/click-101900239-17288959?sid=maldivesscore-<where>&url=<encoded booking.com hotel URL>. Built by aff() in build.py. Never link to booking.com directly.
