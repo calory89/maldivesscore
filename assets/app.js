@@ -18,6 +18,7 @@ $$('.fade').forEach(el=>io.observe(el));
 const grid=$('#grid');
 if(grid){
   const cards=$$('.card',grid);const state={f:new Set(),q:'',sort:'score',atoll:'',tier:'',mins:''};const fA=$('#fAtoll'),fT=$('#fTier'),fM=$('#fMins'),clr=$('#clearF');
+  const LIMIT=12;let expanded=false;const morew=$('#morew'),more=$('#more');
   const tests={
     overwater:c=>c.dataset.tags.includes('overwater'),
     family:c=>+c.dataset.family>=9,
@@ -34,18 +35,33 @@ if(grid){
     lux:c=>+c.dataset.tier===5,
     saved:c=>favs.includes(c.dataset.slug)
   };
+  const chipName=k=>{const c=$(`.chip[data-f="${k}"]`);return c?c.firstChild.textContent.trim():k};
+  const match=(c,st)=>[...st.f].every(k=>tests[k](c))&&(!st.q||c.dataset.search.includes(st.q))&&(!st.atoll||c.dataset.atoll===st.atoll)&&(!st.tier||c.dataset.tier===st.tier)&&(!st.mins||+c.dataset.mins<=+st.mins);
+  const cnt=st=>cards.filter(c=>match(c,st)).length;
+  const clone=()=>({...state,f:new Set(state.f)});
+  function pills(){const P=[];state.f.forEach(k=>P.push(['f',k,chipName(k)]));if(state.q)P.push(['q','','“'+state.q+'”']);if(state.atoll)P.push(['atoll','',state.atoll+' Atoll']);if(state.tier)P.push(['tier','','$'.repeat(+state.tier)]);if(state.mins)P.push(['mins','','≤ '+state.mins+' min']);if(state.w)P.push(['w','','Your weights']);return P}
+  function drop(t,k){if(t==='f')state.f.delete(k);else if(t==='q'){state.q='';$$('.q').forEach(q=>q.value='')}else if(t==='w'){ws.forEach((i,j)=>i.value=wdef[j]);weigh();state.sort='score';$('#sort').value='score'}else{state[t]='';const el={atoll:fA,tier:fT,mins:fM}[t];if(el)el.value=''}syncChips();apply()}
   function apply(){
-    let vis=cards.filter(c=>[...state.f].every(k=>tests[k](c))&&(!state.q||c.dataset.search.includes(state.q))&&(!state.atoll||c.dataset.atoll===state.atoll)&&(!state.tier||c.dataset.tier===state.tier)&&(!state.mins||+c.dataset.mins<=+state.mins));
-    const active=(state.w?1:0)+state.f.size+(state.q?1:0)+(state.atoll?1:0)+(state.tier?1:0)+(state.mins?1:0);if(clr){clr.hidden=!active;clr.textContent='Clear '+active+' filter'+(active===1?'':'s')+' ✕'}
+    let vis=cards.filter(c=>match(c,state));
+    const P=pills(),active=P.length;if(clr){clr.hidden=!active;clr.textContent='Clear '+active+' filter'+(active===1?'':'s')+' ✕'}
+    const ap=$('#apills');if(ap){ap.innerHTML=P.map(([t,k,n])=>`<button type="button" class="apill" data-t="${t}" data-k="${k}" aria-label="Remove filter ${n.replace(/"/g,'')}">${n.replace(/</g,'&lt;')} ✕</button>`).join('');$$('.apill',ap).forEach(x=>x.onclick=()=>drop(x.dataset.t,x.dataset.k))}
+    const fbn=$('#fbn');if(fbn){const n=(state.atoll?1:0)+(state.tier?1:0)+(state.mins?1:0)+(state.sort!=='score'?1:0);fbn.textContent=n?'('+n+')':''}
     const key=state.sort;
     vis.sort((a,b)=>key==='mins'?a.dataset.mins-b.dataset.mins:key==='price'?a.dataset.tier-b.dataset.tier||b.dataset.score-a.dataset.score:b.dataset[key]-a.dataset[key]);
+    const lim=!expanded&&!active&&key==='score'&&vis.length>LIMIT;
     cards.forEach(c=>c.style.display='none');
-    vis.forEach(c=>{c.style.display='';grid.appendChild(c)});
-    $('#count').textContent=vis.length+' resort'+(vis.length===1?'':'s');
+    vis.forEach((c,i)=>{c.style.display=lim&&i>=LIMIT?'none':'';grid.appendChild(c)});
+    if(morew)morew.hidden=!lim;
+    $('#count').textContent=vis.length+' resort'+(vis.length===1?'':'s')+(lim?` · showing top ${LIMIT}`:'');
     $('#empty').style.display=vis.length?'none':'block';
+    // smart empty state: which single filter to drop
+    const es=$('#esugg');if(es){es.innerHTML='';if(!vis.length){P.forEach(([t,k,n])=>{const st=clone();if(t==='f')st.f.delete(k);else if(t==='q')st.q='';else if(t!=='w')st[t]='';const m=cnt(st);if(m){const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=`Remove ${n} → ${m} resort${m===1?'':'s'}`;b.onclick=()=>drop(t,k);es.appendChild(b)}})}}
+    // live chip counts
+    $$('.chip[data-f]').forEach(ch=>{const k=ch.dataset.f,st=clone();st.f.has(k)?null:st.f.add(k);const m=cnt(st),on=state.f.has(k);const cn=$('.cn',ch);if(cn)cn.textContent=m;ch.classList.toggle('zero',!m&&!on);ch.disabled=!m&&!on});
     const p=new URLSearchParams();if(state.f.size)p.set('f',[...state.f].join(','));if(state.q)p.set('q',state.q);if(key!=='score')p.set('sort',key);if(state.atoll)p.set('atoll',state.atoll);if(state.tier)p.set('tier',state.tier);if(state.mins)p.set('mins',state.mins);if(state.w)p.set('w',state.w);
-    history.replaceState(null,'',(p.toString()?'?'+p:location.pathname)+'#resorts');
+    if(apply.ready)history.replaceState(null,'',(p.toString()?'?'+p:location.pathname)+(location.hash||''));
   }
+  if(more)more.onclick=()=>{expanded=true;apply();const c=cards.filter(c=>c.style.display!=='none')[LIMIT];if(c){const a=c.querySelector('a');a&&a.focus({preventScroll:true})}};
   const syncChips=()=>$$('.chip[data-f]').forEach(c=>{const on=state.f.has(c.dataset.f);c.classList.toggle('on',on);c.setAttribute('aria-pressed',on)});
   $$('.chip[data-f]').forEach(ch=>ch.onclick=()=>{const k=ch.dataset.f;state.f.has(k)?state.f.delete(k):state.f.add(k);syncChips();apply()});
   [[fA,'atoll'],[fT,'tier'],[fM,'mins']].forEach(([el,k])=>{if(el)el.onchange=()=>{state[k]=el.value;apply()}});
@@ -54,10 +70,18 @@ if(grid){
   function reset(){if(typeof ws!=='undefined'){ws.forEach((i,k)=>i.value=wdef[k]);weigh()}state.f.clear();state.q='';state.atoll=state.tier=state.mins='';state.sort='score';[fA,fT,fM].forEach(e=>e&&(e.value=''));$('#sort').value='score';$$('.q').forEach(q=>q.value='');syncChips();if(qb)qb.hidden=true;apply()}
   if(clr)clr.onclick=reset;
   $('#sort').onchange=e=>{state.sort=e.target.value;apply()};
-  const qs=$$('.q');qs.forEach(q=>q.oninput=e=>{state.q=e.target.value.toLowerCase().trim();qs.forEach(o=>{if(o!==e.target)o.value=e.target.value});apply()});
-  const hs=$('#heroSearch');if(hs)hs.onsubmit=e=>{e.preventDefault();location.hash='resorts';apply()};
+  const qs=$$('.q');qs.forEach(q=>q.addEventListener('input',e=>{state.q=e.target.value.toLowerCase().trim();qs.forEach(o=>{if(o!==e.target)o.value=e.target.value});apply()}));
+  const hs=$('#heroSearch');if(hs)hs.addEventListener('submit',e=>{e.preventDefault();if(hs.dataset.go)return;$('#resorts').scrollIntoView({behavior:'smooth'})});
+  // intent shortcuts
+  $$('[data-intent]').forEach(a=>a.onclick=e=>{e.preventDefault();state.f=new Set([a.dataset.intent]);syncChips();apply();$('#resorts').scrollIntoView({behavior:'smooth'})});
+  // view toggle
+  const vt=$$('[data-view]');const setView=v=>{grid.classList.toggle('list',v==='list');vt.forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===v));try{localStorage.setItem('ms_view',v)}catch(e){}};
+  vt.forEach(b=>b.onclick=()=>setView(b.dataset.view));try{if(localStorage.getItem('ms_view')==='list')setView('list')}catch(e){}
+  // mobile filter sheet
+  const fb=$('#fbtn'),ts=$('#tsel');if(fb&&ts){const tog=o=>{ts.classList.toggle('open',o);fb.setAttribute('aria-expanded',o);document.body.classList.toggle('sheet',o);if(o){const s=$('select',ts);s&&s.focus()}else fb.focus()};fb.onclick=()=>tog(!ts.classList.contains('open'));$('#tselx').onclick=()=>tog(false);$('#tselgo').onclick=()=>{tog(false);$('#resorts').scrollIntoView({behavior:'smooth'})};document.addEventListener('keydown',e=>{if(e.key==='Escape'&&ts.classList.contains('open'))tog(false)});document.body.addEventListener('click',e=>{if(e.target===document.body&&ts.classList.contains('open'))tog(false)});
+    const upd=()=>{$('#tselgo').textContent='Show '+cnt(state)+' resorts'};ts.addEventListener('change',upd);fb.addEventListener('click',upd)}
   // personal weights
-  const ws=$$('[data-w]'),wdef=ws.map(i=>i.value),yours=$$('.yours',grid);
+  const ws=$$('[data-w]'),wdef=ws.map(i=>i.value);
   function weigh(){const W=ws.map(i=>+i.value),tot=W.reduce((a,b)=>a+b,0)||1,custom=W.join(',')!==wdef.join(',');
     ws.forEach(i=>i.previousElementSibling.querySelector('output').textContent=i.value);
     cards.forEach(c=>{const v=Math.round(ws.reduce((a,i,k)=>a+(+c.dataset[i.dataset.w])*W[k],0)/tot*10);c.dataset.custom=v;const y=$('.yours',c);if(y){y.hidden=!custom;y.textContent='You: '+v}});
@@ -69,11 +93,28 @@ if(grid){
   const p=new URLSearchParams(location.search);
   (p.get('f')||'').split(',').filter(Boolean).forEach(k=>{if(tests[k])state.f.add(k)});syncChips();
   [[fA,'atoll'],[fT,'tier'],[fM,'mins']].forEach(([el,k])=>{if(p.get(k)&&el){state[k]=p.get(k);el.value=state[k]}});
-  if(p.get('q')){state.q=p.get('q');qs.forEach(q=>q.value=state.q)}
+  if(p.get('q')){state.q=p.get('q').toLowerCase();qs.forEach(q=>q.value=state.q)}
   if(p.get('w')){const W=p.get('w').split(',');if(W.length===ws.length){ws.forEach((i,k)=>i.value=W[k]);weigh();const wp=$('#wpanel');if(wp)wp.open=true}}
   if(p.get('sort')){state.sort=p.get('sort');$('#sort').value=state.sort}
-  if(p.toString())apply();
-  window.__applyQuiz=(fs,sort)=>{state.f=new Set(fs);syncChips();state.sort=sort||'score';$('#sort').value=state.sort;apply();const vis=cards.filter(c=>c.style.display!=='none');if(qb){qb.hidden=false;qb.innerHTML=vis.length?`<b>✨ Your quiz matches:</b> ${vis.length} resort${vis.length===1?'':'s'} — top pick <a href="/resorts/${vis[0].dataset.slug}/">${vis[0].querySelector('h3').textContent}</a> (${vis[0].dataset.score}/100).<button type="button" class="btn btn-ghost clearf" id="qreset">Start over</button>`:'No exact match — showing everything.';const r=$('#qreset');if(r)r.onclick=reset}location.hash='resorts'};
+  apply();apply.ready=true;
+  window.__applyQuiz=(fs,sort)=>{state.f=new Set(fs);syncChips();state.sort=sort||'score';$('#sort').value=state.sort;apply();const vis=cards.filter(c=>c.style.display!=='none');if(qb){qb.hidden=false;qb.innerHTML=vis.length?`<b>✨ Your quiz matches:</b> ${vis.length} resort${vis.length===1?'':'s'} — top pick <a href="/resorts/${vis[0].dataset.slug}/">${vis[0].dataset.name}</a> (${vis[0].dataset.score}/100).<button type="button" class="btn btn-ghost clearf" id="qreset">Start over</button>`:'No exact match — showing everything.';const r=$('#qreset');if(r)r.onclick=reset}location.hash='resorts'};
+}
+// ===== instant search suggestions (hero + 404) =====
+const sq=$('#heroQ'),sl=$('#sugg');
+if(sq&&sl){let IDX=null,items=[],act=-1;
+  const load=()=>IDX?Promise.resolve(IDX):fetch('/assets/search.json').then(r=>r.json()).then(d=>IDX=d).catch(()=>IDX=[]);
+  sq.addEventListener('focus',load,{once:true});
+  const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const close=()=>{sl.hidden=true;sq.setAttribute('aria-expanded','false');act=-1;sq.removeAttribute('aria-activedescendant')};
+  const mark=()=>{$$('li',sl).forEach((li,i)=>li.setAttribute('aria-selected',i===act));if(act>=0)sq.setAttribute('aria-activedescendant','sg'+act)};
+  async function show(){const q=sq.value.toLowerCase().trim();if(q.length<2){close();return}await load();const ws=q.split(/\s+/);
+    items=IDX.map(x=>{const t=x.t.toLowerCase();let sc=ws.every(w=>x.s.includes(w)||t.includes(w))?1:0;if(sc&&t.startsWith(q))sc+=3;else if(sc&&t.includes(q))sc+=2;if(sc&&x.k==='Resort')sc+=.5;return[sc,x]}).filter(a=>a[0]).sort((a,b)=>b[0]-a[0]).slice(0,7).map(a=>a[1]);
+    sl.innerHTML=items.length?items.map((x,i)=>`<li id="sg${i}" role="option" aria-selected="false"><a href="${x.u}" tabindex="-1">${x.p?`<img src="${x.p}" alt="" width="44" height="34" referrerpolicy="no-referrer" loading="lazy">`:`<i>${{Atoll:'📍',Ranking:'🏆',Guide:'📖',Planner:'🗓️',Tool:'⚖️'}[x.k]||'•'}</i>`}<span><b>${esc(x.t)}</b><small>${x.k} · ${esc(x.m)}</small></span></a></li>`).join('')+`<li class="all" role="option" id="sg${items.length}" aria-selected="false"><a href="#resorts" tabindex="-1">See all ranking matches for “${esc(sq.value)}” →</a></li>`:`<li class="none">No match — try an atoll, “surf” or “overwater”.</li>`;
+    sl.hidden=false;sq.setAttribute('aria-expanded','true');act=-1;
+    $$('li a',sl).forEach(a=>a.addEventListener('mousedown',e=>{if(a.getAttribute('href')==='#resorts'){e.preventDefault();close();$('#resorts').scrollIntoView({behavior:'smooth'})}}))}
+  sq.addEventListener('input',show);
+  sq.addEventListener('keydown',e=>{const n=$$('li[role=option]',sl).length;if(sl.hidden||!n)return;if(e.key==='ArrowDown'){e.preventDefault();act=(act+1)%n;mark()}else if(e.key==='ArrowUp'){e.preventDefault();act=(act-1+n)%n;mark()}else if(e.key==='Escape'){close()}else if(e.key==='Enter'&&act>=0){e.preventDefault();const a=$('#sg'+act+' a');if(a.getAttribute('href')==='#resorts'){close();$('#resorts').scrollIntoView({behavior:'smooth'})}else location.href=a.href}});
+  sq.addEventListener('blur',()=>setTimeout(close,150));
 }
 // ===== compare =====
 const tray=$('#tray');let picks=[];
@@ -87,6 +128,7 @@ function syncTray(){
   try{localStorage.setItem('ms_cmp',JSON.stringify(picks))}catch(e){}
 }
 $$('.cmp input').forEach(i=>i.onchange=()=>{if(i.checked){if(picks.length>=3){i.checked=false;alertMini('Compare up to 3 resorts');return}picks.push(i.value)}else picks=picks.filter(x=>x!==i.value);syncTray()});
+$$('[data-addcmp]').forEach(b=>b.onclick=()=>{const k=b.dataset.addcmp;if(!picks.includes(k)){if(picks.length>=3)picks.shift();picks.push(k)}syncTray();alertMini('Added to compare — pick up to 3')});
 const clr=$('#cmpClear');if(clr)clr.onclick=()=>{picks=[];syncTray()};
 syncTray();
 function alertMini(t){const d=document.createElement('div');d.textContent=t;d.style.cssText='position:fixed;top:80px;left:50%;transform:translateX(-50%);background:#062a3d;color:#fff;padding:10px 18px;border-radius:999px;z-index:200;font-size:14px';document.body.appendChild(d);setTimeout(()=>d.remove(),1800)}
@@ -142,8 +184,11 @@ ims.forEach((im,n)=>{im.tabIndex=0;im.setAttribute('role','button');im.setAttrib
 lb.querySelector('.lx').onclick=close;lb.querySelector('.lp').onclick=()=>show(i-1);lb.querySelector('.ln').onclick=()=>show(i+1);
 lb.onclick=e=>{if(e.target===lb)close()};
 document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();else if(e.key==='ArrowLeft')show(i-1);else if(e.key==='ArrowRight')show(i+1);else if(e.key==='Tab'){const f=[...lb.querySelectorAll('button')],a=f.indexOf(document.activeElement);e.preventDefault();f[(a+(e.shiftKey?-1:1)+f.length)%f.length].focus()}});
+const ga=document.querySelector('.gall');if(ga)ga.onclick=()=>open(0);const gc=document.querySelector('.gcount');if(gc)g.addEventListener('scroll',()=>{gc.textContent=(Math.round(g.scrollLeft/g.clientWidth)+1)+' / '+ims.length+' · swipe'},{passive:true});
 let x0=null;lb.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)show(i+(dx<0?1:-1));x0=null});}
 const mb=document.getElementById('mbar'),hero=document.querySelector('.dhero');
 if(mb&&hero){const on=()=>mb.classList.toggle('show',window.scrollY>hero.offsetHeight+200);addEventListener('scroll',on,{passive:true});on()}
 const sn=document.querySelector('.secnav');if(sn&&'IntersectionObserver' in window){const links=[...sn.querySelectorAll('a')];const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>{const on=l.getAttribute('href')==='#'+e.target.id;l.classList.toggle('on',on);if(on)sn.scrollTo({left:l.offsetLeft-20,behavior:'smooth'})})}}),{rootMargin:'-140px 0px -60% 0px'});
 links.forEach(l=>{const t=document.querySelector(l.getAttribute('href'));t?io.observe(t):l.remove()})}})();
+/* batch 5: reading progress on guides */
+(()=>{const pb=document.querySelector('.rprog b'),ar=document.querySelector('.article');if(!pb||!ar)return;const on=()=>{const r=ar.getBoundingClientRect(),h=r.height-innerHeight;pb.style.width=Math.max(0,Math.min(100,(-r.top)/(h>0?h:1)*100))+'%'};addEventListener('scroll',on,{passive:true});on()})();

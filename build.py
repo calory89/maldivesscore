@@ -17,9 +17,13 @@ def aff(r, where="card"):
 def photo(r, i=0):
     b = BK.get(r["slug"]); p = b and b["photos"]
     return p[i] if p and len(p) > i else None
-def img(r, i=0, cls="ph"):
+def img(r, i=0, cls="ph", eager=False):
     p = photo(r, i)
-    return f'<img class="{cls}" src="{p}" alt="{E(r["name"])}, Maldives — photo via Booking.com" loading="lazy" decoding="async" referrerpolicy="no-referrer">' if p else ""
+    lz = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
+    return f'<img class="{cls}" src="{p}" alt="{E(r["name"])}, Maldives — photo via Booking.com" width="500" height="334" {lz} decoding="async" referrerpolicy="no-referrer">' if p else ""
+def bkb(r):
+    b = BK.get(r["slug"])
+    return f'<span class="bkb" title="Booking.com guest score from {b["reviews"]} reviews">Guests {b["score"]:.1f}<small>/10</small></span>' if b and b.get("score") else ""
 BY = {r["slug"]: r for r in RESORTS}
 TODAY = datetime.date.today().isoformat()
 V = hashlib.md5((open("assets/style.css").read()+open("assets/app.js").read()).encode()).hexdigest()[:8]
@@ -105,16 +109,17 @@ BEST_MONTHS = {
 }
 def best_months(r): return BEST_MONTHS.get(r["atoll"], "Dec–Apr dry season; late Apr and Nov for value")
 
+FONTS = "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap"
 def head(title, desc, path, extra=""):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{SITE}{path}">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{SITE}{path}"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="{SITE}/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="{SITE}/assets/og.png"><meta property="og:site_name" content="MaldivesScore"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/assets/icon-180.png"><link rel="alternate" type="application/rss+xml" title="MaldivesScore guides" href="/blog/feed.xml">
 <meta name="theme-color" content="#062a3d"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23062a3d'/><circle cx='50' cy='50' r='34' fill='none' stroke='%2317c3b2' stroke-width='10' stroke-dasharray='170 214' transform='rotate(-90 50 50)'/></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="{FONTS}"><link href="{FONTS}" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="{FONTS}" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v={V}">{extra}</head><body><a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap"><a class="logo" href="/"><span class="dot"><i>92</i></span><span>Maldives<b>Score</b></span></a>
 <nav id="mainnav"><a href="/#resorts">Rankings</a><a href="/best/">Best for…</a><a href="/atolls/">Atolls</a><a href="/compare/">Compare</a><a href="/when-to-go/">When to go</a><a href="/blog/">Guides</a><a href="/methodology/">How we score</a></nav>
-<a class="btn btn-primary" href="/#quiz" data-quiz>Find my resort</a><button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mainnav">☰</button></div></header><main id="main">'''
+<a class="btn btn-primary" href="/#quiz" data-quiz>Find my resort</a><a class="mquiz" href="/#quiz" data-quiz aria-label="Find my resort quiz">✨ Quiz</a><button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mainnav">☰</button></div></header><main id="main">'''
 
 def foot():
     return f'''</main><footer><div class="wrap"><div class="cols"><div><a class="logo" href="/" style="color:#fff;opacity:1"><span class="dot"><i style="background:var(--navy);color:#fff">92</i></span><span>Maldives<b>Score</b></span></a><p style="max-width:340px;opacity:.75">The independent, data-driven ranking of Maldives resorts. One score. No fluff. Pick the right island in minutes.</p>
@@ -132,8 +137,8 @@ def card(r):
     dd = r["d"]
     search = " ".join([r["name"], r["atoll"], r["highlight"], " ".join(r["tags"]), r["best"], " ".join(x["name"] for x in dd.get("restaurants") or []), " ".join(dd.get("villas") or []), dd.get("kids_club") or ""]).lower()
     d = " ".join(f'data-{k}="{v}"' for k, v in r["s"].items())
-    return f'''<article class="card" data-slug="{r['slug']}" data-atoll="{E(r['atoll'])}" data-score="{r['score']}" data-mins="{r['mins']}" data-tier="{r['tier']}" data-transfer="{E(r['transfer'])}" data-tags="{' '.join(r['tags'])}" data-adults="{1 if r['adults'] else 0}" data-kids="{1 if has_kids(r) else 0}" {d} data-search="{E(search)}">
-<a class="art" href="/resorts/{r['slug']}/" aria-label="{E(r['name'])}">{img(r) or art(r['slug'], 'overwater' in r['tags'] or r['s']['villas']>=9)}<span class="rank">#{r['rank']}</span><span class="hl">★ {E(r['highlight'])}</span><span class="ring">{ring(r['score'])}<span class="val">{r['score']}</span></span><span class="yours" hidden></span></a>
+    return f'''<article class="card" data-slug="{r['slug']}" data-atoll="{E(r['atoll'])}" data-score="{r['score']}" data-mins="{r['mins']}" data-tier="{r['tier']}" data-transfer="{E(r['transfer'])}" data-tags="{' '.join(r['tags'])}" data-adults="{1 if r['adults'] else 0}" data-kids="{1 if has_kids(r) else 0}" data-name="{E(r['name'])}" data-bk="{BK.get(r['slug'],{}).get('score') or 0}" {d} data-search="{E(search)}">
+<a class="art" href="/resorts/{r['slug']}/" aria-label="{E(r['name'])}">{img(r) or art(r['slug'], 'overwater' in r['tags'] or r['s']['villas']>=9)}<span class="rank">#{r['rank']}</span><span class="hl">★ {E(r['highlight'])}</span><span class="ring">{ring(r['score'])}<span class="val">{r['score']}</span></span><span class="yours" hidden></span>{bkb(r)}</a>
 <label class="cmp"><input type="checkbox" value="{r['slug']}"> Compare</label><button class="fav" data-fav="{r['slug']}" aria-pressed="false" aria-label="Save {E(r['name'])} to favourites" title="Save">♥</button>
 <div class="body"><h3><a href="/resorts/{r['slug']}/">{E(r['name'])}</a></h3>
 <div class="meta"><span>📍 <a href="/atolls/{aslug(r['atoll'])}/">{r['atoll']} Atoll</a></span><span>{'🛩️' if 'Seaplane' in r['transfer'] else '✈️' if 'flight' in r['transfer'] else '🚤'} {r['transfer']} · ~{r['mins']} min</span><span>{TIER[r['tier']]}</span>{'<span>🔞 Adults-only</span>' if r['adults'] else ''}{f'<span>🍽️ {nrest(r)} restaurants & bars</span>' if nrest(r) >= 3 else ''}{'<span>🧒 Kids&#39; club</span>' if has_kids(r) else ''}</div>
@@ -159,40 +164,80 @@ def home_faq():
      ("Are MaldivesScore rankings sponsored?", 'No. Resorts cannot pay for a placement or a score. We may earn a commission on bookings, which never affects scores — see <a href="/methodology/">how we score</a>.'),
     ]
 
+INTENTS = [("honeymoon","adults","💑 Honeymoon"),("families","family","👨‍👩‍👧 Families"),("snorkelling","reef","🐠 Snorkelling"),("value","value","💸 Value"),("no-seaplane","noseaplane","🚤 No seaplane"),("all-inclusive","allinc","🍹 All-inclusive")]
+def phero(r, who=""):
+    p = photo(r, 0) if r else None
+    return (f' phero" style="--bg:url(\'{p}\')', f'<span class="phc">Photo: {E(r["name"])} · Booking.com</span>') if p else ('"', "")
+HOWRANK = {
+ "honeymoon": [("Villas", "×2"), ("Service", "×2"), ("Dining", "×1"), ("Romance or adults-only", "required, else penalty")],
+ "families": [("Families", "×3"), ("Service", "×1"), ("Value", "×1")],
+ "snorkelling": [("Reef & snorkel", "×3"), ("Value", "×1")],
+ "gym-wellness": [("Gym & wellness", "×3"), ("Service", "×1")],
+ "food": [("Dining", "×3"), ("Service", "×1")],
+ "value": [("Value", "×3"), ("Overall score", "tie-breaker")],
+ "all-inclusive": [("All-inclusive plan", "required"), ("Overall score", "ranks the rest")],
+ "no-seaplane": [("Speedboat transfer", "required"), ("Overall score", "×1"), ("Transfer time", "shorter wins")],
+ "surf": [("Surf break access", "required"), ("Overall score", "ranks the rest")],
+}
+def best_top(b): return sorted(RESORTS, key=lambda r: -b["key"](r))[0]
+def best_card(b):
+    t = best_top(b)
+    return f'<a class="post" href="/best/{b["slug"]}/"><div class="ph">{img(t, 0, "pimg") or art(b["slug"])}</div><div class="t"><h3>{b["emoji"]} {b["title"]}</h3><p>{b["desc"]}</p><p class="toppick">#1: <b>{E(t["name"])}</b> · {t["score"]}</p></div></a>'
+def search_index():
+    out = [dict(t=r["name"], u=f"/resorts/{r['slug']}/", k="Resort", m=f"{r['atoll']} Atoll · {r['score']}/100", p=photo(r, 0) or "", s=" ".join([r["name"], r["atoll"], r["highlight"], " ".join(r["tags"]), " ".join(x["name"] for x in r["d"].get("restaurants") or []), " ".join(r["d"].get("villas") or [])]).lower()) for r in RESORTS]
+    out += [dict(t=f"{a} Atoll", u=f"/atolls/{aslug(a)}/", k="Atoll", m=f"{sum(1 for r in RESORTS if r['atoll']==a)} resorts", p="", s=(a + " atoll " + ATOLL_INFO.get(a,(0,0,""))[2]).lower()) for a in ATOLLS]
+    out += [dict(t=f"Best for {b['title'].lower()}", u=f"/best/{b['slug']}/", k="Ranking", m=b["desc"], p="", s=(b["title"] + " best " + b["desc"]).lower()) for b in BESTS]
+    out += [dict(t=p["title"], u=f"/blog/{p['slug']}/", k="Guide", m=p["cat"], p="", s=(p["title"] + " " + p["desc"] + " " + p["cat"]).lower()) for p in POSTS]
+    out += [dict(t="When to go: month by month", u="/when-to-go/", k="Planner", m="Weather, prices, marine life", p="", s="when to go month weather season monsoon rain prices manta whale shark"), dict(t="Compare resorts side by side", u="/compare/", k="Tool", m="Up to three resorts", p="", s="compare side by side vs")]
+    return out
+
 def home():
     global HOME_FAQ
     HOME_FAQ = home_faq()
     wsl = "".join(f'<label><span>{LABELS[k]} <output>{round(w*50)}</output></span><input type="range" min="0" max="10" value="{round(w*50)}" data-w="{k}" aria-label="Weight for {LABELS[k]}"></label>' for k, w in WEIGHTS.items())
     top = RESORTS[:3]
     medals=["🥇","🥈","🥉"]
-    pod = "".join(f'''<a class="pod" href="/resorts/{r['slug']}/"><div class="pa">{img(r) or art(r['slug'])}<span class="ring">{ring(r['score'])}<span class="val">{r['score']}</span></span></div><div class="pb"><span class="medal">{medals[i]} #{r['rank']} in the Maldives</span><h3>{E(r['name'])}</h3><p>★ {E(r['highlight'])} · {r['atoll']} Atoll</p></div></a>''' for i,r in enumerate(top))
+    strip = "".join(f'''<div class="t3"><a class="t3i" href="/resorts/{r['slug']}/" tabindex="-1" aria-hidden="true">{img(r, 0, "ph", eager=True) or art(r['slug'])}</a><div class="t3b"><span class="medal">{medals[i]} #{r['rank']}</span><a href="/resorts/{r['slug']}/"><b>{E(r['name'])}</b></a><span>{r['score']}/100 · {r['atoll']}</span><a class="btn btn-primary sm" href="{aff(r,'hero-top3')}" rel="nofollow sponsored noopener" target="_blank">Check prices</a></div></div>''' for i,r in enumerate(top))
     allc = "".join(card(r) for r in RESORTS)
-    chips = "".join(f'<button type="button" class="chip" data-f="{k}" aria-pressed="false">{t}</button>' for k, t in CHIPS)
+    chips = "".join(f'<button type="button" class="chip" data-f="{k}" aria-pressed="false">{t} <span class="cn"></span></button>' for k, t in CHIPS)
+    intents = "".join(f'<a class="ichip" href="/?f={f}#resorts" data-intent="{f}">{t}</a>' for _, f, t in INTENTS)
     atopts = "".join(f'<option value="{E(a)}">{E(a)}</option>' for a in ATOLLS)
     how = "".join(f'<div><b>{int(w*100)}%</b><br>{LABELS[k]}</div>' for k, w in WEIGHTS.items())
     posts = "".join(post_card(p) for p in POSTS[:3])
+    mi = datetime.date.today().month - 1
+    mp = month_picks()[mi]
+    month_mod = f'''<section style="background:#fff"><div class="wrap fade"><p class="kicker">Travelling soon?</p><h2 class="h2">Going in {MONTHS[mi][0]}? Where to stay</h2><p class="sub">{E(MONTHS[mi][3])} Season: <b>{MONTHS[mi][1]}</b> · prices: <b>{MONTHS[mi][2]}</b>. <a href="/when-to-go/?m={mi}">See the month-by-month planner →</a></p><div class="minis">{"".join(f'<div class="mini"><a href="/resorts/{x["s"]}/" tabindex="-1" aria-hidden="true">{f'<img class="mph" src="{x["ph"]}" alt="" width="92" height="76" loading="lazy" referrerpolicy="no-referrer">' if x["ph"] else ""}</a><div><small class="why">{E(x["why"])}</small><a href="/resorts/{x["s"]}/"><b>{E(x["n"])}</b></a><span>MaldivesScore {x["sc"]}/100</span><a class="btn btn-primary sm" href="{x["u"].replace("maldivesscore-month","maldivesscore-home-month")}" rel="nofollow sponsored noopener" target="_blank">Check prices</a></div></div>' for x in mp)}</div></div></section>'''
+    atl = "".join(f'<a class="achip" href="/atolls/{aslug(a)}/"><b>{E(a)}</b><span>{sum(1 for r in RESORTS if r["atoll"]==a)} resorts · top {max(r["score"] for r in RESORTS if r["atoll"]==a)}</span></a>' for a in ATOLLS)
+    atoll_mod = f'''<section><div class="wrap fade"><p class="kicker">Atolls</p><h2 class="h2">Where in the Maldives?</h2><p class="sub">Your atoll decides the transfer, the marine life and the budget. Tap one to see every resort we score there.</p><div class="agrid sm">{atoll_map()}<div><div class="achips">{atl}</div><p style="margin-top:16px"><a class="btn btn-ghost" href="/atolls/">Atoll guide →</a> <a class="btn btn-ghost" href="/blog/maldives-atolls-explained/">The atolls explained</a></p></div></div></div></section>'''
     ld = {"@context":"https://schema.org","@type":"ItemList","name":f"Best Maldives resorts {YEAR}","itemListElement":[{"@type":"ListItem","position":r["rank"],"url":f"{SITE}/resorts/{r['slug']}/","name":r["name"]} for r in RESORTS]}
     fld = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":re.sub("<[^>]+>","",a)}} for q,a in HOME_FAQ]}
     site_ld = {"@context":"https://schema.org","@type":"WebSite","name":"MaldivesScore","url":SITE+"/","potentialAction":{"@type":"SearchAction","target":SITE+"/?q={search_term_string}#resorts","query-input":"required name=search_term_string"}}
-    return head(f"Best Maldives Resorts {YEAR} — Ranked & Scored | MaldivesScore", f"Every top Maldives resort scored out of 100 on villas, house reef, dining, gym, service, value and families. Find your perfect island in 60 seconds.", "/", ldtag([ld, fld, site_ld])) + f'''
-<section class="hero"><div class="wrap hgrid"><div><span class="pill">🏆 Updated {datetime.date.today().strftime('%B %Y')} · {len(RESORTS)} resorts scored</span>
-<h1>The Maldives, <em>scored.</em><br>Find your island in 60 seconds.</h1>
-<p class="lead">Independent scores out of 100 for the best resorts in the Maldives — villas, house reef, food, gym, service, value and families. No sponsored rankings. Ever.</p>
-<form class="searchbar" id="heroSearch"><input class="q" placeholder="Search a resort, atoll or vibe — e.g. ‘Baa’, ‘surf’, ‘undersea’" aria-label="Search"><button class="btn btn-primary">Search</button></form>
-<div class="ctas"><a class="btn btn-lagoon" href="#quiz" data-quiz>✨ Take the 4-question quiz</a><a class="btn btn-ghost" href="#resorts">See the full ranking</a></div>
-<div class="stats"><div><b>{len(RESORTS)}</b>resorts scored</div><div><b>7</b>criteria per resort</div><div><b>0</b>paid placements</div></div></div>
-<div class="hcard" aria-hidden="true"><div class="hart">{img(RESORTS[0]) or art('hero-maldives', True)}</div><div class="hrow"><div><small>This week's #1</small><b class="serif">{E(RESORTS[0]['name'])}</b><span>★ {E(RESORTS[0]['highlight'])}</span></div><span class="ring" style="position:relative;top:0;right:0">{ring(RESORTS[0]['score'],62,6,'#17c3b2','#e9efef').replace('rgba(6,42,61,.55)','#fff')}<span class="val" style="color:var(--navy)">{RESORTS[0]['score']}</span></span></div>{bars(RESORTS[0])}</div></div>
+    pre = f'<link rel="preload" as="image" href="{photo(RESORTS[0],0)}" fetchpriority="high">' if photo(RESORTS[0],0) else ""
+    return head(f"Best Maldives Resorts {YEAR} — Ranked & Scored | MaldivesScore", f"Every top Maldives resort scored out of 100 on villas, house reef, dining, gym, service, value and families. Find your perfect island in 60 seconds.", "/", ldtag([ld, fld, site_ld]) + pre) + f'''
+<section class="hero"><div class="wrap hgrid"><div><span class="pill">🏆 Updated {datetime.date.today().strftime('%B %Y')} · {len(RESORTS)} resorts scored · 0 paid placements</span>
+<h1>The Maldives, <em>scored.</em> Find your island in 60 seconds.</h1>
+<p class="lead">Independent scores out of 100 for {len(RESORTS)} top Maldives resorts — villas, house reef, food, gym, service, value and families. No sponsored rankings. Ever.</p>
+<form class="searchbar" id="heroSearch" role="search" autocomplete="off"><div class="sbox"><input class="q" id="heroQ" placeholder="Search a resort, atoll or vibe — e.g. ‘Baa’, ‘surf’, ‘undersea’" aria-label="Search resorts, atolls and guides" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list"><ul class="sugg" id="sugg" role="listbox" hidden></ul></div><button class="btn btn-primary">Search</button></form>
+<div class="intents" aria-label="Popular shortcuts">{intents}</div>
+<div class="ctas"><a class="btn btn-lagoon" href="#quiz" data-quiz>✨ Take the 4-question quiz</a><a class="btn btn-ghost" href="#resorts">See the full ranking</a></div></div>
+<div class="hcard" aria-hidden="true"><div class="hart">{img(RESORTS[0], 0, "ph", eager=True) or art('hero-maldives', True)}</div><div class="hrow"><div><small>This week's #1</small><b class="serif">{E(RESORTS[0]['name'])}</b><span>★ {E(RESORTS[0]['highlight'])}</span></div><span class="ring" style="position:relative;top:0;right:0">{ring(RESORTS[0]['score'],62,6,'#17c3b2','#e9efef').replace('rgba(6,42,61,.55)','#fff')}<span class="val" style="color:var(--navy)">{RESORTS[0]['score']}</span></span></div>{bars(RESORTS[0])}</div></div>
+<div class="wrap"><div class="top3" aria-label="Top 3 resorts right now"><p class="t3h">🏆 Top 3 right now</p>{strip}</div></div>
 <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 40 C 240 90 480 0 720 40 S 1200 80 1440 30 V90 H0z" fill="#f7f2ea"/></svg></section>
-<div class="wrap"><div class="podium">{pod}</div></div>
-<section id="resorts"><div class="wrap"><p class="kicker">The ranking</p><h2 class="h2">All {len(RESORTS)} resorts, scored</h2><p class="sub">Filter by what matters to you. Tick “Compare” on up to three to see them side by side.</p>
+<section id="resorts"><div class="wrap"><p class="kicker">The ranking</p><h2 class="h2">All {len(RESORTS)} resorts, scored</h2><p class="sub">Filter by what matters to you — results update instantly. Tick “Compare” on up to three to see them side by side.</p>
 <div class="filters">{chips}</div>
-<div class="toolbar"><span class="count" id="count">{len(RESORTS)} resorts</span><input class="q" placeholder="Search…" style="border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-size:14px" aria-label="Search"><label>Atoll <select id="fAtoll"><option value="">All</option>{atopts}</select></label><label>Price <select id="fTier"><option value="">Any</option><option value="3">$$$ Mid-range</option><option value="4">$$$$ Luxury</option><option value="5">$$$$$ Ultra-luxury</option></select></label><label>Transfer <select id="fMins"><option value="">Any</option><option value="20">≤ 20 min</option><option value="30">≤ 30 min</option><option value="45">≤ 45 min</option></select></label><button type="button" class="btn btn-ghost clearf" id="clearF" hidden>Clear filters ✕</button><label>Sort <select id="sort"><option value="score">Overall score</option><option value="custom">Your weights</option><option value="villas">Villas</option><option value="reef">House reef</option><option value="dining">Dining</option><option value="fitness">Gym & wellness</option><option value="family">Families</option><option value="value">Value</option><option value="mins">Shortest transfer</option><option value="price">Price (low → high)</option></select></label></div>
+<div class="toolbar" id="toolbar"><span class="count" id="count" aria-live="polite">{len(RESORTS)} resorts</span><input class="q" placeholder="Search…" aria-label="Search the ranking"><button type="button" class="btn btn-ghost fbtn" id="fbtn" aria-expanded="false" aria-controls="tsel">⚙️ Filters & sort <span id="fbn"></span></button>
+<div class="tsel" id="tsel"><div class="tselh"><b>Filters & sort</b><button type="button" class="x" id="tselx" aria-label="Close filters">×</button></div><label>Atoll <select id="fAtoll"><option value="">All</option>{atopts}</select></label><label>Price <select id="fTier"><option value="">Any</option><option value="3">$$$ Mid-range</option><option value="4">$$$$ Luxury</option><option value="5">$$$$$ Ultra-luxury</option></select></label><label>Transfer <select id="fMins"><option value="">Any</option><option value="20">≤ 20 min</option><option value="30">≤ 30 min</option><option value="45">≤ 45 min</option></select></label><label>Sort <select id="sort"><option value="score">Overall score</option><option value="custom">Your weights</option><option value="villas">Villas</option><option value="reef">House reef</option><option value="dining">Dining</option><option value="fitness">Gym & wellness</option><option value="family">Families</option><option value="value">Value</option><option value="bk">Booking.com guest score</option><option value="mins">Shortest transfer</option><option value="price">Price (low → high)</option></select></label><button type="button" class="btn btn-primary tselgo" id="tselgo">Show results</button></div>
+<div class="vtog" role="group" aria-label="View"><button type="button" data-view="grid" aria-pressed="true" title="Card view">▦</button><button type="button" data-view="list" aria-pressed="false" title="Compact list view">☰</button></div><button type="button" class="btn btn-ghost clearf" id="clearF" hidden>Clear filters ✕</button></div>
+<div class="apills" id="apills" aria-live="polite"></div>
 <details class="wpanel" id="wpanel"><summary>⚖️ <b>Rank by what matters to you</b> <span>— set your own weights and the ranking re-sorts instantly</span></summary><div class="wgrid">{wsl}</div><p class="wnote">Cards now show <b>your score</b> alongside the MaldivesScore. <button type="button" class="btn btn-ghost clearf" id="wreset">Reset weights</button></p></details>
-<div class="recent" id="recent" hidden></div><div class="qbanner" id="qbanner" hidden></div><div class="grid" id="grid">{allc}</div><div class="empty" id="empty" style="display:none">No resort matches all those filters. Try removing one. 🌴</div></div></section>
-<section style="background:#fff"><div class="wrap fade"><p class="kicker">How we score</p><h2 class="h2">One number you can trust</h2><p class="sub">Every resort gets seven sub-scores from 0–10. The overall MaldivesScore is a weighted average. Same method for every island — read the <a href="/methodology/">full methodology</a>.</p><div class="how">{how}</div></div></section>
-<section><div class="wrap fade"><p class="kicker">Best for…</p><h2 class="h2">Shortcuts to your perfect trip</h2><div class="posts">{"".join(f'<a class="post" href="/best/{b["slug"]}/"><div class="ph">{art(b["slug"])}</div><div class="t"><h3>{b["emoji"]} {b["title"]}</h3><p>{b["desc"]}</p></div></a>' for b in BESTS)}</div></div></section>
+<div class="recent" id="recent" hidden></div><div class="qbanner" id="qbanner" hidden></div><div class="grid" id="grid">{allc}</div><p class="more" id="morew" hidden><button type="button" class="btn btn-ghost" id="more">Show all {len(RESORTS)} resorts ↓</button></p><div class="empty" id="empty" style="display:none"><p>No resort matches all those filters. 🌴</p><div id="esugg"></div></div></div></section>
+{month_mod}
+<section><div class="wrap fade"><p class="kicker">Best for…</p><h2 class="h2">Shortcuts to your perfect trip</h2><div class="posts">{"".join(best_card(b) for b in BESTS)}</div></div></section>
+{atoll_mod}
+<section style="background:#fff"><div class="wrap fade"><p class="kicker">How we score</p><h2 class="h2">One number you can trust</h2><p class="sub">Every resort gets seven sub-scores from 0–10. The overall MaldivesScore is a weighted average. Same method for every island — read the <a href="/methodology/">full methodology</a>.</p><div class="how">{how}</div><ul class="trust"><li>✓ Resorts can't pay for a place or a score</li><li>✓ Facts checked against official sources — {sum(nrest(r) for r in RESORTS)} restaurants listed by name</li><li>✓ Guest scores from Booking.com shown separately from ours</li><li>✓ Updated {datetime.date.today().strftime('%B %Y')}</li></ul></div></section>
 <section><div class="wrap fade"><p class="kicker">FAQ</p><h2 class="h2">Quick answers</h2><div class="panel faq">{"".join(f"<details><summary>{E(q)}</summary><p>{a}</p></details>" for q,a in HOME_FAQ)}</div></div></section>
-<section style="background:#fff"><div class="wrap fade"><p class="kicker">Guides</p><h2 class="h2">Plan it like an insider</h2><div class="posts">{posts}</div><p style="margin-top:24px"><a class="btn btn-ghost" href="/blog/">All guides →</a></p></div></section>
+<section style="background:#fff"><div class="wrap fade"><p class="kicker">Guides</p><h2 class="h2">Plan it like an insider</h2><div class="posts">{posts}</div><p style="margin-top:24px"><a class="btn btn-ghost" href="/blog/">All {len(POSTS)} guides →</a></p></div></section>
+<section class="newsband"><div class="wrap"><div><h2 class="serif">The monthly Maldives shortlist</h2><p>Score changes, new resorts and the best-value months — one short email a month.</p></div><form class="news"><input type="email" required placeholder="Your email" aria-label="Email"><button class="btn btn-lagoon">Join</button></form></div></section>
 ''' + foot()
 
 BESTS = [
@@ -232,6 +277,8 @@ def best_page(b):
           {"@context":"https://schema.org","@type":"ItemList","name":f"Best Maldives resorts for {t}","itemListElement":[{"@type":"ListItem","position":i+1,"url":f"{SITE}/resorts/{r['slug']}/","name":r["name"]} for i,r in enumerate(lst)]},
           {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faq]}]
     intro = f'<div class="panel" style="margin-bottom:28px"><p style="margin:0"><b>Quick answer:</b> for {E(t)}, our top pick is <a href="/resorts/{lst[0]["slug"]}/">{E(lst[0]["name"])}</a> ({lst[0]["score"]}/100) — {E(lst[0]["why"][0].lower()+lst[0]["why"][1:])} Runners-up: <a href="/resorts/{lst[1]["slug"]}/">{E(lst[1]["name"])}</a> and <a href="/resorts/{lst[2]["slug"]}/">{E(lst[2]["name"])}</a>.</p></div>'
+    hr = HOWRANK.get(b["slug"], [])
+    intro += f'<div class="panel" style="margin-bottom:28px"><h2 style="margin:0">How we rank this list</h2><p class="muted" style="margin:6px 0 0">We re-weight our seven editorial sub-scores towards what matters for {E(t)}. The same scores power every ranking — only the emphasis changes. Resorts cannot pay to be included.</p><div class="howrank">' + "".join(f"<div><b>{E(w)}</b>{E(k)}</div>" for k, w in hr) + f'</div><p class="muted" style="margin:12px 0 0">Want different priorities? <a href="/#wpanel">Set your own weights on the full ranking</a>.</p></div>'
     faq_html = f'<div class="panel faq" style="margin-top:30px"><h2>FAQ</h2>{"".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q,a in faq)}</div>'
     others = '<p class="vslinks">More rankings: ' + " · ".join(f'<a href="/best/{x["slug"]}/">{x["emoji"]} {x["title"]}</a>' for x in BESTS if x is not b) + '</p>'
     table = f'<h2 class="h2">At a glance: the top {len(lst)} compared</h2><p class="sub">Why each one makes the list — verified facts, not marketing copy.</p>' + rank_table(lst, FOCUS.get(b["slug"]), "best-table", lambda r: reason(b, r)) + '<h2 class="h2" style="margin-top:44px">The full reviews</h2>'
@@ -239,21 +286,24 @@ def best_page(b):
     gp = next((p for p in POSTS if p["slug"] == guides.get(b["slug"])), None)
     others = (f'<p class="vslinks">📖 Read next: <a href="/blog/{gp["slug"]}/">{E(gp["title"])}</a></p>' if gp else "") + others
     return head(f"Best Maldives Resorts for {b['title']} ({YEAR}) | MaldivesScore", f"The {len(lst)} best Maldives resorts for {t}, ranked with our independent scores. {b['desc']}", f"/best/{b['slug']}/", ldtag(ld)) + f'''
-<section class="dhero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/best/">Best for</a> / {b['title']}</div><h1 style="font-size:clamp(34px,5vw,56px);margin:0">{b['emoji']} Best Maldives resorts for {b['title'].lower()}</h1><p class="lead" style="opacity:.85;max-width:640px">{b['desc']} Ranked by the criteria that matter most for this kind of trip.</p></div></section>
+<section class="dhero{phero(lst[0])[0]}"><div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/best/">Best for</a> / {b['title']}</div><h1 style="font-size:clamp(34px,5vw,56px);margin:0">{b['emoji']} Best Maldives resorts for {b['title'].lower()}</h1><p class="lead" style="opacity:.85;max-width:640px">{b['desc']} Ranked by the criteria that matter most for this kind of trip.</p></div>{phero(lst[0])[1]}</section>
 <section style="padding-top:40px"><div class="wrap">{intro}{table}<div class="grid">{cards}</div>{faq_html}{others}</div></section>''' + foot()
 
 def best_index():
-    items = "".join(f'<a class="post" href="/best/{b["slug"]}/"><div class="ph">{art(b["slug"])}</div><div class="t"><h3>{b["emoji"]} {b["title"]}</h3><p>{b["desc"]}</p></div></a>' for b in BESTS)
-    return head(f"Best Maldives Resorts by Trip Type ({YEAR}) | MaldivesScore", "Honeymoon, families, snorkelling, gym, food, value, all-inclusive and more.", "/best/") + f'<section class="dhero"><div class="wrap"><h1 style="font-size:clamp(34px,5vw,56px);margin:0">Best Maldives resorts for…</h1></div></section><section style="padding-top:40px"><div class="wrap"><div class="posts">{items}</div></div></section>' + foot()
+    def bi(b):
+        l3 = sorted(RESORTS, key=lambda r: -b["key"](r))[:3]
+        return f'<a class="post" href="/best/{b["slug"]}/"><div class="ph">{img(l3[0], 0, "pimg") or art(b["slug"])}</div><div class="t"><h3>{b["emoji"]} {b["title"]}</h3><p>{b["desc"]}</p><ol class="top3l">' + "".join(f"<li>{E(r['name'])} <b>{r['score']}</b></li>" for r in l3) + '</ol></div></a>'
+    items = "".join(bi(b) for b in BESTS)
+    return head(f"Best Maldives Resorts by Trip Type ({YEAR}) | MaldivesScore", "Honeymoon, families, snorkelling, gym, food, value, all-inclusive and more.", "/best/") + f'<section class="dhero"><div class="wrap"><h1 style="font-size:clamp(34px,5vw,56px);margin:0">Best Maldives resorts for…</h1><p style="opacity:.85;max-width:640px">{len(BESTS)} rankings built from the same independent scores, each weighted for a different kind of trip. The top three of each are below.</p></div></section><section style="padding-top:40px"><div class="wrap"><div class="posts">{items}</div></div></section>' + foot()
 
 def gallery(r):
     b = BK.get(r["slug"])
     if not b:
         return f'<div class="panel" style="padding:0;overflow:hidden"><div style="height:280px">{art(r["slug"], True, 280)}</div></div>'
     ph = b["photos"]
-    imgs = "".join(f'<img src="{p}" alt="{E(r["name"])} photo {i+1}" loading="{"eager" if i==0 else "lazy"}" referrerpolicy="no-referrer">' for i,p in enumerate(ph))
+    imgs = "".join(f'<img src="{p}" alt="{E(r["name"])} photo {i+1}" width="500" height="334" loading="{"eager" if i==0 else "lazy"}"{' fetchpriority="high"' if i==0 else ''} referrerpolicy="no-referrer">' for i,p in enumerate(ph))
     gs = f'<a class="bkscore" href="{aff(r,"score")}" rel="nofollow sponsored noopener" target="_blank"><b>{b["score"]:.1f}</b><span>Booking.com guest score<br>{b["reviews"]} reviews</span></a>' if b.get("score") else ""
-    return f'<div class="panel gal-wrap" style="padding:0;overflow:hidden"><div class="gal">{imgs}</div>{gs}<span class="credit">Photos: Booking.com</span></div>'
+    return f'<div class="panel gal-wrap" style="padding:0;overflow:hidden"><div class="gal">{imgs}</div>{gs}<span class="credit">Photos: Booking.com</span><span class="gcount" aria-hidden="true">1 / {len(ph)} · swipe</span><button type="button" class="gall">▦ All {len(ph)} photos</button></div>'
 
 def transfer_txt(r):
     return f"{r['transfer']} from Velana International Airport, about {r['mins']} minutes. " + ("Seaplanes fly in daylight only — if you land after dark, plan a night in Malé or Hulhumalé." if "Seaplane" in r['transfer'] else "No seaplane needed, so late arrivals are usually fine — confirm with the resort." if "flight" not in r['transfer'] else "Includes a domestic flight — allow buffer time on arrival day.")
@@ -268,7 +318,7 @@ def glance(r):
     return '<div class="astats glance">' + "".join(f"<div><b>{E(a)}</b>{E(b)}</div>" for a, b in cells) + '</div>'
 
 def secnav(r):
-    items = [("overview", "Overview"), ("proscons", "Pros & cons"), ("villas", "Villas"), ("dining", "Dining"), ("reef", "House reef"), ("families", "Families"), ("wellness", "Spa & gym"), ("rival", "vs rival"), ("faq", "FAQ")]
+    items = [("overview", "Overview"), ("proscons", "Pros & cons"), ("villas", "Villas"), ("dining", "Dining"), ("reef", "House reef"), ("families", "Families"), ("wellness", "Spa & gym"), ("location", "Location"), ("rival", "vs rival"), ("faq", "FAQ")]
     return '<nav class="secnav" aria-label="On this page">' + "".join(f'<a href="#{a}">{b}</a>' for a, b in items) + '</nav>'
 
 def rdetails(r):
@@ -352,13 +402,13 @@ def detail(r):
     prevnext = (f'<a href="/resorts/{prv["slug"]}/">← #{prv["rank"]} {E(prv["name"])}</a>' if prv else '<span></span>') + (f'<a href="/resorts/{nxt["slug"]}/">#{nxt["rank"]} {E(nxt["name"])} →</a>' if nxt else '<span></span>')
     return head(f"{r['name']} Review {YEAR}: Score {r['score']}/100 | MaldivesScore", f"{r['name']} ({r['atoll']} Atoll) scored {r['score']}/100. Villas, house reef, dining, gym, service, value and family scores — plus who it's best for.", f"/resorts/{r['slug']}/", f'<script type="application/ld+json">{json.dumps(ld)}</script>') + f'''
 <section class="dhero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/atolls/{aslug(r['atoll'])}/">{r['atoll']} Atoll</a> / {E(r['name'])}</div>
-<span class="pill">#{r['rank']} of {len(RESORTS)} · {r['atoll']} Atoll · {TIER_TXT[r['tier']]}</span><h1 style="font-size:clamp(34px,5vw,60px);margin:14px 0 10px">{E(r['name'])}</h1><p style="font-size:19px;opacity:.88;max-width:700px;margin:0">{E(r['why'])}</p><div class="dtools"><button class="btn btn-lagoon" data-share="{E(r['name'])} scores {r['score']}/100 on MaldivesScore">↗ Share</button><button class="btn btn-ghost favbig" data-fav="{r['slug']}" aria-pressed="false">♥ Save</button></div></div></section>
+<span class="pill">#{r['rank']} of {len(RESORTS)} · {r['atoll']} Atoll · {TIER_TXT[r['tier']]}</span><h1 style="font-size:clamp(34px,5vw,60px);margin:14px 0 10px">{E(r['name'])}</h1><p style="font-size:19px;opacity:.88;max-width:700px;margin:0">{E(r['why'])}</p><div class="dtools"><a class="btn btn-primary hcta" href="{aff(r,'hero')}" rel="nofollow sponsored noopener" target="_blank">Check prices{(' · guests ' + format(BK[r['slug']]['score'],'.1f')) if BK.get(r['slug'],{}).get('score') else ''}</a><button class="btn btn-ghost" data-addcmp="{r['slug']}">⚖️ Compare</button><button class="btn btn-lagoon" data-share="{E(r['name'])} scores {r['score']}/100 on MaldivesScore">↗ Share</button><button class="btn btn-ghost favbig" data-fav="{r['slug']}" aria-pressed="false">♥ Save</button></div></div></section>
 <div class="wrap"><div class="dgrid"><div>
 {gallery(r)}{secnav(r)}{glance(r)}
 <div class="panel radarp" id="overview"><div><h2>Score profile</h2><p style="color:var(--muted)">The shape of {E(r['name'])} across our seven criteria (teal), against the average of all {len(RESORTS)} resorts (grey). A bigger, rounder shape means an all-rounder; spikes show specialities.</p></div>{radar([({k: round(sum(x["s"][k] for x in RESORTS)/len(RESORTS),1) for k in WEIGHTS}, "#9aa9b1"), (r["s"], "#17c3b2")]).replace('aria-label="Score profile: ', 'aria-label="Score profile of ' + E(r['name']) + ' vs average: ')}</div>
 <div class="panel"><h2>Why it scores {r['score']}</h2><p>{E(r['why'])}</p><p><b>Where it shines:</b> {', '.join(LABELS[k] for k in strong)}. <b>Weakest area:</b> {LABELS[weak]} ({r['s'][weak]}/10).</p>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px"><div style="background:#ecfaf7;border-radius:14px;padding:16px"><b>👍 Perfect for</b><br>{E(r['best'])}</div><div style="background:#fff1ef;border-radius:14px;padding:16px"><b>👎 Skip if</b><br>{E(r['notfor'])}</div></div></div>
-{rdetails(r)}{rival_panel(r)}
+{rdetails(r)}<div class="panel" id="location"><h2>📍 Where it is</h2><div class="agrid sm">{atoll_map(r['atoll'])}<div><p><b>{E(r['name'])}</b> is in <a href="/atolls/{aslug(r['atoll'])}/">{E(r['atoll'])} Atoll</a>. {E(ATOLL_INFO.get(r['atoll'],(0,0,""))[2])}</p><p>{E(transfer_txt(r))}</p><p class="muted">Other {E(r['atoll'])} resorts we score: {", ".join(f'<a href="/resorts/{x["slug"]}/">{E(x["name"])}</a> ({x["score"]})' for x in RESORTS if x["atoll"]==r["atoll"] and x is not r) or "none yet"}.</p></div></div></div>{rival_panel(r)}
 {extra_panel}{avg_panel}<div class="panel faq" id="faq"><h2>FAQ</h2>{"".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q,a in faqs)}</div>{sources_panel(r)}
 </div><aside><div class="sticky"><div class="panel"><div class="bigscore"><span class="ring">{ring(r['score'],110,10,'#17c3b2','#e9efef').replace('rgba(6,42,61,.55)','#fff')}<span class="val">{r['score']}</span></span><div><b style="font-size:18px">MaldivesScore</b><br><span style="color:var(--muted)">Rank #{r['rank']} of {len(RESORTS)}</span></div></div><div style="margin-top:18px">{bars(r, True)}</div>
 <dl class="kv" style="margin-top:18px"><dt>Atoll</dt><dd>{r['atoll']}</dd><dt>Transfer</dt><dd>{r['transfer']} · ~{r['mins']} min</dd><dt>Price</dt><dd>{TIER[r['tier']]} · {TIER_TXT[r['tier']]}</dd><dt>Adults-only</dt><dd>{'Yes' if r['adults'] else 'No'}</dd><dt>Best months</dt><dd><a href="/when-to-go/">{best_months(r)}</a></dd></dl><p class="checked">✓ Facts last checked {datetime.date.today().strftime('%B %Y')} · Scores are editorial</p>
@@ -371,6 +421,8 @@ def detail(r):
 def compare():
     data = {r["slug"]: dict(n=r["name"], s=r["score"], r=r["rank"], a=r["atoll"], t=r["transfer"], m=r["mins"], p=TIER[r["tier"]], sub=r["s"], g=r["gym"], d=r["dining"], b=r["best"], no=r["notfor"], h=r["highlight"], ph=photo(r,0) or "", u=aff(r,"compare"), vt=", ".join(r["d"].get("villas") or []) or "—", rs=", ".join(x["name"] for x in r["d"].get("restaurants") or []) or "—", kc=r["d"].get("kids_club") or ("Adults-only" if r["adults"] else "Not confirmed"), hr=r["d"].get("house_reef") or "Not confirmed") for r in RESORTS}
     opts = "".join(f'<option value="{r["slug"]}">{E(r["name"])}</option>' for r in sorted(RESORTS, key=lambda x: x["name"]))
+    pairs = sorted(vs_pairs().items(), key=lambda kv: -(kv[1][0]["score"] + kv[1][1]["score"]))[:8]
+    vspop = "".join(f'<a class="vsp" href="/vs/{k}/"><div class="vsi">{img(a, 0, "ph") or art(a["slug"])}{img(b, 0, "ph") or art(b["slug"])}<i>vs</i></div><b>{E(a["name"])} vs {E(b["name"])}</b><span>{a["score"]} vs {b["score"]}</span></a>' for k, (a, b) in pairs)
     js = f'''<script>const D={json.dumps(data)},L={json.dumps(LABELS)};
 const sels=[...document.querySelectorAll('.pick')];const p=new URLSearchParams(location.search);const init=(p.get('r')||'soneva-jani,joali-maldives,gili-lankanfushi').split(',');
 sels.forEach((s,i)=>{{s.value=init[i]||'';s.onchange=draw}});
@@ -394,7 +446,8 @@ draw();</script>'''
 <section class="dhero"><div class="wrap"><h1 style="font-size:clamp(34px,5vw,56px);margin:0 0 10px">Compare resorts</h1><p style="opacity:.85">Pick up to three. The winner on each line is highlighted.</p></div></section>
 <section style="padding-top:30px"><div class="wrap"><div class="pickrow" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:20px">{"".join(f'<select class="pick" aria-label="Resort to compare" style="padding:12px;border-radius:12px;border:1px solid var(--line);font-size:15px"><option value="">— choose —</option>{opts}</select>' for _ in range(3))}</div>
 <div class="crow"><div class="cradar" id="cradar"></div><div><p class="sub" style="margin-top:0">The radar shows each resort's shape across our seven criteria — the bigger the area, the stronger the all-rounder.</p><button type="button" class="btn btn-ghost" id="cshare">🔗 Copy link to this comparison</button></div></div>
-<div style="overflow-x:auto"><table class="cmptable" id="ct"></table></div><div class="panel" id="cverdict" style="margin-top:24px" hidden aria-live="polite"></div></div></section>{js}''' + foot()
+<div style="overflow-x:auto"><table class="cmptable" id="ct"></table></div><div class="panel" id="cverdict" style="margin-top:24px" hidden aria-live="polite"></div>
+<h2 class="h2" style="margin-top:50px">Popular head-to-heads</h2><p class="sub">The match-ups travellers ask about most — each with a full verdict page. <button type="button" class="btn btn-ghost sm" id="cfav" hidden>♥ Compare my saved resorts</button></p><div class="vspop">{vspop}</div><p><a href="/vs/">All resort vs resort pages →</a></p></div></section>{js}<script>(()=>{{let f=[];try{{f=JSON.parse(localStorage.getItem('ms_fav')||'[]')}}catch(e){{}}const b=document.getElementById('cfav');if(f.length>=2){{b.hidden=false;b.onclick=()=>{{location.search='?r='+f.slice(0,3).join(',')}}}}}})()</script>''' + foot()
 
 _PR = {}
 def post_resorts(p):
@@ -414,17 +467,18 @@ def post_cover(p):
             if pick: used.add(pick["slug"])
             _PCOVER[q["slug"]] = pick
     return _PCOVER.get(p["slug"])
+def rtime(p): return max(2, round(len(re.sub("<[^>]+>", " ", p["body"](RESORTS)).split()) / 220))
 def post_card(p):
     c = post_cover(p)
     ph = img(c, 0, "pimg") if c else art(p["slug"])
-    return f'<a class="post" href="/blog/{p["slug"]}/"><div class="ph">{ph}</div><div class="t"><span class="kicker">{p["cat"]}</span><h3>{E(p["title"])}</h3><p>{E(p["desc"])}</p></div></a>'
+    return f'<a class="post" href="/blog/{p["slug"]}/"><div class="ph">{ph}</div><div class="t"><span class="kicker">{p["cat"]} · {rtime(p)} min read</span><h3>{E(p["title"])}</h3><p>{E(p["desc"])}</p></div></a>'
 
 def blog_index():
     cats = sorted({p["cat"] for p in POSTS})
     chips = '<div class="filters" role="group" aria-label="Filter guides"><button type="button" class="chip on" data-cat="" aria-pressed="true">All guides</button>' + "".join(f'<button type="button" class="chip" data-cat="{E(c)}" aria-pressed="false">{E(c)}</button>' for c in cats) + '</div>'
-    js = "<script>document.querySelectorAll('[data-cat]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-cat]').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});document.querySelectorAll('.posts .post').forEach(p=>p.style.display=!b.dataset.cat||p.dataset.c===b.dataset.cat?'':'none')})</script>"
+    js = "<script>(()=>{let cat='',q='';const ps=[...document.querySelectorAll('.posts .post')],n=document.getElementById('gcount');const go=()=>{let v=0;ps.forEach(p=>{const ok=(!cat||p.dataset.c===cat)&&(!q||p.textContent.toLowerCase().includes(q));p.style.display=ok?'':'none';v+=ok});n.textContent=v+' guide'+(v===1?'':'s')};document.querySelectorAll('[data-cat]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-cat]').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});cat=b.dataset.cat;go()});document.getElementById('gq').oninput=e=>{q=e.target.value.toLowerCase().trim();go()};go()})()</script>"
     cards = "".join(post_card(p).replace('<a class="post"', f'<a class="post" data-c="{E(p["cat"])}"', 1) for p in POSTS)
-    return head(f"Maldives Travel Guides ({YEAR}) | MaldivesScore", f"{len(POSTS)} practical, honest Maldives planning guides: when to go, transfers, budgets, meal plans, honeymoons, kids, house reefs and more.", "/blog/") + f'<section class="dhero"><div class="wrap"><h1 style="font-size:clamp(34px,5vw,56px);margin:0">Maldives guides</h1><p style="opacity:.85">Straight answers to the questions everyone asks before booking. <a href="/blog/feed.xml" style="color:var(--lagoon2)">RSS</a></p></div></section><section style="padding-top:40px"><div class="wrap">{chips}<div class="posts">{cards}</div></div></section>{js}' + foot()
+    return head(f"Maldives Travel Guides ({YEAR}) | MaldivesScore", f"{len(POSTS)} practical, honest Maldives planning guides: when to go, transfers, budgets, meal plans, honeymoons, kids, house reefs and more.", "/blog/") + f'<section class="dhero"><div class="wrap"><h1 style="font-size:clamp(34px,5vw,56px);margin:0">Maldives guides</h1><p style="opacity:.85">Straight answers to the questions everyone asks before booking. <a href="/blog/feed.xml" style="color:var(--lagoon2)">RSS</a></p></div></section><section style="padding-top:40px"><div class="wrap"><div class="gsearch"><input id="gq" type="search" placeholder="Search guides — e.g. ‘kids’, ‘budget’, ‘seaplane’" aria-label="Search guides"><span id="gcount" aria-live="polite"></span></div>{chips}<div class="posts">{cards}</div></div></section>{js}' + foot()
 
 def blog_post(p):
     body = p["body"](RESORTS)
@@ -435,11 +489,23 @@ def blog_post(p):
     ld = {"@context":"https://schema.org","@type":"Article","headline":p["title"],"description":p["desc"],"author":{"@type":"Organization","name":"MaldivesScore"},"publisher":{"@type":"Organization","name":"MaldivesScore"},"datePublished":p.get("date","2026-11-29"),"dateModified":TODAY,"mainEntityOfPage":f"{SITE}/blog/{p['slug']}/"}
     more = "".join(post_card(x) for x in POSTS if x is not p)[:9000]
     return head(f"{p['title']} | MaldivesScore", p["desc"], f"/blog/{p['slug']}/", ldtag([ld, crumbs_ld([("Home","/"),("Guides","/blog/"),(p["title"],f"/blog/{p['slug']}/")])])) + f'''
-<section class="dhero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/blog/">Guides</a></div><span class="pill">{p['cat']}</span><h1 style="font-size:clamp(32px,5vw,54px);margin:14px 0 0;max-width:860px">{E(p['title'])}</h1></div></section>
+<div class="rprog" aria-hidden="true"><b></b></div><section class="dhero{phero(post_cover(p))[0]}"><div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/blog/">Guides</a></div><span class="pill">{p['cat']}</span><h1 style="font-size:clamp(32px,5vw,54px);margin:14px 0 0;max-width:860px">{E(p['title'])}</h1><p style="opacity:.88;max-width:700px;font-size:18px;margin:12px 0 0">{E(p['desc'])}</p></div>{phero(post_cover(p))[1]}</section>
 <section style="padding-top:40px"><div class="wrap"><article class="article"><p class="rtime">⏱ {max(2, round(len(re.sub("<[^>]+>","",body).split())/220))} min read · Updated {datetime.date.today().strftime('%B %Y')}</p>{toc}{body}<p style="margin-top:40px"><a class="btn btn-primary" href="/#quiz" data-quiz>✨ Find my resort in 60 seconds</a></p></article>
 {('<h2 class="h2" style="margin-top:50px">Resorts in this guide</h2><div class="minis">' + "".join(mini(r, "guide") for r in post_resorts(p)[:9]) + '</div>') if post_resorts(p) else ""}
 <h2 class="h2" style="margin-top:60px">More guides</h2><div class="posts">{"".join(post_card(x) for x in POSTS if x is not p)}</div></div></section>''' + foot()
 
+def worked():
+    r = RESORTS[0]
+    rows = "".join(f"<tr><th>{LABELS[k]}</th><td>{r['s'][k]}/10</td><td>× {int(w*100)}%</td><td>{r['s'][k]*w:.2f}</td></tr>" for k, w in WEIGHTS.items())
+    tot = sum(r["s"][k]*w for k, w in WEIGHTS.items())
+    return f'<p>Here is exactly how <a href="/resorts/{r["slug"]}/">{E(r["name"])}</a>, our current #1, gets its score:</p><div style="overflow-x:auto"><table class="cmptable"><thead><tr><th>Criterion</th><td><b>Sub-score</b></td><td><b>Weight</b></td><td><b>Points</b></td></tr></thead><tbody>{rows}<tr><th>Total</th><td></td><td>100%</td><td><b>{tot:.2f}</b></td></tr></tbody></table></div><p>{tot:.2f} × 10 = <b>{round(tot*10)}/100</b>, rounded to the nearest whole number. Every resort on the site is scored with exactly this formula — you can re-weight it yourself with the sliders on the <a href="/#wpanel">ranking</a>.</p>'
+def dist_chart():
+    lo, hi = min(r["score"] for r in RESORTS), max(r["score"] for r in RESORTS)
+    bins = list(range(lo - lo % 2, hi + 2, 2))
+    cnt = [sum(1 for r in RESORTS if b <= r["score"] < b + 2) for b in bins]
+    m = max(cnt) or 1; W = 34 * len(bins)
+    bars = "".join(f'<g><rect x="{i*34+4}" y="{150-c/m*120:.0f}" width="26" height="{c/m*120:.0f}" rx="5" fill="#17c3b2"/><text x="{i*34+17}" y="{144-c/m*120:.0f}" text-anchor="middle" font-size="12" font-weight="700" fill="#062a3d">{c or ""}</text><text x="{i*34+17}" y="168" text-anchor="middle" font-size="11" fill="#5d707b">{b}</text></g>' for i, (b, c) in enumerate(zip(bins, cnt)))
+    return f'<figure style="margin:0"><svg viewBox="0 0 {W} 176" style="width:100%;max-width:{max(W,420)}px;height:auto" role="img" aria-label="Histogram of MaldivesScores: {len(RESORTS)} resorts between {lo} and {hi}">{bars}</svg><figcaption class="muted" style="font-size:14px">Number of resorts per 2-point score band (from {lo} to {hi}). A tight spread is expected: we only score resorts worth considering.</figcaption></figure>'
 def methodology():
     rows = "".join(f"<li><b>{LABELS[k]} ({int(w*100)}%)</b> — {txt}</li>" for (k, w), txt in zip(WEIGHTS.items(), [
         "size, privacy, design, pools and how the villa feels at 7am and 7pm.",
@@ -454,7 +520,7 @@ def methodology():
 <section style="padding-top:40px"><div class="wrap"><article class="article"><p>Every resort gets seven sub-scores from 0 to 10. The MaldivesScore is the weighted average, multiplied by 10 to give a score out of 100.</p><ol>{rows}</ol>
 <h2>What we never do</h2><ul><li>Sell placements or scores. Resorts cannot pay to rank higher.</li><li>Hide weaknesses. Every review shows the weakest area and who should skip it.</li></ul>
 <h2>What the numbers mean</h2><div style="overflow-x:auto"><table class="cmptable"><thead><tr><th>Score</th><td><b>Meaning</b></td><td><b>Resorts</b></td></tr></thead><tbody>{"".join(f"<tr><th>{lo}–{hi}</th><td>{t}</td><td>{sum(1 for r in RESORTS if lo<=r['score']<=hi)}</td></tr>" for lo,hi,t in [(85,100,"Exceptional — among the very best in the country"),(80,84,"Excellent — a great choice for the right traveller"),(75,79,"Very good — strong, with clear trade-offs"),(0,74,"Good — right for specific needs or budgets")])}</tbody></table></div>
-<h2>Where our facts come from</h2><p>Scores are opinions; facts are not. Villa categories, restaurant names, kids' club ages, house reefs, spas and transfer times are checked against each resort's official website or factsheet, and against reputable travel press when the resort is silent. Each resort page lists the sources it was checked against. If we cannot confirm something, we say "not confirmed" instead of guessing — we never invent awards, prices or numbers.</p>
+<h2>A worked example</h2>{worked()}<h2>How the scores are spread</h2>{dist_chart()}<h2>Where our facts come from</h2><p>Scores are opinions; facts are not. Villa categories, restaurant names, kids' club ages, house reefs, spas and transfer times are checked against each resort's official website or factsheet, and against reputable travel press when the resort is silent. Each resort page lists the sources it was checked against. If we cannot confirm something, we say "not confirmed" instead of guessing — we never invent awards, prices or numbers.</p>
 <ul class="ticks"><li>{sum(1 for r in RESORTS if r["d"].get("villas"))} of {len(RESORTS)} resorts with verified villa categories</li><li>{sum(nrest(r) for r in RESORTS)} restaurants and bars listed by name</li><li>{sum(1 for r in RESORTS if r["d"].get("kids_club"))} kids' club policies and {sum(1 for r in RESORTS if r["d"].get("house_reef"))} house reefs confirmed</li><li>{sum(1 for r in RESORTS if BK.get(r["slug"]))} resorts with real photos and guest scores from Booking.com, shown separately from our score</li></ul>
 <h2>Our score vs guest scores</h2><p>Guest review scores (like Booking.com's) measure how satisfied past guests were — useful, but they mix expectations, price paid and luck. The MaldivesScore compares resorts against each other on fixed criteria, so a resort that is brilliant for families but weak for snorkellers shows exactly that. Use both.</p>
 <h2>Updates</h2><p>Scores are reviewed regularly as resorts renovate, change management or open new concepts. Spotted something out of date? Tell us — we fix it fast.</p></article></div></section>''' + foot()
@@ -494,6 +560,22 @@ def vs_pros(a, b):
     col = lambda x: f'<div><h3>{E(x["name"])}</h3><ul class="ticks">{"".join(f"<li>{E(p)}</li>" for p in x["d"].get("pros") or [])}</ul><ul class="ticks no">{"".join(f"<li>{E(p)}</li>" for p in x["d"].get("cons") or [])}</ul></div>'
     return f'<h2>Pros and cons</h2><div class="pc vspc">{col(a)}{col(b)}</div>'
 
+def vs_quick(a, b):
+    bk = {x["slug"]: x for x in BESTS}
+    def w(lab, fa, fb, unit=""):
+        va, vb = fa(a), fb(b)
+        if va == vb: return f'<div><span>{lab}</span><b>Tie</b></div>'
+        x = a if va > vb else b
+        return f'<div><span>{lab}</span><b>{E(x["name"])}</b></div>'
+    cells = [w("🏆 Overall", lambda r: r["score"], lambda r: r["score"]),
+             w("💑 Couples", bk["honeymoon"]["key"], bk["honeymoon"]["key"]),
+             w("👨‍👩‍👧 Families", bk["families"]["key"], bk["families"]["key"]),
+             w("🐠 Snorkelling", lambda r: r["s"]["reef"], lambda r: r["s"]["reef"]),
+             w("🍽️ Food", lambda r: r["s"]["dining"], lambda r: r["s"]["dining"]),
+             w("💸 Value", lambda r: r["s"]["value"], lambda r: r["s"]["value"]),
+             w("🚤 Quicker transfer", lambda r: -r["mins"], lambda r: -r["mins"])]
+    return f'<div class="panel vsq"><h2 style="margin:0 0 4px">Quick verdict</h2><p class="muted" style="margin:0 0 12px">Who wins for your kind of trip, on our scores.</p><div class="vsqg">{"".join(cells)}</div></div>'
+
 def vs_page(a, b):
     if b["score"] > a["score"]: a, b = b, a
     rows = "".join(f'<tr><th>{LABELS[k]}</th><td class="{"win" if a["s"][k]>b["s"][k] else ""}">{a["s"][k]}/10</td><td class="{"win" if b["s"][k]>a["s"][k] else ""}">{b["s"][k]}/10</td></tr>' for k in WEIGHTS)
@@ -509,7 +591,7 @@ def vs_page(a, b):
           crumbs_ld([("Home","/"),("Resort vs resort","/vs/"),(f"{a['name']} vs {b['name']}",path)])]
     return head(title, desc, path, ldtag(ld)) + f'''
 <section class="dhero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/vs/">Resort vs resort</a></div><h1 style="font-size:clamp(30px,5vw,54px);margin:0 0 10px">{E(a['name'])} <em style="color:var(--lagoon2)">vs</em> {E(b['name'])}</h1><p style="opacity:.85;max-width:680px">Two strong Maldives resorts, one decision. Here's how they compare on every MaldivesScore criterion.</p></div></section>
-<section style="padding-top:40px"><div class="wrap"><div class="vsgrid">{"".join(f'<a class="vscard" href="/resorts/{x["slug"]}/"><span class="ring" style="position:relative;top:0;right:0">{ring(x["score"],62,6,"#17c3b2","#e9efef").replace("rgba(6,42,61,.55)","#fff")}<span class="val" style="color:var(--navy)">{x["score"]}</span></span>{img(x, 0, "vph")}<div><h2 class="serif">{E(x["name"])}</h2><p>#{x["rank"]} · {x["atoll"]} Atoll · {TIER[x["tier"]]} · {x["transfer"]} ~{x["mins"]} min</p><p><b>★ {E(x["highlight"])}</b></p></div></a>' for x in (a,b))}</div>
+<section style="padding-top:40px"><div class="wrap">{vs_quick(a, b)}<div class="vsgrid">{"".join(f'<a class="vscard" href="/resorts/{x["slug"]}/"><span class="ring" style="position:relative;top:0;right:0">{ring(x["score"],62,6,"#17c3b2","#e9efef").replace("rgba(6,42,61,.55)","#fff")}<span class="val" style="color:var(--navy)">{x["score"]}</span></span>{img(x, 0, "vph")}<div><h2 class="serif">{E(x["name"])}</h2><p>#{x["rank"]} · {x["atoll"]} Atoll · {TIER[x["tier"]]} · {x["transfer"]} ~{x["mins"]} min</p><p><b>★ {E(x["highlight"])}</b></p></div></a>' for x in (a,b))}</div>
 <div style="overflow-x:auto;margin-top:24px"><table class="cmptable"><tr><th></th><td><b>{E(a['name'])}</b></td><td><b>{E(b['name'])}</b></td></tr><tr><th>MaldivesScore</th><td class="win">{a['score']}/100</td><td>{b['score']}/100</td></tr>{rows}<tr><th>Transfer</th><td>{a['transfer']} · ~{a['mins']} min</td><td>{b['transfer']} · ~{b['mins']} min</td></tr><tr><th>Gym</th><td>{E(a['gym'])}</td><td>{E(b['gym'])}</td></tr><tr><th>Dining</th><td>{E(a['dining'])}</td><td>{E(b['dining'])}</td></tr>{vs_extra(a, b)}<tr><th></th><td><a class="btn btn-primary sm" href="{aff(a,'vs')}" rel="nofollow sponsored noopener" target="_blank">Check prices</a></td><td><a class="btn btn-primary sm" href="{aff(b,'vs')}" rel="nofollow sponsored noopener" target="_blank">Check prices</a></td></tr></table></div>
 <article class="article" style="margin-top:36px"><h2>The verdict</h2><p><b>Choose {E(a['name'])}</b> if you are: {E(a['best'].lower())}. It is stronger on {lst(wa)}.</p><p><b>Choose {E(b['name'])}</b> if you are: {E(b['best'].lower())}. It is stronger on {lst(wb)}.</p><p><b>Skip {E(a['name'])}</b> if: {E(a['notfor'].lower())}. <b>Skip {E(b['name'])}</b> if: {E(b['notfor'].lower())}.</p>
 {vs_pros(a, b)}<p class="btnrow"><a class="btn btn-ghost" href="/compare/?r={a['slug']},{b['slug']}">Open in the compare tool</a><a class="btn btn-ghost" href="/resorts/{a['slug']}/">{E(a['name'])} review</a><a class="btn btn-ghost" href="/resorts/{b['slug']}/">{E(b['name'])} review</a></p></article></div></section>''' + foot()
@@ -535,6 +617,25 @@ ATOLL_INFO = {
  "Laamu": (430, 525, "Deep south, with surf and conservation projects. Domestic flight plus a short boat ride."),
 }
 
+MARINE = {
+ "Baa": ["Hanifaru Bay hosts one of the world's largest manta-ray aggregations, best roughly May–November; it is snorkel-only (no scuba), and whale sharks are sometimes seen.", "Dive sites include Dhigali Haa and Dharavandhoo Thila; Anga Faru is said to be a nursery for grey reef sharks."],
+ "Raa": ["Sites such as Fenfushi Giri, Reethi Thila and the Labyrinth offer colourful reef fish and shark sightings.", "August to November gives the best chance of mantas and the occasional whale shark; January to May is calmest."],
+ "North Ari": ["Fish Head (Mushimasmingili Thila) is a protected thila known for dozens of grey reef sharks and masses of blue-lined snapper.", "Ari Atoll is also known for the Fesdu and Halaveli wrecks and for manta and whale-shark encounters; February–April is a favourite window for divers."],
+ "South Ari": ["South Ari's southern outer reef is famous for whale-shark encounters, which can happen year-round.", "Ari Atoll thilas such as Kudarah Thila and Broken Rock add reef sharks, turtles and big schools of fish."],
+ "North Malé": ["Manta Point is a large manta cleaning station, with manta sightings best in the southwest monsoon (about May–October).", "Banana Reef, Kuda Haa (a 'fish soup' of fusiliers, frogfish and morays) and the MV Maldives Victory wreck are classic dives; HP Reef brings eagle rays and grey reef sharks on the drift."],
+ "South Malé": ["Kandooma Thila is known for eagle rays and whitetip and grey reef sharks; Cocoa Thila for big schools of pelagic fish and green turtles.", "The Kuda Giri wreck is a beginner-friendly dive (look for frogfish). Diving peaks December to May; November brings strong currents and big pelagic encounters."],
+ "Rasdhoo": ["Hammerhead Point is famous for scalloped hammerhead sharks that gather in the early morning.", "Madivaru Corner and other Rasdhoo reefs add manta rays and plenty of macro life."],
+ "Gaafu Alifu": ["Huvadhu (Gaafu) channels such as Vilingilli and Nilandhoo can bring nurse, reef and sometimes hammerhead sharks.", "January to May (northeast monsoon) usually gives the best visibility and thrilling drift dives."],
+ "Lhaviyani": ["Divers list Lhaviyani among the atolls known for reef-shark encounters.", "We have not yet verified named dive sites here — ask your resort's dive centre for its house-reef and boat-dive schedule."],
+ "Laamu": ["Divers list Laamu among the atolls known for reef-shark encounters; the atoll is also known for surf.", "We have not yet verified named dive sites here — ask your resort's dive centre."],
+ "Thaa": ["Divers list Thaa among the atolls where whale sharks can be encountered.", "We have not yet verified named dive sites here — ask your resort's dive centre."],
+}
+MARINE_SRC = '<p class="srcs">Marine-life notes checked against <a href="https://blog.padi.com/best-maldives-atolls-scuba-diving/" rel="nofollow noopener" target="_blank">PADI</a> and <a href="https://www.divessi.com/en/blog/11-best-dive-sites-in-the-maldives-1186" rel="nofollow noopener" target="_blank">SSI</a>. Sightings are never guaranteed.</p>'
+def marine_panel(a):
+    m = MARINE.get(a)
+    if not m: return f'<div class="panel" id="marine"><h2>🐢 Marine life & diving</h2><p>We have not yet verified named dive sites or signature marine life for {E(a)} Atoll, so we do not list any. Ask your resort&#39;s dive centre — and see our <a href="/best/snorkelling/">best house reefs ranking</a>.</p></div>'
+    return f'<div class="panel" id="marine"><h2>🐢 Marine life & diving</h2><ul class="ticks">' + "".join(f"<li>{E(x)}</li>" for x in m) + f'</ul>{MARINE_SRC}</div>'
+
 def atoll_map(active=None):
     dots = ""
     for a in ATOLLS:
@@ -546,7 +647,10 @@ def atoll_map(active=None):
 <g class="plane"><circle cx="402" cy="262" r="6" fill="#f4b942"/><text x="414" y="266" fill="#f4b942" font-size="13" font-weight="700">✈ Velana Intl (MLE)</text></g>{dots}<text x="24" y="560" fill="#9be7df" font-size="12" opacity=".8">Schematic — not to scale. Circle size = resorts we score.</text></svg></figure>'''
 
 def atolls_index():
-    cards = "".join(f'<a class="post" href="/atolls/{aslug(a)}/"><div class="t"><span class="kicker">{sum(1 for r in RESORTS if r["atoll"]==a)} resorts</span><h3>{E(a)} Atoll</h3><p>{E(ATOLL_INFO.get(a,(0,0,""))[2])}</p></div></a>' for a in ATOLLS)
+    def ac(a):
+        l = [r for r in RESORTS if r["atoll"] == a]; f = min(l, key=lambda r: r["mins"])
+        return f'<a class="post" href="/atolls/{aslug(a)}/"><div class="ph">{img(l[0], 0, "pimg") or art(a)}</div><div class="t"><span class="kicker">{len(l)} resorts · fastest ~{f["mins"]} min</span><h3>{E(a)} Atoll</h3><p>{E(ATOLL_INFO.get(a,(0,0,""))[2])}</p><p class="toppick">Top: <b>{E(l[0]["name"])}</b> · {l[0]["score"]}</p></div></a>'
+    cards = "".join(ac(a) for a in ATOLLS)
     return head(f"Maldives Atolls Map: Where to Stay ({YEAR}) | MaldivesScore", "An interactive atoll map of the Maldives with the best resorts in each atoll, transfer types and what each area is known for.", "/atolls/", ldtag(crumbs_ld([("Home","/"),("Atolls","/atolls/")]))) + f'''
 <section class="dhero"><div class="wrap"><h1 style="font-size:clamp(34px,5vw,56px);margin:0 0 10px">Maldives atoll map</h1><p style="opacity:.85;max-width:660px">Where you stay decides your transfer, your marine life and your budget. Tap an atoll to see the resorts we score there.</p></div></section>
 <section style="padding-top:40px"><div class="wrap"><div class="agrid">{atoll_map()}<div><h2 class="h2" style="margin-top:0">Quick rules</h2><ul class="ticks"><li><b>Late flight?</b> North or South Malé — speedboats run after dark.</li><li><b>Mantas?</b> Baa, home of Hanifaru Bay.</li><li><b>Whale sharks?</b> South Ari.</li><li><b>Surf & solitude?</b> Laamu or Thaa via domestic flight.</li></ul><p><a href="/blog/maldives-atolls-explained/">Read: the Maldives atolls explained →</a></p></div></div>
@@ -570,8 +674,8 @@ def atoll_page(a):
     table = '<h2 class="h2">Every resort in ' + E(a) + ' Atoll, ranked</h2>' + rank_table(lst, None, "atoll-table", lambda r: r["highlight"] + " · " + r["best"]) + '<h2 class="h2" style="margin-top:44px">Full reviews</h2>'
     faq_html = f'<div class="panel faq" style="margin-top:30px"><h2>FAQ</h2>{"".join(f"<details><summary>{E(q)}</summary><p>{E(t)}</p></details>" for q,t in faq)}</div>'
     return head(f"Best Resorts in {a} Atoll, Maldives ({YEAR}) | MaldivesScore", f"The {len(lst)} {a} Atoll resorts we score, ranked: transfer times, villas, house reefs, dining and who each is best for.", path, ldtag(ld)) + f'''
-<section class="dhero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/atolls/">Atolls</a> / {E(a)}</div><h1 style="font-size:clamp(34px,5vw,56px);margin:0 0 10px">Best resorts in {E(a)} Atoll</h1><p style="opacity:.85;max-width:680px">{E(ATOLL_INFO.get(a,(0,0,""))[2])}</p></div></section>
-<section style="padding-top:40px"><div class="wrap">{stats}{plan}{table}<div class="grid">{"".join(card(r) for r in lst)}</div>{faq_html}<h2 class="h2" style="margin-top:50px">Other atolls</h2><div class="agrid sm">{atoll_map(a)}<p class="sub">Every atoll has a different character. Compare transfer times before you fall in love with a villa — see our <a href="/blog/seaplane-vs-speedboat/">seaplane vs speedboat guide</a>.</p></div></div></section>''' + foot()
+<section class="dhero{phero(lst[0])[0]}"><div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/atolls/">Atolls</a> / {E(a)}</div><h1 style="font-size:clamp(34px,5vw,56px);margin:0 0 10px">Best resorts in {E(a)} Atoll</h1><p style="opacity:.85;max-width:680px">{E(ATOLL_INFO.get(a,(0,0,""))[2])}</p><p><a class="btn btn-lagoon" href="#ranked">See all {len(lst)} resorts ranked ↓</a></p></div>{phero(lst[0])[1]}</section>
+<section style="padding-top:40px"><div class="wrap">{stats}{plan}{marine_panel(a)}<div id="ranked"></div>{table}<div class="grid">{"".join(card(r) for r in lst)}</div>{faq_html}<h2 class="h2" style="margin-top:50px">Other atolls</h2><div class="agrid sm">{atoll_map(a)}<p class="sub">Every atoll has a different character. Compare transfer times before you fall in love with a villa — see our <a href="/blog/seaplane-vs-speedboat/">seaplane vs speedboat guide</a>.</p></div></div></section>''' + foot()
 
 # ===== month planner =====
 MONTHS = [
@@ -589,6 +693,8 @@ MONTHS = [
  ("December","Dry","Peak","Dry season returns; Christmas and New Year are the most expensive weeks."),
 ]
 
+MLIFE = ["Calm seas and the best visibility of the year; whale sharks in South Ari", "Calm seas and excellent visibility; ideal for drift dives", "Good visibility; calm conditions for snorkelling", "Warm water and still-good visibility", "Hanifaru Bay manta season (Baa) begins; Manta Point in North Malé active", "Manta season at Hanifaru Bay (Baa) and Manta Point (North Malé)", "Manta season at Hanifaru Bay and Manta Point", "Manta season at Hanifaru Bay and Manta Point", "Manta season at Hanifaru Bay and Manta Point", "Manta season continues; seas start to settle", "Last of the Baa manta season; strong currents bring big pelagics in South Malé", "Calmer seas return; visibility improves"]
+CROWDS = ["Busy", "Busy", "Busy", "Busy around Easter", "Quieter", "Quiet", "Moderate — summer holidays", "Moderate — summer holidays", "Quietest", "Quiet", "Moderate", "Very busy — Christmas & New Year"]
 def month_picks():
     top = RESORTS[0]
     best = lambda f, key=lambda r: -r["score"]: sorted([r for r in RESORTS if f(r)], key=key)[0]
@@ -614,7 +720,7 @@ def month_picks():
     return out
 
 def when_page():
-    rows = "".join(f'<tr class="{"dry" if m[1].startswith("Dry") else "wet" if m[1].startswith("Wet") else ""}"><th>{m[0]}</th><td>{m[1]}</td><td>{m[2]}</td><td>{m[3]}</td></tr>' for m in MONTHS)
+    rows = "".join(f'<tr id="m{i}" class="{"dry" if m[1].startswith("Dry") else "wet" if m[1].startswith("Wet") else ""}"><th>{m[0]}</th><td>{m[1]}</td><td>{m[2]}</td><td>{CROWDS[i]}</td><td>{m[3]}</td><td>{MLIFE[i]}</td></tr>' for i, m in enumerate(MONTHS))
     faq = [("What is the best month to visit the Maldives?","For weather, February to April is the most reliable. For value with decent weather, look at late April or November."),
            ("When is manta season?","Mantas gather in Baa Atoll's Hanifaru Bay during the southwest monsoon, roughly from June to November, with activity varying year to year."),
            ("When is the cheapest time to go?","Usually May to October, outside school holidays. September is often the quietest month.")]
@@ -623,11 +729,11 @@ def when_page():
     return head(f"Maldives Month-by-Month Planner ({YEAR}): Weather, Prices & Marine Life | MaldivesScore", "Month-by-month Maldives planner: dry vs wet season, price levels, manta and surf seasons — and the best resorts for each.", "/when-to-go/", ldtag(ld)) + f'''
 <section class="dhero"><div class="wrap"><h1 style="font-size:clamp(34px,5vw,56px);margin:0 0 10px">When to go: month by month</h1><p style="opacity:.85;max-width:660px">The Maldives has two seasons: the dry northeast monsoon (roughly December–April) and the wetter southwest monsoon (roughly May–November). Here's what each month means for weather, price and wildlife.</p></div></section>
 <section style="padding-top:40px"><div class="wrap"><div class="mpick" role="group" aria-label="Pick a month">{"".join(f'<button type="button" data-m="{i}">{m[0][:3]}</button>' for i,m in enumerate(MONTHS))}</div><div class="mout" id="mout" aria-live="polite"></div>
-<div style="overflow-x:auto;margin-top:24px"><table class="cmptable mtable"><tr><th>Month</th><td><b>Season</b></td><td><b>Price level</b></td><td><b>What to expect</b></td></tr>{rows}</table></div>
-<p style="color:var(--muted);font-size:14px;margin-top:10px">Weather varies year to year; treat this as a general guide, not a forecast.</p>
+<div style="overflow-x:auto;margin-top:24px"><table class="cmptable mtable"><tr><th>Month</th><td><b>Season</b></td><td><b>Price level</b></td><td><b>Crowds</b></td><td><b>What to expect</b></td><td><b>Marine life & sea</b></td></tr>{rows}</table></div>
+<p style="color:var(--muted);font-size:14px;margin-top:10px">Weather varies year to year; treat this as a general guide, not a forecast. Marine-life seasons checked against <a href="https://blog.padi.com/best-maldives-atolls-scuba-diving/" rel="nofollow noopener" target="_blank">PADI</a> and <a href="https://www.divessi.com/en/blog/11-best-dive-sites-in-the-maldives-1186" rel="nofollow noopener" target="_blank">SSI</a>; sightings are never guaranteed.</p>
 <div class="posts" style="margin-top:30px"><div class="post"><div class="t"><h3>🐋 Mantas (Jun–Nov)</h3><p>Stay in Baa:</p><ol>{picks(lambda r:(r["atoll"]!="Baa",-r["score"]))}</ol></div></div><div class="post"><div class="t"><h3>🏄 Surf season</h3><p>Best surf resorts:</p><ol>{picks(lambda r:("surf" not in r["tags"],-r["score"]))}</ol></div></div><div class="post"><div class="t"><h3>🦈 Whale sharks</h3><p>South Ari resorts:</p><ol>{picks(lambda r:(r["atoll"]!="South Ari",-r["score"]))}</ol></div></div></div>
 <div class="panel faq" style="margin-top:30px"><h2>FAQ</h2>{"".join(f"<details><summary>{E(q)}</summary><p>{E(t)}</p></details>" for q,t in faq)}</div></div></section>
-<script>const M={json.dumps(MONTHS)},P={json.dumps(month_picks())};const o=document.getElementById('mout');document.querySelectorAll('.mpick button').forEach(b=>b.onclick=()=>{{document.querySelectorAll('.mpick button').forEach(x=>x.setAttribute('aria-pressed',x===b));const m=M[b.dataset.m];o.innerHTML=`<b class="serif" style="font-size:24px">${{m[0]}}</b><span class="tag">${{m[1]}}</span><span class="tag">Prices: ${{m[2]}}</span><p>${{m[3]}}</p><h3 style="margin:18px 0 10px">Where to stay in ${{m[0]}}</h3><div class="minis">${{P[b.dataset.m].map(x=>`<div class="mini"><a href="/resorts/${{x.s}}/">${{x.ph?`<img class="mph" src="${{x.ph}}" alt="${{x.n}}" loading="lazy" referrerpolicy="no-referrer">`:''}}</a><div><small style="color:var(--lagoon);font-weight:700;font-size:12px">${{x.why}}</small><a href="/resorts/${{x.s}}/"><b>${{x.n}}</b></a><span>MaldivesScore ${{x.sc}}/100</span><a class="btn btn-primary sm" href="${{x.u}}" rel="nofollow sponsored noopener" target="_blank">Check prices</a></div></div>`).join('')}}</div>`}});(document.querySelectorAll('.mpick button')[new Date().getMonth()]||{{}}).click&&document.querySelectorAll('.mpick button')[new Date().getMonth()].click();</script>''' + foot()
+<script>const M={json.dumps(MONTHS)},P={json.dumps(month_picks())},ML={json.dumps(MLIFE)},CR={json.dumps(CROWDS)};const o=document.getElementById('mout');document.querySelectorAll('.mpick button').forEach(b=>b.onclick=()=>{{document.querySelectorAll('.mpick button').forEach(x=>x.setAttribute('aria-pressed',x===b));const m=M[b.dataset.m];history.replaceState(null,'','?m='+b.dataset.m);o.innerHTML=`<b class="serif" style="font-size:24px">${{m[0]}}</b><span class="tag">${{m[1]}}</span><span class="tag">Prices: ${{m[2]}}</span><span class="tag">Crowds: ${{CR[b.dataset.m]}}</span><p>${{m[3]}}</p><p>🐠 <b>Marine life & sea:</b> ${{ML[b.dataset.m]}}</p><h3 style="margin:18px 0 10px">Where to stay in ${{m[0]}}</h3><div class="minis">${{P[b.dataset.m].map(x=>`<div class="mini"><a href="/resorts/${{x.s}}/">${{x.ph?`<img class="mph" src="${{x.ph}}" alt="${{x.n}}" loading="lazy" referrerpolicy="no-referrer">`:''}}</a><div><small style="color:var(--lagoon);font-weight:700;font-size:12px">${{x.why}}</small><a href="/resorts/${{x.s}}/"><b>${{x.n}}</b></a><span>MaldivesScore ${{x.sc}}/100</span><a class="btn btn-primary sm" href="${{x.u}}" rel="nofollow sponsored noopener" target="_blank">Check prices</a></div></div>`).join('')}}</div>`}});const qm=+(new URLSearchParams(location.search).get('m')??new Date().getMonth());const bb=document.querySelectorAll('.mpick button')[qm>=0&&qm<12?qm:new Date().getMonth()];bb&&bb.click();</script>''' + foot()
 
 
 def build():
@@ -635,6 +741,7 @@ def build():
     os.makedirs(OUT)
     shutil.copytree("assets", os.path.join(OUT, "assets"))
     write("/", home())
+    open(f"{OUT}/assets/search.json", "w").write(json.dumps(search_index(), separators=(",", ":")))
     for r in RESORTS: write(f"/resorts/{r['slug']}/", detail(r))
     for b in BESTS: write(f"/best/{b['slug']}/", best_page(b))
     write("/best/", best_index())

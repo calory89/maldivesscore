@@ -109,3 +109,39 @@ New verified data file `details.json` (43 resorts, researched from official site
 - New pillar guide: Maldives kids' clubs compared (~1,150 words, table of every verified club, adults-only list, checklist)
 - New pillar guide: Maldives villa types explained (~1,600 words, water vs beach vs pool vs residence, every resort's villa line-up table)
 - Methodology: score bands with resort counts, "Where our facts come from" (data coverage counts), "Our score vs guest scores"; mobile fixes (grid min-width overflow on resort pages, compact rank tables at 390 px)
+
+## Batch 5 — 2026-11-29
+Theme: home UX (above-the-fold, speed, filters, mobile). Audit (1366 + 390 px, every page type) found: home top 3 sat below the fold, search had no suggestions, the toolbar was crowded on mobile and scrolled away, no atolls or month module on home, best-for shortcuts used illustrations; resort hero had no price CTA; best-for/atoll/guide heroes had no photo; atoll pages lacked marine life; when-to-go lacked marine life and crowds; compare had no ready-made match-ups; vs pages had no quick verdict; blog index had no search; methodology had no worked example.
+Home (theme):
+- Hero: "Top 3 right now" strip with Booking.com photos, scores and CJ Check prices, now visible above the fold (swipeable on mobile); tighter hero
+- Hero search: instant suggestions (resorts with photo + score, atolls, rankings, guides, planner) with full keyboard support (↑ ↓ Enter Esc) and ARIA combobox; index in /assets/search.json loaded on focus
+- Hero intent shortcuts (Honeymoon, Families, Snorkelling, Value, No seaplane, All-inclusive) that filter the ranking instantly
+- Ranking toolbar is now sticky under the header while scrolling (count, search, filters, sort, view)
+- Mobile: atoll/price/transfer/sort move into a bottom-sheet "Filters & sort" with a live "Show N resorts" button
+- Active-filter pills under the toolbar, each removable with one tap
+- Live match counts on every filter chip; chips that would give zero results are dimmed and disabled
+- Card ↔ compact list view toggle (remembered in the browser)
+- Booking.com guest score badge on every resort card + new "Booking.com guest score" sort
+- Default view shows the top 12 with "Show all 43 resorts" (lighter first screen on mobile); filters/sorts always show every match
+- Smart empty state: suggests which single filter to remove and how many resorts that would show
+- "Going in <month>?" module with this month's three picks, season/price/crowds and CTAs
+- Best-for shortcuts now use the #1 resort's real photo and name its top pick
+- New atolls module on home: map + atoll chips with resort counts and top score
+- Trust strip (no paid placements, facts checked, guest scores separate, update date) and a newsletter band
+- Mobile header "✨ Quiz" button (quiz was hidden on phones)
+- Speed: LCP image preloaded with fetchpriority=high, width/height on all images (no layout shift), Google Fonts loaded non-blocking on every page
+Other page types:
+- Resort pages: Check prices (with guest score) and "⚖️ Compare" buttons in the hero, above the fold
+- Resort pages: mobile gallery photo counter ("1 / 5 · swipe") and desktop "All 5 photos" button opening the lightbox
+- Resort pages: new "📍 Where it is" panel — atoll map with the resort highlighted, transfer details and the other resorts in the same atoll
+- Best-for pages: photo hero (the #1 resort's Booking.com photo) with credit
+- Best-for pages: "How we rank this list" panel showing exactly which sub-scores are weighted and how
+- Best-for index: real photos and the top 3 of every ranking
+- Atoll pages: photo hero + jump-to-ranking button; new "🐢 Marine life & diving" panel (Hanifaru Bay, Fish Head, Manta Point, Kandooma Thila, Hammerhead Point…) checked against PADI and SSI, honest note where unverified
+- Atolls index: photo cards with resort count, fastest transfer and top resort
+- Compare: "Popular head-to-heads" grid with photos of both resorts + "Compare my saved resorts" button
+- vs pages: "Quick verdict" box (overall, couples, families, snorkelling, food, value, quicker transfer)
+- When-to-go: crowds and "marine life & sea" columns (sourced), month detail shows both, deep links (?m=6) used by the home month module
+- Guides: photo hero with description + reading-progress bar
+- Blog index: instant guide search with live count, read time on every guide card
+- Methodology: worked example (the #1 resort's full score calculation) and a score-distribution histogram
