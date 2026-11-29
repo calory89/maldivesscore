@@ -208,3 +208,13 @@ const sn=document.querySelector('.secnav');if(sn&&'IntersectionObserver' in wind
 links.forEach(l=>{const t=document.querySelector(l.getAttribute('href'));t?io.observe(t):l.remove()})}})();
 /* batch 5: reading progress on guides */
 (()=>{const pb=document.querySelector('.rprog b'),ar=document.querySelector('.article');if(!pb||!ar)return;const on=()=>{const r=ar.getBoundingClientRect(),h=r.height-innerHeight;pb.style.width=Math.max(0,Math.min(100,(-r.top)/(h>0?h:1)*100))+'%'};addEventListener('scroll',on,{passive:true});on()})();
+// ===== sortable ranking tables + best-for filters (Batch 7) =====
+document.querySelectorAll('table.rankt').forEach(tb=>{const body=tb.tBodies[0];if(!body)return;
+  tb.querySelectorAll('.srt').forEach(btn=>btn.onclick=()=>{const k=btn.dataset.sk,th=btn.closest('th,td');const cur=th.getAttribute('aria-sort')||'none';
+    const asc=k==='rank'||k==='m'||k==='t'?cur!=='ascending':cur==='descending';
+    tb.querySelectorAll('thead [aria-sort]').forEach(x=>x.setAttribute('aria-sort','none'));th.setAttribute('aria-sort',asc?'ascending':'descending');
+    [...body.rows].sort((a,b)=>((+a.dataset[k])-(+b.dataset[k]))*(asc?1:-1)).forEach(r=>body.appendChild(r))})});
+(()=>{const bs=document.querySelectorAll('[data-bf]');if(!bs.length)return;const c=document.getElementById('bfc'),rows=[...document.querySelectorAll('.rankt tbody tr')],cards=[...document.querySelectorAll('#bgrid .card')];
+  const test=(f,d)=>!f||(f[0]==='t'?d.t===f.slice(1)||d.tier===f.slice(1):f==='q'?+(d.m||d.mins)<=30:f==='k'?(d.k||d.kids)==='1':f==='s'?(d.sp?d.sp==='0':!/Seaplane/.test(d.transfer)):true);
+  bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});const f=b.dataset.bf;let n=0;
+    rows.forEach(r=>{const ok=test(f,r.dataset);r.hidden=!ok;n+=ok});cards.forEach(cd=>{cd.style.display=test(f,cd.dataset)?'':'none'});c.textContent=n+' resort'+(n===1?'':'s')})})();

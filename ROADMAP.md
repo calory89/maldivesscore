@@ -19,7 +19,7 @@ Goal (Carlos, 29-nov-2026): the most complete Maldives site in the world, with t
 4. Resort pages: villa types, restaurants, kids club, house reef detail, pros/cons ✅ (done in Batch 4)
 5. Home UX: above-the-fold, speed, filters, mobile ✅ (done in Batch 5)
 6. Photos everywhere + Booking scores, gallery lightbox, image performance ✅ (done in Batch 6)
-7. Best-for pages: depth, tables, FAQ
+7. Best-for pages: depth, tables, FAQ ✅ (done in Batch 7)
 8. Atoll pages + interactive map
 9. 10 more resorts (with booking.json)
 10. Compare & vs pages: verdicts, photos

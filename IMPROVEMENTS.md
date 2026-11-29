@@ -180,3 +180,38 @@ Other page types:
 - Methodology: public update log generated from this file
 - Home FAQ: "Which resorts do guests rate highest?" and "Why is your score different from Booking.com's?" (FAQPage schema)
 - Compare (mobile): sticky first column so labels stay visible while scrolling across resorts; vs pages: fixed horizontal overflow on long resort names at 390 px
+
+## Batch 7 — 2026-11-29
+Theme: best-for pages — depth, tables, FAQ. Audit (1366 + 390 px, every page type) found: best-for pages stopped at 8 resorts with no podium, no editorial criteria, no way to sort or filter the table, no month or map context, and "required" lists (surf, all-inclusive, no-seaplane) were padded with resorts that don't meet the requirement; no overwater, diving or ultra-luxury rankings; resort heroes didn't show ranking wins; atoll pages lacked "best in this atoll for…"; compare had no quick presets; vs pages didn't show trip-type placings; when-to-go had no trip-type timing; the Maldives-with-kids guide was only ~330 words; guides didn't link to rankings; methodology didn't explain the list weightings.
+Theme (best-for pages):
+- New ranking: /best/overwater/ — only resorts with verified water-villa categories qualify; villas ×2, service ×1
+- New ranking: /best/diving/ — reef ×3 plus dive/marine-life focus and Baa (mantas) / South Ari (whale sharks) bonuses
+- New ranking: /best/ultra-luxury/ — $$$$$ resorts only, ranked on villas, service and dining
+- Strict qualification: surf, all-inclusive, no-seaplane, overwater, ultra-luxury and guest-favourites lists now only include resorts that meet the requirement (surf is an honest 3, not 3 + 5 fillers), with "N of 43 qualify" shown
+- Rankings extended from top 8 to top 10, plus "Honourable mentions" #11–15
+- Top-3 photo podium with medal, score, guest score, one-line reason and CJ Check prices (stacked rows on mobile)
+- "What makes a great … resort?" editorial criteria panel for all 13 rankings, next to "How we rank this list"
+- "The key score, compared" bar chart: the list's focus sub-score vs overall score for the top 6
+- Sortable comparison table (rank, score, guests, focus score, transfer, price) with aria-sort and keyboard-focusable headers — on best-for and atoll pages
+- Instant filters on every best-for page (price level, ≤30 min transfer, kids' club, no seaplane) filtering both the table and the reviews, with a live count
+- 2 trip-specific FAQs per ranking (e.g. water-villa safety for kids, manta season, surf season, dining at other resorts) + a "when to go" FAQ, all in FAQPage schema
+- "Best time to go" panel per ranking with month chips deep-linking into the planner
+- "Where they are" atoll map highlighting every atoll in the top 10, with counts and links
+- Trust strip (updated date, how many resorts qualify, 0 paid placements, link to method) and "Compare the top 3 side by side" button
+- Sticky "#1 for … — Check prices" bar (CJ) on best-for pages, mobile and desktop
+- "Other rankings" grid with each list's current #1, and a "Read next" guide card
+- Best-for index: "Which ranking is for you?" chooser table (what matters, #1, how many qualify) + ItemList schema
+Other page types:
+- Resort pages: podium badges in the hero (e.g. "🥇 #1 for families", "🥉 #3 for diving") linking to the rankings
+- Atoll pages: "Best in this atoll for…" panel — the top resort from the atoll in every trip-type ranking with its Maldives-wide position
+- Atoll pages: three new FAQs (most affordable, best for snorkelling, adults-only) in FAQPage schema
+- Compare: "Quick start" presets that load the top 3 of any ranking
+- vs pages: "Where they rank by trip type" table with the better placing highlighted
+- When-to-go: "Best months by trip type" table with month chips and each ranking's #1
+- Guides: "The Maldives with kids" rewritten as a ~1,500-word pillar (8 sections: transfers, kids' clubs, villa types, meal plans, activities, budget, timing, health) with live resort picks
+- Guides: "Rankings for this trip" box on every guide, matched to its category
+- Blog index: "Start with a ranking" grid of all 13 lists with their #1
+- Methodology: new "How the trip-type rankings work" section with every list's weighting, requirement, qualifier count and #1
+- Home: FAQ answers for diving and overwater villas pointing at the new rankings
+- Footer: Rankings column now links diving, overwater, value and all rankings
+- 404: "Or start with a ranking" grid
