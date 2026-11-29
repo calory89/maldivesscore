@@ -1,14 +1,23 @@
 (function(){
 const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
 // mobile nav
-const b=$('.burger');if(b)b.onclick=()=>$('.nav nav').classList.toggle('open');
+const b=$('.burger');if(b)b.onclick=()=>{const o=$('.nav nav').classList.toggle('open');b.setAttribute('aria-expanded',o)};
+// favourites
+let favs=[];try{favs=JSON.parse(localStorage.getItem('ms_fav')||'[]')}catch(e){}
+function syncFav(){$$('[data-fav]').forEach(x=>x.setAttribute('aria-pressed',favs.includes(x.dataset.fav)));try{localStorage.setItem('ms_fav',JSON.stringify(favs))}catch(e){}}
+$$('[data-fav]').forEach(x=>x.onclick=e=>{e.preventDefault();const k=x.dataset.fav;favs=favs.includes(k)?favs.filter(f=>f!==k):[...favs,k];syncFav();alertMini(favs.includes(k)?'Saved ♥':'Removed from saved');if(window.__apply)window.__apply()});
+syncFav();
+// share
+$$('[data-share]').forEach(x=>x.onclick=async()=>{const d={title:document.title,text:x.dataset.share,url:location.href};try{if(navigator.share){await navigator.share(d)}else{await navigator.clipboard.writeText(location.href);alertMini('Link copied ✓')}}catch(e){}});
+// back to top
+const tt=$('#totop');if(tt){addEventListener('scroll',()=>tt.classList.toggle('show',scrollY>900),{passive:true});tt.onclick=()=>scrollTo({top:0,behavior:'smooth'})}
 // reveal
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
 $$('.fade').forEach(el=>io.observe(el));
 // ===== listing =====
 const grid=$('#grid');
 if(grid){
-  const cards=$$('.card',grid);const state={f:new Set(),q:'',sort:'score'};
+  const cards=$$('.card',grid);const state={f:new Set(),q:'',sort:'score',atoll:'',tier:'',mins:''};const fA=$('#fAtoll'),fT=$('#fTier'),fM=$('#fMins'),clr=$('#clearF');
   const tests={
     overwater:c=>c.dataset.tags.includes('overwater'),
     family:c=>+c.dataset.family>=9,
@@ -21,30 +30,39 @@ if(grid){
     noseaplane:c=>!/Seaplane|flight/.test(c.dataset.transfer),
     value:c=>+c.dataset.value>=8,
     surf:c=>c.dataset.tags.includes('surf'),
-    lux:c=>+c.dataset.tier===5
+    lux:c=>+c.dataset.tier===5,
+    saved:c=>favs.includes(c.dataset.slug)
   };
   function apply(){
-    let vis=cards.filter(c=>[...state.f].every(k=>tests[k](c))&&(!state.q||c.dataset.search.includes(state.q)));
+    let vis=cards.filter(c=>[...state.f].every(k=>tests[k](c))&&(!state.q||c.dataset.search.includes(state.q))&&(!state.atoll||c.dataset.atoll===state.atoll)&&(!state.tier||c.dataset.tier===state.tier)&&(!state.mins||+c.dataset.mins<=+state.mins));
+    const active=state.f.size+(state.q?1:0)+(state.atoll?1:0)+(state.tier?1:0)+(state.mins?1:0);if(clr){clr.hidden=!active;clr.textContent='Clear '+active+' filter'+(active===1?'':'s')+' ✕'}
     const key=state.sort;
     vis.sort((a,b)=>key==='mins'?a.dataset.mins-b.dataset.mins:key==='price'?a.dataset.tier-b.dataset.tier||b.dataset.score-a.dataset.score:b.dataset[key]-a.dataset[key]);
     cards.forEach(c=>c.style.display='none');
     vis.forEach(c=>{c.style.display='';grid.appendChild(c)});
     $('#count').textContent=vis.length+' resort'+(vis.length===1?'':'s');
     $('#empty').style.display=vis.length?'none':'block';
-    const p=new URLSearchParams();if(state.f.size)p.set('f',[...state.f].join(','));if(state.q)p.set('q',state.q);if(key!=='score')p.set('sort',key);
+    const p=new URLSearchParams();if(state.f.size)p.set('f',[...state.f].join(','));if(state.q)p.set('q',state.q);if(key!=='score')p.set('sort',key);if(state.atoll)p.set('atoll',state.atoll);if(state.tier)p.set('tier',state.tier);if(state.mins)p.set('mins',state.mins);
     history.replaceState(null,'',(p.toString()?'?'+p:location.pathname)+'#resorts');
   }
-  $$('.chip[data-f]').forEach(ch=>ch.onclick=()=>{const k=ch.dataset.f;state.f.has(k)?state.f.delete(k):state.f.add(k);ch.classList.toggle('on');apply()});
+  const syncChips=()=>$$('.chip[data-f]').forEach(c=>{const on=state.f.has(c.dataset.f);c.classList.toggle('on',on);c.setAttribute('aria-pressed',on)});
+  $$('.chip[data-f]').forEach(ch=>ch.onclick=()=>{const k=ch.dataset.f;state.f.has(k)?state.f.delete(k):state.f.add(k);syncChips();apply()});
+  [[fA,'atoll'],[fT,'tier'],[fM,'mins']].forEach(([el,k])=>{if(el)el.onchange=()=>{state[k]=el.value;apply()}});
+  window.__apply=()=>{if(state.f.has('saved'))apply()};
+  const qb=$('#qbanner');
+  function reset(){state.f.clear();state.q='';state.atoll=state.tier=state.mins='';state.sort='score';[fA,fT,fM].forEach(e=>e&&(e.value=''));$('#sort').value='score';$$('.q').forEach(q=>q.value='');syncChips();if(qb)qb.hidden=true;apply()}
+  if(clr)clr.onclick=reset;
   $('#sort').onchange=e=>{state.sort=e.target.value;apply()};
   const qs=$$('.q');qs.forEach(q=>q.oninput=e=>{state.q=e.target.value.toLowerCase().trim();qs.forEach(o=>{if(o!==e.target)o.value=e.target.value});apply()});
   const hs=$('#heroSearch');if(hs)hs.onsubmit=e=>{e.preventDefault();location.hash='resorts';apply()};
   // restore from URL
   const p=new URLSearchParams(location.search);
-  (p.get('f')||'').split(',').filter(Boolean).forEach(k=>{if(tests[k]){state.f.add(k);const ch=$(`.chip[data-f="${k}"]`);ch&&ch.classList.add('on')}});
+  (p.get('f')||'').split(',').filter(Boolean).forEach(k=>{if(tests[k])state.f.add(k)});syncChips();
+  [[fA,'atoll'],[fT,'tier'],[fM,'mins']].forEach(([el,k])=>{if(p.get(k)&&el){state[k]=p.get(k);el.value=state[k]}});
   if(p.get('q')){state.q=p.get('q');qs.forEach(q=>q.value=state.q)}
   if(p.get('sort')){state.sort=p.get('sort');$('#sort').value=state.sort}
   if(p.toString())apply();
-  window.__applyQuiz=(fs,sort)=>{state.f=new Set(fs);$$('.chip[data-f]').forEach(c=>c.classList.toggle('on',state.f.has(c.dataset.f)));state.sort=sort||'score';$('#sort').value=state.sort;apply();location.hash='resorts'};
+  window.__applyQuiz=(fs,sort)=>{state.f=new Set(fs);syncChips();state.sort=sort||'score';$('#sort').value=state.sort;apply();const vis=cards.filter(c=>c.style.display!=='none');if(qb){qb.hidden=false;qb.innerHTML=vis.length?`<b>✨ Your quiz matches:</b> ${vis.length} resort${vis.length===1?'':'s'} — top pick <a href="/resorts/${vis[0].dataset.slug}/">${vis[0].querySelector('h3').textContent}</a> (${vis[0].dataset.score}/100).<button type="button" class="btn btn-ghost clearf" id="qreset">Start over</button>`:'No exact match — showing everything.';const r=$('#qreset');if(r)r.onclick=reset}location.hash='resorts'};
 }
 // ===== compare =====
 const tray=$('#tray');let picks=[];
@@ -74,7 +92,8 @@ if(modal){
   const body=$('.qbody',modal);
   function render(){
     if(i>=Q.length){
-      const fs=[...new Set(acc)];modal.classList.remove('show');
+      const fs=[...new Set(acc)];close();
+      if(!window.__applyQuiz){location.href='/?f='+fs.join(',')+'#resorts';return}
       // relax if empty
       window.__applyQuiz(fs,'score');
       setTimeout(()=>{if($('#count').textContent.startsWith('0 ')){window.__applyQuiz(fs.slice(0,2),'score')}},50);
@@ -82,11 +101,14 @@ if(modal){
     }
     const q=Q[i];
     body.innerHTML=`<div class="progress"><b style="width:${(i/Q.length)*100}%"></b></div><p class="kicker" style="margin-top:18px">Question ${i+1} of ${Q.length}</p><h2 class="serif" style="margin:6px 0 0;font-size:28px">${q.t}</h2><div class="opts">${q.o.map((o,k)=>`<button class="opt" data-k="${k}"><span style="font-size:22px">${o[0]}</span>${o[1]}</button>`).join('')}</div>`;
-    $$('.opt',body).forEach(b=>b.onclick=()=>{acc.push(...q.o[b.dataset.k][2]);i++;render()});
+    $$('.opt',body).forEach(b=>b.onclick=()=>{acc.push(...q.o[b.dataset.k][2]);i++;render();const f=$('.opt',body);if(f)f.focus()});
   }
-  $$('[data-quiz]').forEach(x=>x.onclick=e=>{e.preventDefault();i=0;acc=[];render();modal.classList.add('show')});
-  $('.x',modal).onclick=()=>modal.classList.remove('show');
-  modal.onclick=e=>{if(e.target===modal)modal.classList.remove('show')};
+  let opener=null;const dlg=$('.dialog',modal);
+  function close(){modal.classList.remove('show');if(opener)opener.focus()}
+  $$('[data-quiz]').forEach(x=>x.onclick=e=>{e.preventDefault();opener=x;i=0;acc=[];render();modal.classList.add('show');setTimeout(()=>{const f=$('.opt',body);(f||dlg).focus()},30)});
+  $('.x',modal).onclick=close;
+  modal.onclick=e=>{if(e.target===modal)close()};
+  document.addEventListener('keydown',e=>{if(!modal.classList.contains('show'))return;if(e.key==='Escape')close();if(e.key==='Tab'){const f=$$('button',dlg);const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
 }
 // newsletter
 $$('form.news').forEach(f=>f.onsubmit=e=>{e.preventDefault();f.innerHTML='<span style="color:#9be7df;font-weight:600">You\'re in. Watch your inbox 🌊</span>'});
