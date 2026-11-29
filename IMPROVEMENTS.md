@@ -74,3 +74,38 @@ Plan: 30 batches × 30 improvements, one batch every 30 min. Each batch appends 
 - 35 resorts matched to their Booking.com hotel pages; 5 real photos each (cards, podium, hero, resort gallery)
 - All "Check prices" buttons now CJ affiliate links (PID 101900239, Booking.com AID 17288959, sid per placement)
 - Booking.com guest score + review count badge on resort pages; "Photos: Booking.com" credit
+
+## Batch 4 — 2026-11-29
+Theme: resort pages (villa types, restaurants, kids' club, house reef, pros/cons). Audit (1366 + 390 px, every page type) found: resort pages lacked villa/restaurant/kids/reef detail and a rival block; gallery had no lightbox; best-for and atoll pages had no comparison table; compare/vs pages had no photos or per-resort CTAs; month planner had no resort picks; guide cards used illustrations; methodology was thin.
+New verified data file `details.json` (43 resorts, researched from official sites/factsheets + reputable press, sources stored per resort; unverifiable items left out).
+- Resort pages: villa types panel with official category names and total villa count (43 resorts)
+- Resort pages: restaurants & bars table with venue names and style (≈250 venues listed by name)
+- Resort pages: house reef & snorkelling panel with the verified reef description (or an honest "not confirmed")
+- Resort pages: families & kids panel with kids' club name and ages, family score and links to the family ranking/guide
+- Resort pages: spa, gym & wellness panel naming the spa and facilities, merged with transfer info
+- Resort pages: verified pros & cons block (green/red) for every resort
+- Resort pages: "vs its closest rival" block — nearest score profile within one price tier, per-criterion winners, restaurants/kids/transfer rows, verdict, photo mini-cards with CJ Check prices, links to vs page and compare tool
+- Resort pages: 15 new rival vs pages generated so every rival block links to a full head-to-head (189 → 206 pages)
+- Resort pages: sticky in-page section nav (Overview, Pros & cons, Villas, Dining, House reef, Families, Spa & gym, vs rival, FAQ) with active-section highlighting
+- Resort pages: "at a glance" strip (villas, restaurants & bars, kids' club, transfer time)
+- Resort pages: full-screen photo lightbox (click/Enter, arrows, swipe, Esc, focus trap, counter + Booking.com credit)
+- Resort pages: desktop floating price bar after the hero; mobile/desktop bar now shows the Booking.com guest score next to the MaldivesScore
+- Resort pages: FAQ expanded with villa types, number of restaurants, kids' club, house reef and closest alternative (FAQPage schema)
+- Resort pages: Hotel schema enriched with numberOfRooms, Booking.com images and amenityFeature (kids' club, restaurant, spa, house reef)
+- Resort pages: "Facts checked against" source line per resort
+- All listing pages (home, best-for, atolls, similar resorts): cards show "🍽️ N restaurants & bars" and a "🧒 Kids' club" badge
+- Home ranking: new "🧒 Kids' club" filter chip (instant, URL-persisted like the other chips)
+- Home search: now matches restaurant names, villa categories and kids' club names (e.g. "ithaa" finds Conrad's undersea restaurant)
+- Best-for pages: "At a glance" comparison table (rank, score, the criterion that matters for the trip, transfer, price, CJ Prices button)
+- Best-for pages: a verified one-line reason per resort (kids' club for families, house reef for snorkelling, venues for food, spa for wellness, villas for honeymoon) + "Read next" pillar guide link
+- Atoll pages: "Planning a stay" panel (best months, transfer types and time range, confirmed house reefs, kids' clubs, price levels) + new kids' club FAQ (schema)
+- Atoll pages: ranked table of every resort in the atoll with CTA
+- vs pages: Booking.com photos on both resort cards, Check prices row for each resort, and new villa types / restaurants / kids' club / house reef rows
+- vs pages: side-by-side pros and cons + links to both full reviews
+- Compare tool: photos and a Check prices button in each column, plus villa types, restaurants, kids' club and house reef rows
+- Compare tool: automatic verdict panel (highest score + each resort's outright wins and who it's for)
+- When-to-go: "Where to stay in <month>" — three resort picks per month (mantas, whale sharks, value, surf, short transfer) with photos and CTAs, no duplicates
+- Guides: real Booking.com cover photos on guide cards (unique per guide) and a "Resorts in this guide" strip with photos and CTAs at the end of every guide
+- New pillar guide: Maldives kids' clubs compared (~1,150 words, table of every verified club, adults-only list, checklist)
+- New pillar guide: Maldives villa types explained (~1,600 words, water vs beach vs pool vs residence, every resort's villa line-up table)
+- Methodology: score bands with resort counts, "Where our facts come from" (data coverage counts), "Our score vs guest scores"; mobile fixes (grid min-width overflow on resort pages, compact rank tables at 390 px)

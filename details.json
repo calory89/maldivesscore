@@ -1,0 +1,2206 @@
+{
+ "four-seasons-landaa-giraavaru": {
+  "villas": [
+   "Beach Villa with Pool",
+   "Family Beach Villa with Pool",
+   "Sunset Water Villa with Pool",
+   "Premier Oceanfront Bungalow with Pool",
+   "Two-Bedroom Royal Beach Villa",
+   "Four-Bedroom Landaa Estate"
+  ],
+  "villa_count": 103,
+  "restaurants": [
+   {
+    "name": "Blu",
+    "style": "Italian"
+   },
+   {
+    "name": "Al Barakat",
+    "style": "Arabian"
+   },
+   {
+    "name": "Café Landaa",
+    "style": "All-day dining, teppanyaki counter"
+   },
+   {
+    "name": "Fuego Grill",
+    "style": "Outdoor grill"
+   },
+   {
+    "name": "Five Degrees North",
+    "style": "Lounge bar"
+   },
+   {
+    "name": "Poolside Bar",
+    "style": "Pool bar"
+   }
+  ],
+  "kids_club": "Kuda Velaa kids' club",
+  "house_reef": null,
+  "spa_gym": "AyurMa spa with Ayurvedic retreat and overwater pavilions, plus a fitness centre, daily yoga and a tennis court.",
+  "pros": [
+   "Ayurvedic AyurMa spa is a genuine wellness destination",
+   "Kuda Velaa kids' club suits families",
+   "Marine biologists run in-house education programmes"
+  ],
+  "cons": [
+   "Large resort, less intimate than private islands",
+   "Remote northern Baa Atoll location",
+   "High prices"
+  ],
+  "sources": [
+   "https://press.fourseasons.com/maldiveslg/hotel-facts/",
+   "https://www.fourseasons.com/maldiveslg/accommodations/"
+  ]
+ },
+ "velaa-private-island": {
+  "villas": [
+   "Beach Pool Villas",
+   "Deluxe Beach Pool Villas",
+   "Sunrise Water Pool Villas",
+   "Sunset Deluxe Water Pool Villas",
+   "Ocean Pool House",
+   "Velaa Private Residence"
+  ],
+  "villa_count": null,
+  "restaurants": [
+   {
+    "name": "Aragu",
+    "style": "East-meets-West fine dining"
+   },
+   {
+    "name": "Tavaru",
+    "style": "Teppanyaki, wine cellar tower"
+   },
+   {
+    "name": "Athiri",
+    "style": "All-day global dining"
+   },
+   {
+    "name": "Faiy",
+    "style": "Light garden-fresh dishes"
+   },
+   {
+    "name": "Cru",
+    "style": "Champagne and fine wine"
+   },
+   {
+    "name": "AVI",
+    "style": "Poolside cocktail lounge"
+   },
+   {
+    "name": "Beach Bar",
+    "style": "Casual beach bar"
+   }
+  ],
+  "kids_club": "Lha Velaa kids' club, ages 4–12",
+  "house_reef": null,
+  "spa_gym": "Velaa Spa with private treatment villas and a snow room, plus a Technogym fitness centre, covered tennis, squash and a golf academy.",
+  "pros": [
+   "Golf academy and covered tennis court on the island",
+   "Tavaru tower houses a huge private wine cellar",
+   "Lha Velaa kids' club with water park"
+  ],
+  "cons": [
+   "Extremely high prices",
+   "Seaplane transfer to remote Noonu Atoll",
+   "Not on Booking.com"
+  ],
+  "sources": [
+   "https://www.velaaprivateisland.com/dining",
+   "https://www.velaaprivateisland.com/accommodation/villas.html",
+   "https://www.fivestaralliance.com/luxury-hotels/male/velaa-private-island"
+  ]
+ },
+ "amilla-maldives": {
+  "villas": [
+   "Water Pool Villa",
+   "Reef Water Pool Villa",
+   "Beach Pool Villa",
+   "Two Bedroom Treetop Pool Villa",
+   "Four-Bedroom Beach Residence",
+   "The Amilla Estate"
+  ],
+  "villa_count": 67,
+  "restaurants": [
+   {
+    "name": "Fresh",
+    "style": "Breakfast and wellness bowls"
+   },
+   {
+    "name": "Barolo",
+    "style": "Italian"
+   },
+   {
+    "name": "East",
+    "style": "Pan-Asian"
+   },
+   {
+    "name": "Feeling Koi",
+    "style": "Japanese, sushi and sashimi"
+   },
+   {
+    "name": "Tessera",
+    "style": "Arabian-inspired sharing plates"
+   },
+   {
+    "name": "Joe's Pizza",
+    "style": "Pizza"
+   },
+   {
+    "name": "Baa Bar",
+    "style": "Beach bar"
+   }
+  ],
+  "kids_club": "Kids Club plus a mini spa for kids",
+  "house_reef": "Reef Water Pool Villas have direct reef access, and guests can snorkel above the Amilla Blue Hole.",
+  "spa_gym": "Javvu Spa with steam and sauna, plus a Strength Studio gym, Cardio Studio, open-air Jungle Gym and Movement Pavilion.",
+  "pros": [
+   "Wide choice of restaurants for a mid-sized island",
+   "Direct reef access from Reef Water Pool Villas",
+   "Strong family offer with kids' club and residences"
+  ],
+  "cons": [
+   "Seaplane or domestic flight needed to reach Baa",
+   "High prices",
+   "Many villas are large residences, fewer entry-level options"
+  ],
+  "sources": [
+   "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf"
+  ]
+ },
+ "anantara-kihavah": {
+  "villas": [
+   "Beach Pool Villa",
+   "Sunset Beach Pool Villa",
+   "Over Water Pool Villa",
+   "Sunset Over Water Pool Villa",
+   "Two Bedroom Family Beach Pool Villa"
+  ],
+  "villa_count": 80,
+  "restaurants": [
+   {
+    "name": "SEA",
+    "style": "Underwater fine dining, wine cellar"
+   },
+   {
+    "name": "FIRE",
+    "style": "Japanese-Peruvian grill"
+   },
+   {
+    "name": "SPICE",
+    "style": "Asian"
+   },
+   {
+    "name": "Manzaru",
+    "style": "Mediterranean-Italian, beachfront"
+   },
+   {
+    "name": "Plates",
+    "style": "International breakfast, themed dinners"
+   },
+   {
+    "name": "SKY",
+    "style": "Overwater bar and observatory"
+   }
+  ],
+  "kids_club": "Thiththi Boli kids' club, ages 4–12",
+  "house_reef": "House reef with marine life visible from the SEA underwater restaurant; snorkelling gear is complimentary.",
+  "spa_gym": "Anantara Spa, with snorkelling and wellness retreats offered alongside.",
+  "pros": [
+   "SEA underwater restaurant and wine cellar",
+   "Every villa has a private pool",
+   "Close to Hanifaru Bay manta season trips"
+  ],
+  "cons": [
+   "Seaplane transfer, daylight hours only",
+   "High prices"
+  ],
+  "sources": [
+   "https://www.anantara.com/en/kihavah-maldives",
+   "https://www.anantara.com/kihavah-maldives/villas",
+   "https://www.anantara.com/en/kihavah-maldives/restaurants"
+  ]
+ },
+ "st-regis-vommuli": {
+  "villas": [
+   "Garden Villa With Pool",
+   "Beach Villa With Pool",
+   "Overwater Villa",
+   "Lagoon Overwater Villa",
+   "Family Beach Villa",
+   "Overwater St. Regis Suite"
+  ],
+  "villa_count": 77,
+  "restaurants": [
+   {
+    "name": "ALBA",
+    "style": "Mediterranean, Middle Eastern influences"
+   },
+   {
+    "name": "Orientale",
+    "style": "Far Eastern, sushi and wok"
+   },
+   {
+    "name": "T•Pan",
+    "style": "Modern Japanese kaiseki"
+   },
+   {
+    "name": "Cargo",
+    "style": "Indian Ocean spices"
+   },
+   {
+    "name": "Crust & Craft",
+    "style": "Pizza, family-friendly beachside"
+   },
+   {
+    "name": "Decanter",
+    "style": "Wine cellar tasting menu"
+   },
+   {
+    "name": "The Whale Bar",
+    "style": "Latin tapas and cocktails"
+   }
+  ],
+  "kids_club": "Children's Club",
+  "house_reef": "House reef for snorkelling, with complimentary snorkelling excursions and over 40 dive sites around the atoll.",
+  "spa_gym": "Overwater Iridium Spa plus a complimentary fitness centre with Jumping Fitness.",
+  "pros": [
+   "Seven distinct restaurants and bars",
+   "Overwater Iridium Spa",
+   "House reef plus free snorkelling excursions"
+  ],
+  "cons": [
+   "Mandatory shared seaplane transfer is costly",
+   "Late arrivals need an overnight in Malé",
+   "High prices"
+  ],
+  "sources": [
+   "https://www.marriott.com/en-us/hotels/mlexr/overview/",
+   "https://www.marriott.com/en-us/hotels/MLEXR-the-st-regis-maldives-vommuli-resort/rooms"
+  ]
+ },
+ "the-nautilus": {
+  "villas": [
+   "Beach House",
+   "Ocean House",
+   "Beach Residence",
+   "Ocean Residence",
+   "The Nautilus Retreat",
+   "The Nautilus Mansion"
+  ],
+  "villa_count": 26,
+  "restaurants": [
+   {
+    "name": "Zeytoun",
+    "style": "European-Mediterranean fine dining"
+   },
+   {
+    "name": "Ocaso",
+    "style": "Japanese and Latin grill"
+   },
+   {
+    "name": "Thyme",
+    "style": "All-day global, beachfront"
+   },
+   {
+    "name": "Naiboli",
+    "style": "Poolside lounge"
+   },
+   {
+    "name": "Pool Bar",
+    "style": "Sunset cocktails"
+   }
+  ],
+  "kids_club": "Young Wonderers kids' hub",
+  "house_reef": null,
+  "spa_gym": "Solasta Spa with bespoke wellness programmes and an overwater yoga pavilion.",
+  "pros": [
+   "Only 26 houses, each with private pool",
+   "Dedicated butler for every house",
+   "Own seaplane option from Malé"
+  ],
+  "cons": [
+   "Very high prices",
+   "Small island, limited facilities for long stays",
+   "Seaplane needed; arrive before mid-afternoon"
+  ],
+  "sources": [
+   "https://thenautilusmaldives.com/faq",
+   "https://www.thenautilusmaldives.com/dining",
+   "https://www.thenautilusmaldives.com/blog/a-guide-to-the-houses-and-residences-at-the-nautilus-maldives"
+  ]
+ },
+ "raffles-meradhoo": {
+  "villas": [
+   "Overwater Villa",
+   "Beach Residence",
+   "Overwater Residence",
+   "Raffles Royal Residence"
+  ],
+  "villa_count": 38,
+  "restaurants": [
+   {
+    "name": "Thari",
+    "style": "All-day world cuisine"
+   },
+   {
+    "name": "Yuzu",
+    "style": "Overwater Nikkei fusion"
+   },
+   {
+    "name": "The Firepit",
+    "style": "Open-fire smoked dishes"
+   },
+   {
+    "name": "Yapa Sunset Bar",
+    "style": "Japanese-South American cocktails"
+   },
+   {
+    "name": "Long Bar",
+    "style": "Caviar, seafood and drinks"
+   }
+  ],
+  "kids_club": "Raffles Kids Club",
+  "house_reef": "Two house reefs with rich marine life for snorkelling and diving.",
+  "spa_gym": "Raffles Spa with overwater couples' treatment rooms, plus a fitness centre and open-deck yoga.",
+  "pros": [
+   "Only 38 villas across two islands",
+   "Two house reefs for snorkelling",
+   "Every villa has a private pool"
+  ],
+  "cons": [
+   "Long transfer to remote Gaafu Alifu Atoll",
+   "Limited number of restaurants",
+   "Not on Booking.com"
+  ],
+  "sources": [
+   "https://raffles.com/maldives/",
+   "https://aspiretravelclub.co.uk/news/raffles-maldives-meradhoo-reopens",
+   "https://maldives.com/resorts/raffles-maldives-meradhoo"
+  ]
+ },
+ "baros-maldives": {
+  "villas": [
+   "Deluxe Beach Villa",
+   "Baros Villa",
+   "Water Villa",
+   "Baros Villa with Private Pool",
+   "Water Villa with Private Pool",
+   "Baros Residence"
+  ],
+  "villa_count": 75,
+  "restaurants": [
+   {
+    "name": "Lime",
+    "style": "International and Maldivian, all-day"
+   },
+   {
+    "name": "The Lighthouse",
+    "style": "Asian-Mediterranean fine dining"
+   },
+   {
+    "name": "Lighthouse Lounge",
+    "style": "Sunset drinks, live music"
+   },
+   {
+    "name": "Cayenne Grill",
+    "style": "Alfresco grill, Indian touch"
+   },
+   {
+    "name": "Sails Bar",
+    "style": "Casual bar and snacks"
+   }
+  ],
+  "kids_club": "No kids' club; children aged 8+ only",
+  "house_reef": "Coral house reef just off the island, explorable at your own pace, with a PADI dive centre.",
+  "spa_gym": "Serenity Spa plus a gym and jogging track.",
+  "pros": [
+   "House reef right off the beach",
+   "Close to Malé airport",
+   "Quiet, couples-focused atmosphere"
+  ],
+  "cons": [
+   "Small island with limited space",
+   "High prices"
+  ],
+  "sources": [
+   "https://www.slh.com/hotels/baros-maldives-hotel/",
+   "https://www.baros.com/blog/why-adult-travel-hits-differently-at-baros"
+  ]
+ },
+ "lux-south-ari-atoll": {
+  "villas": [
+   "Beach Pavilion",
+   "Beach Villa",
+   "Beach Pool Villa",
+   "Water Villa",
+   "Romantic Pool Water Villa",
+   "Temptation Pool Water Villa"
+  ],
+  "villa_count": 193,
+  "restaurants": [
+   {
+    "name": "MIXE",
+    "style": "International buffet"
+   },
+   {
+    "name": "East Market",
+    "style": "South-East Asian"
+   },
+   {
+    "name": "Umami",
+    "style": "Modern Japanese"
+   },
+   {
+    "name": "Allegria",
+    "style": "Italian"
+   },
+   {
+    "name": "Beach Rouge",
+    "style": "Mediterranean beach club"
+   },
+   {
+    "name": "Senses",
+    "style": "Oriental, Indian Ocean touch"
+   },
+   {
+    "name": "Café LUX*",
+    "style": "House-roasted coffee"
+   }
+  ],
+  "kids_club": "PLAY kids' club, ages 3–11, plus a teens' programme",
+  "house_reef": "Complimentary snorkelling gear and snorkelling trips to the house reef.",
+  "spa_gym": "LUX* Me Spa plus the LUX* Me Fitness Center.",
+  "pros": [
+   "Big choice of restaurants and bars",
+   "PLAY kids' club and teens' programme",
+   "Short seaplane hop from Malé"
+  ],
+  "cons": [
+   "Large resort, can feel busy",
+   "Speedboat alternative takes several hours"
+  ],
+  "sources": [
+   "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll",
+   "https://kompastour.com/useruploads/tiny_MCE/Maldives/south-ari-atoll/Lux_South_Ari_Atoll/LSAA_Factsheet_ENG.pdf"
+  ]
+ },
+ "coco-bodu-hithi": {
+  "villas": [
+   "Island Villa",
+   "Water Villa",
+   "Escape Water Villa",
+   "Escape Water Residence"
+  ],
+  "villa_count": null,
+  "restaurants": [
+   {
+    "name": "Air",
+    "style": "International buffet, poolside"
+   },
+   {
+    "name": "Aqua",
+    "style": "Thai and South-East Asian seafood"
+   },
+   {
+    "name": "Stars",
+    "style": "Mediterranean-Asian fusion"
+   },
+   {
+    "name": "Tsuki",
+    "style": "Japanese"
+   },
+   {
+    "name": "Latitude",
+    "style": "Bar, pizzas and casual bites"
+   },
+   {
+    "name": "Wine Loft",
+    "style": "Wine bar"
+   }
+  ],
+  "kids_club": null,
+  "house_reef": null,
+  "spa_gym": "Coco Spa with treatment rooms on the island.",
+  "pros": [
+   "Good range of restaurants for its size",
+   "Speedboat transfer, no seaplane needed",
+   "Escape Water Villas on a separate jetty"
+  ],
+  "cons": [
+   "Speedboat ride can be choppy",
+   "Large island means a lot of walking",
+   "Little nightlife after dinner"
+  ],
+  "sources": [
+   "https://coralglass.media/news/the-6-reasons-why-coco-bodu-hithi-is-a-gourmet-paradise",
+   "https://www.oyster.com/maldives/hotels/coco-bodu-hithi/"
+  ]
+ },
+ "niva-velassaru": {
+  "official_name": "NIVA Velassaru Maldives (an SLH hotel)",
+  "villas": [
+   "Deluxe Villa",
+   "Beach Villa with Pool",
+   "Water Villa",
+   "Water Villa with Pool",
+   "Water Bungalow with Pool",
+   "Water Suite"
+  ],
+  "villa_count": 153,
+  "restaurants": [
+   {
+    "name": "Turquoise",
+    "style": "Continental and Asian light bites"
+   },
+   {
+    "name": "Etesian",
+    "style": "Mediterranean"
+   },
+   {
+    "name": "Sand",
+    "style": "Indian Ocean seafood, beachside"
+   },
+   {
+    "name": "Vela",
+    "style": "Global live cooking stations"
+   },
+   {
+    "name": "Sora",
+    "style": "Japanese-Peruvian, teppanyaki"
+   },
+   {
+    "name": "Fen Bar",
+    "style": "Infinity-pool bar"
+   },
+   {
+    "name": "Chill Bar",
+    "style": "Sunset drinks and tapas"
+   }
+  ],
+  "kids_club": null,
+  "house_reef": "Coral house reef with complimentary snorkelling gear and guided trips to outer reefs.",
+  "spa_gym": "LIME Wellbeing spa with overwater treatment rooms, plus a fitness centre.",
+  "pros": [
+   "Short speedboat transfer from Malé",
+   "Coral house reef with free snorkelling gear",
+   "Varied dining across seven venues"
+  ],
+  "cons": [
+   "Larger resort, less secluded than private islands"
+  ],
+  "sources": [
+   "https://kompastour.com/useruploads/tiny_MCE/Maldives/South_Male_Atoll/velassaru_maldives/Niva_Velassaru_Maldives_Fact_She.pdf",
+   "https://www.hilton.com/de/hotels/mlevelx-niva-velassaru-maldives/"
+  ]
+ },
+ "soneva-fushi": {
+  "villas": [
+   "1 Bedroom Villa Suite",
+   "Crusoe Suite with Pool",
+   "Soneva Fushi Family Villa Suite with Pool",
+   "Water Reserve (with Slide)",
+   "Jungle Reserve",
+   "Residences (3 to 9 bedrooms)"
+  ],
+  "villa_count": 63,
+  "restaurants": [
+   {
+    "name": "Out of the Blue",
+    "style": "Asian dining over the sea"
+   },
+   {
+    "name": "Fresh in the Garden",
+    "style": "Treetop dining above gardens"
+   },
+   {
+    "name": "So Hands On by Chef Akira",
+    "style": "Sushi omakase counter"
+   },
+   {
+    "name": "Flying Sauces",
+    "style": "Zipline treetop dining"
+   },
+   {
+    "name": "Down to Earth",
+    "style": "International and Mediterranean"
+   },
+   {
+    "name": "Out of the Sea",
+    "style": "Beach shack seafood"
+   },
+   {
+    "name": "By the Bar",
+    "style": "Shoreline cocktails and tapas"
+   }
+  ],
+  "kids_club": "The Den kids' club, ages 4+ (under-4s must be accompanied)",
+  "house_reef": "Soneva Fushi has its own house reef that guests can snorkel, plus over 30 dive sites nearby via the Soleni dive centre.",
+  "spa_gym": "Soneva Soul integrative wellness spa, plus a resort gym.",
+  "pros": [
+   "Huge range of creative dining venues",
+   "The Den is one of the region's biggest kids' clubs",
+   "Large villas, many with private pools"
+  ],
+  "cons": [
+   "Very high prices, even by Maldives standards",
+   "Seaplane or flight-plus-boat transfer needed",
+   "Barefoot style may feel too rustic for some"
+  ],
+  "sources": [
+   "https://soneva.com/resorts/soneva-fushi/dining/",
+   "https://soneva.com/resorts/soneva-fushi/family/",
+   "https://ekb.intourist.ru/media/factSheets/732c4142-ba6c-4609-a508-176b7c850e83_20241018170224_SonevaFushiResortFactsheet.pdf"
+  ]
+ },
+ "six-senses-laamu": {
+  "villas": [
+   "Lagoon Water Villa",
+   "Ocean Water Villa",
+   "Ocean Beach Villa with Pool",
+   "Laamu Water Villa Suite with Pool",
+   "Family Ocean Beach Villa with Pool",
+   "The Retreat"
+  ],
+  "villa_count": 94,
+  "restaurants": [
+   {
+    "name": "Longitude",
+    "style": "Buffet, South Asian themed dinners"
+   },
+   {
+    "name": "Leaf",
+    "style": "Adults-only Mediterranean garden dining"
+   },
+   {
+    "name": "Zen",
+    "style": "Japanese, omakase"
+   },
+   {
+    "name": "Kaji",
+    "style": "Teppanyaki set menus"
+   },
+   {
+    "name": "Chill Bar",
+    "style": "Overwater bar by house reef"
+   },
+   {
+    "name": "Sip Sip",
+    "style": "Sunken pool bar, casual food"
+   },
+   {
+    "name": "Altitude Wine Cellar",
+    "style": "Wine tower dinners and tastings"
+   }
+  ],
+  "kids_club": "The Den kids' club",
+  "house_reef": "The house reef sits right by the resort (the overwater Chill Bar is metres from it), with complimentary guided snorkels led by a resident marine biologist.",
+  "spa_gym": "Six Senses Spa with nine treatment rooms, plus a gym and yoga pavilion with complimentary group yoga.",
+  "pros": [
+   "Only resort in remote, uncrowded Laamu Atoll",
+   "Strong marine biology and conservation programme",
+   "Seasonal surf break with daily boat trips"
+  ],
+  "cons": [
+   "Long seaplane transfer of about an hour",
+   "Premium pricing across dining and activities"
+  ],
+  "sources": [
+   "https://media.sixsenses.com/B60H3R33/at/g6whnkrcprxwsvh4rp3p9/Six_Senses_Laamu_Factsheet.pdf"
+  ]
+ },
+ "cheval-blanc-randheli": {
+  "villas": [
+   "Island Villa",
+   "Water Villa",
+   "Lagoon Villa",
+   "Garden Water Villa",
+   "Lagoon Garden Villa",
+   "Cheval Blanc Randheli Private Island"
+  ],
+  "villa_count": 45,
+  "restaurants": [
+   {
+    "name": "Le 1947",
+    "style": "French tasting menu, Maldivian touches"
+   },
+   {
+    "name": "The White",
+    "style": "Contemporary all-day brasserie"
+   },
+   {
+    "name": "Deelani",
+    "style": "Overwater Italian"
+   },
+   {
+    "name": "Diptyque",
+    "style": "Japanese and East Asian"
+   },
+   {
+    "name": "La Table de Partage",
+    "style": "Shared-plate private dining"
+   },
+   {
+    "name": "The White Bar",
+    "style": "Cocktail and lounge bar"
+   },
+   {
+    "name": "Wine Museum & Cigar Lounge",
+    "style": "Wine collection, cigar lounge"
+   }
+  ],
+  "kids_club": "Le Carrousel kids' club and Le Paddock teens' club",
+  "house_reef": null,
+  "spa_gym": "Cheval Blanc Spa with Guerlain rituals, a Leonor Greyl hair spa, hammam, sauna and fitness centre.",
+  "pros": [
+   "Very large villas for the category",
+   "Dedicated kids' and teens' clubs"
+  ],
+  "cons": [
+   "Among the most expensive resorts in the Maldives",
+   "Some restaurants open only on certain days",
+   "Seaplane transfer required"
+  ],
+  "sources": [
+   "https://www.chevalblanc.com/en/maison/randheli/restaurants-and-bars",
+   "https://joinup.ua/content/uploads/2015/01/20180122075321_cheval-blanc-randheli-factsheet-en.pdf"
+  ]
+ },
+ "kandolhu-maldives": {
+  "villas": [
+   "Jacuzzi Beach Villa",
+   "Pool Villa",
+   "Duplex Pool Villa",
+   "Ocean Villa",
+   "Ocean Pool Villa"
+  ],
+  "villa_count": 30,
+  "restaurants": [
+   {
+    "name": "The Market",
+    "style": "All-day international and local"
+   },
+   {
+    "name": "Olive",
+    "style": "Italian and Mediterranean"
+   },
+   {
+    "name": "Sea Grill",
+    "style": "Beachfront meat and seafood grill"
+   },
+   {
+    "name": "Banzai",
+    "style": "Japanese, sushi and teppan"
+   },
+   {
+    "name": "Vilu Bar",
+    "style": "Sand-floor beach bar"
+   }
+  ],
+  "kids_club": null,
+  "house_reef": "A colourful house reef surrounds the island and is easy to reach from the shore, with free snorkel gear for all guests.",
+  "spa_gym": "Kandolhu Spa with four treatment rooms, sauna, steam room and jacuzzi, plus a separate fitness room.",
+  "pros": [
+   "Tiny island with just 30 villas",
+   "Excellent, easily reached house reef",
+   "Four restaurants unusual for such a small island"
+  ],
+  "cons": [
+   "Small island with limited facilities"
+  ],
+  "sources": [
+   "https://www.neoscapesmaldives.com/wp-content/uploads/kandolhu-maldives-factsheet.pdf"
+  ]
+ },
+ "vakkaru-maldives": {
+  "villas": [
+   "Beach Villa with Plunge Pool",
+   "Over Water Villa",
+   "Beach Pool Villa",
+   "Over Water Pool Villa",
+   "Two Bedroom Beach Pool Residence",
+   "The Vakkaru Over Water Residence"
+  ],
+  "villa_count": 111,
+  "restaurants": [
+   {
+    "name": "Amaany",
+    "style": "Poolside Italian, international"
+   },
+   {
+    "name": "Anguru Teppanyaki",
+    "style": "Interactive teppanyaki"
+   },
+   {
+    "name": "The Organic Farm",
+    "style": "Farm-to-table dining"
+   },
+   {
+    "name": "Vakkaru Reserve",
+    "style": "Wine cellar, wine dinners"
+   },
+   {
+    "name": "Lagoon Bar",
+    "style": "Poolside lounge bar"
+   }
+  ],
+  "kids_club": "Parrotfish Club, ages 3-12",
+  "house_reef": "Vakkaru has a house reef in Baa Atoll, a UNESCO Biosphere Reserve.",
+  "spa_gym": "Merana Spa with 12 treatment rooms and Siddhalepa Ayurvedic treatments, plus a 24/7 overwater gym.",
+  "pros": [
+   "Wide range of villas and multi-bedroom residences",
+   "Located in UNESCO-listed Baa Atoll"
+  ],
+  "cons": [
+   "Seaplane or flight-plus-speedboat transfer",
+   "Larger resort, less intimate than boutique islands"
+  ],
+  "sources": [
+   "https://www.vakkarumaldives.com/pdf/vakkaru-maldives-resort-brochure-2024.pdf"
+  ]
+ },
+ "emerald-maldives": {
+  "villas": [
+   "Beach Villa",
+   "Beach Villa with Pool",
+   "Water Villa",
+   "Water Villa with Pool"
+  ],
+  "villa_count": 120,
+  "restaurants": [
+   {
+    "name": "Aqua",
+    "style": "International buffet, live stations"
+   },
+   {
+    "name": "Beach Club Grill",
+    "style": "Grill and Mediterranean"
+   },
+   {
+    "name": "The Asiatique",
+    "style": "Asian flavours"
+   },
+   {
+    "name": "Amazònico",
+    "style": "Central and South American"
+   }
+  ],
+  "kids_club": "Emerald Dolphin Kids Club, ages 3-12",
+  "house_reef": "The island has an accessible house reef and a PADI 5-star dive centre.",
+  "spa_gym": "The Emerald Spa, plus extensive sports facilities.",
+  "pros": [
+   "Even split of beach and water villas",
+   "Accessible house reef and PADI dive centre"
+  ],
+  "cons": [
+   "Long transfer to Raa Atoll",
+   "Large resort, less intimate feel"
+  ],
+  "sources": [
+   "https://www.maldives.com/resorts/emerald-maldives-resort-and-spa",
+   "https://www.emerald-maldives.com/blog-posts/maldives-with-family"
+  ]
+ },
+ "kudadoo-private-island": {
+  "villas": [
+   "One-Bedroom Ocean Residence with private pool",
+   "Two-Bedroom Residence with private pool"
+  ],
+  "villa_count": 15,
+  "restaurants": [
+   {
+    "name": "The Retreat",
+    "style": "Main restaurant, wine cellar"
+   },
+   {
+    "name": "5.8 Undersea (at Hurawalhi)",
+    "style": "Undersea dining, extra charge"
+   }
+  ],
+  "kids_club": null,
+  "house_reef": "Guests can snorkel from their residence terraces onto the surrounding reef.",
+  "spa_gym": "Unlimited spa treatments and personal-trainer sessions are included, with a Himalayan salt chamber.",
+  "pros": [
+   "Only 15 overwater residences, each with pool",
+   "Fully inclusive, including spa treatments",
+   "Personal butler for every residence"
+  ],
+  "cons": [
+   "Extremely high prices",
+   "Limited on-island dining; variety means boating to Hurawalhi"
+  ],
+  "sources": [
+   "https://www.travelweekly.com/Travel-News/Hotel-News/All-inclusive-Kudadoo-Maldives-opens",
+   "https://www.countryandtownhouse.com/travel/kudadoo-maldives/",
+   "https://visitmaldives.com/en/resorts/kudadoo-maldives-private-island"
+  ]
+ },
+ "sun-siyam-iru-fushi": {
+  "villas": [
+   "Deluxe Beach Villa",
+   "Deluxe Beach Villa with Pool",
+   "Family Deluxe Beach Villa with Pool",
+   "Water Villa with Pool",
+   "Horizon Water Villa with Pool",
+   "Sunset Horizon Water Villa with Pool"
+  ],
+  "villa_count": 221,
+  "restaurants": [
+   {
+    "name": "Iru Restaurant",
+    "style": "World buffets, live cooking"
+   },
+   {
+    "name": "The Trio",
+    "style": "Overwater Italian"
+   },
+   {
+    "name": "Flavours",
+    "style": "Overwater French fine dining"
+   },
+   {
+    "name": "Bamboo",
+    "style": "Southeast Asian"
+   },
+   {
+    "name": "Islander's Grill",
+    "style": "Maldivian grilled seafood"
+   },
+   {
+    "name": "Taste of India",
+    "style": "Indian food and cocktails"
+   },
+   {
+    "name": "Reflections",
+    "style": "Adults-only (16+) pool bar"
+   }
+  ],
+  "kids_club": "Koamas Kidz Club, ages 3-11",
+  "house_reef": null,
+  "spa_gym": "The Spa by Thalgo, plus a 24-hour fitness centre.",
+  "pros": [
+   "Most villas come with a private pool"
+  ],
+  "cons": [
+   "Large resort, can feel busy"
+  ],
+  "sources": [
+   "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+  ]
+ },
+ "kuramathi": {
+  "villas": [
+   "Beach Villa",
+   "Beach Villa with Jacuzzi",
+   "Water Villa with Jacuzzi",
+   "Water Villa with Pool",
+   "Honeymoon Pool Villa",
+   "Two-Bedroom Beach House"
+  ],
+  "villa_count": null,
+  "restaurants": [
+   {
+    "name": "Haruge",
+    "style": "Buffet restaurant"
+   },
+   {
+    "name": "Siam Garden",
+    "style": "Regional Thai"
+   },
+   {
+    "name": "Tandoor Mahal",
+    "style": "Indian and tandoori"
+   },
+   {
+    "name": "The Reef",
+    "style": "Seafood cooked to order"
+   },
+   {
+    "name": "Kobe",
+    "style": "Japanese teppanyaki"
+   },
+   {
+    "name": "Duniye",
+    "style": "Signature fine dining"
+   },
+   {
+    "name": "Inguru",
+    "style": "Lagoon-side Asian"
+   }
+  ],
+  "kids_club": "Bageecha kids' club, ages 3-12",
+  "house_reef": "Kuramathi's house reef is well regarded, with turtles, reef sharks and rays among the sightings, plus an on-island dive centre.",
+  "spa_gym": "A spa with 13 treatment rooms and a large fitness centre.",
+  "pros": [
+   "Huge choice of restaurants and bars",
+   "Bageecha kids' club with marine programmes",
+   "Strong house reef and dive centre"
+  ],
+  "cons": [
+   "Very large island, can feel busy",
+   "Long speedboat transfer if not flying by seaplane"
+  ],
+  "sources": [
+   "https://www.maldives.com/resorts/kuramathi-maldives",
+   "https://maldives-magazine.com/kuramathi.htm"
+  ]
+ },
+ "niva-kurumba": {
+  "villas": [
+   "Superior Room",
+   "Deluxe Bungalow",
+   "Beachfront Deluxe Bungalow",
+   "Garden Pool Villa",
+   "Deluxe Pool Villa",
+   "Family Villa"
+  ],
+  "villa_count": 180,
+  "restaurants": [
+   {
+    "name": "Vihamanaa",
+    "style": "International buffet, themed nights"
+   },
+   {
+    "name": "Thila",
+    "style": "Semi-fine grill house"
+   },
+   {
+    "name": "Hamakaze",
+    "style": "Japanese teppanyaki and sushi"
+   },
+   {
+    "name": "Al Qasr",
+    "style": "Middle Eastern and North African"
+   },
+   {
+    "name": "Mahal",
+    "style": "Indian"
+   },
+   {
+    "name": "Khing Thai",
+    "style": "Thai"
+   },
+   {
+    "name": "Kandu Bar",
+    "style": "Overwater bar, live music"
+   }
+  ],
+  "kids_club": "Majaa Kids Club, plus Majaa Teens Club",
+  "house_reef": "The round island is ringed by a protective house reef, with a PADI dive centre on site.",
+  "spa_gym": "Veli Spa, plus a 24-hour fitness centre.",
+  "pros": [
+   "Seven restaurants with varied cuisines",
+   "Kids' and teens' clubs"
+  ],
+  "cons": [
+   "Close to Malé, less remote feel",
+   "Entry rooms have no private pool"
+  ],
+  "sources": [
+   "https://www.maldives.com/resorts/niva-kurumba-maldives",
+   "https://letsgomaldives.com/news/kurumba-maldives-rebranding-niva-kurumba-maldives-launching-31-march-2026/"
+  ]
+ },
+ "centara-grand-island": {
+  "villas": [
+   "Duplex Beach Villa",
+   "Family Overwater Villa with Kids Bedroom",
+   "Reethi Muraka Overwater Villa",
+   "Sunset Overwater Villa",
+   "Club Sunset Overwater Pool Villa",
+   "Club Two Bedroom Beach Pool Villa"
+  ],
+  "villa_count": 112,
+  "restaurants": [
+   {
+    "name": "Reef",
+    "style": "International buffets"
+   },
+   {
+    "name": "Suan Bua",
+    "style": "Traditional Thai"
+   },
+   {
+    "name": "Azzuri Mare",
+    "style": "Italian and seafood"
+   },
+   {
+    "name": "The Club",
+    "style": "Club lounge, western cuisine"
+   },
+   {
+    "name": "Coral Bar & Lounge",
+    "style": "Pool bar, entertainment"
+   },
+   {
+    "name": "Aqua",
+    "style": "Cocktails and snacks"
+   }
+  ],
+  "kids_club": "Camp Safari kids' club with E-Zone",
+  "house_reef": "A house reef lies just off the shore, with a historic shipwreck to explore and direct reef access from the overwater villas.",
+  "spa_gym": "SPA Cenvaree, plus a fitness centre.",
+  "pros": [
+   "Excellent house reef with a shipwreck",
+   "Overwater villas have direct reef access",
+   "Family overwater villas with kids' bedroom"
+  ],
+  "cons": [
+   "Fewer restaurants than larger rivals",
+   "Mid-rebrand; names and venues may change"
+  ],
+  "sources": [
+   "https://prod.centarahotelsresorts.com/sites/centara-global/files/2023-10/608_CIRM_Factsheet_2023_08_29_withEdited.pdf",
+   "https://maldives.net.mv/62669/centara-unveils-the-centara-collection-rebrands-centara-grand-maldives-as-machchafushi-island-resort-spa/"
+  ]
+ },
+ "soneva-jani": {
+  "villas": [
+   "1 Bedroom Beach Hideaway",
+   "1 Bedroom Water Reserve with Slide",
+   "2 Bedroom Water Reserve with Slide",
+   "2 Bedroom Island Retreat with Slide",
+   "4 Bedroom Island Reserve with Slide"
+  ],
+  "villa_count": null,
+  "restaurants": [
+   {
+    "name": "Director's Cut",
+    "style": "Japanese over the lagoon"
+   },
+   {
+    "name": "SAJI",
+    "style": "Indonesian"
+   },
+   {
+    "name": "Crab Shack",
+    "style": "Sri Lankan seafood"
+   },
+   {
+    "name": "Primitive",
+    "style": "Maldivian open-fire beach dining"
+   },
+   {
+    "name": "The Lagoon Club",
+    "style": "International by the water"
+   },
+   {
+    "name": "Chill",
+    "style": "Maldivian-Peruvian long lunches"
+   },
+   {
+    "name": "Tipsy",
+    "style": "Cocktails delivered by tuk-tuk"
+   }
+  ],
+  "kids_club": "The Den, two-storey kids' club, ages 4+ (toddler and teen areas)",
+  "house_reef": "The shallow lagoon is a protected area; the house reef is reached by a short boat ride rather than from shore.",
+  "spa_gym": "Spa and gym on the island, with an Ayurvedic doctor and a Wellbeing Studio opening October 2026.",
+  "pros": [
+   "Overwater villas with signature water slides",
+   "The Den is a huge, accredited kids' club",
+   "Wide choice of dining venues across cuisines"
+  ],
+  "cons": [
+   "Seaplane or flight-plus-boat transfer from Malé",
+   "No walk-in house reef snorkelling from shore",
+   "Among the most expensive stays in the Maldives"
+  ],
+  "sources": [
+   "https://soneva.com/resorts/soneva-jani/dining/",
+   "https://soneva.com/resorts/soneva-jani/family/",
+   "https://luxatolls.com/resorts/soneva-jani/"
+  ]
+ },
+ "waldorf-astoria-ithaafushi": {
+  "villas": [
+   "Reef Villa",
+   "Beach Villa",
+   "Overwater Villa",
+   "Three-Bedroom Beach Villa"
+  ],
+  "villa_count": 117,
+  "restaurants": [
+   {
+    "name": "Terra",
+    "style": "Treetop bamboo-nest dining"
+   },
+   {
+    "name": "Li Long",
+    "style": "Shanghainese, Peking duck"
+   },
+   {
+    "name": "The Ledge by Dave Pynt",
+    "style": "Modern Australian barbecue"
+   },
+   {
+    "name": "Zuma",
+    "style": "Contemporary Japanese, robata"
+   },
+   {
+    "name": "The Rock",
+    "style": "Limestone-cave wine dinners"
+   },
+   {
+    "name": "Tasting Table",
+    "style": "International open kitchens"
+   },
+   {
+    "name": "Peacock Alley",
+    "style": "Lounge with live music"
+   }
+  ],
+  "kids_club": "Stars Club for Kids",
+  "house_reef": "The island has a private reef for snorkelling and diving, with guided snorkelling offered.",
+  "spa_gym": "Waldorf Astoria Spa, a large spa facility with glass-floored treatment pavilions.",
+  "pros": [
+   "Ten restaurants and bars, including Zuma",
+   "Private yacht transfer instead of seaplane",
+   "Very large spa with personalised wellness paths"
+  ],
+  "cons": [
+   "Big resort; less intimate than smaller islands",
+   "Very high prices, extras add up quickly"
+  ],
+  "sources": [
+   "https://www.hilton.com/en/hotels/mleonwa-waldorf-astoria-maldives-ithaafushi/",
+   "https://forbestravelguide.com/hotels/maldives-maldives/waldorf-astoria-maldives-ithaafushi"
+  ]
+ },
+ "joali-being": {
+  "villas": [
+   "Beach Pool Villa",
+   "Wellbeing Beach Pool Villa",
+   "Ocean Pool Villa",
+   "Two-Bedroom Ocean Pool Villa",
+   "Three-Bedroom Wellbeing Beach Pool Residence",
+   "Four-Bedroom Beach Residence"
+  ],
+  "villa_count": 68,
+  "restaurants": [
+   {
+    "name": "Flow – B'Well",
+    "style": "Earth-to-table signature menu"
+   },
+   {
+    "name": "Flow – Plantae",
+    "style": "Vegetarian and vegan"
+   },
+   {
+    "name": "Flow – Su",
+    "style": "Pescatarian ocean-to-table"
+   },
+   {
+    "name": "Mojo",
+    "style": "Beach sundeck juice bar"
+   },
+   {
+    "name": "SAI",
+    "style": "Tea lounge with sommelier"
+   }
+  ],
+  "kids_club": "B'Kidult kids' club and playground",
+  "house_reef": "Snorkel gear is provided in every villa and marine-biologist-led reef excursions run from the island, which has a coral nursery.",
+  "spa_gym": "Areka spa with hydrotherapy (Kaashi), sound therapy (Seda), herbology (Aktar) and the Core movement and fitness space.",
+  "pros": [
+   "Wellbeing-focused programmes across a dedicated spa island",
+   "Every villa has a private pool and butler",
+   "Health-led dining with vegan and pescatarian kitchens"
+  ],
+  "cons": [
+   "Alcohol not promoted; not a party island",
+   "Limited classic restaurant variety"
+  ],
+  "sources": [
+   "https://mrandmrssmith.com/luxury-hotels/joali-being",
+   "https://resortlife.travel/resort/joali-being/villa/two-bedroom-ocean-pool-villa"
+  ]
+ },
+ "ritz-carlton-maldives-fari-islands": {
+  "villas": [
+   "One-Bedroom Ocean Pool Villa",
+   "Lagoon Pool Villa",
+   "Two-Bedroom Beach Pool Villa",
+   "The Ritz-Carlton Estate"
+  ],
+  "villa_count": null,
+  "restaurants": [
+   {
+    "name": "La Locanda",
+    "style": "Southern Italian"
+   },
+   {
+    "name": "Summer Pavilion",
+    "style": "Modern Cantonese"
+   },
+   {
+    "name": "IWAU",
+    "style": "Japanese chef's table"
+   },
+   {
+    "name": "EAU Bar",
+    "style": "Pool bar, DJ nights"
+   },
+   {
+    "name": "Beach Shack",
+    "style": "Mediterranean beachside"
+   },
+   {
+    "name": "Arabesque",
+    "style": "Levantine and North Indian"
+   },
+   {
+    "name": "Tum Tum",
+    "style": "Asian street food"
+   }
+  ],
+  "kids_club": "Ritz Kids, ages 4–12",
+  "house_reef": "The island is encircled by a coral reef, with snorkelling offered as a resort amenity.",
+  "spa_gym": "The Ritz-Carlton Spa with nine treatment rooms, plus a fitness center.",
+  "pros": [
+   "Seven restaurants and bars, plus Fari Marina Village",
+   "Pool in every villa"
+  ],
+  "cons": [
+   "Man-made island, so limited reef from the beach",
+   "High prices for dining and extras"
+  ],
+  "sources": [
+   "https://www.ritzcarlton.com/en/hotels/maldives-fari-islands",
+   "https://ritzcarlton.com/en/hotels/maldives-fari-islands/rooms-suites",
+   "https://luxatolls.com/resorts/ritz-carlton-maldives/index.html.md"
+  ]
+ },
+ "four-seasons-kuda-huraa": {
+  "villas": [
+   "Garden Pavilion with Pool",
+   "Deluxe Beach Pavilion with Pool",
+   "Sunrise Beach Villa with Pool",
+   "Sunset Water Villa with Pool",
+   "Two-Bedroom Beach Pavilion with Pool"
+  ],
+  "villa_count": 96,
+  "restaurants": [
+   {
+    "name": "Baraabaru",
+    "style": "Fine Indian"
+   },
+   {
+    "name": "Reef Club",
+    "style": "Beachside Italian"
+   },
+   {
+    "name": "Café Huraa",
+    "style": "Modern pan-Asian"
+   },
+   {
+    "name": "Kandu Grill",
+    "style": "Steak and seafood"
+   },
+   {
+    "name": "Poolside Bar",
+    "style": "Salads and sandwiches"
+   },
+   {
+    "name": "Sunset Lounge",
+    "style": "Cocktails"
+   }
+  ],
+  "kids_club": "Kids For All Seasons club",
+  "house_reef": "Snorkelling trips (including turtle and shark snorkel safaris) explore the reef formations surrounding the island.",
+  "spa_gym": "ŪRJĀ Naturopathy Island spa on its own islet, plus a Fitness Centre with ocean views.",
+  "pros": [
+   "Short speedboat hop from Malé airport",
+   "Spa on its own private island",
+   "Family-friendly with a dedicated kids' programme"
+  ],
+  "cons": [
+   "No signature house reef snorkelling from shore",
+   "Smaller dining choice than mega-resorts"
+  ],
+  "sources": [
+   "https://fourseasons.com/maldiveskh/dining",
+   "https://www.fourseasons.com/maldiveskh/accommodations/",
+   "https://press.fourseasons.com/maldiveskh/hotel-facts"
+  ]
+ },
+ "lily-beach": {
+  "villas": [
+   "Beach Villa",
+   "Beach Suite with Pool",
+   "Lagoon Villa",
+   "Deluxe Water Villa",
+   "Sunset Water Suite",
+   "Beach Residence"
+  ],
+  "villa_count": null,
+  "restaurants": [
+   {
+    "name": "Lily Maa",
+    "style": "International buffet, themed nights"
+   },
+   {
+    "name": "Tamarind",
+    "style": "Overwater Thai-Indian"
+   },
+   {
+    "name": "Les Turquoise D'Aqua",
+    "style": "Fine dining"
+   },
+   {
+    "name": "Teppanyaki at AQVA",
+    "style": "Japanese live cooking"
+   },
+   {
+    "name": "Vibes Bar",
+    "style": "Pool bar, light bites"
+   },
+   {
+    "name": "The Spirit Bar",
+    "style": "Lobby lounge bar"
+   },
+   {
+    "name": "AQVA Bar",
+    "style": "Quiet infinity-pool bar"
+   }
+  ],
+  "kids_club": "Turtles Kids Club, ages 3–12",
+  "house_reef": "The house reef lies 10–50 metres from shore, with reef sharks, rays and turtles commonly seen.",
+  "spa_gym": "Tamara Spa, an overwater spa, plus a fully equipped gym.",
+  "pros": [
+   "Excellent house reef close to the beach",
+   "Several à la carte restaurants and bars"
+  ],
+  "cons": [
+   "Seaplane transfer from Malé",
+   "Busier, larger resort feel"
+  ],
+  "sources": [
+   "https://www.lilybeachmaldives.com/news/dining-maldives-resort/",
+   "https://www.tropicalement-votre.com/produits/1946/doc/lbr-factsheet.pdf"
+  ]
+ },
+ "como-maalifushi": {
+  "villas": [
+   "Maalifushi Beach Villa",
+   "Maalifushi Water Villa",
+   "COMO Villa",
+   "COMO Residence"
+  ],
+  "villa_count": 65,
+  "restaurants": [
+   {
+    "name": "Madi",
+    "style": "All-day Asian-Mediterranean"
+   },
+   {
+    "name": "Tai",
+    "style": "Overwater Japanese"
+   },
+   {
+    "name": "Thila",
+    "style": "Poolside bar, pizzas"
+   }
+  ],
+  "kids_club": "Play kids' club, with a separate teens' room",
+  "house_reef": "Group snorkelling trips explore the local reef, and snorkelling equipment is included in rates.",
+  "spa_gym": "COMO Shambhala Retreat spa with yoga, Pilates and holistic Asian therapies.",
+  "pros": [
+   "Remote Thaa Atoll setting with surf breaks",
+   "Strong COMO Shambhala wellness offering",
+   "Kids' club plus a teens' room"
+  ],
+  "cons": [
+   "Long seaplane transfer of about an hour",
+   "Limited dining: only two restaurants and a bar"
+  ],
+  "sources": [
+   "https://www.comohotels.com/maalifushi/about",
+   "https://www.mrandmrssmith.com/luxury-hotels/como-maalifushi"
+  ]
+ },
+ "cocoa-island-como": {
+  "villas": [
+   "Dhoni Water Villa",
+   "Dhoni Loft Water Villa",
+   "Loft Water Villa",
+   "One-Bedroom Villa"
+  ],
+  "villa_count": null,
+  "restaurants": [
+   {
+    "name": "Ufaa",
+    "style": "Seafood, Malabar and Thai"
+   },
+   {
+    "name": "Faru",
+    "style": "Poolside bar"
+   }
+  ],
+  "kids_club": null,
+  "house_reef": "A house reef is a short swim away, with direct reef access from some overwater villas.",
+  "spa_gym": "COMO Shambhala Retreat spa with gym, Pilates studio, hydrotherapy pool and yoga pavilion.",
+  "pros": [
+   "Speedboat transfer, no seaplane needed",
+   "Small, intimate island with dhoni-shaped villas",
+   "Good snorkelling on an easily reached house reef"
+  ],
+  "cons": [
+   "Very limited dining: one restaurant"
+  ],
+  "sources": [
+   "https://www.mrandmrssmith.com/luxury-hotels/como-cocoa-island"
+  ]
+ },
+ "siyam-world": {
+  "villas": [
+   "Water Villa with Pool and Slide",
+   "Pool Beach Villa",
+   "Beach Suite with Pool",
+   "Two-Bedroom Pool Beach Villa",
+   "Grand Beach Residence",
+   "Grand Water Pavilion"
+  ],
+  "villa_count": null,
+  "restaurants": [
+   {
+    "name": "Tempo",
+    "style": "Global all-day buffet"
+   },
+   {
+    "name": "The Wahoo Grill",
+    "style": "Surf and turf"
+   },
+   {
+    "name": "Andalucia",
+    "style": "Spanish"
+   },
+   {
+    "name": "Takrai",
+    "style": "Overwater Thai"
+   },
+   {
+    "name": "Kurry Leaf",
+    "style": "Overwater Indian"
+   },
+   {
+    "name": "Arigato",
+    "style": "Japanese"
+   },
+   {
+    "name": "KulhiVaru",
+    "style": "24/7 sports bar, karaoke"
+   }
+  ],
+  "kids_club": "KIDZ WORLD, ages 3–11",
+  "house_reef": null,
+  "spa_gym": "Veyo Spa, plus a gym and padel, tennis and basketball courts.",
+  "pros": [
+   "Huge choice of restaurants and bars",
+   "Floating waterpark, horse ranch and go-karting"
+  ],
+  "cons": [
+   "Very large resort, can feel busy",
+   "Seaplane or flight-plus-boat transfer"
+  ],
+  "sources": [
+   "https://www.sunsiyam.com/media/ga2blzjw/factsheet-siyam-world-2026.pdf"
+  ]
+ },
+ "finolhu": {
+  "villas": [
+   "Two Bedroom Beach Villa",
+   "Two Bedroom Rock Star Villa"
+  ],
+  "villa_count": 125,
+  "restaurants": [
+   {
+    "name": "Beach Kitchen",
+    "style": "International all-day dining"
+   },
+   {
+    "name": "Kanusan",
+    "style": "Overwater Japanese fine dining"
+   },
+   {
+    "name": "Arabian Grill",
+    "style": "North African, Middle Eastern"
+   },
+   {
+    "name": "Crab Shack",
+    "style": "Rustic beachside seafood shack"
+   },
+   {
+    "name": "Milk LAB",
+    "style": "Shakes, coffee and juices"
+   },
+   {
+    "name": "Beach Club",
+    "style": "DJs and cocktails"
+   }
+  ],
+  "kids_club": "Oceaneers Club for toddlers to teens",
+  "house_reef": null,
+  "spa_gym": "Fehi Spa, plus indoor and outdoor gyms and a yoga pavilion.",
+  "pros": [
+   "Lively beach-club vibe with DJs",
+   "Kids' club covering toddlers to teens",
+   "Half of the villas have private pools"
+  ],
+  "cons": [
+   "Remote Baa location means costly transfer",
+   "Party atmosphere not for quiet seekers"
+  ],
+  "sources": [
+   "https://www.marriott.com/en-us/hotels/mlefb-finolhu-a-seaside-collection-resort-a-member-of-design-hotels/overview/"
+  ]
+ },
+ "hurawalhi": {
+  "villas": [
+   "Ocean Pool Villa",
+   "Beach Sunset Pool Villa",
+   "Beach Pool Villa",
+   "Romantic Ocean Villa",
+   "Ocean Villa"
+  ],
+  "villa_count": 90,
+  "restaurants": [
+   {
+    "name": "5.8 Undersea Restaurant",
+    "style": "Undersea tasting menu"
+   },
+   {
+    "name": "Kashibo",
+    "style": "Pan-Asian, teppanyaki"
+   },
+   {
+    "name": "Canneli",
+    "style": "International buffet"
+   },
+   {
+    "name": "JFK – Junk Food Kitchen",
+    "style": "Poolside comfort food"
+   },
+   {
+    "name": "Coco Bar",
+    "style": "Shoreline lagoon bar"
+   },
+   {
+    "name": "Champagne Pavilion",
+    "style": "Overwater sunset champagne"
+   }
+  ],
+  "kids_club": "No kids' club (adults only, ages 15+)",
+  "house_reef": "The resort's house reef is used for snorkelling, and a marine biology centre runs manta and dolphin trips.",
+  "spa_gym": "Sulha Spa, plus a fitness center with personal training.",
+  "pros": [
+   "Adults-only, calm atmosphere",
+   "Good house reef for snorkelling"
+  ],
+  "cons": [
+   "No kids' club; not for families"
+  ],
+  "sources": [
+   "https://forbestravelguide.com/hotels/maldives-maldives/hurawalhi-island-resort",
+   "https://joinup.ua/media/2016/11/HurawalhiFactSheet110125103126Ver011724.pdf"
+  ]
+ },
+ "joali-maldives": {
+  "villas": [
+   "Water Villa with Pool",
+   "Luxury Water Villa with Pool",
+   "Beach Villa with Pool",
+   "Luxury Beach Villa with Pool",
+   "Two Bedroom Beach Villa with Pool",
+   "Four-Bedroom Beach Residence with Pool"
+  ],
+  "villa_count": 73,
+  "restaurants": [
+   {
+    "name": "Vandhoo",
+    "style": "Southeast Asian, Mediterranean, Levantine"
+   },
+   {
+    "name": "Bellinis",
+    "style": "Italian"
+   },
+   {
+    "name": "TUH'U",
+    "style": "Levantine on the beach"
+   },
+   {
+    "name": "Chef's Garden",
+    "style": "Garden-grown produce menus"
+   },
+   {
+    "name": "Mura Bar",
+    "style": "Cocktails, whisky and cigar lounge"
+   },
+   {
+    "name": "La Joie",
+    "style": "Chocolate and ice cream"
+   }
+  ],
+  "kids_club": "Muramas Kids Club, all ages",
+  "house_reef": null,
+  "spa_gym": "JOALI Spa by ESPA with hammam, sauna, steam room and vitality pool, plus a fitness centre and tennis courts.",
+  "pros": [
+   "Design-led art-filled resort with only 73 villas",
+   "Every villa has a private pool",
+   "Kids' club welcomes children of all ages"
+  ],
+  "cons": [
+   "Very high prices even by Maldives standards"
+  ],
+  "sources": [
+   "https://www.neoscapesmaldives.com/wp-content/uploads/JOALI-Maldives-Factsheet.pdf"
+  ]
+ },
+ "gili-lankanfushi": {
+  "villas": [
+   "Villa Suite",
+   "Villa Suite with Pool",
+   "Gili Lagoon Villa",
+   "Residence",
+   "Crusoe Residence",
+   "The Private Reserve"
+  ],
+  "villa_count": null,
+  "restaurants": [
+   {
+    "name": "Kashiveli",
+    "style": "Beachfront, themed market dinners"
+   },
+   {
+    "name": "By The Sea",
+    "style": "Japanese fine dining"
+   },
+   {
+    "name": "Fini Foni",
+    "style": "Poolside ice cream and snacks"
+   },
+   {
+    "name": "Overwater Bar",
+    "style": "Sunset cocktail bar"
+   },
+   {
+    "name": "Underground Wine Cellar",
+    "style": "Wine cellar and pairings"
+   },
+   {
+    "name": "Organic Garden",
+    "style": "Garden tasting menu"
+   }
+  ],
+  "kids_club": "No formal kids' club; daily children's activities and babysitting",
+  "house_reef": "The reef edge can be reached by swimming from shore, with guided snorkel boat trips also offered.",
+  "spa_gym": "Meera Spa with overwater glass-floored treatment rooms, plus a fitness centre.",
+  "pros": [
+   "Short speedboat transfer from Malé",
+   "Overwater spa with glass-floored treatment rooms",
+   "Organic garden and large underground wine cellar"
+  ],
+  "cons": [
+   "No formal kids' club",
+   "Few on-island restaurants for longer stays",
+   "High prices"
+  ],
+  "sources": [
+   "https://gili-lankanfushi.com/dine/",
+   "https://luxatolls.com/resorts/gili-lankanfushi/"
+  ]
+ },
+ "one-and-only-reethi-rah": {
+  "villas": [
+   "Beach Villa",
+   "Beach Villa with Pool",
+   "Duplex Beach Villa",
+   "Grand Beach Villa",
+   "Water Villa",
+   "Grand Water Villa with Pool"
+  ],
+  "villa_count": 122,
+  "restaurants": [
+   {
+    "name": "Tapasake",
+    "style": "Japanese, over-water"
+   },
+   {
+    "name": "Botanica",
+    "style": "Garden-to-table"
+   },
+   {
+    "name": "Fanditha",
+    "style": "Middle Eastern, beachside"
+   },
+   {
+    "name": "Reethi Restaurant",
+    "style": "Breakfast and themed dinners"
+   },
+   {
+    "name": "Rabarbaro",
+    "style": "Italian"
+   },
+   {
+    "name": "The Beach Club",
+    "style": "Salads, seafood and grills"
+   },
+   {
+    "name": "Rah Bar",
+    "style": "Cocktails and live music"
+   }
+  ],
+  "kids_club": "KidsOnly club, ages 4–11; OneTribe for teens",
+  "house_reef": null,
+  "spa_gym": "One&Only Spa set in its own gardens, plus a fitness centre with personal trainers.",
+  "pros": [
+   "Huge island with many beaches",
+   "Wide choice of restaurants",
+   "Kids' and teens' clubs for families"
+  ],
+  "cons": [
+   "Very high prices for villas and dining"
+  ],
+  "sources": [
+   "https://www.kerznercommunications.com/one-and-only-resorts/reethi-rah/one-only-reethi-rah/",
+   "https://www.scottdunn.com/maldives/hotels/oneonly-reethi-rah",
+   "https://www.oneandonlyresorts.com/reethi-rah/dining/hoshi"
+  ]
+ },
+ "conrad-maldives-rangali": {
+  "villas": [
+   "Beach Villa",
+   "Water Villa",
+   "Sunset Water Villa",
+   "Family Water Villa",
+   "2 Bedroom Rangali Ocean Pavilion with Pool"
+  ],
+  "villa_count": null,
+  "restaurants": [
+   {
+    "name": "Ithaa Undersea Restaurant",
+    "style": "Dining below the sea"
+   },
+   {
+    "name": "Ufaa by Jereme Leung",
+    "style": "Chinese"
+   },
+   {
+    "name": "Koko",
+    "style": "Japanese"
+   },
+   {
+    "name": "Vilu Restaurant & Bar",
+    "style": "Mediterranean"
+   },
+   {
+    "name": "Mandhoo",
+    "style": "Organic, over the lagoon"
+   },
+   {
+    "name": "Atoll Market",
+    "style": "International open kitchens"
+   },
+   {
+    "name": "The Cheese & Wine Bar",
+    "style": "Cheese and wine"
+   }
+  ],
+  "kids_club": "Kids and Teens Club on the family island Rangali-Finolhu",
+  "house_reef": null,
+  "spa_gym": "The Spa Retreat, plus a fitness centre and yoga.",
+  "pros": [
+   "Famous Ithaa undersea restaurant",
+   "Two islands: family island and adults-focused island",
+   "Large choice of restaurants and bars"
+  ],
+  "cons": [
+   "Seaplane transfer needed; speedboat takes hours",
+   "Big resort, less intimate than boutique islands",
+   "High prices"
+  ],
+  "sources": [
+   "https://www.hilton.com/en/hotels/mlehici-conrad-maldives-rangali-island/resort",
+   "https://www.conradmaldives.com/?p=1425",
+   "https://redsavannah.com/indian-ocean/maldives/hotels/conrad-maldives-rangali-island"
+  ]
+ },
+ "patina-maldives": {
+  "villas": [
+   "One-Bedroom Beach Pool Villa",
+   "One-Bedroom Water Pool Villa",
+   "Two-Bedroom Beach Pool Villa",
+   "Two-Bedroom Water Pool Villa",
+   "Beach House",
+   "Fari Studio"
+  ],
+  "villa_count": 90,
+  "restaurants": [
+   {
+    "name": "Wok Society",
+    "style": "Asian"
+   },
+   {
+    "name": "Arabesque",
+    "style": ""
+   },
+   {
+    "name": "Brasa",
+    "style": ""
+   },
+   {
+    "name": "Helios",
+    "style": ""
+   },
+   {
+    "name": "Kandu Farine",
+    "style": "Bakery"
+   },
+   {
+    "name": "Veli Bar",
+    "style": "Bar"
+   },
+   {
+    "name": "Fari Beach Club",
+    "style": "Beach club"
+   }
+  ],
+  "kids_club": "Footprints children's activity centre",
+  "house_reef": null,
+  "spa_gym": "Flow spa with watsu suite, steam room and contrast bathing, plus Pilates reformer, TRX and fitness classes.",
+  "pros": [
+   "Many dining options plus Fari Marina Village",
+   "Every villa has a private pool",
+   "Footprints kids' centre for families"
+  ],
+  "cons": [
+   "Shares the Fari Islands with other resorts",
+   "High prices"
+  ],
+  "sources": [
+   "https://kompastour.com/useruploads/tiny_MCE/Natalya/Maldives/PAM_Fact_Sheet_2026.pdf"
+  ]
+ },
+ "milaidhoo-maldives": {
+  "villas": [
+   "Water Pool Villa",
+   "Beach Pool Villa",
+   "Beach Pool Residence",
+   "Two Bedroom Ocean Residence with Pool"
+  ],
+  "villa_count": 50,
+  "restaurants": [
+   {
+    "name": "Ba'theli",
+    "style": "Maldivian fine dining"
+   },
+   {
+    "name": "The Shoreline Grill",
+    "style": "Grill"
+   },
+   {
+    "name": "Ocean Restaurant",
+    "style": "Main restaurant"
+   },
+   {
+    "name": "Compass Pool Bar",
+    "style": "Pool bar, live music"
+   }
+  ],
+  "kids_club": "No kids' club; children 8+ welcome, Junior Islanders programme",
+  "house_reef": "Milaidhoo has its own house reef, including the Milaidhoo Caves, with free mask and fins and guided night snorkelling.",
+  "spa_gym": "Serenity Spa with four over-water treatment rooms, plus a 24-hour gym.",
+  "pros": [
+   "Intimate island of only 50 villas",
+   "House reef with free snorkel gear",
+   "Signature Maldivian restaurant Ba'theli"
+  ],
+  "cons": [
+   "Seaplane-only transfer, daylight hours only",
+   "Limited number of restaurants"
+  ],
+  "sources": [
+   "https://milaidhoo.com/faq.html",
+   "https://www.scottdunn.com/maldives/hotels/milaidhoo"
+  ]
+ },
+ "constance-halaveli": {
+  "villas": [
+   "Water Villa",
+   "Beach Villa",
+   "Double Storey Beach Villa",
+   "Family Beach Villa",
+   "Presidential Villa"
+  ],
+  "villa_count": 86,
+  "restaurants": [
+   {
+    "name": "Jahaz",
+    "style": "International, themed buffets"
+   },
+   {
+    "name": "Jing",
+    "style": "East-West, wine-focused"
+   },
+   {
+    "name": "Kaika Sushi Bar",
+    "style": "Japanese"
+   },
+   {
+    "name": "Meeru Beach Grill",
+    "style": "Grilled meat and seafood"
+   },
+   {
+    "name": "Jahaz Bar",
+    "style": "Bar"
+   },
+   {
+    "name": "Jing Bar",
+    "style": "Bar"
+   }
+  ],
+  "kids_club": "Kids' club on site",
+  "house_reef": null,
+  "spa_gym": "Constance spa with outdoor wet deck and Ocean Salon, plus a fully equipped gym and tennis.",
+  "pros": [
+   "All villas have a private pool",
+   "Kids' club suits families"
+  ],
+  "cons": [
+   "Seaplane transfer adds cost",
+   "Dining choice narrower than larger resorts"
+  ],
+  "sources": [
+   "https://constancehotels.com/en/hotels-resorts/halaveli",
+   "https://www.kuoni.co.uk/maldives/hotels/constance-halaveli-maldives",
+   "https://constancehotels.com/en/hotels-resorts/moofushi"
+  ]
+ },
+ "ozen-reserve-bolifushi": {
+  "villas": [
+   "Earth Pool Villa",
+   "Overwater villas with waterslide",
+   "Beachfront pool villas"
+  ],
+  "villa_count": 90,
+  "restaurants": [
+   {
+    "name": "Vista Del Mar",
+    "style": "All-day beachfront dining"
+   },
+   {
+    "name": "Saffron",
+    "style": "Indian"
+   },
+   {
+    "name": "Soyi",
+    "style": "Pan-Asian street food"
+   },
+   {
+    "name": "Sangu Beach",
+    "style": "Levantine"
+   },
+   {
+    "name": "ORIGINꓱ",
+    "style": "Fine-dining tasting menu"
+   }
+  ],
+  "kids_club": "Kuda Koli Kids Club, plus a teen lounge",
+  "house_reef": null,
+  "spa_gym": "Elena Elements of Nature Spa with overwater treatment pavilions, plus an overwater gym.",
+  "pros": [
+   "All-inclusive plan covers dining and drinks",
+   "Short boat transfer from Malé",
+   "Kids' club and teen lounge"
+  ],
+  "cons": [
+   "Close to Malé, so feels less remote",
+   "All-inclusive pricing is high"
+  ],
+  "sources": [
+   "https://luxe.outlookindia.com/food-travel/travel/hotel-review-ozen-reserve-bolifushi-the-maldives",
+   "https://guide.michelin.com/gb/en/hotels-stays/Kaafu-Atoll/ozen-reserve-bolifushi-13106"
+  ]
+ },
+ "mirihi-island": {
+  "villas": [
+   "Beach Villa",
+   "Water Villa",
+   "Two Bedroom Water Suite",
+   "Two Bedroom Overwater Pool Villa",
+   "Mirihi Maa Three Bedroom Beach Suite with Private Pool"
+  ],
+  "villa_count": 42,
+  "restaurants": [
+   {
+    "name": "Dhonveli",
+    "style": "All-day, seafood, themed dinners"
+   },
+   {
+    "name": "Muraka",
+    "style": "Contemporary, over the water"
+   },
+   {
+    "name": "AKOYA | Sea Lounge",
+    "style": "Cocktails and rum bar"
+   }
+  ],
+  "kids_club": null,
+  "house_reef": "The island is ringed by a long house reef where turtles, rays and reef sharks are seen.",
+  "spa_gym": "Mirihi Spa in a beachfront pavilion, plus a Technogym fitness centre.",
+  "pros": [
+   "Small, intimate island",
+   "Strong house reef in South Ari"
+  ],
+  "cons": [
+   "Few restaurants",
+   "Seaplane transfer needed"
+  ],
+  "sources": [
+   "https://all.accor.com/hotel/C4Z3/index.en.shtml"
+  ]
+ },
+ "constance-moofushi": {
+  "villas": [
+   "Beach Villa",
+   "Sand Villa",
+   "Water Villa",
+   "Senior Water Villa"
+  ],
+  "villa_count": 110,
+  "restaurants": [
+   {
+    "name": "Manta Restaurant",
+    "style": "International and local buffet"
+   },
+   {
+    "name": "Alizée Restaurant",
+    "style": "Beach grill, à la carte"
+   },
+   {
+    "name": "Manta Bar",
+    "style": "Bar"
+   },
+   {
+    "name": "Totem Bar",
+    "style": "Bar"
+   }
+  ],
+  "kids_club": "No kids' club",
+  "house_reef": null,
+  "spa_gym": "Constance Spa on an over-water jetty, plus a fully equipped gym.",
+  "pros": [
+   "All-inclusive concept",
+   "South Ari location for diving"
+  ],
+  "cons": [
+   "Only two restaurants",
+   "No kids' club",
+   "Seaplane transfer adds cost"
+  ],
+  "sources": [
+   "https://constancehotels.com/en/hotels-resorts/moofushi"
+  ]
+ }
+}
