@@ -69,3 +69,8 @@ Plan: 30 batches × 30 improvements, one batch every 30 min. Each batch appends 
 - Performance: content-visibility:auto on resort cards for faster rendering of the long ranking
 - Mobile: filter chips become a single swipeable row at ≤700px; fixed "Clear 0 filters" button showing when hidden ([hidden] now always wins)
 - 404 page: search box, top-3 resorts and noindex
+
+## Real photos + Booking.com affiliate (2026-11-29, by Carlos's request)
+- 35 resorts matched to their Booking.com hotel pages; 5 real photos each (cards, podium, hero, resort gallery)
+- All "Check prices" buttons now CJ affiliate links (PID 101900239, Booking.com AID 17288959, sid per placement)
+- Booking.com guest score + review count badge on resort pages; "Photos: Booking.com" credit

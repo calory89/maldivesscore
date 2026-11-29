@@ -6,7 +6,20 @@ OUT = "dist"
 SITE = "https://maldivesscore.pages.dev"  # live Cloudflare Pages URL (no custom domain yet)
 YEAR = 2026
 E = html.escape
-BOOK = "https://www.booking.com/searchresults.html?ss={}"  # TODO: add affiliate id
+from urllib.parse import quote as _q
+# Booking.com via CJ (same setup as Happy Low Cost / Top3Hotels): PID 101900239, Booking.com hotels AID 17288959
+CJ = "https://www.kqzyfj.com/click-101900239-17288959?sid=maldivesscore-{}&url={}"
+BK = json.load(open("booking.json"))  # slug -> Booking hotel page, photos (Booking affiliate content), guest score
+def aff(r, where="card"):
+    b = BK.get(r["slug"])
+    u = b["url"] if b else "https://www.booking.com/searchresults.html?ss=" + _q(r["name"] + ", Maldives")
+    return CJ.format(where, _q(u, safe=""))
+def photo(r, i=0):
+    b = BK.get(r["slug"]); p = b and b["photos"]
+    return p[i] if p and len(p) > i else None
+def img(r, i=0, cls="ph"):
+    p = photo(r, i)
+    return f'<img class="{cls}" src="{p}" alt="{E(r["name"])}, Maldives — photo via Booking.com" loading="lazy" decoding="async" referrerpolicy="no-referrer">' if p else ""
 BY = {r["slug"]: r for r in RESORTS}
 TODAY = datetime.date.today().isoformat()
 V = hashlib.md5((open("assets/style.css").read()+open("assets/app.js").read()).encode()).hexdigest()[:8]
@@ -102,13 +115,13 @@ def card(r):
     search = " ".join([r["name"], r["atoll"], r["highlight"], " ".join(r["tags"]), r["best"]]).lower()
     d = " ".join(f'data-{k}="{v}"' for k, v in r["s"].items())
     return f'''<article class="card" data-slug="{r['slug']}" data-atoll="{E(r['atoll'])}" data-score="{r['score']}" data-mins="{r['mins']}" data-tier="{r['tier']}" data-transfer="{E(r['transfer'])}" data-tags="{' '.join(r['tags'])}" data-adults="{1 if r['adults'] else 0}" {d} data-search="{E(search)}">
-<a class="art" href="/resorts/{r['slug']}/" aria-label="{E(r['name'])}">{art(r['slug'], 'overwater' in r['tags'] or r['s']['villas']>=9)}<span class="rank">#{r['rank']}</span><span class="hl">★ {E(r['highlight'])}</span><span class="ring">{ring(r['score'])}<span class="val">{r['score']}</span></span><span class="yours" hidden></span></a>
+<a class="art" href="/resorts/{r['slug']}/" aria-label="{E(r['name'])}">{img(r) or art(r['slug'], 'overwater' in r['tags'] or r['s']['villas']>=9)}<span class="rank">#{r['rank']}</span><span class="hl">★ {E(r['highlight'])}</span><span class="ring">{ring(r['score'])}<span class="val">{r['score']}</span></span><span class="yours" hidden></span></a>
 <label class="cmp"><input type="checkbox" value="{r['slug']}"> Compare</label><button class="fav" data-fav="{r['slug']}" aria-pressed="false" aria-label="Save {E(r['name'])} to favourites" title="Save">♥</button>
 <div class="body"><h3><a href="/resorts/{r['slug']}/">{E(r['name'])}</a></h3>
 <div class="meta"><span>📍 <a href="/atolls/{aslug(r['atoll'])}/">{r['atoll']} Atoll</a></span><span>{'🛩️' if 'Seaplane' in r['transfer'] else '✈️' if 'flight' in r['transfer'] else '🚤'} {r['transfer']} · ~{r['mins']} min</span><span>{TIER[r['tier']]}</span>{'<span>🔞 Adults-only</span>' if r['adults'] else ''}</div>
 <p class="why">{E(r['why'])}</p>{bars(r)}
 <div class="facts"><div><em>🏋️</em><span>{E(r['gym'])}</span></div><div><em>🍽️</em><span>{E(r['dining'])}</span></div><div><em>👍</em><span><b>Best for:</b> {E(r['best'])}</span></div></div>
-<div class="actions"><a class="btn btn-ghost" href="/resorts/{r['slug']}/">Full review</a><a class="btn btn-primary" href="{BOOK.format(r['name'].replace(' ','+'))}" rel="nofollow sponsored noopener" target="_blank">Check prices</a></div></div></article>'''
+<div class="actions"><a class="btn btn-ghost" href="/resorts/{r['slug']}/">Full review</a><a class="btn btn-primary" href="{aff(r,'card')}" rel="nofollow sponsored noopener" target="_blank">Check prices</a></div></div></article>'''
 
 def write(path, content):
     p = os.path.join(OUT, path.strip("/"), "index.html") if not path.endswith(".html") else os.path.join(OUT, path.strip("/"))
@@ -134,7 +147,7 @@ def home():
     wsl = "".join(f'<label><span>{LABELS[k]} <output>{round(w*50)}</output></span><input type="range" min="0" max="10" value="{round(w*50)}" data-w="{k}" aria-label="Weight for {LABELS[k]}"></label>' for k, w in WEIGHTS.items())
     top = RESORTS[:3]
     medals=["🥇","🥈","🥉"]
-    pod = "".join(f'''<a class="pod" href="/resorts/{r['slug']}/"><div class="pa">{art(r['slug'])}<span class="ring">{ring(r['score'])}<span class="val">{r['score']}</span></span></div><div class="pb"><span class="medal">{medals[i]} #{r['rank']} in the Maldives</span><h3>{E(r['name'])}</h3><p>★ {E(r['highlight'])} · {r['atoll']} Atoll</p></div></a>''' for i,r in enumerate(top))
+    pod = "".join(f'''<a class="pod" href="/resorts/{r['slug']}/"><div class="pa">{img(r) or art(r['slug'])}<span class="ring">{ring(r['score'])}<span class="val">{r['score']}</span></span></div><div class="pb"><span class="medal">{medals[i]} #{r['rank']} in the Maldives</span><h3>{E(r['name'])}</h3><p>★ {E(r['highlight'])} · {r['atoll']} Atoll</p></div></a>''' for i,r in enumerate(top))
     allc = "".join(card(r) for r in RESORTS)
     chips = "".join(f'<button type="button" class="chip" data-f="{k}" aria-pressed="false">{t}</button>' for k, t in CHIPS)
     atopts = "".join(f'<option value="{E(a)}">{E(a)}</option>' for a in ATOLLS)
@@ -150,7 +163,7 @@ def home():
 <form class="searchbar" id="heroSearch"><input class="q" placeholder="Search a resort, atoll or vibe — e.g. ‘Baa’, ‘surf’, ‘undersea’" aria-label="Search"><button class="btn btn-primary">Search</button></form>
 <div class="ctas"><a class="btn btn-lagoon" href="#quiz" data-quiz>✨ Take the 4-question quiz</a><a class="btn btn-ghost" href="#resorts">See the full ranking</a></div>
 <div class="stats"><div><b>{len(RESORTS)}</b>resorts scored</div><div><b>7</b>criteria per resort</div><div><b>0</b>paid placements</div></div></div>
-<div class="hcard" aria-hidden="true"><div class="hart">{art('hero-maldives', True)}</div><div class="hrow"><div><small>This week's #1</small><b class="serif">{E(RESORTS[0]['name'])}</b><span>★ {E(RESORTS[0]['highlight'])}</span></div><span class="ring" style="position:relative;top:0;right:0">{ring(RESORTS[0]['score'],62,6,'#17c3b2','#e9efef').replace('rgba(6,42,61,.55)','#fff')}<span class="val" style="color:var(--navy)">{RESORTS[0]['score']}</span></span></div>{bars(RESORTS[0])}</div></div>
+<div class="hcard" aria-hidden="true"><div class="hart">{img(RESORTS[0]) or art('hero-maldives', True)}</div><div class="hrow"><div><small>This week's #1</small><b class="serif">{E(RESORTS[0]['name'])}</b><span>★ {E(RESORTS[0]['highlight'])}</span></div><span class="ring" style="position:relative;top:0;right:0">{ring(RESORTS[0]['score'],62,6,'#17c3b2','#e9efef').replace('rgba(6,42,61,.55)','#fff')}<span class="val" style="color:var(--navy)">{RESORTS[0]['score']}</span></span></div>{bars(RESORTS[0])}</div></div>
 <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 40 C 240 90 480 0 720 40 S 1200 80 1440 30 V90 H0z" fill="#f7f2ea"/></svg></section>
 <div class="wrap"><div class="podium">{pod}</div></div>
 <section id="resorts"><div class="wrap"><p class="kicker">The ranking</p><h2 class="h2">All {len(RESORTS)} resorts, scored</h2><p class="sub">Filter by what matters to you. Tick “Compare” on up to three to see them side by side.</p>
@@ -196,6 +209,15 @@ def best_index():
     items = "".join(f'<a class="post" href="/best/{b["slug"]}/"><div class="ph">{art(b["slug"])}</div><div class="t"><h3>{b["emoji"]} {b["title"]}</h3><p>{b["desc"]}</p></div></a>' for b in BESTS)
     return head(f"Best Maldives Resorts by Trip Type ({YEAR}) | MaldivesScore", "Honeymoon, families, snorkelling, gym, food, value, all-inclusive and more.", "/best/") + f'<section class="dhero"><div class="wrap"><h1 style="font-size:clamp(34px,5vw,56px);margin:0">Best Maldives resorts for…</h1></div></section><section style="padding-top:40px"><div class="wrap"><div class="posts">{items}</div></div></section>' + foot()
 
+def gallery(r):
+    b = BK.get(r["slug"])
+    if not b:
+        return f'<div class="panel" style="padding:0;overflow:hidden"><div style="height:280px">{art(r["slug"], True, 280)}</div></div>'
+    ph = b["photos"]
+    imgs = "".join(f'<img src="{p}" alt="{E(r["name"])} photo {i+1}" loading="{"eager" if i==0 else "lazy"}" referrerpolicy="no-referrer">' for i,p in enumerate(ph))
+    gs = f'<a class="bkscore" href="{aff(r,"score")}" rel="nofollow sponsored noopener" target="_blank"><b>{b["score"]:.1f}</b><span>Booking.com guest score<br>{b["reviews"]} reviews</span></a>' if b.get("score") else ""
+    return f'<div class="panel gal-wrap" style="padding:0;overflow:hidden"><div class="gal">{imgs}</div>{gs}<span class="credit">Photos: Booking.com</span></div>'
+
 def detail(r):
     sim = sorted([x for x in RESORTS if x is not r], key=lambda x: -(len(set(x["tags"]) & set(r["tags"]))*10 + x["score"]/10))[:3]
     strong = sorted(WEIGHTS, key=lambda k: -r["s"][k])[:3]
@@ -221,7 +243,7 @@ def detail(r):
 <section class="dhero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/atolls/{aslug(r['atoll'])}/">{r['atoll']} Atoll</a> / {E(r['name'])}</div>
 <span class="pill">#{r['rank']} of {len(RESORTS)} · {r['atoll']} Atoll · {TIER_TXT[r['tier']]}</span><h1 style="font-size:clamp(34px,5vw,60px);margin:14px 0 10px">{E(r['name'])}</h1><p style="font-size:19px;opacity:.88;max-width:700px;margin:0">{E(r['why'])}</p><div class="dtools"><button class="btn btn-lagoon" data-share="{E(r['name'])} scores {r['score']}/100 on MaldivesScore">↗ Share</button><button class="btn btn-ghost favbig" data-fav="{r['slug']}" aria-pressed="false">♥ Save</button></div></div></section>
 <div class="wrap"><div class="dgrid"><div>
-<div class="panel" style="padding:0;overflow:hidden"><div style="height:280px">{art(r['slug'], True, 280)}</div></div>
+{gallery(r)}
 <div class="panel radarp"><div><h2>Score profile</h2><p style="color:var(--muted)">The shape of {E(r['name'])} across our seven criteria (teal), against the average of all {len(RESORTS)} resorts (grey). A bigger, rounder shape means an all-rounder; spikes show specialities.</p></div>{radar([({k: round(sum(x["s"][k] for x in RESORTS)/len(RESORTS),1) for k in WEIGHTS}, "#9aa9b1"), (r["s"], "#17c3b2")]).replace('aria-label="Score profile: ', 'aria-label="Score profile of ' + E(r['name']) + ' vs average: ')}</div>
 <div class="panel"><h2>Why it scores {r['score']}</h2><p>{E(r['why'])}</p><p><b>Where it shines:</b> {', '.join(LABELS[k] for k in strong)}. <b>Weakest area:</b> {LABELS[weak]} ({r['s'][weak]}/10).</p>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px"><div style="background:#ecfaf7;border-radius:14px;padding:16px"><b>👍 Perfect for</b><br>{E(r['best'])}</div><div style="background:#fff1ef;border-radius:14px;padding:16px"><b>👎 Skip if</b><br>{E(r['notfor'])}</div></div></div>
@@ -229,11 +251,11 @@ def detail(r):
 {extra_panel}{avg_panel}<div class="panel faq"><h2>FAQ</h2>{"".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q,a in faqs)}</div>
 </div><aside><div class="sticky"><div class="panel"><div class="bigscore"><span class="ring">{ring(r['score'],110,10,'#17c3b2','#e9efef').replace('rgba(6,42,61,.55)','#fff')}<span class="val">{r['score']}</span></span><div><b style="font-size:18px">MaldivesScore</b><br><span style="color:var(--muted)">Rank #{r['rank']} of {len(RESORTS)}</span></div></div><div style="margin-top:18px">{bars(r, True)}</div>
 <dl class="kv" style="margin-top:18px"><dt>Atoll</dt><dd>{r['atoll']}</dd><dt>Transfer</dt><dd>{r['transfer']} · ~{r['mins']} min</dd><dt>Price</dt><dd>{TIER[r['tier']]} · {TIER_TXT[r['tier']]}</dd><dt>Adults-only</dt><dd>{'Yes' if r['adults'] else 'No'}</dd><dt>Best months</dt><dd><a href="/when-to-go/">{best_months(r)}</a></dd></dl><p class="checked">✓ Facts last checked {datetime.date.today().strftime('%B %Y')} · Scores are editorial</p>
-<a class="btn btn-primary" style="width:100%;justify-content:center;margin-top:20px" href="{BOOK.format(r['name'].replace(' ','+'))}" rel="nofollow sponsored noopener" target="_blank">Check prices & availability</a>
+<a class="btn btn-primary" style="width:100%;justify-content:center;margin-top:20px" href="{aff(r,'detail')}" rel="nofollow sponsored noopener" target="_blank">Check prices & availability</a>
 <a class="btn btn-ghost" style="width:100%;justify-content:center;margin-top:10px" href="/compare/?r={r['slug']},{sim[0]['slug']},{sim[1]['slug']}">Compare with similar</a></div></div></aside></div>
 <section style="padding-top:20px"><h2 class="h2">Similar resorts</h2><div class="grid">{"".join(card(x) for x in sim)}</div>{vs_links}
 <nav class="prevnext" aria-label="Ranking navigation">{prevnext}</nav></section></div>
-<span hidden id="rv" data-slug="{r['slug']}" data-name="{E(r['name'])}" data-score="{r['score']}"></span><div class="mbar"><div><b>{E(r['name'])}</b><span>Score {r['score']}/100 · {TIER[r['tier']]}</span></div><a class="btn btn-primary" href="{BOOK.format(r['name'].replace(' ','+'))}" rel="nofollow sponsored noopener" target="_blank">Check prices</a></div>''' + foot()
+<span hidden id="rv" data-slug="{r['slug']}" data-name="{E(r['name'])}" data-score="{r['score']}"></span><div class="mbar"><div><b>{E(r['name'])}</b><span>Score {r['score']}/100 · {TIER[r['tier']]}</span></div><a class="btn btn-primary" href="{aff(r,'mbar')}" rel="nofollow sponsored noopener" target="_blank">Check prices</a></div>''' + foot()
 
 def compare():
     data = {r["slug"]: dict(n=r["name"], s=r["score"], r=r["rank"], a=r["atoll"], t=r["transfer"], m=r["mins"], p=TIER[r["tier"]], sub=r["s"], g=r["gym"], d=r["dining"], b=r["best"], no=r["notfor"], h=r["highlight"]) for r in RESORTS}
