@@ -2202,5 +2202,501 @@
   "sources": [
    "https://constancehotels.com/en/hotels-resorts/moofushi"
   ]
+ },
+ "w-maldives": {
+  "villas": [
+   "Beach Villa",
+   "Overwater Villa",
+   "Oasis Two-Bedroom Beach Villa (water slide into private pool)",
+   "Supreme Overwater Two-Bedroom Villa",
+   "Oasis Overwater Two-Bedroom Villa"
+  ],
+  "villa_count": 77,
+  "restaurants": [
+   {
+    "name": "FISH",
+    "style": "Overwater ocean-to-table"
+   },
+   {
+    "name": "FIRE",
+    "style": "Beachside grill and smokehouse"
+   },
+   {
+    "name": "KITCHEN",
+    "style": "All-day open-kitchen bistro"
+   },
+   {
+    "name": "SIP",
+    "style": "Overwater Latin/Nikkei cocktail bar"
+   },
+   {
+    "name": "WET Deck",
+    "style": "Swim-up pool bar, pizza"
+   }
+  ],
+  "kids_club": "No kids' club; children under 12 cannot stay in overwater villas",
+  "house_reef": "One of the best-known house reefs in the Maldives, with reef sharks and turtles close to shore; snorkelling and diving start steps from the beach, with the DOWN UNDER PADI dive centre on site.",
+  "spa_gym": "AWAY Spa over the water (four couples' treatment rooms, each with its own steam room) and the FIT gym overlooking the ocean.",
+  "pros": [
+   "Excellent house reef reachable from the beach",
+   "Fully renovated in 2025",
+   "Private Gaathafushi island for castaway days"
+  ],
+  "cons": [
+   "Seaplane-only and an expensive transfer",
+   "No kids' club; no overwater villas for under-12s"
+  ],
+  "sources": [
+   "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/overview/",
+   "https://www.hospitalitynet.org/announcement/41012267/w-hotels-redefines-luxury-with-the-unveiling-of-the-fully-reimagined-w-maldives"
+  ]
+ },
+ "park-hyatt-hadahaa": {
+  "villas": [
+   "Beach Villa",
+   "Beach Pool Villa",
+   "Deluxe Beach Pool Villa",
+   "2 Bedroom Beach Pool Villa",
+   "Overwater Sunset Pool Villa",
+   "Kiaali Residence"
+  ],
+  "villa_count": 51,
+  "restaurants": [
+   {
+    "name": "The Dining Room",
+    "style": "All-day, Maldivian dishes"
+   },
+   {
+    "name": "The Island Grill",
+    "style": "Wood-fired seafood grill"
+   },
+   {
+    "name": "Koi at The Drift",
+    "style": "Overwater Japanese"
+   },
+   {
+    "name": "The Treehouse",
+    "style": "Plant-based, garden produce"
+   },
+   {
+    "name": "The Dive Bar",
+    "style": "Casual reefside bar"
+   }
+  ],
+  "kids_club": "No indoor kids' club; outdoor activities and Ocean Lab sessions run weekly",
+  "house_reef": "A reef surrounds the whole island and can be reached from every villa and beach; the best drop-off is between the arrival jetty and the water villas.",
+  "spa_gym": "Vidhun Spa with five private treatment villas, and a 24-hour fitness centre.",
+  "pros": [
+   "Reef all around the island, reachable from every villa",
+   "Small: only 51 villas",
+   "Ocean Lab with a resident marine biologist"
+  ],
+  "cons": [
+   "Long transfer: domestic flight plus speedboat",
+   "No traditional kids' club"
+  ],
+  "sources": [
+   "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa",
+   "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/rooms"
+  ]
+ },
+ "intercontinental-maamunagau": {
+  "villas": [
+   "Overwater Pool Villa",
+   "Beach Pool Villa",
+   "Lagoon Pool Villa",
+   "Family Beach Pool Villa",
+   "Two/Three-Bedroom Pool Residence",
+   "The Retreat (adults-only overwater)"
+  ],
+  "villa_count": 81,
+  "restaurants": [
+   {
+    "name": "The Lighthouse",
+    "style": "French-Mediterranean fine dining"
+   },
+   {
+    "name": "Fish Market",
+    "style": "Sea-to-table, Southeast Asian"
+   },
+   {
+    "name": "The Collective",
+    "style": "Deli and wood-fired pizza"
+   },
+   {
+    "name": "Café Umi",
+    "style": "All-day international"
+   },
+   {
+    "name": "Sunset Bar",
+    "style": "Sunset drinks, evening music"
+   }
+  ],
+  "kids_club": "Planet Trekkers Kids' Club (ages 4–12) with its own pool; teen programme too",
+  "house_reef": "House reef and lagoon for snorkelling, in a UNESCO Biosphere Reserve atoll next to a manta-ray sanctuary; Manta Ray Experience with the Manta Trust (about January–April).",
+  "spa_gym": "AVI Spa over the water (yoga and Traditional Chinese Medicine) and a fitness centre.",
+  "pros": [
+   "Every villa has a private pool and Club InterContinental benefits",
+   "Kids' club plus an adults-only Retreat zone",
+   "Manta encounters with the Manta Trust"
+  ],
+  "cons": [
+   "Seaplane adds a large extra cost",
+   "Manta experience is seasonal"
+  ],
+  "sources": [
+   "https://www.maldives.intercontinental.com/",
+   "https://guide.michelin.com/en/hotels-stays/Maamunagau%20Island/intercontinental-maldives-maamunagau-resort-12849"
+  ]
+ },
+ "kuda-villingili": {
+  "villas": [
+   "Beach Villa",
+   "Beach Villa with Pool",
+   "Water Villa",
+   "Water Villa with Pool",
+   "Two-Bedroom Family Villa",
+   "Beach Residences (2–4 bedrooms)"
+  ],
+  "villa_count": 75,
+  "restaurants": [
+   {
+    "name": "The Restaurant",
+    "style": "Fire, Earth & Ocean concepts"
+   },
+   {
+    "name": "Mar-Umi",
+    "style": "Peruvian-Japanese Nikkei"
+   },
+   {
+    "name": "Med",
+    "style": "Italian-Mediterranean, pizza"
+   },
+   {
+    "name": "Spice",
+    "style": "Indian-Arabic, tandoor"
+   },
+   {
+    "name": "East",
+    "style": "Thai and Korean"
+   },
+   {
+    "name": "Raalhu Bar",
+    "style": "Sunset deck"
+   },
+   {
+    "name": "The Cigar Lounge",
+    "style": "Cigars, whisky, cognac"
+   }
+  ],
+  "kids_club": "Kuda Fiyo Kids Club (mainly ages 4–12), free, 09:00–18:00",
+  "house_reef": "The house reef lies beyond the lagoon and is hard to reach from the villas; guests snorkel it on boat trips several times a week (reef sharks, stingrays, occasional turtles).",
+  "spa_gym": "Spa with eight sea-view treatment villas on its own island; The Gym (Technogym), yoga pavilion and tennis court.",
+  "pros": [
+   "Short speedboat transfer, day or night",
+   "Chickens surf break right off the island",
+   "Seven dining concepts"
+  ],
+  "cons": [
+   "House reef reached by boat, not from the villas"
+  ],
+  "sources": [
+   "https://visitmaldives.com/en/resorts/kuda-villingili",
+   "https://www.perfectwavetravel.com/surf-trips/maldives/kuda-villingili-resort-maldives/"
+  ]
+ },
+ "sirru-fen-fushi": {
+  "official_name": "Sirru Fen Fushi – Private Lagoon Resort (formerly Fairmont Maldives Sirru Fen Fushi)",
+  "villas": [
+   "Beach Villa",
+   "Water Villa",
+   "Safari Tent Villa (jungle)",
+   "Two/Three-Bedroom Beach or Water Villa with Pool",
+   "Sirru Residences"
+  ],
+  "villa_count": 120,
+  "restaurants": [
+   {
+    "name": "Azure",
+    "style": "Mediterranean-inspired"
+   },
+   {
+    "name": "Kata",
+    "style": "Japanese"
+   },
+   {
+    "name": "Raha Market",
+    "style": "All-day global dining"
+   },
+   {
+    "name": "Spice Box",
+    "style": "Relaxed Asian plates"
+   },
+   {
+    "name": "Onu Onu Beach Bar",
+    "style": "Beach cocktails"
+   }
+  ],
+  "kids_club": "Kids' Club (ages 4–12) with indoor and outdoor areas",
+  "house_reef": "A house reef of about 9 km — one of the longest in the Maldives — inside a 600-hectare private lagoon, plus the Coralarium underwater art installation.",
+  "spa_gym": "Arufen Spa; 24-hour gym with a CrossFit area, boxing equipment and personal trainers.",
+  "pros": [
+   "Coralarium underwater art and coral regeneration",
+   "Very long house reef in a huge private lagoon",
+   "Villas from jungle tents to multi-bedroom residences"
+  ],
+  "cons": [
+   "About 55-minute seaplane",
+   "No longer part of Fairmont/Accor, so no Accor loyalty benefits"
+  ],
+  "sources": [
+   "https://sirrufenfushi.com/",
+   "https://hoteliermaldives.com/fairmont-maldives-rebrands-as-sirru-fen-fushi-private-lagoon-resort/",
+   "https://visitmaldives.com/en/resorts/fairmont-maldives-sirru-fen-fushi"
+  ]
+ },
+ "anantara-dhigu": {
+  "villas": [
+   "Beach Villa",
+   "Beach Pool Villa",
+   "Two-Bedroom Beach Pool Villa",
+   "Over Water Villa",
+   "Over Water Pool Villa"
+  ],
+  "villa_count": 110,
+  "restaurants": [
+   {
+    "name": "Fushi Café",
+    "style": "International buffet, themed dinners"
+   },
+   {
+    "name": "Aqua",
+    "style": "Italian"
+   },
+   {
+    "name": "Sea Fire Salt",
+    "style": "Grilled seafood and meats"
+   },
+   {
+    "name": "Baan Huraa (Anantara Veli)",
+    "style": "Thai"
+   },
+   {
+    "name": "Origami (Anantara Veli)",
+    "style": "Japanese"
+   },
+   {
+    "name": "Cumin (Anantara Veli)",
+    "style": "South Asian"
+   }
+  ],
+  "kids_club": "Dhoni Kids' Club with indoor and outdoor play",
+  "house_reef": "No drop-off house reef off the beach: the resort sits in a wide, clear lagoon for lagoon snorkelling, and the PADI dive centre runs boat trips to nearby reefs.",
+  "spa_gym": "Over-water Anantara Spa and a Technogym-equipped fitness centre.",
+  "pros": [
+   "30-minute speedboat, no seaplane",
+   "Kids' club and dining across two linked islands",
+   "Surf and water-sports centre"
+  ],
+  "cons": [
+   "Lagoon rather than a drop-off house reef",
+   "Some dining is at adults-oriented Anantara Veli"
+  ],
+  "sources": [
+   "https://www.anantara.com/en/dhigu-maldives",
+   "https://www.audleytravel.com/us/the-maldives/accommodation/anantara-dhigu-resort"
+  ]
+ },
+ "banyan-tree-vabbinfaru": {
+  "villas": [
+   "Oceanview Pool Villa",
+   "Beachfront Pool Villa",
+   "Beachfront Sunset View Pool Villa",
+   "Wellbeing Sanctuary Pool Villa",
+   "Grand Beachfront Pool Villa"
+  ],
+  "villa_count": 48,
+  "restaurants": [
+   {
+    "name": "Madi Hiyaa",
+    "style": "Overwater Japanese"
+   },
+   {
+    "name": "Saffron",
+    "style": "Thai"
+   },
+   {
+    "name": "Sangu Garden",
+    "style": "Beachfront charcoal grill"
+   },
+   {
+    "name": "Destination Dining",
+    "style": "Private beach and floating meals"
+   }
+  ],
+  "kids_club": "Not stated by the resort — check before booking with young children",
+  "house_reef": "The small island is ringed by a house reef just steps from the shore; PADI dive centre and over 40 dive sites nearby.",
+  "spa_gym": "Banyan Tree Spa (described by the resort as the first international spa in the Maldives) and a fitness centre.",
+  "pros": [
+   "Intimate: only 48 pool villas",
+   "House reef off the beach and a Marine Lab running since 2004",
+   "25-minute speedboat"
+  ],
+  "cons": [
+   "Few restaurants on a small island",
+   "No overwater villas"
+  ],
+  "sources": [
+   "https://banyantree.com/maldives/vabbinfaru",
+   "https://www.banyantree.com/maldives/vabbinfaru/accommodation"
+  ]
+ },
+ "bandos-maldives": {
+  "villas": [
+   "Standard Room",
+   "Garden Villa",
+   "Deluxe Beachfront Room",
+   "Premium Beach Villa",
+   "Beach Pool Villa",
+   "Sunset Water Villa with Pool"
+  ],
+  "villa_count": 220,
+  "restaurants": [
+   {
+    "name": "Gallery",
+    "style": "International buffet"
+   },
+   {
+    "name": "Sea Breeze",
+    "style": "Waterside, varied cuisines"
+   },
+   {
+    "name": "Grill Bar",
+    "style": "Seafood and meats"
+   },
+   {
+    "name": "Umi Yaki",
+    "style": "Teppanyaki"
+   },
+   {
+    "name": "Huvan",
+    "style": "Sunset cocktail bar"
+   },
+   {
+    "name": "Sand Bar",
+    "style": "Swim-up bar, live music"
+   }
+  ],
+  "kids_club": "Kokko Club (ages 3–11; babysitting for under-3s at a charge)",
+  "house_reef": "The resort names its house reef as a highlight, with over 40 dive sites within reach of the Dive Bandos PADI centre.",
+  "spa_gym": "Orchid Spa, and a Clubhouse gym with squash, badminton, tennis, sauna and steam rooms.",
+  "pros": [
+   "10–15 minute speedboat",
+   "Many restaurants and bars plus a kids' club",
+   "On-site clinic with a decompression chamber"
+  ],
+  "cons": [
+   "Large (about 220 rooms) and less private",
+   "Only 6 water villas"
+  ],
+  "sources": [
+   "https://bandosmaldives.com/wp-content/uploads/2026/03/Digital_Bandos_Brochure.pdf"
+  ]
+ },
+ "vilamendhoo": {
+  "villas": [
+   "Garden Room",
+   "Standalone Beach Villa",
+   "Adjoining Beach Villa",
+   "Jacuzzi Beach Villa",
+   "Jacuzzi Water Villa"
+  ],
+  "villa_count": 184,
+  "restaurants": [
+   {
+    "name": "Funama",
+    "style": "Themed buffet"
+   },
+   {
+    "name": "Ahima",
+    "style": "Adults-only buffet (Jacuzzi villas)"
+   },
+   {
+    "name": "Asian Wok",
+    "style": "Overwater Asian, teppanyaki"
+   },
+   {
+    "name": "Hot Rock",
+    "style": "Cook-your-own on lava rock"
+   },
+   {
+    "name": "Bonthi Bar",
+    "style": "Overwater bar, sports TV"
+   },
+   {
+    "name": "Sunset Bar",
+    "style": "Adults-only infinity pool bar"
+   }
+  ],
+  "kids_club": "No kids' club; children's games room, playground and wading pool",
+  "house_reef": "The house reef surrounds the island a short swim from the beach, with snorkelling off both sides.",
+  "spa_gym": "Overwater Duniye Spa and a fitness centre.",
+  "pros": [
+   "House reef easy to reach all around the island",
+   "All Inclusive Plus package available",
+   "Euro-Divers PADI centre on site"
+  ],
+  "cons": [
+   "Seaplane only, daylight arrivals",
+   "No dedicated kids' club"
+  ],
+  "sources": [
+   "https://joinup.ua/media/2015/01/FactSheetVilamendhoo110124103125Rev151024.pdf"
+  ]
+ },
+ "angsana-velavaru": {
+  "villas": [
+   "Beachfront Villa",
+   "Beachfront Infinity Pool Villa",
+   "Beachfront Family Pool Villa",
+   "Deluxe Beachfront Pool Villa",
+   "InOcean Pool Villa",
+   "Deluxe InOcean Pool Villa"
+  ],
+  "villa_count": 113,
+  "restaurants": [
+   {
+    "name": "Kaani",
+    "style": "International buffet, live cooking"
+   },
+   {
+    "name": "Azzurro",
+    "style": "Mediterranean, InOcean guests"
+   },
+   {
+    "name": "Funa",
+    "style": "Pan-Asian jetty pavilion"
+   },
+   {
+    "name": "Kuredhi Pool Bar",
+    "style": "Cocktails by the infinity pool"
+   }
+  ],
+  "kids_club": "Angsana Rangers' Club",
+  "house_reef": "The house reef is around the InOcean villas offshore, not off the island beach; daily guided snorkelling for confident swimmers.",
+  "spa_gym": "Angsana Spa and a fitness centre.",
+  "pros": [
+   "Two-storey InOcean Pool Villas",
+   "All-inclusive packages",
+   "Kids' club and family pool villas"
+  ],
+  "cons": [
+   "Seaplane plus speedboat",
+   "House reef needs a boat ride from the island villas"
+  ],
+  "sources": [
+   "https://www.angsana.com/maldives/velavaru",
+   "https://www.angsana.com/assets/2023-02/ANMVVE%20Fact%20Sheet%20EU%2008Feb2023.pdf"
+  ]
  }
 }

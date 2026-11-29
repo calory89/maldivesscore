@@ -250,3 +250,38 @@ Other page types:
 - Search: atoll results now show a photo and the traditional name, and match official/traditional names, capitals and airports (e.g. "Maalhosmadulu")
 - 404: "Or pick an atoll" grid
 - Sitemap: atoll and best-for pages get resort image entries and a higher priority
+
+## Batch 9 — 2026-11-29
+Theme: 10 more resorts (with booking.json). Audit (1366 + 390 px, every page type: home, resort, best-for, atoll, compare, vs index + vs page, when-to-go, guide, blog index, methodology) found: coverage stopped at 43 resorts with obvious gaps (W, Park Hyatt, InterContinental, Anantara Dhigu, Banyan Tree, Bandos…), no way to see what is new, rebrands not handled (Fairmont → Sirru Fen Fushi), the resort FAQ told speedboat guests that "seaplanes only fly in daylight", resort pages compared against only one rival, vs-index photo tiles overlapped their titles at 390 px, and no guide for travellers landing late near Malé.
+Theme (new resorts):
+- New resort: W Maldives (North Ari) — reopened March 2025; 77 villas, FISH/FIRE/KITCHEN/SIP, house reef, AWAY Spa; Booking.com photos + guest score
+- New resort: Park Hyatt Maldives Hadahaa (Gaafu Alifu) — 51 villas, reef around the island, Ocean Lab, Vidhun Spa; Booking.com photos + guest score
+- New resort: InterContinental Maldives Maamunagau (Raa) — 81 pool villas, Planet Trekkers kids' club, adults-only Retreat, Manta Trust experience; Booking.com photos + guest score
+- New resort: Kuda Villingili Resort Maldives (North Malé) — Chickens surf break, seven dining concepts, Kuda Fiyo Kids Club; Booking.com photos + guest score
+- New resort: Sirru Fen Fushi Private Lagoon Resort (Shaviyani, formerly Fairmont) — Coralarium, ~9 km house reef, Arufen Spa; Booking.com photos + guest score
+- New resort: Anantara Dhigu (South Malé) — Dhoni Kids' Club, surf school, dining shared with Anantara Veli; Booking.com photos + guest score
+- New resort: Banyan Tree Vabbinfaru (North Malé) — 48 pool villas, house reef, Marine Lab since 2004; Booking.com photos + guest score
+- New resort: Bandos Maldives (North Malé) — 10–15 min speedboat, Dive Bandos + decompression chamber, Kokko Club (not on Booking.com: search-link fallback + illustration)
+- New resort: Vilamendhoo Island Resort & Spa (South Ari) — house reef all round, All Inclusive Plus, Euro-Divers; Booking.com photos + guest score
+- New resort: Angsana Velavaru (Dhaalu) — two-storey InOcean Pool Villas, all-inclusive packages, Angsana Rangers' Club; Booking.com photos + guest score
+- Every new resort has verified villa categories + count, restaurants by name, kids' club, house reef, spa/gym, pros/cons and sources in details.json (official sites and fact sheets first)
+- New atoll: Shaviyani — on the map, its own atoll page, verified facts (North Miladhunmadulu, capital Funadhoo, Funadhoo Airport), Northern region text updated
+- Rebrands: new "formerly" data — shown on cards and resort heroes, added to search ("Fairmont" finds Sirru Fen Fushi), a "same as…?" FAQ and schema alternateName
+- "New" ribbon on every card of a newly reviewed resort, "New review · November 2026" pill on its page and "first scored" date in the sidebar
+- Home: "10 new resort reviews" module (photo mini-cards with CJ buttons) and a "show them in the ranking" link (?q=new filters the grid to the 10 new resorts)
+Other page types:
+- Resort pages: transfer FAQ fixed — speedboat, seaplane and domestic-flight resorts each get the right late-arrival advice (no more "seaplanes only fly in daylight" on speedboat resorts)
+- Resort pages: "Late arrival OK / Daylight arrival needed" callout under the at-a-glance stats
+- Resort pages: new "Why it wins (and loses) vs its 3 closest rivals" table — score, where each side wins, head-to-head link and CJ button, plus a compare-all-three link
+- Best-for pages: "New in this ranking" panel showing where each newly reviewed resort enters the list
+- Best-for index: "+N new" badge on every ranking that gained new resorts
+- Atoll pages: "New reviews in this atoll" panel
+- Compare: new quick-start presets pitting each new resort against its closest rival
+- vs: 49 new head-to-head pages generated for the new resorts; vs index gets a "New match-ups" photo grid
+- vs index: photo tiles fixed at 390 px (images no longer overlap the match-up titles)
+- When-to-go: three new FAQs (surf season, whale sharks, late arrivals) answered with resorts from our data
+- Guides: new ~1,400-word pillar "Maldives resorts near Malé airport" — every speedboat resort compared in a table, North vs South Malé, best pick for families/snorkelling/value/surf, late-arrival checklist, common mistakes
+- Home: new FAQ "Which Maldives resorts are closest to the airport?" computed from transfer times, linking the new guide
+- Blog index: "New resort reviews" grid
+- Methodology: new "How we add a new resort" section (shortlist, fact check, rebrands, Booking.com photos, scoring) listing the latest additions
+- 404: "Or browse our newest reviews" grid

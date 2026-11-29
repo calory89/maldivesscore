@@ -21,7 +21,7 @@ Goal (Carlos, 29-nov-2026): the most complete Maldives site in the world, with t
 6. Photos everywhere + Booking scores, gallery lightbox, image performance ✅ (done in Batch 6)
 7. Best-for pages: depth, tables, FAQ ✅ (done in Batch 7)
 8. Atoll pages + interactive map ✅ (done in Batch 8)
-9. 10 more resorts (with booking.json)
+9. 10 more resorts (with booking.json) ✅ (done in Batch 9)
 10. Compare & vs pages: verdicts, photos
 11. Pillar guides: honeymoon, families, budget, all-inclusive
 12. When-to-go: month pages

@@ -424,3 +424,20 @@ small.few{color:var(--coral);font-weight:700}
 @media(max-width:700px){.amonths{grid-template-columns:repeat(6,1fr)}.am{min-height:84px}.achoose{grid-template-columns:1fr}}
 .agrid12 td{text-align:center;font-size:13px;padding:8px 4px;min-width:42px}.agrid12 td.dry{background:#fff3d6}.agrid12 td.tr{background:#e3f6f2}.agrid12 td.wet{background:#e4edf6}.agrid12 th{white-space:nowrap}
 @media(max-width:700px){.afacts{grid-template-columns:1fr 1fr;gap:8px}.afacts div{padding:10px 12px}.afacts dd{font-size:14px}}
+/* Batch 9: new reviews, rebrands, late arrival, rivals */
+.newb{position:absolute;top:14px;left:72px;background:linear-gradient(135deg,#f4b942,#ff8a5b);color:#062a3d;font-weight:800;font-size:11px;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:5px 10px;box-shadow:0 4px 12px rgba(0,0,0,.18);z-index:2}
+.newb.sm{top:6px;left:6px;font-size:10px;padding:3px 8px}
+.newb.inl{position:static;display:inline-block;margin:0 0 8px;box-shadow:none}
+.mini{position:relative}
+.newpill{background:rgba(244,185,66,.22);border-color:rgba(244,185,66,.55)}
+.formerly{margin:2px 0 6px;font-size:13px;color:var(--muted);font-style:italic}
+.formerly.fh{color:inherit;opacity:.8;font-size:15px;margin:-4px 0 10px}
+.late{margin:-10px 0 22px;padding:12px 16px;border-radius:14px;font-size:14.5px;line-height:1.5}
+.late.ok{background:#ecfaf7;border:1px solid #bfeee5}
+.late.no{background:#fff7e6;border:1px solid #f6dfae}
+.riv3 th small{display:block;font-weight:500;color:var(--muted);font-size:12.5px;margin-top:2px}
+.riv3 td{vertical-align:middle}
+.riv3 .btn.sm{margin:2px 0}
+.newin{border:1px solid #f6dfae;background:linear-gradient(180deg,#fffaf0,#fff)}
+@media (max-width:600px){.riv3{font-size:13.5px}.riv3 td:last-child{min-width:120px}.late{font-size:14px}}
+.vsi{overflow:hidden;flex:0 0 auto;min-height:110px}.vsi>img,.vsi>.ph,.vsi>svg{height:110px!important;aspect-ratio:auto!important;min-width:0}
