@@ -352,3 +352,37 @@ Other page types:
 - Methodology: new "How our guides pick resorts" section with the exact honeymoon, family, value and all-inclusive formulas and the tax sources
 - 404: "Or start with a planning guide" pillar cards
 - Print stylesheet hides the sticky bar, sidebar and series cards on guides; guide tables use scoped headers and swipe on phones
+
+## Batch 12 — 2026-11-29
+Theme: When-to-go month pages. Audit (1366 + 390 px, every page type, no JS errors or horizontal scroll) found: the planner was a single page with no real weather numbers (no temperatures, rainfall or sea temperature), only 3 resort picks per month, no per-month pages for search, no holidays, and resort/atoll/best-for/vs pages could only link to `?m=` states of the planner. It also called December "dry" without saying Malé averages ~230 mm of rain that month. New facts were checked: monthly climate for Malé (Weather Atlas) cross-checked against the WMO 1981–2010 normals for Hulhulé (NOAA NCEI: 1,973.5 mm, 142.5 rain days, 2,782 sunshine hours a year), 2027 Maldives public holidays (Office Holidays; Ramadan expected ~9 Feb, Eid al-Fitr ~9 Mar, Eid al-Adha ~16 May, Independence Day 26 Jul, Victory Day 3 Nov, Republic Day 11 Nov), Easter Sunday 28 Mar 2027 and Chinese New Year 6 Feb 2027.
+Theme (month pages):
+- 12 new month pages (/when-to-go/january/ … /december/) with a photo hero, verdict and five stat tiles (high, low, rain, rain days, sea temperature)
+- Verified climate panel on every month page with sources, plus an honest note where the averages contradict folk wisdom (December rain, September wettest, February driest)
+- Clickable rainfall/temperature chart (SVG, swipeable on phones) on the hub and every month page
+- Editorial month ratings — sunshine, value, calm seas, wildlife, quiet — and a month score out of 100, with the formula published
+- "The 8 best resorts for <month>": month-adjusted ranking (mantas in Baa, surf season, whale sharks, low-season value, kids' clubs in school holidays, short speedboats and sheltered reefs in windy months) with photos, reason and CJ "Check <month> prices" (sid month-<month>)
+- "Is <month> right for your trip?" verdict table for honeymoon, families, snorkelling, diving & mantas, surf and budget
+- "Holidays & events in <month> 2027" with the source and the moon-sighting caveat
+- "Pack & plan" tips per season, including Ramadan etiquette on local islands and festive minimum stays
+- "<month> vs the months either side" comparison table (score, season, price, crowds, rain, temperatures, #1 resort) plus the best weather/price alternative
+- Six-question FAQ per month with FAQPage, Article and Breadcrumb schema
+- 12-month navigation strip with month scores, previous/next links and a sticky price bar (top pick + compare the top 3)
+- Hub: "Pick a month: 12 full guides" cards with temperatures, rain, sea, prices and the #1 resort
+- Hub: "Which month suits you?" instant finder (sunshine, value, calm seas, wildlife, quiet, surf)
+- Hub: month table gains a climate column, month scores and links; scoped headers and caption; the month picker gets a "Full guide" button, correct aria-pressed and now uses the same month-adjusted resort picks as the month pages
+- Every month link on the site (resort month strips, atoll month strips, best-for chips, trip-timing table, home module) now goes to the matching month page instead of a planner state
+Other page types:
+- Resort pages: "Its best months on our month-by-month rankings" line with the resort's rank in each of its three best months
+- Resort pages: new "When is the best time to visit <resort>?" FAQ (in FAQ schema)
+- Compare tool and vs pages: the "Best months" row is now resort-specific (its top three months), not just the atoll rule
+- vs pages: "Which is better in your month?" 12-month panel showing who is placed higher each month and the best month for both
+- Atoll pages: "Our pick of months" with wildlife/surf windows and the best-placed resort in those months
+- Atoll pages: new "When is the best time to visit <atoll> Atoll?" FAQ
+- Best-for pages: best-month chips now show the month score and average rain and link to the month pages
+- Guide: "Best time to visit the Maldives" expanded to ~1,850 words — climate table, "December is not as dry as you think", 2027 Ramadan and holiday dates, links to all 12 month pages and a five-question FAQ with schema
+- Blog index and 404: new "Plan by month" strip
+- Home: plan-by-month strip with month scores; the "Travelling soon?" module links to the full month guide
+- Methodology: new "How we rate months" section (rating rules, month score formula, month bonuses for resorts, sources)
+- Search: all 12 month pages are searchable (e.g. "june rain", "december")
+- Sitemap: 12 month pages with Booking.com image entries; footer: "The Maldives by month" links on every page
+- Performance: resort illustration SVGs rewritten as one path per layer — about 41% smaller (home HTML 340 KB → 320 KB)
