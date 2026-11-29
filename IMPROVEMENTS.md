@@ -215,3 +215,38 @@ Other page types:
 - Home: FAQ answers for diving and overwater villas pointing at the new rankings
 - Footer: Rankings column now links diving, overwater, value and all rankings
 - 404: "Or start with a ranking" grid
+
+## Batch 8 — 2026-11-29
+Theme: atoll pages + interactive map. Audit (1366 + 390 px, every page type) found: atoll pages had a one-line description and no verified atoll facts (official/traditional names, capital, nearest airport), no "is it right for you", no month view, no comparison with neighbouring atolls, no filters, section nav or sticky CTA; the atoll map was static everywhere (no preview, no filtering); the atolls index had no way to compare atolls or choose one by trip type; the atolls guide was ~400 words; resort, vs, best-for, compare, when-to-go and guide pages barely used atoll context.
+Theme (atolls + map):
+- Atoll pages: "At a glance" facts box — administrative atoll, traditional name, capital, region, nearest airport for guests, transfer types — verified against Statoids and the Wikipedia list of Maldives airports, with sources shown
+- Atoll pages: "Is this atoll right for you?" great-for / think-twice lists worked out from the resorts we score (late arrivals, seaplane, mantas, whale sharks, surf, kids' clubs, adults-only, price, choice)
+- Atoll pages: month-by-month strip (season colour, price level, manta / whale-shark / surf windows) linking into the planner
+- Atoll pages: "vs the nearest atolls" comparison table (resorts, average score, fastest transfer, price, top resort)
+- Atoll pages: instant filters (price level, ≤30 min transfer, kids' club) on the ranked table and the review cards
+- Atoll pages: sticky "#1 in this atoll — Check prices" bar (CJ)
+- Atoll pages: sticky section navigation (at a glance, right for you, months, photos, marine life, transfers, ranked, nearby atolls, FAQ)
+- Atoll pages: "Best pick at every budget" mini-cards with CJ buttons
+- Atoll pages: three new FAQs (official name, nearest airport, late arrival) and TouristDestination schema
+- Atoll pages: "Getting there" now explains late arrivals, daylight-only seaplanes and which domestic airport is used
+- Interactive atoll map everywhere: hover, keyboard focus or tap any atoll for a live preview card (photo, region, resorts, average score, transfer, price range, top pick, link); first tap previews on touch screens
+- Atolls index: filter chips (speedboat, mantas, whale sharks, surf, kids' clubs, adults-only, $$$, remote) that dim non-matching atolls on the map and filter the cards and table
+- Atolls index: "Every atoll compared" sortable table (resorts, average score, top resort, fastest transfer, price from, kids' clubs)
+- Atolls index: "Which atoll is for you?" chooser — 8 trip priorities, each answered from our data
+- Atolls index: atolls grouped into Northern / Central / Southern regions with an intro per region
+- Guides: "The Maldives atolls explained" rewritten as a ~1,600-word pillar (admin vs traditional names, transfers and domestic airports, marine life, every region, comparison table, best months, common mistakes) with links to every atoll page
+Other page types:
+- Home: atoll map gets the live preview card (Baa shown by default)
+- Resort pages: "Where it is" shows the resort's position in its atoll (#2 of 8 in Baa), region, atoll average, official/traditional atoll name, capital, nearest airport and links to neighbouring atolls
+- Resort pages: "Other resorts in this atoll" photo mini-cards with CJ buttons
+- Best-for pages: "Best atoll for this trip" callout (the atoll with most of the top 10)
+- vs pages: new "Where they are" panel — map with both atolls highlighted, same-atoll/different-atoll explanation, transfer difference, late-arrival advice and each resort's rank within its atoll
+- Compare: "Top resorts in one atoll" quick-start presets
+- When-to-go: "Atoll by atoll, month by month" table (season colours + manta, whale-shark and surf windows)
+- When-to-go: the month card now lists "Atolls in season" with links
+- Blog index: "Explore by atoll" grid with each atoll's #1
+- Guides: "Atolls in this guide" box on every guide, linking the atoll pages it mentions
+- Methodology: new "How we describe atolls" section (verified facts vs computed numbers vs editorial guidance, sources, schematic map)
+- Search: atoll results now show a photo and the traditional name, and match official/traditional names, capitals and airports (e.g. "Maalhosmadulu")
+- 404: "Or pick an atoll" grid
+- Sitemap: atoll and best-for pages get resort image entries and a higher priority

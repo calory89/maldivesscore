@@ -218,3 +218,21 @@ document.querySelectorAll('table.rankt').forEach(tb=>{const body=tb.tBodies[0];i
   const test=(f,d)=>!f||(f[0]==='t'?d.t===f.slice(1)||d.tier===f.slice(1):f==='q'?+(d.m||d.mins)<=30:f==='k'?(d.k||d.kids)==='1':f==='s'?(d.sp?d.sp==='0':!/Seaplane/.test(d.transfer)):true);
   bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});const f=b.dataset.bf;let n=0;
     rows.forEach(r=>{const ok=test(f,r.dataset);r.hidden=!ok;n+=ok});cards.forEach(cd=>{cd.style.display=test(f,cd.dataset)?'':'none'});c.textContent=n+' resort'+(n===1?'':'s')})})();
+// ===== interactive atoll map + atoll filters (Batch 8) =====
+(()=>{const maps=document.querySelectorAll('.amap');if(!maps.length)return;let D=null,pt='mouse';
+  const load=()=>D?Promise.resolve(D):fetch('/assets/atolls.json').then(r=>r.json()).then(j=>D=j).catch(()=>null);
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+  maps.forEach(m=>{const box=m.closest('.agrid');const info=box&&box.querySelector('.amapinfo');if(!info)return;
+    const show=dot=>load().then(d=>{if(!d)return;const x=d[dot.dataset.a];if(!x)return;m.querySelectorAll('.adot').forEach(o=>o.classList.toggle('hl',o===dot));
+      info.innerHTML=`${x.ph?`<img src="${esc(x.ph)}" alt="${esc(x.tn)}" loading="lazy" referrerpolicy="no-referrer" width="500" height="300">`:''}<div class="ai"><span class="kicker">${esc(x.r)} atolls</span><b class="serif">${esc(x.n)} Atoll</b><p>${esc(x.d)}</p><ul><li><b>${x.c}</b> resort${x.c===1?'':'s'} scored · avg <b>${x.avg}</b></li><li>${esc(x.tp)} · fastest ~${x.f} min</li><li>Price ${esc(x.p)}</li><li>Top pick: <a href="${esc(x.tu)}">${esc(x.tn)}</a> (${x.ts})</li></ul><a class="btn btn-primary sm" href="/atolls/${dot.dataset.a}/">Open ${esc(x.n)} Atoll →</a></div>`})
+    const dd=info.dataset.def&&m.querySelector(`.adot[data-a="${info.dataset.def}"]`);if(dd){const ob=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){ob.disconnect();show(dd)}},{rootMargin:'200px'});ob.observe(m)}
+    m.querySelectorAll('.adot').forEach(dot=>{dot.addEventListener('pointerdown',e=>pt=e.pointerType,{passive:true});
+      dot.addEventListener('mouseenter',()=>show(dot));dot.addEventListener('focus',()=>show(dot));
+      dot.addEventListener('click',e=>{if(pt==='touch'&&!dot.classList.contains('hl')){e.preventDefault();show(dot).then(()=>info.scrollIntoView({behavior:'smooth',block:'nearest'}))}})})});
+  const fs=document.querySelectorAll('[data-af]');if(!fs.length)return;const cnt=document.getElementById('afc');
+  fs.forEach(b=>b.onclick=()=>{fs.forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});const k=b.dataset.af,ok=el=>!k||(' '+el.dataset.tags+' ').includes(' '+k+' ');let n=0;
+    document.querySelectorAll('.amap .adot').forEach(d=>{const y=ok(d);d.classList.toggle('dim',!y);n+=y});
+    document.querySelectorAll('.acard').forEach(c=>c.style.display=ok(c)?'':'none');
+    document.querySelectorAll('.atable tbody tr').forEach(r=>r.hidden=!ok(r));
+    document.querySelectorAll('.aregion').forEach(g=>g.hidden=![...g.querySelectorAll('.acard')].some(c=>c.style.display!=='none'));
+    if(cnt)cnt.textContent=n+' atoll'+(n===1?'':'s')})})();
