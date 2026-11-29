@@ -37,3 +37,35 @@ Plan: 30 batches × 30 improvements, one batch every 30 min. Each batch appends 
 - SEO: BreadcrumbList JSON-LD on resort, best-for, blog, atoll, vs and planner pages; editorial Review rating on Hotel schema; sitemap lastmod/priority; new hubs in nav/footer
 - Accessibility: skip link, focus-visible outlines, chips are real buttons with aria-pressed, burger aria-expanded, labelled compare selects, reduced-motion support, print styles
 - Performance/mobile: cache-busted assets (?v=hash) with 1-year immutable caching + security headers; fixed 390px horizontal overflow (footer grid) and stacked compare pickers on mobile
+
+## Batch 2 — 2026-11-29
+- Fact fix: Gili Lankanfushi transfer corrected from 20 to ~30 min speedboat (official FAQ); OZEN RESERVE Bolifushi from 15 to ~35 min; Coco Bodu Hithi from 40 to ~35 min (official factsheet)
+- Fact fix: One&Only Reethi Rah now shown as a shared-yacht transfer of ~45 min (official wording); age policies added for Baros (children 8+, no kids' club) and Hurawalhi (adults-only 15+); Patina, Velaa, St. Regis Vommuli and Conrad transfers re-verified
+- New resort: Constance Halaveli (North Ari, ~25-min seaplane, 86 villas all with plunge pools, 4 restaurants, kids' club 4–11) — verified
+- New resort: Constance Moofushi (South Ari, ~25-min seaplane, premium all-inclusive, house reef, no kids' club) — verified
+- New resort: The Nautilus Maldives (Baa, 30–35 min seaplane, 26 pool houses, "unscripted" no-schedule concept, 5 dining venues) — verified
+- New resort: Raffles Maldives Meradhoo (Gaafu Alifu, domestic flight + 15-min speedboat, 38 pool villas on two islands) — verified; new Gaafu Alifu atoll page + map dot
+- New resort: Emerald Maldives Resort & Spa (Raa, ~40-min seaplane, all-inclusive, 120 villas, 1,500 m² kids' club) — verified
+- "Rank by what matters to you": 7 weight sliders re-sort the ranking live, show "You: NN" on every card, add a "Your weights" sort and persist in the URL (?w=)
+- Score-profile radar chart on every resort page (resort vs Maldives average)
+- Radar chart on the compare page overlaying up to three resorts, with colour legend
+- "Copy link to this comparison" button on the compare page
+- Recently viewed resorts strip on the ranking (stored in the browser)
+- Keyboard shortcut: "/" jumps to resort search
+- Guides index: category filter chips (Planning, Money, …) and richer meta description
+- New guide: Maldives meal plans explained (B&B vs half board vs full board vs all-inclusive)
+- New guide: Maldives honeymoon guide
+- New guide: How to choose a Maldives resort — a 10-point checklist
+- Best-for pages: "Quick answer" intro, ItemList + FAQPage schema, FAQ block and cross-links to every other ranking
+- Home: FAQ section with FAQPage schema + WebSite/SearchAction schema
+- Atoll pages: stats strip (resorts, average score, fastest transfer, top score) + FAQ with schema
+- Resort pages: atoll-specific "best months" (Baa mantas, South Ari whale sharks, surf atolls) instead of one generic line
+- Resort pages: "Facts last checked <month>" trust line; detail transfer copy now correct for yacht transfers
+- SEO: canonical URLs, sitemap, robots and schema now use the live https://maldivesscore.pages.dev instead of an unowned .com domain
+- SEO/social: branded 1200×630 Open Graph image + og:image/twitter:image/og:site_name on every page
+- RSS feed for guides (/blog/feed.xml) with autodiscovery link
+- Web app manifest + 180/512 px app icons (add to home screen)
+- Accessibility: every score ring now has role="img" and an aria-label ("Score 92 out of 100"); radar charts have descriptive labels; weight sliders labelled
+- Performance: content-visibility:auto on resort cards for faster rendering of the long ranking
+- Mobile: filter chips become a single swipeable row at ≤700px; fixed "Clear 0 filters" button showing when hidden ([hidden] now always wins)
+- 404 page: search box, top-3 resorts and noindex

@@ -35,14 +35,14 @@ if(grid){
   };
   function apply(){
     let vis=cards.filter(c=>[...state.f].every(k=>tests[k](c))&&(!state.q||c.dataset.search.includes(state.q))&&(!state.atoll||c.dataset.atoll===state.atoll)&&(!state.tier||c.dataset.tier===state.tier)&&(!state.mins||+c.dataset.mins<=+state.mins));
-    const active=state.f.size+(state.q?1:0)+(state.atoll?1:0)+(state.tier?1:0)+(state.mins?1:0);if(clr){clr.hidden=!active;clr.textContent='Clear '+active+' filter'+(active===1?'':'s')+' ✕'}
+    const active=(state.w?1:0)+state.f.size+(state.q?1:0)+(state.atoll?1:0)+(state.tier?1:0)+(state.mins?1:0);if(clr){clr.hidden=!active;clr.textContent='Clear '+active+' filter'+(active===1?'':'s')+' ✕'}
     const key=state.sort;
     vis.sort((a,b)=>key==='mins'?a.dataset.mins-b.dataset.mins:key==='price'?a.dataset.tier-b.dataset.tier||b.dataset.score-a.dataset.score:b.dataset[key]-a.dataset[key]);
     cards.forEach(c=>c.style.display='none');
     vis.forEach(c=>{c.style.display='';grid.appendChild(c)});
     $('#count').textContent=vis.length+' resort'+(vis.length===1?'':'s');
     $('#empty').style.display=vis.length?'none':'block';
-    const p=new URLSearchParams();if(state.f.size)p.set('f',[...state.f].join(','));if(state.q)p.set('q',state.q);if(key!=='score')p.set('sort',key);if(state.atoll)p.set('atoll',state.atoll);if(state.tier)p.set('tier',state.tier);if(state.mins)p.set('mins',state.mins);
+    const p=new URLSearchParams();if(state.f.size)p.set('f',[...state.f].join(','));if(state.q)p.set('q',state.q);if(key!=='score')p.set('sort',key);if(state.atoll)p.set('atoll',state.atoll);if(state.tier)p.set('tier',state.tier);if(state.mins)p.set('mins',state.mins);if(state.w)p.set('w',state.w);
     history.replaceState(null,'',(p.toString()?'?'+p:location.pathname)+'#resorts');
   }
   const syncChips=()=>$$('.chip[data-f]').forEach(c=>{const on=state.f.has(c.dataset.f);c.classList.toggle('on',on);c.setAttribute('aria-pressed',on)});
@@ -50,16 +50,26 @@ if(grid){
   [[fA,'atoll'],[fT,'tier'],[fM,'mins']].forEach(([el,k])=>{if(el)el.onchange=()=>{state[k]=el.value;apply()}});
   window.__apply=()=>{if(state.f.has('saved'))apply()};
   const qb=$('#qbanner');
-  function reset(){state.f.clear();state.q='';state.atoll=state.tier=state.mins='';state.sort='score';[fA,fT,fM].forEach(e=>e&&(e.value=''));$('#sort').value='score';$$('.q').forEach(q=>q.value='');syncChips();if(qb)qb.hidden=true;apply()}
+  function reset(){if(typeof ws!=='undefined'){ws.forEach((i,k)=>i.value=wdef[k]);weigh()}state.f.clear();state.q='';state.atoll=state.tier=state.mins='';state.sort='score';[fA,fT,fM].forEach(e=>e&&(e.value=''));$('#sort').value='score';$$('.q').forEach(q=>q.value='');syncChips();if(qb)qb.hidden=true;apply()}
   if(clr)clr.onclick=reset;
   $('#sort').onchange=e=>{state.sort=e.target.value;apply()};
   const qs=$$('.q');qs.forEach(q=>q.oninput=e=>{state.q=e.target.value.toLowerCase().trim();qs.forEach(o=>{if(o!==e.target)o.value=e.target.value});apply()});
   const hs=$('#heroSearch');if(hs)hs.onsubmit=e=>{e.preventDefault();location.hash='resorts';apply()};
+  // personal weights
+  const ws=$$('[data-w]'),wdef=ws.map(i=>i.value),yours=$$('.yours',grid);
+  function weigh(){const W=ws.map(i=>+i.value),tot=W.reduce((a,b)=>a+b,0)||1,custom=W.join(',')!==wdef.join(',');
+    ws.forEach(i=>i.previousElementSibling.querySelector('output').textContent=i.value);
+    cards.forEach(c=>{const v=Math.round(ws.reduce((a,i,k)=>a+(+c.dataset[i.dataset.w])*W[k],0)/tot*10);c.dataset.custom=v;const y=$('.yours',c);if(y){y.hidden=!custom;y.textContent='You: '+v}});
+    state.w=custom?W.join(','):'';return custom}
+  ws.forEach(i=>i.oninput=()=>{const c=weigh();state.sort=c?'custom':'score';$('#sort').value=state.sort;apply()});
+  const wr=$('#wreset');if(wr)wr.onclick=()=>{ws.forEach((i,k)=>i.value=wdef[k]);weigh();state.sort='score';$('#sort').value='score';apply()};
+  weigh();
   // restore from URL
   const p=new URLSearchParams(location.search);
   (p.get('f')||'').split(',').filter(Boolean).forEach(k=>{if(tests[k])state.f.add(k)});syncChips();
   [[fA,'atoll'],[fT,'tier'],[fM,'mins']].forEach(([el,k])=>{if(p.get(k)&&el){state[k]=p.get(k);el.value=state[k]}});
   if(p.get('q')){state.q=p.get('q');qs.forEach(q=>q.value=state.q)}
+  if(p.get('w')){const W=p.get('w').split(',');if(W.length===ws.length){ws.forEach((i,k)=>i.value=W[k]);weigh();const wp=$('#wpanel');if(wp)wp.open=true}}
   if(p.get('sort')){state.sort=p.get('sort');$('#sort').value=state.sort}
   if(p.toString())apply();
   window.__applyQuiz=(fs,sort)=>{state.f=new Set(fs);syncChips();state.sort=sort||'score';$('#sort').value=state.sort;apply();const vis=cards.filter(c=>c.style.display!=='none');if(qb){qb.hidden=false;qb.innerHTML=vis.length?`<b>✨ Your quiz matches:</b> ${vis.length} resort${vis.length===1?'':'s'} — top pick <a href="/resorts/${vis[0].dataset.slug}/">${vis[0].querySelector('h3').textContent}</a> (${vis[0].dataset.score}/100).<button type="button" class="btn btn-ghost clearf" id="qreset">Start over</button>`:'No exact match — showing everything.';const r=$('#qreset');if(r)r.onclick=reset}location.hash='resorts'};
@@ -110,6 +120,12 @@ if(modal){
   modal.onclick=e=>{if(e.target===modal)close()};
   document.addEventListener('keydown',e=>{if(!modal.classList.contains('show'))return;if(e.key==='Escape')close();if(e.key==='Tab'){const f=$$('button',dlg);const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
 }
+// recently viewed
+let rv=[];try{rv=JSON.parse(localStorage.getItem('ms_rv')||'[]')}catch(e){}
+const me=$('#rv');if(me){rv=[{s:me.dataset.slug,n:me.dataset.name,v:me.dataset.score},...rv.filter(x=>x.s!==me.dataset.slug)].slice(0,6);try{localStorage.setItem('ms_rv',JSON.stringify(rv))}catch(e){}}
+const rec=$('#recent');if(rec&&rv.length){rec.hidden=false;rec.innerHTML='<b>🕘 Recently viewed:</b> '+rv.map(x=>`<a class="chip" href="/resorts/${x.s}/">${x.n.replace(/</g,'&lt;')} <small>${+x.v}</small></a>`).join('')}
+// "/" focuses search
+document.addEventListener('keydown',e=>{if(e.key!=='/'||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;const q=$('#resorts .q')||$('.q');if(q){e.preventDefault();q.focus()}});
 // newsletter
 $$('form.news').forEach(f=>f.onsubmit=e=>{e.preventDefault();f.innerHTML='<span style="color:#9be7df;font-weight:600">You\'re in. Watch your inbox 🌊</span>'});
 })();

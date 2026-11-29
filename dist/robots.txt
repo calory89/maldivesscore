@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://maldivesscore.com/sitemap.xml
+Sitemap: https://maldivesscore.pages.dev/sitemap.xml
