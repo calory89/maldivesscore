@@ -30,7 +30,7 @@ Goal (Carlos, 29-nov-2026): the most complete Maldives site in the world, with t
 15. 10 more resorts ✅ (done in Batch 15)
 16. Guides: diving, snorkelling, surf, local islands ✅ (done in Batch 16)
 17. Search: instant search across resorts, atolls and guides ✅ (done in Batch 17)
-18. Trust: methodology depth, update log, corrections page, about
+18. Trust: methodology depth, update log, corrections page, about ✅ (done in Batch 18)
 19. Resort pages: "vs closest rival" blocks, best room to book
 20. Mobile pass on every page type
 21. 10 more resorts

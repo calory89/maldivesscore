@@ -161,10 +161,11 @@ def head(title, desc, path, extra="", og=None):
 
 def foot():
     return f'''</main><footer><div class="wrap"><div class="cols"><div><a class="logo" href="/" style="color:#fff;opacity:1"><span class="dot"><i style="background:var(--navy);color:#fff">92</i></span><span>Maldives<b>Score</b></span></a><p style="max-width:340px;opacity:.75">The independent, data-driven ranking of Maldives resorts. One score. No fluff. Pick the right island in minutes.</p>
-<p class="follow"><a href="/blog/feed.xml">📰 RSS feed of new guides</a><a href="/methodology/#updates">🛠 Public update log</a><a href="/accessibility/">♿ Accessibility</a></p></div>
+<p class="follow"><a href="/blog/feed.xml">📰 RSS feed of new guides</a><a href="/updates/">🛠 Public update log</a><a href="/updates/feed.xml">🔔 Updates feed</a><a href="/accessibility/">♿ Accessibility</a></p></div>
 <div><h2 class="fh">Rankings</h2><a href="/#resorts">All resorts</a><a href="/best/honeymoon/">Honeymoon</a><a href="/best/families/">Families</a><a href="/best/snorkelling/">Snorkelling</a><a href="/best/diving/">Diving & marine life</a><a href="/best/overwater/">Overwater villas</a><a href="/best/value/">Best value</a><a href="/best/">All rankings →</a></div>
 <div><h2 class="fh">Plan</h2><a href="/when-to-go/">Month-by-month planner</a><a href="/atolls/">Atoll map</a><a href="/vs/">Resort vs resort</a><a href="/blog/seaplane-vs-speedboat/">Seaplane vs speedboat</a><a href="/blog/maldives-on-a-budget/">Maldives on a budget</a><a href="/compare/">Compare resorts</a></div>
-<div><h2 class="fh">MaldivesScore</h2><a href="/methodology/">How we score</a><a href="/about/">About</a><a href="/blog/">Guides</a><a href="/accessibility/">Accessibility</a></div></div>
+<div><h2 class="fh">MaldivesScore</h2><a href="/methodology/">How we score</a><a href="/about/">About us</a><a href="/editorial-standards/">Editorial standards</a><a href="/corrections/">Corrections</a><a href="/updates/">What&#39;s new</a><a href="/methodology/#money">How we make money</a><a href="/accessibility/">Accessibility</a></div></div>
+<p class="ftrust" aria-label="Our promises"><span>✓ Same method for every resort</span><span>✓ No paid placements</span><span>✓ Facts traced to official sources</span><span>✓ Corrections logged in public</span></p>
 <p class="fpop"><b>Popular searches:</b> {" ".join(f'<a href="/search/?q={_q(p)}">{E(p)}</a>' for p in POPULAR[:8])}</p><p class="fmonths"><b>The Maldives by month:</b> {" ".join(f'<a href="/when-to-go/{m[0].lower()}/">{m[0][:3]}</a>' for m in MONTHS)}</p>
 <div class="legal">© {YEAR} MaldivesScore. Scores are independent editorial ratings. We may earn a commission when you book through our links — it never affects a score.</div></div></footer>
 <div class="tray" id="tray" role="region" aria-label="Resorts selected for comparison"><span class="names" aria-live="polite"></span><a class="btn btn-lagoon" id="cmpGo" href="/compare/">Compare →</a><button class="btn btn-ghost" id="cmpClear" style="padding:9px 12px" aria-label="Clear the comparison">✕</button></div>
@@ -660,7 +661,7 @@ def glance(r):
     return '<div class="astats glance">' + "".join(f"<div><b>{E(a)}</b>{E(b)}</div>" for a, b in cells) + f'</div><p class="late {"ok" if ok else "no"}"><b>{"🌙 Late arrival OK" if ok else "☀️ Daylight arrival needed"}</b> — {E(why)}</p>'
 
 def secnav(r):
-    items = [("overview", "Overview"), ("fit", "Right for you?"), ("guests", "Guest score"), ("proscons", "Pros & cons"), ("villas", "Villas"), ("dining", "Dining"), ("reef", "House reef"), ("families", "Families"), ("wellness", "Spa & gym"), ("location", "Location"), ("rival", "vs rival"), ("faq", "FAQ")]
+    items = [("overview", "Overview"), ("fit", "Right for you?"), ("guests", "Guest score"), ("proscons", "Pros & cons"), ("villas", "Villas"), ("dining", "Dining"), ("reef", "House reef"), ("families", "Families"), ("wellness", "Spa & gym"), ("location", "Location"), ("rival", "vs rival"), ("faq", "FAQ"), ("howbuilt", "How it's scored")]
     return '<nav class="secnav" aria-label="On this page">' + "".join(f'<a href="#{a}">{b}</a>' for a, b in items) + '</nav>'
 
 def rdetails(r):
@@ -689,6 +690,12 @@ def rdetails(r):
     out.append(f'<div class="panel" id="wellness"><h2>💆 Spa, gym & wellness</h2><p>{sgt}{E(r["gym"])}</p><p class="muted">Gym & wellness score: <b>{r["s"]["fitness"]}/10</b>. See <a href="/best/gym-wellness/">best resorts for gym & wellness</a>.</p><h2 style="margin-top:22px">🛩️ Getting there</h2><p>{E(transfer_txt(r))}</p></div>')
     return "".join(out)
 
+def wins_txt(a, b, wa, wb):
+    "Batch 18: honest wording when one side (or neither) wins a criterion — no more 'wins on no single criterion' twice"
+    if not wa and not wb: return f"{E(a['name'])} and {E(b['name'])} have identical sub-scores on all seven criteria, so the choice comes down to location, transfer and style"
+    if not wb: return f"{E(a['name'])} is ahead on {', '.join(wa)} and behind on nothing"
+    if not wa: return f"{E(b['name'])} is ahead on {', '.join(wb)} and behind on nothing"
+    return f"{E(a['name'])} wins on {', '.join(wa)}; {E(b['name'])} wins on {', '.join(wb)}"
 def rival_panel(r):
     x = rival(r)
     rows = "".join(f'<tr><th>{LABELS[k]}</th><td class="{"win" if r["s"][k] > x["s"][k] else ""}">{r["s"][k]}/10</td><td class="{"win" if x["s"][k] > r["s"][k] else ""}">{x["s"][k]}/10</td></tr>' for k in WEIGHTS)
@@ -705,7 +712,7 @@ def rival_panel(r):
             f'<div class="rivhead">{mini(r, "rival")}{mini(x, "rival")}</div>'
             f'<div style="overflow-x:auto"><table class="cmptable"><thead><tr><th></th><td><b>{E(r["name"])}</b></td><td><b>{E(x["name"])}</b></td></tr></thead><tbody>'
             f'<tr><th>MaldivesScore</th><td class="{sw}">{r["score"]}/100</td><td class="{sx}">{x["score"]}/100</td></tr>{rows}{extra}</tbody></table></div>'
-            f'<p style="margin-top:14px"><b>Verdict:</b> {E(r["name"])} wins on {j(wa)}; {E(x["name"])} wins on {j(wb)}. {pick} if you are after: {E(r["best"].lower())}.</p>'
+            f'<p style="margin-top:14px"><b>Verdict:</b> {wins_txt(r, x, wa, wb)}. {pick} if you are after: {E(r["best"].lower())}.</p>'
             f'<p class="btnrow"><a class="btn btn-ghost" href="/vs/{vs_slug(r, x)}/">Full head-to-head →</a><a class="btn btn-ghost" href="/compare/?r={r["slug"]},{x["slug"]}">Open in compare tool</a></p>{rpick("vs", "⚖️ Compare " + E(r["name"]) + " with any other resort", "rpr", r["slug"])}</div>')
 
 def nearest3(r): return sorted([x for x in RESORTS if x is not r], key=lambda x: sum(abs(x["s"][k]-r["s"][k]) for k in WEIGHTS) + abs(x["tier"]-r["tier"])*3)[:3]
@@ -714,7 +721,8 @@ def rivals3(r):
     near = nearest3(r)
     def wl(x):
         w = [LABELS[k] for k in WEIGHTS if r["s"][k] > x["s"][k]]; l = [LABELS[k] for k in WEIGHTS if x["s"][k] > r["s"][k]]
-        return (", ".join(w) or "—"), (", ".join(l) or "—")
+        if not w and not l: return "Identical sub-scores", "Identical sub-scores"
+        return (", ".join(w) or "Nothing"), (", ".join(l) or "Nothing")
     rows = "".join(f'<tr><th><a href="/resorts/{x["slug"]}/">{E(x["name"])}</a><small>{E(x["atoll"])} · {TIER[x["tier"]]} · {x["transfer"]} ~{x["mins"]} min</small></th><td class="{"win" if x["score"] > r["score"] else ""}">{x["score"]}</td><td>{E(wl(x)[0])}</td><td>{E(wl(x)[1])}</td><td><a class="btn btn-ghost sm" href="/vs/{vs_slug(r, x)}/">Head-to-head</a> <a class="btn btn-primary sm" href="{aff(x, "rivals3")}" rel="nofollow sponsored noopener" target="_blank">Prices</a></td></tr>' for x in near)
     return (f'<div class="panel" id="rivals"><h2>🥊 Why it wins (and loses) vs its 3 closest rivals</h2><p class="muted" style="margin-top:-6px">The three resorts whose sub-scores and price level are closest to {E(r["name"])} ({r["score"]}/100).</p>'
             f'<div style="overflow-x:auto"><table class="cmptable riv3"><thead><tr><th>Rival</th><td><b>Score</b></td><td><b>This resort wins on</b></td><td><b>Rival wins on</b></td><td></td></tr></thead><tbody>{rows}</tbody></table></div>'
@@ -1202,7 +1210,7 @@ def vs_decider(x, y, where, title):
     if x["score"] < y["score"]: x, y = y, x
     wx = [LABELS[k].lower() for k in WEIGHTS if x["s"][k] > y["s"][k]]; wy = [LABELS[k].lower() for k in WEIGHTS if y["s"][k] > x["s"][k]]
     lab = closeness(x["score"] - y["score"])[0]
-    return (f'<div class="panel decider-p"><span class="vstag {lab.split()[0].lower()}">{lab}</span><h2 style="margin:8px 0 6px">{title}</h2><p class="muted" style="margin:0 0 14px">{E(x["name"])} wins on {", ".join(wx) or "no single criterion"}; {E(y["name"])} wins on {", ".join(wy) or "no single criterion"}.</p>'
+    return (f'<div class="panel decider-p"><span class="vstag {lab.split()[0].lower()}">{lab}</span><h2 style="margin:8px 0 6px">{title}</h2><p class="muted" style="margin:0 0 14px">{wins_txt(x, y, wx, wy)}.</p>'
             f'<div class="decider">{mini(x, where)}<i>vs</i>{mini(y, where)}</div><p class="btnrow" style="margin:14px 0 0"><a class="btn btn-ghost" href="/vs/{vs_slug(x, y)}/">Read the full head-to-head →</a></p></div>')
 def vs_close(n=6):
     return sorted(vs_pairs().items(), key=lambda kv: (abs(kv[1][0]["score"] - kv[1][1]["score"]), -(kv[1][0]["score"] + kv[1][1]["score"])))[:n]
@@ -1370,7 +1378,7 @@ def vs_page(a, b):
     gap = a["score"] - b["score"]; lab = closeness(gap)[0]
     title = f"{a['name']} vs {b['name']} ({YEAR}): Which Is Better? | MaldivesScore"
     desc = f"{a['name']} ({a['score']}/100) vs {b['name']} ({b['score']}/100) — {lab.lower()}" + (f": {a['name']} wins by {gap}." if gap else ".") + " Villas, reef, dining, gym, service, value, families, transfer and price compared."
-    faq = [(f"Which is better, {a['name']} or {b['name']}?", (f"On our scores {a['name']} edges it with {a['score']}/100 against {b['score']}/100." if gap else f"They are level on {a['score']}/100.") + f" {a['name']} wins on {lst(wa)}; {b['name']} wins on {lst(wb)}."),
+    faq = [(f"Which is better, {a['name']} or {b['name']}?", (f"On our scores {a['name']} edges it with {a['score']}/100 against {b['score']}/100." if gap else f"They are level on {a['score']}/100.") + (f" They have identical sub-scores on all seven criteria, so the choice comes down to location, transfer and style." if not wa and not wb else f" {a['name']} wins on {lst(wa)}; {b['name']} wins on {lst(wb)}.")),
            ("Which is easier to reach?", f"{a['name']}: {a['transfer'].lower()}, about {a['mins']} minutes. {b['name']}: {b['transfer'].lower()}, about {b['mins']} minutes.")]
     bk = {x["slug"]: x for x in BESTS}
     def who(lab_, key):
@@ -1914,6 +1922,7 @@ def amonths_pick(a, n=3):
 
 
 exec(open("conv.py").read())
+exec(open("trust.py").read())  # Batch 18: trust pages + wrappers
 
 IDXH = ""
 def build():
@@ -1946,9 +1955,10 @@ def build():
     write("/shortlist/", shortlist_page())
     write("/about/", about())
     write("/accessibility/", accessibility())
+    write("/updates/", updates_page()); write("/corrections/", corrections_page()); write("/editorial-standards/", editorial_page())  # Batch 18
     write("404.html", notfound())
     write("/search/", search_page())
-    urls = ["/", "/best/", "/compare/", "/blog/", "/methodology/", "/about/", "/accessibility/", "/atolls/", "/vs/", "/when-to-go/"] + [murl(i) for i in range(12)] + [f"/atolls/{aslug(a)}/" for a in ATOLLS] + [f"/vs/{k}/" for k in pairs] + [f"/resorts/{r['slug']}/" for r in RESORTS] + [f"/best/{b['slug']}/" for b in BESTS] + [f"/blog/{p['slug']}/" for p in POSTS]
+    urls = ["/", "/best/", "/compare/", "/blog/", "/methodology/", "/about/", "/accessibility/", "/updates/", "/corrections/", "/editorial-standards/", "/atolls/", "/vs/", "/when-to-go/"] + [murl(i) for i in range(12)] + [f"/atolls/{aslug(a)}/" for a in ATOLLS] + [f"/vs/{k}/" for k in pairs] + [f"/resorts/{r['slug']}/" for r in RESORTS] + [f"/best/{b['slug']}/" for b in BESTS] + [f"/blog/{p['slug']}/" for p in POSTS]
     def imgs_for(u):
         ma = re.match(r"^/atolls/([^/]+)/$", u); mb = re.match(r"^/best/([^/]+)/$", u)
         grp = [r for r in RESORTS if aslug(r["atoll"]) == ma.group(1)] if ma else (best_list(BESTS_BY[mb.group(1)])[:5] if mb and mb.group(1) in BESTS_BY else [])
@@ -1963,6 +1973,7 @@ def build():
     open(f"{OUT}/sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod><priority>{'1.0' if u=='/' else '0.8' if u.startswith('/resorts/') else '0.7' if u.startswith(('/atolls/','/best/')) else '0.6'}</priority>{imgs_for(u)}</url>" for u in urls) + "</urlset>")
     items = "".join(f"<item><title>{E(p['title'])}</title><link>{SITE}/blog/{p['slug']}/</link><guid>{SITE}/blog/{p['slug']}/</guid><description>{E(p['desc'])}</description><pubDate>{datetime.datetime.strptime(p.get('date','2026-11-29'),'%Y-%m-%d').strftime('%a, %d %b %Y 08:00:00 +0000')}</pubDate></item>" for p in POSTS)
     open(f"{OUT}/blog/feed.xml", "w").write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>MaldivesScore guides</title><link>{SITE}/blog/</link><description>Practical, honest Maldives planning guides.</description><language>en</language>{items}</channel></rss>')
+    open(f"{OUT}/updates/feed.xml", "w").write(updates_feed())  # Batch 18
     open(f"{OUT}/manifest.webmanifest", "w").write(json.dumps({"name":"MaldivesScore","short_name":"MaldivesScore","start_url":"/","display":"standalone","background_color":"#f7f2ea","theme_color":"#062a3d","icons":[{"src":"/assets/icon-180.png","sizes":"180x180","type":"image/png"},{"src":"/assets/icon-512.png","sizes":"512x512","type":"image/png"}]}))
     open(f"{OUT}/robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
     open(f"{OUT}/_headers", "w").write("/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/photos.json\n  ! Cache-Control\n  Cache-Control: public, max-age=86400\n/manifest.webmanifest\n  Cache-Control: public, max-age=86400\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()\n")

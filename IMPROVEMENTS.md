@@ -562,3 +562,36 @@ Other page types:
 - Methodology: new "Every resort's seven sub-scores" table — all 63 resorts × 7 sub-scores, filterable by resort or atoll and sortable by any column (also searchable from anywhere as "all scores")
 - Shortlist: "Add a resort to this shortlist" picker
 - Mobile header: with the new search icon the bar still fits 390 px (the quiz button becomes ✨ only below 440 px); print styles hide all search UI; accessibility statement updated for Ctrl+K and the search dialog
+
+## Batch 18 — 2026-11-30
+Theme: trust — methodology depth, update log, corrections page, about. Audit (headless Chrome, one page of every type at 1366 and 390 px; no JS errors, no sideways scroll): the About page was three paragraphs with no numbers, no schema and no way to see how the site works; the "public update log" was a list of batch titles buried at the bottom of the methodology page; there was no corrections page, so the 14 fact corrections we had published and the 19 open questions on resort pages were invisible unless you found them one by one; there was no editorial-standards page saying what is fact and what is opinion, which sources win, or that we are desk research; the methodology page was very long with no contents and no explanation of what a 5, 7 or 9 means; resort pages did not show the score maths; best-for, atoll, compare, month, guide and vs pages gave no view of the sources behind them; the footer "Popular searches" stacked into a tall single column on desktop; and when two resorts had identical sub-scores the rival panel said "X wins on no single criterion; Y wins on no single criterion". No resort facts were changed this batch (we tried to re-check three open questions but could not reach the sources, so they stay open).
+Theme (trust):
+- New /updates/ page — the full public update log: every logged change (484) in every update, newest first, with what that update's audit found wrong before it; search the log (typo-tolerant), filter by area (resorts, rankings, guides, planning, tools, speed & access, trust), jump-to-update chips, deep links (#b17) that open the right update
+- New updates RSS feed (/updates/feed.xml) — one item per batch with every change, linked from the footer, update log and methodology
+- New /corrections/ page: the corrections policy (five rules, incl. "corrections never come with a price") and a table of all 14 published fact corrections with before/now and the batch that fixed them (Soneva Jani seaplane, Kuramathi transfer, Kudadoo no longer adults-only, Gili/OZEN RESERVE/Coco Bodu Hithi transfers, Reethi Rah yacht, Baros/Hurawalhi ages, the speedboat "daylight" FAQ, Sirru Fen Fushi rebrand, December rain, the removed fake newsletter form…)
+- Corrections page: all 19 "could not fully confirm" points gathered in one place, grouped by resort and linked to each review's open-questions box
+- Corrections page: names, rebrands and official names we track (formerly Fairmont / Vakarufalhi / W Retreat, full official names), every audit's findings since Batch 4, and an honest "Spotted a mistake?" section (what a useful report contains; contact address arrives with the domain move)
+- New /editorial-standards/ page: independence, a "fact vs opinion" table for everything you see on a page, how we research (stated plainly: desk research, no claim of stays), the order in which sources win, photo/guest-score rules, no invented prices, deals or awards
+- Editorial standards: source library — 142 source links on 78 sites grouped by type, plus a filterable table of every resort's sources and open questions
+- About page rebuilt: live coverage numbers (resorts, atolls, restaurants, rankings, head-to-heads, guides), the five-step path from shortlist to re-check, funding, "what MaldivesScore is not", trust cards, the project timeline from the update log, FAQ, AboutPage + Organization schema
+- Methodology: "On this page" contents sidebar (like the guides), hero trust numbers (63 resorts, 142 sources, 78 sites, 19 open questions, 484 logged changes, 0 paid placements) and a last-reviewed line
+- Methodology: new "What a 5, a 7 and a 9 look like" rubric for each of the seven criteria
+- Methodology: new "What moves a score — and what never does" and "The limits of our method" (desk research, service is hardest, one point is not a verdict, fixed weights are a choice, facts age)
+- Methodology: FAQ with FAQPage schema; the long corrections and update-log sections now summarise and link to the new dedicated pages
+- Resort pages: new "🧾 How this review was built" panel — sources and sites checked, open questions, any published correction for that resort (before → now), Booking.com photo/guest-score provenance, first-scored date, no-payment statement, and "See the maths" (sub-score × weight = points → score)
+- Resort pages: the hero facts line links straight to the open questions and to "how this score is built"; "How it's scored" added to the section nav
+- Home: new "Why trust MaldivesScore" band — latest update card, live trust numbers and six trust cards (how we score, editorial standards, corrections, what's new, about, how we make money)
+- Schema: every MaldivesScore Organization (home, resort reviews, guides, months, trust pages) now carries publishingPrinciples, correctionsPolicy, ethicsPolicy, ownershipFundingInfo and actionableFeedbackPolicy
+- Footer on every page: About us, Editorial standards, Corrections, What's new and How we make money links, plus a row of four trust promises; "Public update log" now opens /updates/
+Other page types:
+- Footer: the "Popular searches" row was a tall stacked column on desktop — now a wrapped inline row like the month links
+- Resort pages + vs pages: honest wording when sub-scores are identical ("identical sub-scores on all seven criteria…") or one side wins nothing ("ahead on … and behind on nothing"), in the rival panel, the decider cards, the 3-closest-rivals table and the vs FAQ
+- Best-for pages: "📑 The facts behind this page" — how many resorts and source links back the ranking, every open question among its resorts, and how the list is weighted
+- Atoll pages: facts box for the atoll — sources behind its resorts, open questions, Statoids and airport-list references, and which parts are verified facts vs worked-out numbers vs editorial guidance
+- vs pages: facts box — sources and open questions for both resorts and how a head-to-head is decided
+- Compare tool: "⚖️ How the compare tool decides" — row winners, near tie / close call / clear winner thresholds, sources, guest scores kept separate
+- When-to-go hub and all 12 month pages: "Where these numbers come from" — Weather Atlas and NOAA/WMO normals linked, averages not forecasts; month pages also list sources and open questions for that month's resort picks
+- Guides: "About this guide" box — update date, how many resorts are recommended and how they were picked, external sources cited in the guide, no paid inclusions, corrections link
+- Blog index: "🧭 How our guides are made" box
+- Best-for, atolls and vs indexes: one-method facts boxes explaining how every ranking, atoll page and head-to-head is built
+- Search: the update log, corrections, editorial standards and about pages are searchable ("corrections", "what's new", "sponsored", "rebrand"…); sitemap lists the three new pages
