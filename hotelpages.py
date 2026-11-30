@@ -4,7 +4,7 @@ batches), booking_details.json (Booking.com connector: coordinates, check-in/out
 and our own scores. Nothing is invented: when a fact is missing, the page says so.
 Usage from build.py: import hotelpages; hotelpages.build_all(sys.modules[__name__])
 """
-import json, math, re, os
+import html, json, math, re, os
 import factpages as FP
 import prices as PR
 
@@ -77,6 +77,32 @@ def policies(r):
         cost = "free" if not x.get("price") else ("charged per night" if x.get("mode") == "per_night" else "charged")
         beds.append(f"{kind}: ages {a.get('from', 0)}–{a.get('to', '?')}, {cost}")
     return dict(ci=ci, co=co, pets=pets, age=p.get("minimum_checkin_age"), minage=p.get("minimum_guest_age"), beds=beds)
+
+
+# Batch 24 (ROADMAP 52 + 42): resort-specific diver-safety and marine-season panel on every reef & diving page.
+# Hyperbaric sites as listed by the Ministry of Tourism (safety.json); coordinates are approximate island centres,
+# so distances are rounded straight-line figures, labelled as such.
+CHAMBERS = [("Bandos Maldives (North Malé)", (4.271, 73.492)), ("ADK Hospital, Malé", (4.175, 73.509)),
+            ("Kuramathi Maldives (Rasdhoo)", (4.259, 72.984)), ("Kuredu Island Resort (Lhaviyani)", (5.544, 73.462)),
+            ("Kandima Maldives (Dhaalu)", (2.996, 72.936))]
+ATOLL_SEA = {"Baa": "Baa is home to Hanifaru Bay, a protected area where hundreds of mantas gather to feed in the south-west monsoon (about May–November); scuba diving is banned there and snorkelling is only allowed with certified guides, with a cap of 80 snorkellers at a time.",
+             "South Ari": "South Ari's Marine Protected Area has whale sharks all year, with the highest numbers from August to November according to the Maldives Whale Shark Research Programme; the code of conduct is no touching and at least 3 m from the body.",
+             "Raa": "In Raa, mantas are on the west side (e.g. Sola Corner) in the north-east season, December–April, and on the east side (e.g. Kottefaru, Vandhoo) in the south-west season, May–November.",
+             "North Malé": "In North Malé, Lankan Manta Point is a dive site from May to November, and Rasfari North is used by snorkellers from December to April.",
+             "North Ari": "Rasdhoo, at the top of Ari, is known for early-morning scalloped hammerhead sightings, best January–April (possible, not guaranteed); the channel is an advanced, strong-current dive."}
+
+
+def diver_safety(r, c):
+    near = ""
+    if c:
+        d = sorted((km(c, xy), n) for n, xy in CHAMBERS)[:2]
+        near = "<li>Nearest hyperbaric treatment sites on the Ministry of Tourism list: " + " and ".join(f"{n} (about {max(5, int(round(k / 5.0)) * 5)} km in a straight line)" for k, n in d) + ". Ask the dive centre how they would get you there.</li>"
+    sea = ATOLL_SEA.get(r["atoll"], "")
+    return (f'<div class="panel"><h2>Diving safely from {html.escape(r["name"])}</h2><ul class="ticks">{near}'
+            '<li>Maldives recreational diving rules: maximum 30 m, no decompression dives, no solo diving, a 3-minute safety stop at 5 m, and no diving within 12 hours of a flight.</li>'
+            '<li>Shark fishing is banned nationwide (since 2010) and all rays are protected (since 2014).</li>'
+            + (f'<li>{html.escape(sea)}</li>' if sea else '') +
+            '</ul><p class="muted">From the Ministry of Tourism, the 2003 diving regulation and research sources — see our <a href="/blog/maldives-health-safety/#chambers">health &amp; safety guide</a> and <a href="/blog/maldives-marine-life-calendar/">marine-life calendar</a>. Distances are approximate.</p></div>')
 
 
 def build_all(B):
@@ -167,7 +193,7 @@ def build_all(B):
         wel = [f for g, items in fac_groups(r) if g == "Wellness & fitness" for f in items]
         body = (f'<div class="panel"><h2>Spa, gym & wellness</h2><p>{E(d.get("spa_gym") or "")} {E(r["gym"])}</p><p class="muted">Gym & wellness score: <b>{r["s"]["fitness"]}/10</b>.</p></div>' + FP.spa(r)
                 + (f'<div class="panel"><h2>Wellness facilities listed</h2><div class="vtags">{"".join(f"<span>{E(x)}</span>" for x in wel)}</div><p class="muted">From the resort&#39;s Booking.com listing.</p></div>' if wel else "")
-                + f'<div class="panel"><h2>Gym & wellness compared</h2>{B.rank_table(sorted([r] + [x for x, _ in nb[:4]], key=lambda x: -x["s"]["fitness"]), "fitness", where="sub-gym-table")}<p><a href="/best/gym-wellness/">Best Maldives resorts for gym &amp; wellness →</a></p></div>')
+                + f'<div class="panel"><h2>Gym & wellness compared</h2>{B.rank_table(sorted([r] + [x for x, _ in nb[:4]], key=lambda x: -x["s"]["fitness"]), "fitness", where="sub-gym-table")}<p><a href="/best/gym-wellness/">Best Maldives resorts for gym &amp; wellness →</a> · <a href="/blog/maldives-wellness-yoga-retreats/">Spa &amp; yoga at every resort (official facts)</a></p></div>')
         faq = [(f"Does {r['name']} have a gym?", "Yes — " + E(r["gym"]) if has_fac(r, "fitness") or "gym" in r["gym"].lower() else E(r["gym"])),
                (f"Does {r['name']} offer yoga?", "Yes, yoga classes are listed." if has_fac(r, "yoga") else "Yoga is not on the listing we checked — ask the resort."),
                (f"Is there a sauna or steam room at {r['name']}?", "Yes: " + ", ".join(x for x in wel if re.search("sauna|steam|hammam", x, re.I)) + "." if any(re.search("sauna|steam|hammam", x, re.I) for x in wel) else "Not on the listing we checked.")]
@@ -187,7 +213,8 @@ def build_all(B):
         body = (f'<div class="panel"><h2>House reef</h2><p>{E(hr) if hr else "We could not confirm house-reef details from official sources — ask the resort about snorkelling trips."}</p>{B.resort_water(r)}<p class="muted">Reef & snorkel score: <b>{r["s"]["reef"]}/10</b>.</p></div>' + FP.reef(r)
                 + f'<div class="panel"><h2>Dive sites in {E(r["atoll"])} Atoll</h2>{B.dive_sites_table([r["atoll"]], "Named dive sites in " + E(r["atoll"]))}</div>'
                 + f'<div class="panel"><h2>Water conditions by month</h2>{B.month_strip(r)}</div>'
-                + f'<div class="panel"><h2>Reefs compared nearby</h2>{B.rank_table(sorted([r] + [x for x, _ in nb[:4]], key=lambda x: -x["s"]["reef"]), "reef", where="sub-reef-table")}<p><a href="/best/snorkelling/">Best for snorkelling</a> · <a href="/best/diving/">Best for diving</a> · <a href="/blog/scuba-diving-maldives-guide/">Diving guide</a></p></div>')
+                + f'<div class="panel"><h2>Reefs compared nearby</h2>{B.rank_table(sorted([r] + [x for x, _ in nb[:4]], key=lambda x: -x["s"]["reef"]), "reef", where="sub-reef-table")}<p><a href="/best/snorkelling/">Best for snorkelling</a> · <a href="/best/diving/">Best for diving</a> · <a href="/blog/scuba-diving-maldives-guide/">Diving guide</a> · <a href="/blog/maldives-marine-life-calendar/">Marine-life calendar</a> · <a href="/blog/maldives-liveaboard-guide/">Liveaboards</a></p></div>'
+                + diver_safety(r, c))
         faq = [(f"Does {r['name']} have a house reef?", E(hr) if hr else "Not confirmed."), (f"Can you dive at {r['name']}?", "Yes, diving is on the facilities list." if has_fac(r, "diving") else "Diving is not on the listing we checked.")]
         urls.append(shell(r, "snorkelling-diving", f"{r['name']} House Reef, Snorkelling & Diving ({B.YEAR})", f"House reef, snorkelling, nearby dive sites and the best months for marine life at {r['name']}.", f"{n}: reef, snorkelling &amp; diving", body, faq))
 

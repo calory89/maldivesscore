@@ -9408,5 +9408,2216 @@
    "note": "Total villa count and per-category counts not stated on the official pages read. Six categories on the accommodation page; the renovation news release also names newly introduced Royal Villas, not listed on the accommodation page.",
    "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/accommodation/"
   }
+ },
+ "baros-maldives": {
+  "villas": [
+   {
+    "name": "Deluxe Beach Villa",
+    "size_m2": 89,
+    "size_note": "89 sqm on both the villa page and the factsheet (interior/total not specified); 23 Deluxe Villas per the factsheet",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Shoreline villa among tropical trees with doors opening onto the beach, shaded veranda and beachfront deck, sandstone-walled flower garden and an ensuite with garden outdoor shower and freestanding tub.",
+    "src": "https://www.baros.com/villas/deluxe-beach-villa/",
+    "src_2": "https://baros.com/wp-content/uploads/2025/04/Baros-Factsheet.pdf",
+    "occupancy_note": "max occupancy 3 guests; 1 bedroom, 1 bathroom; king-size bed"
+   },
+   {
+    "name": "Baros Villa",
+    "size_m2": 103,
+    "size_note": "103 sqm (interior/total not specified); 5 units per the factsheet (listed there as 'Villas')",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa on powder-white sand with lagoon views through the palms, a four-poster king bed, lagoon-side wooden deck, daybed, sandstone-walled garden and garden outdoor shower.",
+    "src": "https://baros.com/villas-maldives/baros-villas",
+    "src_2": "https://baros.com/wp-content/uploads/2025/04/Baros-Factsheet.pdf",
+    "occupancy_note": "max occupancy 3 guests; 1 bedroom, 1 bathroom"
+   },
+   {
+    "name": "Water Villa",
+    "size_m2": 92,
+    "size_note": "92 sqm (interior/total not specified); 15 units per the factsheet",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Villa on stilts over the lagoon with private steps into the water, a wooden deck with outdoor four-poster daybed, sun loungers and alfresco dining table.",
+    "src": "https://www.baros.com/villas/water-villa/",
+    "src_2": "https://baros.com/wp-content/uploads/2025/04/Baros-Factsheet.pdf",
+    "occupancy_note": "max occupancy 3 guests; 1 bedroom, 1 bathroom; king-size bed"
+   },
+   {
+    "name": "Water Pool Villa",
+    "size_m2": 126,
+    "size_note": "126 sqm (interior/total not specified); 15 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with direct lagoon access, a spacious wooden deck with sun loungers, king-size bed and a walk-in shower with bathtub.",
+    "src": "https://www.baros.com/villas/water-pool-villa/",
+    "src_2": "https://baros.com/wp-content/uploads/2025/04/Baros-Factsheet.pdf",
+    "pool_note": "private pool, 6.6 m x 3.6 m",
+    "occupancy_note": "max occupancy 3 guests; 1 bedroom, 1 bathroom"
+   },
+   {
+    "name": "Baros Pool Villa",
+    "size_m2": 134,
+    "size_note": "134 sqm (interior/total not specified); 8 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront villa with direct beach access a short walk from the house reef, canopied daybed, shaded veranda and beach sun loungers.",
+    "src": "https://www.baros.com/villas/pool-villa/",
+    "src_2": "https://baros.com/wp-content/uploads/2025/04/Baros-Factsheet.pdf",
+    "pool_note": "private pool, 4 m x 2.4 m (factsheet: infinity-edged plunge pool)",
+    "occupancy_note": "max occupancy 3 guests; 1 bedroom, 1 bathroom; king-size bed"
+   },
+   {
+    "name": "Baros Suite with Private Pool",
+    "size_m2": 200,
+    "size_note": "200 sqm (interior/total not specified); 7 Baros Suites per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Secluded suite in a beachside palm garden with direct beach access, hot and cold Jacuzzi, thatched gazebo with swinging sofa, partially open-air bathroom and a lounge.",
+    "src": "https://www.baros.com/villas/baros-suite-with-private-pool/",
+    "src_2": "https://baros.com/wp-content/uploads/2025/04/Baros-Factsheet.pdf",
+    "pool_note": "private pool, stated as '5.79 sq m x 3.05 sq m' (dimensions as written on the page)",
+    "occupancy_note": "max occupancy 3 guests; 1 bedroom, 1 bathroom; king-size bed"
+   },
+   {
+    "name": "Baros Residence with Private Pool",
+    "size_m2": 270,
+    "size_note": "270 sqm (interior/total not specified); single unit per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Walled tropical garden residence with direct beach access, a thatched beach cabana, outdoor rain shower and 24-hour dedicated butler.",
+    "src": "https://www.baros.com/villas-maldives/baros-residence",
+    "src_2": "https://baros.com/wp-content/uploads/2025/04/Baros-Factsheet.pdf",
+    "pool_note": "private garden courtyard pool, 21 sqm",
+    "occupancy_note": "max occupancy 3 guests; 1 bedroom, 1 bathroom; king-size bed"
+   },
+   {
+    "name": "Two-Bedroom Baros Retreat with Private Pool",
+    "size_m2": 280,
+    "size_note": "280 sqm (interior/total not specified); single unit per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom retreat in tropical gardens a short walk from the beach (direct beach access), with dedicated butler, living and dining area, alfresco dining and a Maldivian swing.",
+    "src": "https://baros.com/villas-maldives/two-bedroom-baros-retreat",
+    "src_2": "https://baros.com/wp-content/uploads/2025/04/Baros-Factsheet.pdf",
+    "pool_note": "private pool, 56.7 sqm",
+    "occupancy_note": "max occupancy 6 guests; 2 bedrooms (king in master, two twins in second), 2 bathrooms"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Lime Restaurant",
+    "cuisine": "Breakfast buffet and a la carte; lighter plates and poolside snacks at lunch; international and Maldivian dishes at dinner, incl. curries and wood-fired pizza (factsheet)",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daily: breakfast 07:30-10:30, lunch 12:00-16:00, dinner 19:00-22:30",
+    "setting": "indoors or on a deck above the lagoon beside the infinity pool",
+    "description": "All-day restaurant moving from a morning buffet to light lunches and a la carte dinners by the water.",
+    "src": "https://www.baros.com/dining/lime/"
+   },
+   {
+    "name": "Cayenne Grill",
+    "cuisine": "Grill: dry-aged steaks and prime cuts, fresh local seafood",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "not stated",
+    "setting": "open thatched pavilion on a deck over the lagoon",
+    "description": "Lagoon-side grill cooking over flames; included in the Half Board Dine Around plan as a dinner option.",
+    "src": "https://www.baros.com/dining/cayenne-grill/",
+    "meals_note": "meals not stated on the venue summary; dinner inferred from the meal-plans page, which lists it as a dinner venue"
+   },
+   {
+    "name": "The Lighthouse Restaurant",
+    "cuisine": "Modern French cuisine with Maldivian flavours; a la carte plus Lighthouse and Ocean degustation menus with wine pairings",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 19:00-22:30",
+    "setting": "overwater, rising two storeys above the lagoon under a white sail roof (landmark since 2005)",
+    "description": "Fine-dining restaurant with resident sommelier; dress code 'island chic'.",
+    "src": "https://www.baros.com/dining/lighthouse-restaurant/"
+   },
+   {
+    "name": "The Lighthouse Lounge",
+    "cuisine": "Champagne, wine, cocktails and canapes",
+    "meals": [],
+    "hours": "not stated (sunset and evening drinks)",
+    "setting": "upstairs lounge / jetty over the lagoon with views in every direction",
+    "description": "Sunset lounge for drinks above the Lighthouse Restaurant.",
+    "src": "https://www.baros.com/dining/the-lighthouse-lounge/",
+    "src_2": "https://baros.com/wp-content/uploads/2025/04/Baros-Factsheet.pdf"
+   },
+   {
+    "name": "Sails Bar",
+    "cuisine": "Drinks and light bites",
+    "meals": [
+     "light meals"
+    ],
+    "hours": "not stated (all-day service)",
+    "setting": "reached by a sandy trail, hammocks under the palms by the lagoon",
+    "description": "Relaxed bar for drinks by day, often with live music in the evening.",
+    "src": "https://www.baros.com/dining/sails-bar/"
+   },
+   {
+    "name": "Destination Dining & In-Villa Dining",
+    "cuisine": "Private dinners or barbecues on request",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "on request; hours not stated",
+    "setting": "anywhere on the island incl. beach tables and the overwater Piano Deck, or in-villa",
+    "description": "Private dining set up by a steward on the beach, the Piano Deck or in the villa.",
+    "src": "https://www.baros.com/dining/",
+    "src_2": "https://baros.com/wp-content/uploads/2025/04/Baros-Factsheet.pdf"
+   }
+  ],
+  "dress_code": {
+   "note": "No resort-wide dress code stated (FAQ and dining pages silent); The Lighthouse Restaurant states 'island chic'.",
+   "src": "https://www.baros.com/dining/lighthouse-restaurant/"
+  },
+  "meal_plans": {
+   "offered": [
+    "Bed & Breakfast",
+    "Half Board",
+    "Half Board Dine Around"
+   ],
+   "notes": "B&B: breakfast at Lime (buffet or a la carte, 07:30-10:30). Half Board: breakfast plus a three-course a la carte dinner at Lime, or a food discount if dining at Cayenne Grill or The Lighthouse instead; lunch not included. Half Board Dine Around: dinner nightly at Lime or Cayenne Grill with a sommelier-chosen bottle of wine, one Lighthouse dinner on a four-night stay, plus weekly themed buffets/set dinners in the Palm Garden; the page does not explicitly say breakfast is included. No full board or all-inclusive plan listed. Villa pages say daily breakfast at Lime is included in stays.",
+   "src": "https://www.baros.com/dining/meal-plans/",
+   "src_2": "https://www.baros.com/about/faqs/"
+  },
+  "transfer": {
+   "types": [
+    "speedboat",
+    "private speedboat (on request)"
+   ],
+   "duration_min": 25,
+   "duration_note": "FAQ: 'Baros is 25 minutes by speedboat from Velana International Airport'; factsheet: 'within 25 minutes of leaving the airport jetty'",
+   "notes": "Luxury speedboat from Velana International Airport; guests are greeted by an airport representative. Private transfers on request (included for the Baros Residence). Distance not stated.",
+   "src": "https://www.baros.com/about/faqs/",
+   "src_2": "https://baros.com/wp-content/uploads/2025/04/Baros-Factsheet.pdf"
+  },
+  "house_reef": {
+   "description": "A 'flourishing house reef' lies just offshore, 'a short swim away' (FAQ); the Baros Pool Villa page says it is a short walk from those villas. Overwater villas have steps into the lagoon. Snorkelling equipment is included for stays; the Marine Centre runs biologist-led snorkelling and free reef talks. Exact distance not stated.",
+   "src": "https://www.baros.com/about/faqs/",
+   "src_2": "https://www.baros.com/sustainability/"
+  },
+  "dive_centre": {
+   "operator": "Baros' own dive centre (in-house, first opened 1979); PADI Five Star (factsheet: PADI Five Star Gold Palm); Eco Dive Centre certified since December 2010",
+   "courses": [
+    "PADI courses (individual courses not listed)",
+    "Project AWARE specialty courses",
+    "night dives"
+   ],
+   "sites": [
+    "dozens of dive sites within an hour of the island (not named)",
+    "house reef"
+   ],
+   "src": "https://www.baros.com/about/faqs/",
+   "src_2": "https://baros.com/wp-content/uploads/2025/04/Baros-Factsheet.pdf"
+  },
+  "kids_club": {
+   "name": "no kids club",
+   "ages": "children aged 8 and over only",
+   "hours": "not applicable",
+   "teen_club": "not stated",
+   "babysitting": "not stated",
+   "features": [
+    "no kids club; the resort 'is geared towards grown-up travel'"
+   ],
+   "src": "https://www.baros.com/about/faqs/"
+  },
+  "spa_gym": {
+   "spa_name": "Serenity Spa",
+   "facilities": [
+    "four private spa suites, each with its own relaxation area, outdoor shower and garden bathtub, set in the island jungle",
+    "in-villa and on-deck treatments available",
+    "traditional Thai relaxation sala",
+    "product brands not stated"
+   ],
+   "gym": true,
+   "gym_note": "gym open 24 hours a day with cardio machines and weights (FAQ); size not stated",
+   "gym_src": "https://www.baros.com/about/faqs/",
+   "yoga": "air-conditioned yoga pavilion; complimentary daily morning group yoga (factsheet: on the Lighthouse deck); also aqua yoga, Zumba, breathwork and sound healing",
+   "src": "https://www.baros.com/wellbeing/"
+  },
+  "sustainability": [
+   {
+    "programme": "Coral restoration on island-made frames since 2006; guests can sponsor a frame with six-monthly updates for two years",
+    "src": "https://www.baros.com/sustainability/"
+   },
+   {
+    "programme": "Baros Marine Centre with resident marine biologist: biologist-led snorkelling, free reef talks, guided nature walks",
+    "src": "https://www.baros.com/sustainability/"
+   },
+   {
+    "programme": "Eco Dive Centre certification (December 2010)",
+    "src": "https://www.baros.com/sustainability/"
+   },
+   {
+    "programme": "Dive team contributes to Reef Check, the IUCN Maldives manta ray identification project and Shark Watch",
+    "src": "https://www.baros.com/sustainability/"
+   },
+   {
+    "programme": "Drift diving to avoid anchoring; no stingray feeding policy",
+    "src": "https://www.baros.com/sustainability/"
+   },
+   {
+    "programme": "Annual World Oceans Day week with coral planting, night snorkelling and marine ID sessions",
+    "src": "https://www.baros.com/sustainability/"
+   },
+   {
+    "programme": "Environmental awareness programmes in neighbouring island communities",
+    "src": "https://www.baros.com/sustainability/"
+   },
+   {
+    "programme": "Water recycled and purified for garden irrigation; heat-exchange water heating; LED lighting; CFC-free air conditioning; biodegradable cleaning products",
+    "src": "https://www.baros.com/sustainability/"
+   },
+   {
+    "programme": "Single-use plastic bottles and straws replaced with refillable glass bottles and paper straws",
+    "src": "https://baros.com/wp-content/uploads/2025/04/Baros-Factsheet.pdf"
+   }
+  ],
+  "totals": {
+   "villas": 75,
+   "villa_categories": 8,
+   "island": "Baros island, North Male Atoll; island size not stated",
+   "note": "FAQ and villas page: 75 villas on the beach or over the lagoon. Factsheet counts: Deluxe Villas 23, Villas (Baros Villa) 5, Water Villas 15, Water Pool Villas 15, Baros Pool Villas 8, Baros Suites 7, Baros Residence 1, Two-bedroom Retreat 1 (sum 75). Adults and children aged 8+ only.",
+   "src": "https://www.baros.com/villas-maldives",
+   "src_2": "https://baros.com/wp-content/uploads/2025/04/Baros-Factsheet.pdf"
+  }
+ },
+ "sun-siyam-iru-fushi": {
+  "villas": [
+   {
+    "name": "Deluxe Beach Villa",
+    "size_m2": 125,
+    "size_note": "125 sqm per the 2026 factsheet; 24 units (2025 factsheet: 58 units). Not listed on the current website accommodation page",
+    "private_pool": false,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa with king bed; no pool listed.",
+    "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+    "src_2": "https://sunsiyam.com/media/buzebcad/sun-siyam-iru-fushi-factsheet-2025.pdf",
+    "occupancy_note": "2 adults + 2 children, or 3 adults + 1 child"
+   },
+   {
+    "name": "Deluxe Beach Villa with Pool",
+    "size_m2": 125,
+    "size_note": "factsheets: 125 sqm; website accommodation page: 192 sqm (likely a different measurement basis, not specified). 99 units per the 2026 factsheet (2025 factsheet: 65)",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa with private beachfront pool and tropical indoor and outdoor bathroom; king bed.",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/accommodation/",
+    "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+    "pool_note": "15 sqm pool (factsheets)",
+    "occupancy_note": "2 adults + 2 children, or 3 adults + 1 child"
+   },
+   {
+    "name": "Beach Villa with Pool",
+    "size_m2": 192,
+    "size_note": "192 sqm per the website accommodation page; not listed in either factsheet; count not stated",
+    "private_pool": true,
+    "max_occupancy": null,
+    "bedrooms": null,
+    "setting": "beach",
+    "description": "Beach villa with private pool and tropical indoor and outdoor bathroom.",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/accommodation/",
+    "occupancy_note": "not stated"
+   },
+   {
+    "name": "Family Deluxe Beach Villa with Pool",
+    "size_m2": 140,
+    "size_note": "factsheets: 140 sqm; website: 206 sqm (basis not specified). 10 units",
+    "private_pool": true,
+    "max_occupancy": 5,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Larger family beach villa with private beachfront pool and indoor/outdoor bathroom; king bed plus up to 3 extra beds.",
+    "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+    "src_2": "https://www.sunsiyam.com/sun-siyam-iru-fushi/accommodation/",
+    "pool_note": "15 sqm pool (factsheets)",
+    "occupancy_note": "2 adults + 3 children, or 4 adults + 1 child; bedroom count not stated (one king bed)"
+   },
+   {
+    "name": "Private Pool Beach Villa",
+    "size_m2": 140,
+    "size_note": "factsheets list it as 'Pool Beach Villa', 140 sqm, 5 units; website: 200 sqm (basis not specified)",
+    "private_pool": true,
+    "max_occupancy": 5,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa with private pool and alcove plus tropical indoor and outdoor bathroom.",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/accommodation/private-pool-beach-villa/",
+    "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+    "pool_note": "14 sqm pool (factsheets)",
+    "occupancy_note": "2 adults + 3 children, or 4 adults + 1 child; bedroom count not stated (one king bed)"
+   },
+   {
+    "name": "Water Villa with Pool",
+    "size_m2": 123,
+    "size_note": "123 sqm on both the 2026 factsheet and the website; 40 units. CONFLICT: the 2025 factsheet lists 40 'Water Villas' of 85 sqm with no pool",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with pool, glass viewing floor and king-size bed.",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/accommodation/water-villa-with-pool/",
+    "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+    "pool_note": "17 sqm pool (2026 factsheet)",
+    "occupancy_note": "2 adults + 2 children, or 3 adults + 1 child"
+   },
+   {
+    "name": "Horizon Water Villa with Pool",
+    "size_m2": 128,
+    "size_note": "2026 factsheet: 128 sqm, 16 units; website: 129 sqm; 2025 factsheet: 110 sqm, 35 units (before the Sunset Horizon split)",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with private pool and sunken seating.",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/accommodation/horizon-water-villa-with-pool/",
+    "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+    "pool_note": "22 sqm pool (2026 factsheet; 2025 factsheet: 15 sqm)",
+    "occupancy_note": "2 adults + 2 children, or 3 adults + 1 child"
+   },
+   {
+    "name": "Sunset Horizon Water Villa with Pool",
+    "size_m2": 128,
+    "size_note": "2026 factsheet: 128 sqm, 19 units; website: 129 sqm",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing overwater villa with private pool.",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/accommodation/sunset-horizon-water-villa-with-pool/",
+    "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+    "pool_note": "22 sqm pool (2026 factsheet)",
+    "occupancy_note": "2 adults + 2 children, or 3 adults + 1 child"
+   },
+   {
+    "name": "Infinity Water Villa",
+    "size_m2": 155,
+    "size_note": "factsheets: 155 sqm; website: 174 sqm (basis not specified). 5 units",
+    "private_pool": true,
+    "max_occupancy": 5,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with master bedroom, separate lounge, lava-stone private infinity pool and outdoor dining cabana.",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/accommodation/infinity-water-villa/",
+    "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+    "pool_note": "15 sqm infinity pool (factsheets)",
+    "occupancy_note": "2 adults + 3 children, or 4 adults + 1 child"
+   },
+   {
+    "name": "Hidden Retreat",
+    "size_m2": 205,
+    "size_note": "factsheets: 205 sqm; website: 277 sqm (basis not specified). Single unit",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom retreat with a large swimming pool and 24-hour butler service.",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/accommodation/hidden-retreat/",
+    "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+    "pool_note": "72 sqm pool (factsheets)",
+    "occupancy_note": "4 adults + 2 children, or 6 adults; setting inferred as island/beach (not overwater) - not explicitly stated"
+   },
+   {
+    "name": "Aqua Retreat",
+    "size_m2": 350,
+    "size_note": "factsheets: 350 sqm; website: 408 sqm (basis not specified). Single unit",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Overwater two-bedroom retreat with king beds, separate lounge, kitchenette, infinity pool and 24-hour butler service.",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/accommodation/aqua-retreat/",
+    "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+    "pool_note": "58 sqm infinity pool (factsheets)",
+    "occupancy_note": "4 adults + 2 children, or 6 adults"
+   },
+   {
+    "name": "Celebrity Retreat",
+    "size_m2": 600,
+    "size_note": "factsheets: 600 sqm; website: 698 sqm (basis not specified). Single two-storey unit",
+    "private_pool": true,
+    "max_occupancy": 10,
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Two-storey three-bedroom retreat with large swimming pool and 24-hour butler service.",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/accommodation/celebrity-retreat/",
+    "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+    "pool_note": "two pools, 79 sqm and 19 sqm (factsheets)",
+    "occupancy_note": "6 adults + 4 children, or 10 adults; setting inferred as island/beach (not overwater) - not explicitly stated"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Iru Restaurant",
+    "cuisine": "International buffets with live cooking and themed evenings",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast 06:30-10:30, lunch 12:30-14:30, dinner 18:30-22:00",
+    "setting": "beach terrace, 340 seats",
+    "description": "Main buffet restaurant with global selections.",
+    "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+   },
+   {
+    "name": "The Trio",
+    "cuisine": "Italian",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 18:30-22:00",
+    "setting": "overwater restaurant on stilts, 100 seats",
+    "description": "Classic Italian dishes with Indian Ocean views.",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/restaurants-bars/",
+    "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+   },
+   {
+    "name": "Flavours",
+    "cuisine": "French fine dining",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 18:30-22:00",
+    "setting": "overwater, 64 seats",
+    "description": "Refined French cuisine with a creative twist.",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/restaurants-bars/",
+    "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+   },
+   {
+    "name": "Taste of India",
+    "cuisine": "Indian",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 18:30-22:00",
+    "setting": "beachfront, facing the sea, 30 seats",
+    "description": "Richly flavoured Indian dishes.",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/restaurants-bars/",
+    "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+   },
+   {
+    "name": "Bamboo",
+    "cuisine": "Southeast Asian",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch 12:30-14:30 (2025 factsheet: 12:00-14:30), dinner 18:30-22:00",
+    "setting": "beachside terrace, 34 seats",
+    "description": "Southeast Asian favourites such as tom kha gai and nasi goreng.",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/restaurants-bars/",
+    "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+   },
+   {
+    "name": "Teppanyaki",
+    "cuisine": "Japanese: teppanyaki and sushi",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch 12:00-14:30, dinner 18:30-22:00",
+    "setting": "beach terrace, 12 seats",
+    "description": "Teppanyaki cooking and sushi.",
+    "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+   },
+   {
+    "name": "Islander's Grill",
+    "cuisine": "Maldivian-style grilled seafood and meats",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch 12:00-14:30, dinner 18:30-22:00",
+    "setting": "beachfront, 105 seats",
+    "description": "Indian Ocean seafood prepared in the Maldivian style.",
+    "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+   },
+   {
+    "name": "The Spa Cafe",
+    "cuisine": "Health-conscious / plant-based all-day cafe",
+    "meals": [
+     "light meals"
+    ],
+    "hours": "09:00-21:00 (2026 factsheet); 2025 factsheet: 10:00-22:00",
+    "setting": "at The Spa, 8 seats",
+    "description": "All-day cafe with health-conscious options.",
+    "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+    "src_2": "https://sunsiyam.com/media/buzebcad/sun-siyam-iru-fushi-factsheet-2025.pdf"
+   },
+   {
+    "name": "La Cremeria",
+    "cuisine": "Ice cream, iced treats and coffees",
+    "meals": [],
+    "hours": "11:00-18:00",
+    "setting": "beach terrace, 23 seats",
+    "description": "Homemade ice cream and frozen desserts.",
+    "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+   },
+   {
+    "name": "Fluid",
+    "cuisine": "Family poolside bar with snacks",
+    "meals": [
+     "light meals"
+    ],
+    "hours": "08:00-18:00; food 11:00-17:00",
+    "setting": "poolside in the Island Garden, 100 seats",
+    "description": "Family-friendly pool bar.",
+    "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+   },
+   {
+    "name": "Reflections",
+    "cuisine": "Adults-only (16+) pool bar",
+    "meals": [
+     "light meals"
+    ],
+    "hours": "08:00-22:30; food 11:00-16:30",
+    "setting": "beachfront pool, 30 seats",
+    "description": "Adults-only sundowner pool bar.",
+    "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+   },
+   {
+    "name": "Waters Edge",
+    "cuisine": "Cocktails and live music/entertainment; poolside lunch",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "open 24 hours",
+    "setting": "beachfront, 142 seats",
+    "description": "Live-music bar; base of the 24-hour all-inclusive offering.",
+    "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+    "src_2": "https://sunsiyam.com/media/buzebcad/sun-siyam-iru-fushi-factsheet-2025.pdf"
+   },
+   {
+    "name": "No Mistake",
+    "cuisine": "Craft cocktails and shisha",
+    "meals": [],
+    "hours": "11:00-00:00",
+    "setting": "beachfront bar, 60 seats",
+    "description": "Beach bar with mixologist cocktails.",
+    "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+   },
+   {
+    "name": "Bubble Lounge",
+    "cuisine": "Champagne and sparkling wine",
+    "meals": [],
+    "hours": "18:30-22:00",
+    "setting": "overwater, 11 seats",
+    "description": "Overwater bar focused on sparkling wines.",
+    "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+   },
+   {
+    "name": "The Cellar",
+    "cuisine": "Wine pairings, tastings and private dining",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "by request",
+    "setting": "overwater, 12 seats",
+    "description": "Wine cellar for tastings, private dining and celebrations.",
+    "src": "https://sunsiyam.com/media/buzebcad/sun-siyam-iru-fushi-factsheet-2025.pdf"
+   },
+   {
+    "name": "Sun Siyam Beach Club",
+    "cuisine": "Adults-only lifestyle beach club",
+    "meals": [],
+    "hours": "10:00-19:00",
+    "setting": "beach",
+    "description": "Beach club from daytime into evening; listed on the 2026 factsheet and website but not the 2025 factsheet.",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/restaurants-bars/",
+    "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+   }
+  ],
+  "dress_code": {
+   "note": "not stated on the factsheets or the restaurants page",
+   "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/restaurants-bars/"
+  },
+  "meal_plans": {
+   "offered": [
+    "Bed & Breakfast",
+    "Full Dine-Around",
+    "24-Hour All-Inclusive"
+   ],
+   "notes": "2025 factsheet names Bed & Breakfast, Full Dine-Around and 24-hour All-Inclusive (available at Waters Edge Bar). 2026 factsheet: options 'from Bed & Breakfast to 24-Hour Premium All-Inclusive' plus dine-around privileges across the 15 venues. Detailed inclusions not stated on the pages read. Kids offer: up to 2 children under 15 sleep and dine free when sharing with two adults.",
+   "src": "https://sunsiyam.com/media/buzebcad/sun-siyam-iru-fushi-factsheet-2025.pdf",
+   "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+  },
+  "transfer": {
+   "types": [
+    "seaplane"
+   ],
+   "duration_min": 45,
+   "duration_note": "about 45-minute daytime seaplane flight from Velana International Airport",
+   "notes": "Access to the Sun Siyam seaplane lounge (drinks, snacks, showers) is included. Seaplanes fly in daylight. Distance not stated.",
+   "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+   "src_2": "https://sunsiyam.com/media/buzebcad/sun-siyam-iru-fushi-factsheet-2025.pdf"
+  },
+  "house_reef": {
+   "description": "Website describes an 'extraordinary Nemo house reef' home to turtles, with nearby drop-offs attracting reef sharks and occasional manta rays; the factsheets mention guided snorkelling at Nemo Reef without using the term house reef. A marine biologist leads conservation snorkels in the lagoon and house reef. Distance from shore not stated.",
+   "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/experiences/",
+   "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+  },
+  "dive_centre": {
+   "operator": "on-site dive centre, operator name not stated. CONFLICT: the factsheets say 'SSI-certified dive centre'; the website experiences page refers to 'the PADI centre'",
+   "courses": [
+    "courses for first-time and experienced divers (individual courses not listed)"
+   ],
+   "sites": [
+    "Nemo Reef (snorkelling)",
+    "drop-offs beyond Noonu Atoll (not named)"
+   ],
+   "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/experiences/",
+   "src_2": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+  },
+  "kids_club": {
+   "name": "Koamas Kidz Club",
+   "ages": "3 to 11 (2026 factsheet: 3-11.99)",
+   "hours": "daily 08:00-21:00",
+   "teen_club": "Teens Club for ages 12-16 (2026 factsheet)",
+   "babysitting": "available with advance reservation, extra charge",
+   "features": [
+    "kids pool (1.07 m deep)",
+    "movie room",
+    "creative kitchen",
+    "infant sleep room",
+    "daily activities",
+    "Sweet Pea Kids Spa"
+   ],
+   "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+   "src_2": "https://sunsiyam.com/media/buzebcad/sun-siyam-iru-fushi-factsheet-2025.pdf"
+  },
+  "spa_gym": {
+   "spa_name": "The Spa by Thalgo",
+   "facilities": [
+    "over 165 treatments incl. Thalgo marine treatments, Ayurveda (resident Ayurvedic doctor), Traditional Chinese Medicine and naturopathy",
+    "hydrotherapy: sauna, steam room, hot and cold plunge pools",
+    "beauty salon",
+    "Seashore Spa (open-air, beachside)",
+    "Sweet Pea Kids Spa",
+    "spa open daily 09:00-21:00"
+   ],
+   "gym": true,
+   "gym_note": "24-hour fully equipped gym/fitness centre; Recreation Centre with gym, library and games; tennis and badminton courts; size not stated",
+   "gym_src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+   "yoga": "yoga, Pilates, pranayama and meditation offered; schedule not stated",
+   "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+   "src_2": "https://www.sunsiyam.com/sun-siyam-iru-fushi"
+  },
+  "sustainability": [
+   {
+    "programme": "Marine-biologist-led conservation snorkelling in the lagoon and house reef",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/experiences/"
+   },
+   {
+    "programme": "Guest citizen-science data collection on coral health and fish populations",
+    "src": "https://www.sunsiyam.com/sun-siyam-iru-fushi/experiences/"
+   },
+   {
+    "programme": "General commitment to marine conservation and responsible island living (no specific programmes detailed); group 'Sun Siyam Cares' page linked but not read",
+    "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf"
+   }
+  ],
+  "totals": {
+   "villas": 221,
+   "villa_categories": 12,
+   "island": "natural 52-acre island, Noonu Atoll",
+   "note": "Both factsheets: 221 villas. 2026 factsheet: 138 beach villas, 80 overwater villas and 3 retreats (Deluxe Beach Villa 24, Deluxe Beach Villa with Pool 99, Family Deluxe Beach Villa with Pool 10, Pool Beach Villa 5, Water Villa with Pool 40, Horizon Water Villa with Pool 16, Sunset Horizon Water Villa with Pool 19, Infinity Water Villa 5, Hidden/Aqua/Celebrity Retreat 1 each). 2025 factsheet counts differ (Deluxe Beach Villa 58, Deluxe Beach Villa with Pool 65, Water Villa 40 at 85 sqm without pool, Horizon Water Villa with Pool 35). Website accommodation page lists 11 categories (meta says 12), adds 'Beach Villa with Pool', omits the non-pool Deluxe Beach Villa, and gives larger sizes than the factsheets for most categories (basis not specified). The 2026 factsheet is hosted on the prelive.sunsiyam.com subdomain. 12 categories here = union of factsheet and website lists.",
+   "src": "https://prelive.sunsiyam.com/media/25jhxb2n/ssif_factsheet-2026.pdf",
+   "src_2": "https://www.sunsiyam.com/sun-siyam-iru-fushi/accommodation/"
+  }
+ },
+ "le-meridien-maldives": {
+  "villas": [
+   {
+    "name": "Beach Pool Villa",
+    "size_m2": null,
+    "size_note": "size not stated on the official pages read; count not stated (37 beach villas in total)",
+    "private_pool": true,
+    "max_occupancy": null,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa with private pool in a rear courtyard garden or beachfront, direct access to the sand, indoor and outdoor bathrooms.",
+    "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/",
+    "src_2": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/rooms/",
+    "occupancy_note": "max occupancy not stated; one bedroom assumed from the one/two-bedroom split on the rooms page - not explicitly stated for this category"
+   },
+   {
+    "name": "Overwater Pool Villa",
+    "size_m2": null,
+    "size_note": "size not stated; count not stated (97 overwater villas in total)",
+    "private_pool": true,
+    "max_occupancy": null,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "One-bedroom overwater villa with private infinity pool, sundeck, overwater hammock, sun loungers and sunrise or sunset views.",
+    "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/rooms/villas/",
+    "occupancy_note": "max occupancy not stated; body text calls it 'One Bedroom Overwater Pool Villa'"
+   },
+   {
+    "name": "Lagoon Villa",
+    "size_m2": null,
+    "size_note": "size and count not stated",
+    "private_pool": null,
+    "max_occupancy": null,
+    "bedrooms": null,
+    "setting": "overwater",
+    "description": "Overwater villa with floor-to-ceiling glass, ocean-facing bed, sea-facing bathroom with freestanding bath and a private terrace with ocean access.",
+    "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/rooms/",
+    "pool_note": "page mentions both an overwater hammock and a private pool; whether every Lagoon Villa has a pool is not clear",
+    "occupancy_note": "not stated"
+   },
+   {
+    "name": "Two Bedroom Beach Pool Villa",
+    "size_m2": 165,
+    "size_note": "'Spanning 165 square meters' (interior/total not specified); count not stated",
+    "private_pool": true,
+    "max_occupancy": null,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Beachfront villa with two connecting en-suite bedrooms, private pool and direct access to the sand and ocean.",
+    "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/rooms/villas/",
+    "occupancy_note": "max occupancy not stated"
+   },
+   {
+    "name": "Two Bedroom Overwater Pool Villa",
+    "size_m2": 270,
+    "size_note": "'270sqm' (interior/total not specified); count not stated",
+    "private_pool": true,
+    "max_occupancy": null,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom overwater villa with private infinity pool and direct ocean access.",
+    "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/rooms/villas/",
+    "occupancy_note": "max occupancy not stated"
+   },
+   {
+    "name": "Thilamaafushi Villa (Three Bedroom)",
+    "size_m2": 280,
+    "size_note": "'Spanning 280 sqm' (interior/total not specified); described as the highest villa category; count not stated",
+    "private_pool": true,
+    "max_occupancy": null,
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Three-bedroom, three-bathroom private hideaway for families and groups on a private beach/alcove with lagoon views, expansive living and alfresco spaces and a private pool.",
+    "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/rooms/villas/",
+    "src_2": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/rooms/",
+    "occupancy_note": "max occupancy not stated"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Turquoise",
+    "cuisine": "International: local dishes, Asian favourites and modern European",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "breakfast daily 07:00-10:30; dinner Tue-Sun 18:30-22:00 (no dinner Monday)",
+    "setting": "beachside, indoor area with ocean views",
+    "description": "Main restaurant with eclectic design; dress code casual.",
+    "src": "https://marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/dining"
+   },
+   {
+    "name": "Tabemasu",
+    "cuisine": "Japanese, modern and traditional techniques with French-style mise en place; teppanyaki",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 18:00-22:00, closed Wednesday",
+    "setting": "not stated",
+    "description": "Regional Japanese dining with a teppanyaki experience; dress code smart casual.",
+    "src": "https://marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/dining"
+   },
+   {
+    "name": "Riviera",
+    "cuisine": "Mediterranean tapas and bar",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch daily 12:00-16:00; dinner 18:00-22:00 except Thursday",
+    "setting": "beachside, oceanfront",
+    "description": "Mediterranean-inspired menu with a relaxed but sophisticated feel; dress code casual.",
+    "src": "https://marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/dining"
+   },
+   {
+    "name": "Velaa Bar + Grill",
+    "cuisine": "Grill: seafood, meats and wood-fired dishes; daytime bar with light dishes",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch daily 12:00-16:00; dinner Mon-Sat 18:00-22:00 (no dinner Sunday)",
+    "setting": "indoor, oceanfront by the Velaa swimming pool",
+    "description": "Pool bar by day and grill by night; hosts the Au Soleil Pool Party; dress code casual.",
+    "src": "https://marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/dining"
+   },
+   {
+    "name": "Waves Cafe",
+    "cuisine": "Coffee house with mindful, wholesome fare",
+    "meals": [
+     "light meals"
+    ],
+    "hours": "daily 08:00-17:00",
+    "setting": "not stated (Waves Lifestyle Hub)",
+    "description": "Casual cafe; the fact sheet lists it for lunch.",
+    "src": "https://marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/dining",
+    "src_2": "https://www.marriott.com/stay/fact-sheet/MLEMD"
+   },
+   {
+    "name": "La Vie",
+    "cuisine": "Adults-only bar; tapas-style bites (fact sheet)",
+    "meals": [],
+    "hours": "daily 11:00-23:30",
+    "setting": "adults-only, ocean views, private adults-only pool",
+    "description": "Refined but relaxed bar for golden hour; dress code casual.",
+    "src": "https://marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/dining",
+    "src_2": "https://www.marriott.com/stay/fact-sheet/MLEMD"
+   },
+   {
+    "name": "In-Villa Dining",
+    "cuisine": "Room service",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "24 hours",
+    "setting": "in-villa",
+    "description": "24-hour room service listed on the fact sheet; barbecue/picnic area also listed.",
+    "src": "https://www.marriott.com/stay/fact-sheet/MLEMD"
+   }
+  ],
+  "dress_code": {
+   "note": "Per venue: casual at Turquoise, Riviera, Velaa Bar + Grill, Waves Cafe and La Vie; smart casual at Tabemasu. No resort-wide policy stated.",
+   "src": "https://marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/dining",
+   "src_2": "https://www.marriott.com/stay/fact-sheet/MLEMD"
+  },
+  "meal_plans": {
+   "offered": [],
+   "notes": "Not stated on the official pages read; the fact sheet only mentions buffet breakfast as an add-on. Half board, full board or all-inclusive plans are not described.",
+   "src": "https://www.marriott.com/stay/fact-sheet/MLEMD"
+  },
+  "transfer": {
+   "types": [
+    "seaplane"
+   ],
+   "duration_min": 35,
+   "duration_note": "about 35-minute seaplane flight (Trans Maldivian Airways) from Velana International Airport (MLE)",
+   "notes": "Seaplanes fly in daylight only: arrivals should land by 15:30 and departures leave after 09:00. Baggage: 20 kg checked plus 5 kg carry-on. No hotel shuttle. CONFLICT on distance: overview gives both 122 km and 130 km; the fact sheet gives 75.8 miles.",
+   "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/",
+   "src_2": "https://www.marriott.com/stay/fact-sheet/MLEMD"
+  },
+  "house_reef": {
+   "description": "House reef home to green and hawksbill turtles and shoals of marine life, suitable for snorkelling; house-reef monitoring is run by the Marine Conservation Hub with dive partner Sub Oceanic. Distance from shore not stated.",
+   "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/experiences/",
+   "src_2": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/sustainability/"
+  },
+  "dive_centre": {
+   "operator": "Sub Oceanic Maldives (dive partner); resort chosen by Scuba Schools International (SSI) for its training videos",
+   "courses": [
+    "fun diving",
+    "certification courses not listed individually"
+   ],
+   "sites": [
+    "over 50 dive sites in Lhaviyani Atoll (not named)",
+    "house reef"
+   ],
+   "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/experiences/"
+  },
+  "kids_club": {
+   "name": "Le Méridien Family Kids Hub",
+   "ages": "not stated",
+   "hours": "not stated (schedule runs seven days a week)",
+   "teen_club": "not stated",
+   "babysitting": "available (fact sheet); terms not stated",
+   "features": [
+    "complimentary",
+    "folklore storytelling, art classes, cooking and marine conservation activities",
+    "cribs available in villas"
+   ],
+   "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/experiences/",
+   "src_2": "https://www.marriott.com/stay/fact-sheet/MLEMD"
+  },
+  "spa_gym": {
+   "spa_name": "Explore Spa by Le Méridien",
+   "facilities": [
+    "six overwater treatment rooms with clear panelled floors, two for couples",
+    "hair and beauty room",
+    "relaxation lounge and retail boutique",
+    "Sundari skincare products (Ayurveda-inspired)"
+   ],
+   "gym": true,
+   "gym_note": "Waves Fitness Centre at the Waves Lifestyle Hub, complimentary, with certified trainers, treadmills, cross trainers, rowers and cardio bikes, weekly classes and personal training; hours and size not stated",
+   "gym_src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/",
+   "yoga": "private yoga sessions (60 min or 4/7-day packages); group schedule not stated",
+   "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/spa/"
+  },
+  "sustainability": [
+   {
+    "programme": "Green Globe certification (2025)",
+    "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/sustainability/"
+   },
+   {
+    "programme": "Green Mark Gold Plus building certification",
+    "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/sustainability/"
+   },
+   {
+    "programme": "Marriott Serve 360 sustainability and social impact platform",
+    "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/sustainability/"
+   },
+   {
+    "programme": "Marine Conservation Hub with house-reef monitoring (with Sub Oceanic); Thilamaafushi Marine Masters education programme; Mangrove Ecosystem experience",
+    "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/sustainability/"
+   },
+   {
+    "programme": "The Greenhouse hydroponic farm (430 sqm per the overview), mostly rainwater-fed; Family Foraging and composting experience",
+    "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/sustainability/"
+   },
+   {
+    "programme": "569 kWp solar power system",
+    "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/sustainability/"
+   },
+   {
+    "programme": "Desalination plant supplying drinking water in reusable glass bottles; glass bottle crushing and reuse",
+    "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/sustainability/"
+   },
+   {
+    "programme": "Food waste composting, rainwater harvesting, treated water for irrigation, generator waste-heat recovery for hot water",
+    "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/sustainability/"
+   },
+   {
+    "programme": "Published footprint per room night: 158.01 kg carbon and 2,950.09 litres water",
+    "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/"
+   },
+   {
+    "programme": "UNICEF 'Check Out for Children' participation",
+    "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/"
+   }
+  ],
+  "totals": {
+   "villas": 134,
+   "villa_categories": 6,
+   "island": "Thilamaafushi Island, Lhaviyani Atoll; overview gives 9 hectares in one section and 22 acres in another (roughly equivalent)",
+   "note": "Rooms page: 134 villas (97 overwater, 37 beach) on the eastern and western sides of the island; fact sheet: 134 suites. Per-category counts, sizes for one-bedroom villas and max occupancies are not published on the official pages read. Check-in minimum age 18. 6 categories here are those named on official pages; the booking engine may list more variants.",
+   "src": "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/rooms/",
+   "src_2": "https://www.marriott.com/stay/fact-sheet/MLEMD"
+  }
+ },
+ "cocoa-island-como": {
+  "villas": [
+   {
+    "name": "Dhoni Water Villa",
+    "size_m2": 75,
+    "size_note": "75 sqm as stated (interior/total not specified); unit count per category not stated",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Split-level overwater villa shaped like a traditional Maldivian dhoni boat, with ocean views and a private overwater terrace.",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/accommodation",
+    "occupancy_note": "max 3 guests (up to 2 children); one king bed listed, bedroom count inferred"
+   },
+   {
+    "name": "Dhoni Loft Water Villa",
+    "size_m2": 110,
+    "size_note": "110 sqm as stated (interior/total not specified)",
+    "private_pool": false,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Larger dhoni-style villa with a lower living area and the master bedroom on a mezzanine; suited to families.",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/accommodation",
+    "occupancy_note": "max 4 guests (up to 2 children); one king bed listed"
+   },
+   {
+    "name": "Loft Water Villa",
+    "size_m2": 123,
+    "size_note": "123 sqm as stated (interior/total not specified)",
+    "private_pool": false,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with an en-suite mezzanine bedroom, floor-to-ceiling windows, a private sundeck and direct ocean access.",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/accommodation",
+    "occupancy_note": "max 4 guests (up to 3 children); one king bed listed"
+   },
+   {
+    "name": "One-Bedroom Water Villa with Pool",
+    "size_m2": 125,
+    "size_note": "125 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa at the eastern end of the island with a private pool, expansive sundeck and dedicated butler service.",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/accommodation",
+    "pool_note": "private pool 4.8 m x 2.8 m, depth 1 m",
+    "occupancy_note": "max 4 guests (up to 3 children); one king bed listed"
+   },
+   {
+    "name": "Two-Bedroom COMO Sunrise Villa",
+    "size_m2": 300,
+    "size_note": "300 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Overwater villa with two separate wings of en-suite bedrooms linked by a shared living space.",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/accommodation",
+    "pool_note": "private pool 8.3 m x 3.4 m, depth 1 m",
+    "occupancy_note": "max 6 guests (up to 4 children)"
+   },
+   {
+    "name": "Two/Three-Bedroom COMO Sunset Villa",
+    "size_m2": 590,
+    "size_note": "590 sqm as stated (combined; two standalone villas joined by a wooden walkway, bookable together or separately)",
+    "private_pool": true,
+    "max_occupancy": 9,
+    "bedrooms": 3,
+    "setting": "overwater",
+    "description": "Two standalone overwater villas joined by a walkway with panoramic sunset views; 2 or 3 bedrooms depending on configuration.",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/accommodation",
+    "pool_note": "two pools: 9.6 m x 2 m and 8.2 m x 3.4 m, depth 1 m",
+    "occupancy_note": "max 9 guests (up to 5 children) when both villas are booked together; 2 or 3 bedrooms"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Ufaa",
+    "cuisine": "Modern interpretations of Indian (South Indian) and Mediterranean cuisine with local produce and sustainably caught seafood; also contemporary Asian dishes",
+    "meals": [],
+    "hours": "not stated",
+    "setting": "inside-outside, pool- and beach-side restaurant",
+    "description": "The resort's restaurant, light and modern South Indian-led menus; COMO Shambhala Kitchen dishes are also served here. Meal periods not stated on the page.",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/dining"
+   },
+   {
+    "name": "COMO Shambhala Kitchen",
+    "cuisine": "Healthful wellness cuisine: soups, salads, broths, juices; tandoor used for fat-free cooking",
+    "meals": [],
+    "hours": "not stated",
+    "setting": "menu concept served at Ufaa and via in-room dining (not a separate venue)",
+    "description": "Nourishing wellness menu running from morning juices to evening broths.",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/dining"
+   },
+   {
+    "name": "Faru Bar",
+    "cuisine": "Cocktails, mocktails, fine wines, cigars and light snacks",
+    "meals": [
+     "light meals"
+    ],
+    "hours": "not stated",
+    "setting": "poolside bar with direct beach access",
+    "description": "Easygoing poolside bar.",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/dining"
+   },
+   {
+    "name": "Sandbank Picnic, Villa Barbecue & Private Dining",
+    "cuisine": "Three-course sandbank picnic; in-villa barbecue of meat, seafood and vegetables; custom private menus",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "on request; not stated",
+    "setting": "the island's eastern sandbank, the villa deck, or other island locations",
+    "description": "Private dining options: butler-served sandbank picnic, flameless-charcoal barbecue in the villa, and in-room or private dining set up with the chefs.",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/dining/private-dining"
+   }
+  ],
+  "dress_code": {
+   "note": "not stated on the official pages read",
+   "src": "https://www.comohotels.com/maldives/como-cocoa-island/dining"
+  },
+  "meal_plans": {
+   "offered": [],
+   "notes": "No meal plans (half board, full board, all-inclusive) are described on the dining, home or FAQ pages read. A search result shows a 'Konro Grill and Bar' dining page on comohotels.com, but its fetched content did not confirm a venue, so it is not listed.",
+   "src": "https://www.comohotels.com/maldives/como-cocoa-island/dining"
+  },
+  "transfer": {
+   "types": [
+    "speedboat"
+   ],
+   "duration_min": 40,
+   "duration_note": "about 40 minutes by speedboat from Velana International Airport (Male); no seaplane needed",
+   "notes": "From 1 August to 15 November 2026 arrivals and departures are rerouted via the South Jetty during North Jetty works. Distance not reliably stated (one fetch of the home-page FAQ mentioned 30 km, a second read of the same page did not confirm it).",
+   "src": "https://www.comohotels.com/maldives/como-cocoa-island/about/faq",
+   "src_2": "https://www.comohotels.com/maldives/como-cocoa-island"
+  },
+  "house_reef": {
+   "description": "House reef reachable from the villas without a boat; complimentary guided snorkelling with a marine biologist (one-hour free guided excursion, snorkel gear, towel and water included; book a day ahead). Marine life mentioned: Kashmir snapper, oriental sweetlips, needlefish, occasional reef sharks; turtles and sharks also referenced. UV night snorkelling with special torches. Children under 12 accepted at the Marine Sports Centre's discretion with a parent. Distance from shore not stated.",
+   "src": "https://www.comohotels.com/de/maldives/como-cocoa-island/experiences/house-reef-snorkel",
+   "src_2": "https://www.comohotels.com/maldives/como-cocoa-island/about/faq"
+  },
+  "dive_centre": {
+   "operator": "in-house dive operation (operator name and PADI centre rating not stated on comohotels.com; PADI Professional instructors; resident marine biologist can join dives)",
+   "courses": [
+    "Discover Scuba Diving",
+    "PADI Scuba Diver (to 12 m)",
+    "PADI Open Water Diver (to 18 m)"
+   ],
+   "sites": [
+    "House reef",
+    "Kandooma Caves",
+    "Cocoa Thila (shark cleaning station)"
+   ],
+   "src": "https://www.comohotels.com/maldives/como-cocoa-island/experiences/diving"
+  },
+  "kids_club": {
+   "name": "not stated (no kids club described)",
+   "ages": "children accepted (villas list occupancy including children); no age limit stated",
+   "hours": "not stated",
+   "teen_club": "not stated",
+   "babysitting": "not stated",
+   "features": [
+    "no kids club described on the official pages read; family-sized two- and three-bedroom villas"
+   ],
+   "src": "https://www.comohotels.com/maldives/como-cocoa-island/accommodation"
+  },
+  "spa_gym": {
+   "spa_name": "COMO Shambhala Retreat",
+   "facilities": [
+    "four massage pavilions (three for couples)",
+    "hydrotherapy pool with high-pressure jets",
+    "steam room",
+    "open-air yoga pavilion on the top floor of the two-storey wellness building",
+    "Pilates studio with reformer, cadillac, ladder barrel and combo chair",
+    "visiting wellness practitioners"
+   ],
+   "gym": true,
+   "gym_note": "fully equipped fitness centre on the lower floor of the wellness building; size and equipment not stated",
+   "gym_src": "https://www.comohotels.com/maldives/como-cocoa-island/wellness",
+   "yoga": "open-air yoga pavilion; daily group yoga classes and private sessions in oceanfront pavilions; sandbank meditation",
+   "src": "https://www.comohotels.com/maldives/como-cocoa-island/wellness"
+  },
+  "sustainability": [
+   {
+    "programme": "EarthCheck Silver certification (December 2024)",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/sustainability"
+   },
+   {
+    "programme": "Coral propagation project since September 2013 (245 coral frames deployed)",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/sustainability"
+   },
+   {
+    "programme": "In-house desalinated drinking water bottled in reusable glass",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/sustainability"
+   },
+   {
+    "programme": "Refillable COMO Shambhala toiletries; edible rice/starch straws; paperless check-in",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/sustainability"
+   },
+   {
+    "programme": "LED lighting across 99% of the resort; low-flow taps in all 33 villas; linen reuse",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/sustainability"
+   },
+   {
+    "programme": "Quarterly beach clean-ups and staff reef-cleaning days",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/sustainability"
+   },
+   {
+    "programme": "COMO Challenge Grant support for Manta Trust swimming and snorkelling lessons (2023, 2024)",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/sustainability"
+   },
+   {
+    "programme": "Seafood mostly from local island fishermen; local sourcing of ingredients",
+    "src": "https://www.comohotels.com/maldives/como-cocoa-island/sustainability"
+   }
+  ],
+  "totals": {
+   "villas": 33,
+   "villa_categories": 6,
+   "island": "COMO Cocoa Island (Makunufushi), South Male Atoll; island size not stated",
+   "note": "Home page and FAQ: 33 overwater suites and villas, all overwater. Per-category unit counts not stated. Private island buyouts for up to 72 guests. The island name Makunufushi appears on the home-page FAQ in one read but was not confirmed on a second read.",
+   "src": "https://www.comohotels.com/maldives/como-cocoa-island",
+   "src_2": "https://www.comohotels.com/maldives/como-cocoa-island/about/faq"
+  }
+ },
+ "ozen-reserve-bolifushi": {
+  "villas": [
+   {
+    "name": "Earth Pool Villa (Sunrise / Sunset)",
+    "size_m2": 418,
+    "size_note": "418 sqm is the plot size; villa area 88 sqm per resort brochure; 31 units (Sunrise and Sunset combined per brochure; listed as two separate categories on the website)",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront pool villa for couples or small families, facing either sunrise or sunset.",
+    "src": "https://theozencollection.com/bolifushi/en/our-villas/earth-pool-villa-sunrise",
+    "src_2": "https://theozencollection.com/bolifushi/en/our-villas/earth-pool-villa-sunset",
+    "pool_note": "private pool 59 sqm",
+    "occupancy_note": "3 adults + 1 child or 2 adults + 2 children; 1 super king bed"
+   },
+   {
+    "name": "Ocean Pool Suite",
+    "size_m2": 239,
+    "size_note": "239 sqm on the website (plot); brochures give villa area 100-101 sqm and plot 238-239 sqm (minor conflict between documents); 23 units",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater pool suite at the lagoon's edge with an expansive outdoor deck.",
+    "src": "https://theozencollection.com/bolifushi/en/our-villas/ocean-pool-suite",
+    "pool_note": "private pool 27 sqm",
+    "occupancy_note": "3 adults + 1 child or 2 adults + 2 children; 1 super king bed"
+   },
+   {
+    "name": "Ocean Pool Suite with Slide",
+    "size_m2": 247,
+    "size_note": "247 sqm on the website (plot); brochures give villa area 100-101 sqm and plot 247-248 sqm; 16 units",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater pool suite with a water slide from the deck into the lagoon.",
+    "src": "https://theozencollection.com/bolifushi/en/our-villas/ocean-pool-suite-with-slide",
+    "pool_note": "private pool 27 sqm",
+    "occupancy_note": "3 adults + 1 child or 2 adults + 2 children; 1 super king bed"
+   },
+   {
+    "name": "Earth Pool Pavilion 2|BR",
+    "size_m2": 424,
+    "size_note": "424 sqm plot; villa area 118 sqm per brochure; 5 units",
+    "private_pool": true,
+    "max_occupancy": 5,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beach pool villa with interconnected bedrooms, suited to families or friends.",
+    "src": "https://theozencollection.com/bolifushi/en/our-villas/earth-pool-pavilion",
+    "pool_note": "private pool 59 sqm",
+    "occupancy_note": "4 adults + 1 child or 3 adults + 2 children; 1 super king and 2 twin beds"
+   },
+   {
+    "name": "Ocean Pool RESERVE Sunset with Slide 2|BR",
+    "size_m2": 420,
+    "size_note": "420 sqm plot; villa area 175 sqm per brochure; 7 units",
+    "private_pool": true,
+    "max_occupancy": 5,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom overwater pool villa with slide on a secluded wooden jetty; part of the RESERVE collection.",
+    "src": "https://theozencollection.com/bolifushi/en/our-villas/ocean-pool-reserve-sunset-with-slide",
+    "pool_note": "private pool 32 sqm",
+    "occupancy_note": "4 adults + 1 child or 3 adults + 2 children; 1 king and 1 super king bed"
+   },
+   {
+    "name": "Earth Pool RESERVE Sunset 2|BR",
+    "size_m2": 593,
+    "size_note": "593 sqm on the website (plot); brochures give villa area 228-229 sqm, plot 593-594 sqm; 6 units",
+    "private_pool": true,
+    "max_occupancy": 5,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-storey, two-bedroom beach sanctuary with pool and panoramic sunset views.",
+    "src": "https://theozencollection.com/bolifushi/en/our-villas/earth-pool-reserve-sunset",
+    "pool_note": "private pool 40 sqm",
+    "occupancy_note": "4 adults + 1 child or 3 adults + 2 children; 1 super king and 2 twin beds"
+   },
+   {
+    "name": "Earth Pool RESERVE Sunset 3|BR",
+    "size_m2": 634,
+    "size_note": "CONFLICT: website 634 sqm; brochures give plot 619 sqm (one) and 594 sqm (another), villa area 277-278 sqm; 1 unit",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Three-bedroom beachfront family residence on the sunset side with large living spaces.",
+    "src": "https://theozencollection.com/bolifushi/en/our-villas/earth-pool-reserve-sunset-3br",
+    "pool_note": "private pool 40 sqm",
+    "occupancy_note": "6 adults or 4 adults + 2 children; 2 super king and 2 twin beds"
+   },
+   {
+    "name": "Royal RESERVE",
+    "size_m2": 3000,
+    "size_note": "3,000 sqm plot (website and brochures agree); CONFLICT on villa area: 616 sqm in one brochure, 2,300 sqm in two others; 1 unit",
+    "private_pool": true,
+    "max_occupancy": 9,
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Three-bedroom beachfront residence in the island's southern enclave with a private gym (Life Fitness equipment) and a dedicated Teppanyaki restaurant.",
+    "src": "https://theozencollection.com/bolifushi/en/our-villas/royal-reserve",
+    "pool_note": "private pool 65 sqm",
+    "occupancy_note": "6 adults + 3 children or 6 adults; 2 super king and 2 twin beds"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Vista del Mar",
+    "cuisine": "World cuisine with a Spanish flair, seafood focus; buffet with live and cold stations",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast 07:00-11:00, lunch 12:30-14:30, dinner 19:00-22:30 (resort brochure); no reservation required",
+    "setting": "oceanfront 'By the Ocean' venue with lagoon views",
+    "description": "All-day dining restaurant with buffet-style service and Champagne breakfast.",
+    "src": "https://theozencollection.com/bolifushi/en/dining/vista-del-mar",
+    "src_2": "https://toc-ucmsapi.theozencollection.com/TOC/images/pdflinkcf9210df-da32-448d-a5ad-6fd87831a26efile.pdf.pdf"
+   },
+   {
+    "name": "ORIGINƎ",
+    "cuisine": "Modern European gastronomy with sommelier wine pairings",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 19:00-22:30, reservation required; breakfast 07:00-11:00 for RESERVE residents only (brochure)",
+    "setting": "oceanfront, with deck and ocean-view tables",
+    "description": "Fine-dining restaurant with glass panels, marble tables and mahogany floors.",
+    "src": "https://theozencollection.com/bolifushi/en/dining/origine",
+    "src_2": "https://toc-ucmsapi.theozencollection.com/TOC/images/pdflinkcf9210df-da32-448d-a5ad-6fd87831a26efile.pdf.pdf"
+   },
+   {
+    "name": "SAFFRON",
+    "cuisine": "Indian; curated pre-plated Thali experience",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 19:00-22:30, reservation required (brochure)",
+    "setting": "oceanfront 'Maharaja garden by the beach'",
+    "description": "Signature Indian restaurant; each Thali served with a glass of Champagne.",
+    "src": "https://theozencollection.com/bolifushi/en/dining/saffron"
+   },
+   {
+    "name": "SOYI",
+    "cuisine": "Pan-Asian (Chinese, Thai, Indonesian, Malaysian, Japanese): broths, dim sum, wok dishes",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 19:00-22:30, reservation required (brochure; another brochure lists breakfast and dinner)",
+    "setting": "in the island's garden interior",
+    "description": "Signature Pan-Asian restaurant using sustainable, locally sourced ingredients.",
+    "src": "https://theozencollection.com/bolifushi/en/dining/soyi-"
+   },
+   {
+    "name": "SANGU BEACH Restaurant & Bar",
+    "cuisine": "Modern Levantine and Moroccan (Arabian); cocktail bar with Levant-inspired menu",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast 07:00-11:00, lunch 12:00-15:00, dinner 19:00-22:30; reservation required for dinner (brochure)",
+    "setting": "beachfront overlooking the Indian Ocean; indoor or under the stars, show kitchens",
+    "description": "Middle Eastern restaurant with an adjoining beach bar.",
+    "src": "https://theozencollection.com/bolifushi/en/dining/sangu-beach-restaurant",
+    "src_2": "https://theozencollection.com/bolifushi/en/dining/sangu-beach-bar"
+   },
+   {
+    "name": "OZAR",
+    "cuisine": "Main bar: cocktails, molecular mixology, juices, coffee, snacks; afternoon high tea",
+    "meals": [
+     "light meals"
+    ],
+    "hours": "10:00-00:00 (brochure)",
+    "setting": "360-degree bar between the pool and the lagoon, with overwater cabanas and daybeds",
+    "description": "Main and pool bar with sundowners, live music and DJ sets after sunset.",
+    "src": "https://theozencollection.com/bolifushi/en/dining/ozar"
+   },
+   {
+    "name": "Royal RESERVE Teppanyaki & Dine by Design",
+    "cuisine": "Teppanyaki (Royal RESERVE guests); butler-arranged private and beach dining",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "not stated",
+    "setting": "Royal RESERVE residence; beaches and villas",
+    "description": "Dedicated Teppanyaki restaurant within the Royal RESERVE, plus Dine by Design / Destination Dining private set-ups with a personal butler.",
+    "src": "https://toc-ucmsapi.theozencollection.com/TOC/images/pdflink2b6655c2-ede5-45a3-8d8b-26d19a8889a1file.pdf.pdf"
+   }
+  ],
+  "dress_code": {
+   "note": "not stated on the official pages read",
+   "src": "https://theozencollection.com/bolifushi/en/dining"
+  },
+  "meal_plans": {
+   "offered": [
+    "RESERVE Plan (all-inclusive)"
+   ],
+   "notes": "The RESERVE Plan is described as 'an all-inclusive escape' (customised dining, organic spa treatments, snorkelling). Brochure inclusions: dine anywhere, anytime (subject to availability), daily Maxi Bar replenishment with curated liquor, unlimited overwater gym access, in-villa dining, one laundry service before departure, Maldivian welcome ceremony, 24/7 butler (Hiyani), late checkout and late lunch subject to availability. RESERVE villa extras: private breakfast at ORIGINƎ, floating breakfast, one barbecue dinner. No exclusions listed. No other meal plans described.",
+   "src": "https://theozencollection.com/bolifushi/en/reserve-plan",
+   "src_2": "https://toc-ucmsapi.theozencollection.com/TOC/images/pdflinkcf9210df-da32-448d-a5ad-6fd87831a26efile.pdf.pdf"
+  },
+  "transfer": {
+   "types": [
+    "private luxury catamaran"
+   ],
+   "duration_min": 20,
+   "duration_note": "'a scenic 20-minute catamaran ride' from Velana International Airport (RESERVE page); the main brochures give no duration",
+   "notes": "Guests wait in THE OZEN COLLECTION lounge at the airport. Distance not stated.",
+   "src": "https://theozencollection.com/ozenreserve-bolifushi/?p=2511",
+   "src_2": "https://toc-ucmsapi.theozencollection.com/TOC/images/pdflinke3a8764c-b735-4767-bf72-62ad63208c9dfile.pdf.pdf"
+  },
+  "house_reef": {
+   "description": "Natural house reef; a resident marine biologist restores bleached corals on the house reef and leads guest snorkelling tours. Snorkelling on natural reefs is part of the RESERVE Plan. Distance from shore and marine life not stated.",
+   "src": "https://theozencollection.com/bolifushi/en/sustainability"
+  },
+  "dive_centre": {
+   "operator": "Best Dives (on-site PADI centre, described as '5-star'; Dive & Watersports Centre with resident marine biologist)",
+   "courses": [
+    "PADI certifications (individual courses not listed)"
+   ],
+   "sites": [
+    "not stated"
+   ],
+   "src": "https://toc-ucmsapi.theozencollection.com/TOC/images/pdflinke3a8764c-b735-4767-bf72-62ad63208c9dfile.pdf.pdf",
+   "src_2": "https://theozencollection.com/ozenreserve-bolifushi/?p=2511"
+  },
+  "kids_club": {
+   "name": "Kuda Koli Kids Klub",
+   "ages": "not stated (children defined as under 12 in the Kids Stay Free offer)",
+   "hours": "not stated",
+   "teen_club": "not stated",
+   "babysitting": "available with advance notice at extra charge",
+   "features": [
+    "described as one of the largest kids' clubs in the region / in South Male Atoll"
+   ],
+   "src": "https://toc-ucmsapi.theozencollection.com/TOC/images/pdflinke3a8764c-b735-4767-bf72-62ad63208c9dfile.pdf.pdf",
+   "src_2": "https://theozencollection.com/bolifushi/en/offers/kids-stay-free-bolifushi"
+  },
+  "spa_gym": {
+   "spa_name": "ELE | NA Elements of Nature",
+   "facilities": [
+    "overwater and garden treatment rooms (number not stated)",
+    "clinic",
+    "five rituals named Wood, Fire, Earth, Metal and Water",
+    "products include VOYA and Philosophia Botanica",
+    "open 09:00-21:00 daily (brochure)"
+   ],
+   "gym": true,
+   "gym_note": "OZENERGY overwater fitness centre (group classes and personal training at extra cost); Royal RESERVE has a private gym with Life Fitness equipment",
+   "gym_src": "https://toc-ucmsapi.theozencollection.com/TOC/images/pdflinke3a8764c-b735-4767-bf72-62ad63208c9dfile.pdf.pdf",
+   "yoga": "yoga, guided meditation, tai chi and sound healing listed as wellness activities",
+   "src": "https://theozencollection.com/bolifushi/en/ele-na-spa"
+  },
+  "sustainability": [
+   {
+    "programme": "Green Globe certification",
+    "src": "https://theozencollection.com/bolifushi/en/sustainability"
+   },
+   {
+    "programme": "Sewage treatment plant reclaiming wastewater for island irrigation",
+    "src": "https://theozencollection.com/bolifushi/en/sustainability"
+   },
+   {
+    "programme": "Solar energy and waste-heat water heating; organic kitchen garden; biodegradable laundry detergent",
+    "src": "https://theozencollection.com/bolifushi/en/sustainability"
+   },
+   {
+    "programme": "In-house reverse-osmosis drinking water in reusable glass bottles",
+    "src": "https://theozencollection.com/bolifushi/en/sustainability"
+   },
+   {
+    "programme": "Coral conservation on the house reef led by a resident marine biologist",
+    "src": "https://theozencollection.com/bolifushi/en/sustainability"
+   }
+  ],
+  "totals": {
+   "villas": 90,
+   "villa_categories": 8,
+   "island": "Bolifushi Island, South Male Atoll; island size not stated",
+   "note": "90 villas and RESERVE in eight categories per brochure (Earth Pool Villa Sunrise and Sunset shown as two categories on the website, so 9 there). Unit counts: Earth Pool Villa 31, Ocean Pool Suite 23, Ocean Pool Suite with Slide 16, Earth Pool Pavilion 5, Earth Pool RESERVE 2BR 6, Ocean Pool RESERVE with Slide 7, Earth Pool RESERVE 3BR 1, Royal RESERVE 1 (= 90; 15 RESERVE units). Every villa has a private pool. Brochure: 'five speciality restaurants, an all-day dining eatery and three bars'.",
+   "src": "https://theozencollection.com/bolifushi/en",
+   "src_2": "https://toc-ucmsapi.theozencollection.com/TOC/images/pdflinkcf9210df-da32-448d-a5ad-6fd87831a26efile.pdf.pdf"
+  }
+ },
+ "lux-south-ari-atoll": {
+  "villas": [
+   {
+    "name": "Beach Pavilion",
+    "size_m2": 60,
+    "size_note": "60 sqm as stated; 22 units per factsheet",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Compact beach hut with a private terrace and indoor bathtub.",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/villas/beach-pavilion",
+    "occupancy_note": "2 adults + 1 infant, child or teen"
+   },
+   {
+    "name": "Beach Villa",
+    "size_m2": 95,
+    "size_note": "95 sqm as stated; 31 units per factsheet",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa with a private terrace and standalone bathtub.",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/villas/beach-villa",
+    "occupancy_note": "3 adults, or 2 adults + 1 infant, 2 children or 2 teens"
+   },
+   {
+    "name": "Beach Pool Villa",
+    "size_m2": 116,
+    "size_note": "116 sqm as stated; 12 units per factsheet",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach bungalow with a plunge pool on the deck and standalone bathtub.",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/villas/beach-pool-villa",
+    "pool_note": "private plunge pool (size not stated)",
+    "occupancy_note": "2 adults + 1 infant, child or teen"
+   },
+   {
+    "name": "Beachfront Infinity Pool Villa",
+    "size_m2": 136,
+    "size_note": "136 sqm as stated; 14 units per factsheet. A Nov 2023 press release launched ten 136 sqm 'Romantic Beach Pool Villas' with infinity pools, possibly the same or a related category (not confirmed)",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront villa with private infinity pool and standalone bathtub.",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/villas/beachfront-infinity-pool-villa",
+    "pool_note": "private infinity pool (size not stated)",
+    "occupancy_note": "factsheet: 3 adults or 2 adults + 2 teens / 2 children / 1 infant; villas page says up to 3 adults"
+   },
+   {
+    "name": "Temptation Beach Pool Villa",
+    "size_m2": 206,
+    "size_note": "206 sqm as stated; 1 unit per factsheet",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa with pool and beach access, newest beach category.",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/villas/temptation-beach-pool-villa",
+    "pool_note": "private pool (size not stated)",
+    "occupancy_note": "2 adults + 1 infant, 2 children or 2 teens"
+   },
+   {
+    "name": "Family Beach Pavilion",
+    "size_m2": 120,
+    "size_note": "120 sqm as stated; 6 units per factsheet",
+    "private_pool": false,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two connected beach bungalows with separate entrances.",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/villas/family-beach-pavilion",
+    "occupancy_note": "4 adults + 2 infants/children/teens"
+   },
+   {
+    "name": "Family Lagoon Pavilion",
+    "size_m2": 130,
+    "size_note": "130 sqm as stated; 6 units per factsheet",
+    "private_pool": false,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two interconnecting rooms with a private terrace and indoor bathtub (villas page lists direct beach access).",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/villas/family-lagoon-pavilion",
+    "occupancy_note": "4 adults + 2 infants/children/teens"
+   },
+   {
+    "name": "Water Villa",
+    "size_m2": 98,
+    "size_note": "98 sqm as stated; 38 units per factsheet",
+    "private_pool": false,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with deck, catamaran net and bathtub with a view.",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/villas/water-villa",
+    "occupancy_note": "3 adults, or 2 adults + 1 infant, 2 children or 2 teens"
+   },
+   {
+    "name": "Overwater Infinity Pool Villa",
+    "size_m2": 110,
+    "size_note": "110 sqm as stated; 46 units per factsheet",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Couples' villa on stilts with infinity pool, deck and home theatre.",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/villas/romantic-pool-water-villa",
+    "pool_note": "private infinity pool (size not stated)",
+    "occupancy_note": "factsheet: 2 adults + 1 teen, child or infant; villas page says 2 adults"
+   },
+   {
+    "name": "Temptation Pool Water Villa",
+    "size_m2": 220,
+    "size_note": "220 sqm as stated; 3 units per factsheet",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with infinity pool, jacuzzi and sunbeds.",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/villas/temptation-pool-water-villa",
+    "pool_note": "14 m private pool plus jacuzzi",
+    "occupancy_note": "factsheet: 2 adults + 1 infant, child or teen; villas page says up to 2 adults"
+   },
+   {
+    "name": "LUX* Villa",
+    "size_m2": 360,
+    "size_note": "360 sqm as stated; 1 unit per factsheet",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Presidential-style overwater villa with glass-floor living area, terrace infinity pool and butler service.",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/villas/lux-villa",
+    "pool_note": "infinity pool on the terrace (size not stated)",
+    "occupancy_note": "2 adults + 1 infant, child or teen; setting inferred from direct lagoon access and glass floor"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "MIXE",
+    "cuisine": "International / global",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "breakfast 07:00-10:30, dinner 18:30-22:00",
+    "setting": "main restaurant with sand floor",
+    "description": "Main buffet restaurant (included in All-Inclusive breakfast).",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/restaurants-bars/mixe",
+    "src_2": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+   },
+   {
+    "name": "East Market",
+    "cuisine": "South-East Asian, night-market style",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "breakfast 07:00-10:30, dinner 18:30-22:00",
+    "setting": "overwater",
+    "description": "Asian restaurant with a wide range of dishes and cooking methods.",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/restaurants-bars/east-market",
+    "src_2": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+   },
+   {
+    "name": "Senses Restaurant",
+    "cuisine": "Indian and Middle Eastern fusion",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch 12:00-15:00, dinner 18:30-22:00",
+    "setting": "at the edge of the infinity pool by the sea",
+    "description": "Restaurant within the Senses pool complex.",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/restaurants-bars/senses",
+    "src_2": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+   },
+   {
+    "name": "Allegria",
+    "cuisine": "Italian",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 18:30-22:00",
+    "setting": "open kitchen (location not stated)",
+    "description": "Italian restaurant where guests can watch the chefs at work; not in the All-Inclusive (dining credit applies).",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/restaurants-bars",
+    "src_2": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+   },
+   {
+    "name": "Umami",
+    "cuisine": "Modern Japanese",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 18:30-22:00",
+    "setting": "not stated",
+    "description": "Japanese restaurant highlighting a range of techniques and textures; not in the All-Inclusive (dining credit applies).",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/restaurants-bars",
+    "src_2": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+   },
+   {
+    "name": "Beach Rouge",
+    "cuisine": "Mediterranean",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "10:30-00:00; lunch 12:00-15:00, dinner 18:30-22:00",
+    "setting": "beach club",
+    "description": "Beach club and restaurant for eating, drinking and socialising.",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/restaurants-bars",
+    "src_2": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+   },
+   {
+    "name": "Senses Lounge & Bar",
+    "cuisine": "Food and cocktails",
+    "meals": [
+     "light meals"
+    ],
+    "hours": "09:00-00:00",
+    "setting": "poolside at the infinity pool by the sea",
+    "description": "Lounge and bar of the Senses complex.",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/restaurants-bars/senses",
+    "src_2": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+   },
+   {
+    "name": "Lagoon Bar",
+    "cuisine": "Beach bar, reggae vibe; lunch menu",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "10:30-17:00; lunch 12:00-15:00",
+    "setting": "beachfront near reception and the water sports centre, sunrise side",
+    "description": "Sociable beach bar.",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/restaurants-bars/lagoon-bar",
+    "src_2": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+   },
+   {
+    "name": "Veli Pool Bar",
+    "cuisine": "Poolside drinks and light bites",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "09:00-17:00; lunch 12:00-15:00",
+    "setting": "poolside with water views",
+    "description": "Pool bar for drinks and light lunches.",
+    "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/restaurants-bars",
+    "src_2": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+   },
+   {
+    "name": "East Bar",
+    "cuisine": "Bar",
+    "meals": [],
+    "hours": "17:00-00:00",
+    "setting": "overwater",
+    "description": "Overwater bar at East Market.",
+    "src": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+   },
+   {
+    "name": "Café LUX*",
+    "cuisine": "In-house roasted coffee and pastries",
+    "meals": [
+     "light meals"
+    ],
+    "hours": "06:00-18:00",
+    "setting": "at the heart of the resort",
+    "description": "Coffee shop.",
+    "src": "https://luxresorts.com/en/maldives/hotel/luxsouthariatoll/restaurants-bars/cafe-lux",
+    "src_2": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+   },
+   {
+    "name": "ICI",
+    "cuisine": "Ice-cream parlour",
+    "meals": [],
+    "hours": "10:30-17:00",
+    "setting": "not stated",
+    "description": "Ice-cream parlour (included in All-Inclusive).",
+    "src": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+   },
+   {
+    "name": "In-Villa Dining",
+    "cuisine": "Not stated",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "24 hours",
+    "setting": "in the villa",
+    "description": "Round-the-clock in-villa dining; excluded from all meal plans.",
+    "src": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+   }
+  ],
+  "dress_code": {
+   "note": "not stated on the official pages read (the factsheet only requires sports attire and shoes in the gym)",
+   "src": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+  },
+  "meal_plans": {
+   "offered": [
+    "Bed & Breakfast",
+    "Half Board",
+    "Full Board",
+    "All-Inclusive",
+    "Premium All-Inclusive"
+   ],
+   "notes": "All-Inclusive: buffet breakfast at MIXE and East Market; a la carte lunch at Senses, Veli Pool Bar, Lagoon Bar and Beach Rouge; a la carte dinner at Senses and Beach Rouge; broad drinks list (beers, wines, sparkling, cocktails, spirits) in all outlets during opening hours; daily replenished minibar; ICI ice cream; Cafe LUX* coffee; some wellness classes and spa wet-area access; non-motorised water sports and scheduled house-reef snorkelling. A dining credit applies at Umami and Allegria. Excluded: in-villa dining, premium drinks and signature dishes, diving, motorised water sports, excursions, laundry, special dinners. All guests in a villa must share one plan; plans can be upgraded during the stay. Premium All-Inclusive exists (separate PDF, not read).",
+   "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll",
+   "src_2": "https://aip.theluxcollective.com/LSAA/LSAA_AI_EN.pdf"
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "speedboat (not recommended)"
+   ],
+   "duration_min": 25,
+   "duration_note": "about 25 minutes by seaplane from Male; speedboat 3 to 4 hours depending on weather, which the resort advises against",
+   "notes": "Guests are met in the Velana airport arrival hall and taken to the LUX* Lounge. Distance not stated.",
+   "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll",
+   "src_2": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+  },
+  "house_reef": {
+   "description": "Resort sits in the South Ari Marine Protected Area, known for year-round whale sharks. Scheduled house-reef snorkelling trips (weather and tide permitting) are included in All-Inclusive; marine biology team runs guided snorkels and evening talks. Seagrass is managed in guest swimming areas. Distance from shore not stated.",
+   "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll",
+   "src_2": "https://aip.theluxcollective.com/LSAA/LSAA_AI_EN.pdf"
+  },
+  "dive_centre": {
+   "operator": "on-site Water Sports / Diving Centre (operator name not stated)",
+   "courses": [
+    "PADI training and certification at all levels",
+    "beginner lessons from age 8",
+    "Bubble Maker (kids)",
+    "virtual reality diving for guests not confident in deep water"
+   ],
+   "sites": [
+    "over 50 dive sites in South Ari",
+    "Kuda Rah Thila",
+    "whale shark excursions"
+   ],
+   "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll",
+   "src_2": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+  },
+  "kids_club": {
+   "name": "PLAY",
+   "ages": "3-11",
+   "hours": "09:00-19:00",
+   "teen_club": "teens have their own daily programme (name not stated; factsheet defines teens as 12-17)",
+   "babysitting": "available from age 1 for a supplement",
+   "features": [
+    "children's spa treatment menu at LUX* Me Spa",
+    "Bubble Maker diving course with coral planting",
+    "family pavilions with two bedrooms"
+   ],
+   "src": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf",
+   "src_2": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll"
+  },
+  "spa_gym": {
+   "spa_name": "LUX* Me Spa",
+   "facilities": [
+    "15 spa villas including 4 overwater treatment villas",
+    "sauna, hammam and plunge pools",
+    "sea-view relaxation area and yoga grove",
+    "manicure/pedicure and hair/bridal studio; boutique",
+    "open 09:00-20:00, ages 16+"
+   ],
+   "gym": true,
+   "gym_note": "Fitness Centre open 06:00-20:00 with Technogym equipment; sports attire and shoes required",
+   "gym_src": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf",
+   "yoga": "yoga grove at the spa; yoga and sound-bath experience listed",
+   "src": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+  },
+  "sustainability": [
+   {
+    "programme": "Green Globe certification (working towards EarthCheck)",
+    "src": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_Sustainability_EN.pdf"
+   },
+   {
+    "programme": "Weekly coral planting workshops and coral frame adoption",
+    "src": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_Sustainability_EN.pdf"
+   },
+   {
+    "programme": "Floating solar array (Swimsol) plus rooftop panels, up to 30% of energy on sunny days; extension planned for 2025",
+    "src": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_Sustainability_EN.pdf"
+   },
+   {
+    "programme": "Single-use plastics removed; on-site water plant with glass bottling",
+    "src": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_Sustainability_EN.pdf"
+   },
+   {
+    "programme": "Marine Biology team collecting whale shark, manta and turtle data; partnerships with Maldives Whale Shark Research Programme, Olive Ridley Project and Manta Trust",
+    "src": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_Sustainability_EN.pdf"
+   },
+   {
+    "programme": "Keen on Green plant-based menus; herb garden",
+    "src": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_Sustainability_EN.pdf"
+   },
+   {
+    "programme": "Zero-waste weddings; JunkArt Studio; Tree of Wishes donations to a Male children's home",
+    "src": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_Sustainability_EN.pdf"
+   },
+   {
+    "programme": "Group commitments: 1.5C Business Ambition Pledge / Science Based Targets; Tread Lightly guest contribution",
+    "src": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_Sustainability_EN.pdf"
+   }
+  ],
+  "totals": {
+   "villas": 193,
+   "villa_categories": 11,
+   "island": "Dhidhoofinolhu, South Ari Atoll (South Ari Marine Protected Area); 'two miles of beach'; land area not stated",
+   "note": "CONFLICT: resort page says 193 villas and pavilions in 10 categories; villas page lists 11 categories; factsheet unit counts sum to 180 (Beach Pavilion 22, Family Beach Pavilion 6, Family Lagoon Pavilion 6, Beach Villa 31, Beachfront Infinity Pool Villa 14, Beach Pool Villa 12, Water Villa 38, Overwater Infinity Pool Villa 46, Temptation Pool Water Villa 3, LUX* Villa 1, Temptation Beach Pool Villa 1) and states 77 with a private pool. Resort page: eight restaurants and five bars. Island name Dhidhoofinolhu comes from OTA listings, not read on an official page - verify.",
+   "src": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll",
+   "src_2": "https://factsheets.theluxcollective.com/LRH/maldives/luxsouthariatoll/LUXSouthAriAtoll_EN.pdf"
+  }
+ },
+ "w-maldives": {
+  "villas": [
+   {
+    "name": "Escape Beach Villa",
+    "size_m2": null,
+    "size_note": "size not stated on marriott.com; unit count not stated",
+    "private_pool": null,
+    "max_occupancy": null,
+    "bedrooms": null,
+    "setting": "beach",
+    "description": "Beach villa on the sand; Beach Villas are described as a private basecamp steps from the sand with a private pool.",
+    "src": "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/rooms/overview/",
+    "pool_note": "group description of Beach Villas mentions a private pool; not confirmed per category",
+    "occupancy_note": "not stated (bedroom count and occupancy not published per category)"
+   },
+   {
+    "name": "Superior Overwater Villa",
+    "size_m2": null,
+    "size_note": "size not stated on marriott.com",
+    "private_pool": null,
+    "max_occupancy": null,
+    "bedrooms": null,
+    "setting": "overwater",
+    "description": "Overwater villa with direct lagoon access.",
+    "src": "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/rooms/overview/",
+    "pool_note": "Overwater Villas group text mentions private pools; not confirmed for this category",
+    "occupancy_note": "not stated (bedroom count and occupancy not published per category)"
+   },
+   {
+    "name": "Premier Overwater Villa",
+    "size_m2": null,
+    "size_note": "size not stated on marriott.com",
+    "private_pool": null,
+    "max_occupancy": null,
+    "bedrooms": null,
+    "setting": "overwater",
+    "description": "Overwater villa with 'upgraded perks'.",
+    "src": "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/rooms/overview/",
+    "occupancy_note": "not stated (bedroom count and occupancy not published per category)"
+   },
+   {
+    "name": "Supreme Overwater Villa",
+    "size_m2": null,
+    "size_note": "size not stated on marriott.com",
+    "private_pool": true,
+    "max_occupancy": null,
+    "bedrooms": null,
+    "setting": "overwater",
+    "description": "Overwater villa with private pool and expansive deck, 'made to share'.",
+    "src": "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/rooms/overview/",
+    "occupancy_note": "not stated (bedroom count and occupancy not published per category)"
+   },
+   {
+    "name": "Oasis Overwater Two-Bedroom Villa",
+    "size_m2": 492,
+    "size_note": "492 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Overwater two-king-bedroom villa with separate living and dining spaces, private pool and overwater cabana.",
+    "src": "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/rooms/villas/",
+    "occupancy_note": "up to 6 adults"
+   },
+   {
+    "name": "Oasis Beach Two-Bedroom Villa with Slide",
+    "size_m2": 376,
+    "size_note": "376 sqm per overview page and fact sheet (not stated on the villas page)",
+    "private_pool": true,
+    "max_occupancy": null,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Beachfront two-bedroom villa with private pool, a slide from the upper deck into the pool, foosball table and outdoor dining.",
+    "src": "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/rooms/villas/",
+    "src_2": "https://marriott.com/hotels/fact-sheet/travel/mlewh-w-maldives",
+    "occupancy_note": "max occupancy not stated; beds 1 king and 2 queen (fact sheet)"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "KITCHEN",
+    "cuisine": "International",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daily 07:00-10:30, 12:00-15:00, 18:00-22:00",
+    "setting": "all-day bistro with open kitchen",
+    "description": "All-day dining bistro; dress code smart casual.",
+    "src": "https://marriott.com/en-us/hotels/mlewh-w-maldives/dining"
+   },
+   {
+    "name": "FISH",
+    "cuisine": "Seafood",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:30-22:00; listed as open on selected days of the week",
+    "setting": "overwater",
+    "description": "Overwater seafood restaurant; dress code smart casual.",
+    "src": "https://marriott.com/en-us/hotels/mlewh-w-maldives/dining"
+   },
+   {
+    "name": "FIRE",
+    "cuisine": "Grill and charcoal",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:30-22:00; listed as open on selected days of the week",
+    "setting": "beachfront, sand underfoot",
+    "description": "Jungle-meets-beach grill; dress code smart casual.",
+    "src": "https://marriott.com/en-us/hotels/mlewh-w-maldives/dining"
+   },
+   {
+    "name": "WET Deck",
+    "cuisine": "Mediterranean; light mains, wood-fired pizza, salads, burgers, Asian dishes",
+    "meals": [
+     "lunch",
+     "light meals"
+    ],
+    "hours": "daily 11:00-23:00",
+    "setting": "poolside, swim-up pool bar and lounge",
+    "description": "Part swim-up bar, part poolside lounge; dress code casual.",
+    "src": "https://marriott.com/en-us/hotels/mlewh-w-maldives/dining"
+   },
+   {
+    "name": "SIP",
+    "cuisine": "Cocktail bar with Nikkei bites (Peruvian atmosphere)",
+    "meals": [
+     "light meals"
+    ],
+    "hours": "daily 17:30-23:30",
+    "setting": "overwater, sunset views",
+    "description": "Overwater cocktail bar open every evening until late; dress code casual.",
+    "src": "https://marriott.com/en-us/hotels/mlewh-w-maldives/dining"
+   },
+   {
+    "name": "Gaathafushi private island & In-Villa Dining",
+    "cuisine": "Private romantic dinners; 24-hour room service",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "room service 24 hours; Gaathafushi on request",
+    "setting": "Gaathafushi castaway island minutes from the resort; in the villa",
+    "description": "Private island dining on Gaathafushi and round-the-clock in-villa dining.",
+    "src": "https://marriott.com/hotels/fact-sheet/travel/mlewh-w-maldives"
+   }
+  ],
+  "dress_code": {
+   "note": "Per outlet on the dining page: smart casual at KITCHEN, FISH and FIRE; casual at WET Deck and SIP.",
+   "src": "https://marriott.com/en-us/hotels/mlewh-w-maldives/dining"
+  },
+  "meal_plans": {
+   "offered": [],
+   "notes": "No standing meal plans are described on the official pages read. KITCHEN breakfast is stated as available for a fee (FAQ on dining page). A Christmas/New Year promotion for 4+ nights included full board; a 'Half Board Matters' offer page exists but its fetched content did not describe inclusions.",
+   "src": "https://marriott.com/en-us/hotels/mlewh-w-maldives/dining",
+   "src_2": "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/overview/"
+  },
+  "transfer": {
+   "types": [
+    "seaplane (mandatory, round trip)"
+   ],
+   "duration_min": null,
+   "duration_note": "flight time not stated on marriott.com; Velana International Airport is about 57 km away",
+   "notes": "Round-trip seaplane transfers are mandatory and managed by the resort; outside speedboat services are not permitted for arrivals, departures or excursions.",
+   "src": "https://marriott.com/hotels/fact-sheet/travel/mlewh-w-maldives",
+   "src_2": "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/overview/"
+  },
+  "house_reef": {
+   "description": "House reef with reef sharks, turtles, tuna and corals; Fesdu shipwreck nearby; dives and snorkels led by an in-house marine biologist; W Marine biology station; free snorkelling gear, beginner/advanced and night snorkelling sessions. Distance from shore not stated.",
+   "src": "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/experiences/"
+  },
+  "dive_centre": {
+   "operator": "DOWN UNDER Dive Center (in-house), alongside WAVE watersports",
+   "courses": [
+    "PADI Open Water",
+    "PADI Advanced Open Water",
+    "PADI Rescue Diver",
+    "PADI Divemaster",
+    "specialties: wreck, nitrox, underwater photography, night, deep"
+   ],
+   "sites": [
+    "House reef",
+    "Fesdu wreck",
+    "Halaveli wreck",
+    "Maaya Thila",
+    "Fishhead",
+    "Malhoss Thila",
+    "Himendhoo Thila",
+    "Hammerhead Shark Point (about one hour by boat)",
+    "Fotteyo Kandu (Vaavu)",
+    "Banana Reef (North Male)"
+   ],
+   "src": "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/experiences/"
+  },
+  "kids_club": {
+   "name": "not stated (no kids club described)",
+   "ages": "children accepted (seaplane child fares for ages 2-11); minimum check-in age 18",
+   "hours": "not stated",
+   "teen_club": "not stated",
+   "babysitting": "not stated",
+   "features": [
+    "no kids club or children's programme described on the official pages read"
+   ],
+   "src": "https://marriott.com/hotels/fact-sheet/travel/mlewh-w-maldives"
+  },
+  "spa_gym": {
+   "spa_name": "AWAY Spa",
+   "facilities": [
+    "overwater spa with private treatment rooms (number not stated)"
+   ],
+   "gym": true,
+   "gym_note": "FIT fitness centre overlooking the Indian Ocean, complimentary, described as available any time; cardio machines, free weights, strength and weight machines",
+   "gym_src": "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/experiences/",
+   "yoga": "not stated",
+   "src": "https://marriott.com/hotels/fact-sheet/travel/mlewh-w-maldives"
+  },
+  "sustainability": [
+   {
+    "programme": "Green Globe certification",
+    "src": "https://marriott.com/hotels/fact-sheet/travel/mlewh-w-maldives"
+   },
+   {
+    "programme": "Published footprint: 261.00 kg carbon and 7,147.30 litres water per room night",
+    "src": "https://marriott.com/hotels/fact-sheet/travel/mlewh-w-maldives"
+   },
+   {
+    "programme": "Guest room recycling; stated focus on waste reduction, reef conservation and local sourcing",
+    "src": "https://marriott.com/hotels/fact-sheet/travel/mlewh-w-maldives"
+   },
+   {
+    "programme": "W Marine biology station with resident marine biologist and guest education",
+    "src": "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/experiences/"
+   }
+  ],
+  "totals": {
+   "villas": 77,
+   "villa_categories": 6,
+   "island": "Fesdu Island, North Ari Atoll; island size not stated",
+   "note": "77 'reimagined' villas after full renovation (reopened 2025 per Marriott News headline). Per-category counts and most sizes are not published on marriott.com. Dining page says 'three restaurants and two bar concepts' (KITCHEN, FISH, FIRE + SIP, WET Deck).",
+   "src": "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/rooms/overview/",
+   "src_2": "https://marriott.com/hotels/fact-sheet/travel/mlewh-w-maldives"
+  }
  }
 }

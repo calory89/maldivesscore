@@ -414,3 +414,32 @@ def atolls_index():
 _orig_vs_index = vs_index
 def vs_index(pairs):
     return _inject_before_foot(_orig_vs_index(pairs), facts_box([], "📑 How every head-to-head is decided", lead=f'{len(pairs)} match-ups, one set of rules: higher MaldivesScore wins, 0–1 points is a near tie, 2–4 a close call, 5+ a clear winner — <a href="/methodology/#vs">full rules</a>.'))
+
+# ===== Batch 24 (ROADMAP 96): worked example per sub-score on /methodology/ =====
+def _worked_example():
+    import json as _j
+    try: FX = _j.load(open("facts.json"))
+    except Exception: FX = {}
+    r = next((x for x in sorted(RESORTS, key=lambda x: -x["score"]) if x["slug"] in FX), None)
+    if not r: return ""
+    f = FX[r["slug"]]; tot = f.get("totals") or {}; sg = f.get("spa_gym") or {}; kc = f.get("kids_club") or {}
+    ev = {
+        "villas": f"{len(f.get('villas') or [])} villa categories on the official site" + (f", {tot['villas']} villas in total" if tot.get("villas") else "") + f"; {sum(1 for v in f.get('villas') or [] if v.get('private_pool'))} categories with a private pool.",
+        "reef": ((f.get("house_reef") or {}).get("description") or "House reef as described by the resort.")[:220],
+        "dining": f"{len(f.get('restaurants') or [])} restaurants and bars listed by name on the official site.",
+        "fitness": "; ".join(x for x in [sg.get("spa_name") and f"Spa: {sg['spa_name']}", (sg.get("gym_note") or "")[:120], (sg.get("yoga") or "")[:120]] if x),
+        "service": "Editorial judgement from the resort's service model and Booking.com guest feedback" + (f" (guest score {BK[r['slug']]['score']:.1f})" if BK.get(r['slug'], {}).get('score') else "") + ".",
+        "value": f"Price tier {TIER_TXT[r['tier']]} weighed against what is included; dated Booking.com price snapshots, never invented prices.",
+        "family": (f"Kids' club: {kc.get('name')}, ages {kc.get('ages', 'not stated')}." if kc.get("name") else "Kids' facilities as described by the resort."),
+    }
+    rows = "".join(f'<tr><th scope="row">{LABELS[k]}</th><td>{r["s"][k]}/10</td><td>× {int(w*100)}%</td><td>{r["s"][k]*w:.2f}</td><td>{E(ev.get(k, ""))}</td></tr>' for k, w in WEIGHTS.items())
+    t = sum(r["s"][k]*w for k, w in WEIGHTS.items())
+    return (f'<h2 id="worked">Worked example: {E(r["name"])}</h2><p>How one real score is built, criterion by criterion. The sub-score is our editorial judgement; the right-hand column is the official evidence it rests on (from <a href="/resorts/{r["slug"]}/">{E(r["name"])}</a>&#39;s own website, checked 30 November 2026).</p>'
+            f'<div style="overflow-x:auto"><table class="cmptable"><caption class="sr">Worked score example</caption><thead><tr><th scope="col">Criterion</th><th scope="col">Sub-score</th><th scope="col">Weight</th><th scope="col">Points</th><th scope="col">Evidence</th></tr></thead><tbody>{rows}</tbody>'
+            f'<tfoot><tr><th scope="row">Total</th><td colspan="2"></td><td><b>{t:.2f}</b></td><td>× 10 = {t*10:.1f}, rounded to <b>{r["score"]}/100</b>.</td></tr></tfoot></table></div>'
+            f'<p class="muted">Every resort page has the same table under “How this review was built”.</p>')
+
+_b24_meth = methodology
+def methodology():
+    h = _b24_meth()
+    return h.replace('<h2 id="allscores">', _worked_example() + '<h2 id="allscores">', 1)

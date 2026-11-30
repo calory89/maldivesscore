@@ -1,0 +1,633 @@
+{
+ "marine": [
+  {
+   "topic": "mantas",
+   "fact": "The reef manta ray (Mobula alfredi) is the common Maldivian species, with adults averaging 3–3.5 m across; unlike stingrays, mantas have no stinging barb.",
+   "src": "https://visitmaldives.com/en/experience/encounters-with-the-majestic-manta-rays-101"
+  },
+  {
+   "topic": "mantas",
+   "fact": "The Manta Trust's Maldivian Manta Ray Project has identified over 4,300 individual reef mantas and estimates the population at about 5,000, the largest known reef manta population in the world.",
+   "src": "https://www.mantatrust.org/maldives"
+  },
+  {
+   "topic": "mantas",
+   "fact": "Reef mantas are year-round residents that move around the atolls as the monsoons change, following shifts in zooplankton.",
+   "src": "https://www.mantatrust.org/maldives"
+  },
+  {
+   "topic": "mantas",
+   "fact": "In Raa Atoll mantas are found on the west side (e.g. Sola Corner) in the northeast season, December–April, and on the east side (e.g. Kottefaru, Vandhoo) in the southwest season, May–November.",
+   "src": "https://visitmaldives.com/en/experience/encounters-with-the-majestic-manta-rays-101"
+  },
+  {
+   "topic": "mantas",
+   "fact": "In South Ari Atoll, Mahibadhoo Manta Point on the east side is the spot from June to November, while Rangali Madivaru on the west side is the spot from January to May.",
+   "src": "https://visitmaldives.com/en/experience/encounters-with-the-majestic-manta-rays-101"
+  },
+  {
+   "topic": "mantas",
+   "fact": "In North Malé Atoll, Lankan Manta Point is a diver site from May to November, and Rasfari North is used by snorkellers from December to April.",
+   "src": "https://visitmaldives.com/en/experience/encounters-with-the-majestic-manta-rays-101"
+  },
+  {
+   "topic": "mantas",
+   "fact": "The larger giant (oceanic) manta ray, Mobula birostris, makes seasonal visits to the Maldives from March to May.",
+   "src": "https://visitmaldives.com/en/experience/encounters-with-the-majestic-manta-rays-101"
+  },
+  {
+   "topic": "mantas",
+   "fact": "Hanifaru Bay in Baa Atoll hosts feeding gatherings of hundreds of mantas during the southwest monsoon, when lunar tides trap plankton-rich water in the bay.",
+   "src": "https://visitmaldives.com/en/experience/encounters-with-the-majestic-manta-rays-101"
+  },
+  {
+   "topic": "mantas",
+   "fact": "More than 200 manta rays have been observed in Hanifaru Bay during a single feeding event, and feeding is most intense around high tide.",
+   "src": "https://www.cms.int/sites/default/files/publication/%27Investigating%20Tourism%20at%20Hanifaru%20Bay%20marine%20protected%20area%2C%20Maldives%27%20Katie%20Brooks%20%282010%29.pdf"
+  },
+  {
+   "topic": "mantas",
+   "fact": "Hanifaru was declared a Marine Protected Area in June 2009, and Baa Atoll became a UNESCO Biosphere Reserve in 2011.",
+   "src": "https://www.mantatrust.org/maldives"
+  },
+  {
+   "topic": "mantas",
+   "fact": "Scuba diving and fishing are banned in Hanifaru Bay; snorkelling is allowed only under guidelines with certified Hanifaru guides.",
+   "src": "https://www.cms.int/sites/default/files/publication/Elasmobranch%20Tourism_Factsheets_Hanifaru%20Bay.pdf"
+  },
+  {
+   "topic": "mantas",
+   "fact": "Hanifaru access is capped at 80 snorkellers and 5 boats in the bay at one time, with one certified guide per 10 snorkellers, and rangers have patrolled the bay almost daily since 2015.",
+   "src": "https://www.cms.int/sites/default/files/publication/Elasmobranch%20Tourism_Factsheets_Hanifaru%20Bay.pdf"
+  },
+  {
+   "topic": "mantas",
+   "fact": "Since 2014 all ray species, including manta and devil rays, are on the Maldivian national protected species list.",
+   "src": "https://www.mantatrust.org/maldives"
+  },
+  {
+   "topic": "mantas",
+   "fact": "The Manta Trust code of conduct asks swimmers never to come within 3 m of a manta, never to chase or touch one, and to let the manta approach them.",
+   "src": "https://visitmaldives.com/en/experience/encounters-with-the-majestic-manta-rays-101"
+  },
+  {
+   "topic": "whalesharks",
+   "fact": "Whale sharks can be seen year-round in the South Ari Marine Protected Area, which was established in 2009.",
+   "src": "https://visitmaldives.com/en/experience/fantastic-gentle-giants-and-where-to-find-them"
+  },
+  {
+   "topic": "whalesharks",
+   "fact": "South Ari has whale sharks all year, with the highest numbers from August to November.",
+   "src": "https://visitmaldives.com/en/experience/fantastic-gentle-giants-and-where-to-find-them"
+  },
+  {
+   "topic": "whalesharks",
+   "fact": "The South Ari aggregation is about 91% male and mostly juveniles, and MWSRP believes the area serves as a secondary nursery.",
+   "src": "https://visitmaldives.com/en/experience/qa-with-mwsrp"
+  },
+  {
+   "topic": "whalesharks",
+   "fact": "The Maldives Whale Shark Research Programme database holds 647 identified whale sharks, 301 of them re-sighted at least twice.",
+   "src": "https://visitmaldives.com/en/experience/qa-with-mwsrp"
+  },
+  {
+   "topic": "whalesharks",
+   "fact": "The Maldives banned the fishing of whale sharks in June 1995; their local name is fehurihi.",
+   "src": "https://visitmaldives.com/en/experience/fantastic-gentle-giants-and-where-to-find-them"
+  },
+  {
+   "topic": "whalesharks",
+   "fact": "The whale shark code of conduct: don't touch, stay at least 3 m from the body and 4 m from the tail, never block the shark's path, and keep noise down; no flash photography.",
+   "src": "https://visitmaldives.com/en/experience/fantastic-gentle-giants-and-where-to-find-them"
+  },
+  {
+   "topic": "whalesharks",
+   "fact": "Boat strikes are a major threat to whale sharks in busy South Ari tourist waters, according to MWSRP.",
+   "src": "https://visitmaldives.com/en/experience/qa-with-mwsrp"
+  },
+  {
+   "topic": "turtles",
+   "fact": "Five of the world's seven sea turtle species occur in the Maldives; green and hawksbill turtles are the ones commonly seen.",
+   "src": "https://visitmaldives.com/en/experience/encounters-with-the-ancient-sea-turtles-in-the-maldives"
+  },
+  {
+   "topic": "turtles",
+   "fact": "Hawksbills are the turtle most often seen in the water but rarely nest; green turtles make up most nesting activity.",
+   "src": "https://oliveridleyproject.org/blog/shifting-sands-what-our-new-study-reveals-about-sea-turtle-nesting-in-the-maldives/"
+  },
+  {
+   "topic": "turtles",
+   "fact": "Green turtle nesting peaks June to August but can happen at any time of year.",
+   "src": "https://oliveridleyproject.org/blog/shifting-sands-what-our-new-study-reveals-about-sea-turtle-nesting-in-the-maldives/"
+  },
+  {
+   "topic": "turtles",
+   "fact": "Olive ridley nesting has now been officially recorded in the Maldives for the first time (14 nests, all by solitary nesters).",
+   "src": "https://oliveridleyproject.org/blog/shifting-sands-what-our-new-study-reveals-about-sea-turtle-nesting-in-the-maldives/"
+  },
+  {
+   "topic": "turtles",
+   "fact": "Hawksbills are Critically Endangered and green turtles Endangered on the Maldives National Red List.",
+   "src": "https://visitmaldives.com/en/experience/encounters-with-the-ancient-sea-turtles-in-the-maldives"
+  },
+  {
+   "topic": "turtles",
+   "fact": "The Olive Ridley Project has photo-identified over 5,500 individual sea turtles in the Maldives, using the unique facial scale pattern on each side of the head.",
+   "src": "https://visitmaldives.com/en/experience/11-questions-with-the-olive-ridley-project"
+  },
+  {
+   "topic": "dolphins",
+   "fact": "Around 23 cetacean species have been recorded in Maldivian waters, and spinner dolphins are the most frequently seen and the main attraction of dolphin-watching trips.",
+   "src": "https://journal.iwc.int/index.php/jcrm/article/view/579"
+  },
+  {
+   "topic": "dolphins",
+   "fact": "In a 1990–2002 study, spinner dolphins made up 35% of all cetacean sightings; they entered the atolls in the early morning and left in the late afternoon.",
+   "src": "https://journal.iwc.int/index.php/jcrm/article/view/745"
+  },
+  {
+   "topic": "other",
+   "fact": "Blue whales were recorded in the Maldives only between November and April in a 1990–2002 study.",
+   "src": "https://journal.iwc.int/index.php/jcrm/article/view/745"
+  },
+  {
+   "topic": "bioluminescence",
+   "fact": "Bioluminescence is light produced by a living organism through a chemical reaction.",
+   "src": "https://oceanservice.noaa.gov/facts/biolum.html"
+  },
+  {
+   "topic": "bioluminescence",
+   "fact": "The glowing 'sea of stars' on Maldivian beaches is caused by microscopic dinoflagellate plankton that emit blue light when disturbed, for example by waves.",
+   "src": "https://visitmaldives.com/en/experience/the-sea-of-stars-in-the-sunny-side-of-life"
+  },
+  {
+   "topic": "bioluminescence",
+   "fact": "Bioluminescent plankton blooms cannot be predicted or guaranteed; their appearance depends on water temperature, salinity, tides and nutrients.",
+   "src": "https://visitmaldives.com/en/experience/the-sea-of-stars-in-the-sunny-side-of-life"
+  },
+  {
+   "topic": "bioluminescence",
+   "fact": "Fluorescent night dives are different from bioluminescence: divers use blue or UV torches to make corals, anemones and nudibranchs glow.",
+   "src": "https://visitmaldives.com/en/experience/the-enchanting-experience-of-fluorescent-night-diving"
+  },
+  {
+   "topic": "sharks",
+   "fact": "Alimatha Jetty in Vaavu Atoll is a shallow (about 1–8 m) night-dive site known for nurse sharks, most active from about 17:30 to 20:00.",
+   "src": "https://www.padi.com/dive-site/maldives/alimatha-jetty/"
+  },
+  {
+   "topic": "sharks",
+   "fact": "Rasdhoo Atoll is a spot for early-morning sightings of scalloped hammerheads, with January–April named as the best season.",
+   "src": "https://blog.padi.com/diving-with-hammerhead-sharks-best-destinations/"
+  },
+  {
+   "topic": "sharks",
+   "fact": "Rasdhoo Channel is a strong-current dive for advanced divers where hammerheads are possible but not guaranteed.",
+   "src": "https://www.padi.com/dive-site/maldives/rasdhoo-channel"
+  },
+  {
+   "topic": "sharks",
+   "fact": "The Maldives declared a complete ban on shark fishing across its entire Exclusive Economic Zone in 2010.",
+   "src": "https://iotc.org/sites/default/files/documents/2014/10/IOTC-2014-WPEB10-16_-_Maldives_shark_fishery_ban.pdf"
+  },
+  {
+   "topic": "coral",
+   "fact": "Acropora corals in the Maldives (Baa and North Malé atolls) spawned in eight months of the year, with peaks in March–April and October–December.",
+   "src": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10621594/"
+  },
+  {
+   "topic": "coral",
+   "fact": "Most Acropora species studied released their egg-sperm bundles more than 100 minutes after sunset.",
+   "src": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10621594/"
+  }
+ ],
+ "liveaboard": [
+  {
+   "topic": "other",
+   "fact": "Safari vessels (liveaboards) are one of the four accommodation categories under the Maldives Tourism Act (Law No. 2/99), alongside resorts, hotels and guesthouses.",
+   "src": "https://www.tourism.gov.mv/dms/document/629df33203a52282d500db5cb605788b.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Under the Tourism Act all accommodation, including safari vessels, must be registered with the Ministry of Tourism and follow its standards.",
+   "src": "https://www.tourism.gov.mv/dms/document/629df33203a52282d500db5cb605788b.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "The Ministry of Tourism's 2025 Tourism Yearbook counts 157 registered vessels with 3,078 beds in 2024, about 5% of the country's tourist bed capacity.",
+   "src": "https://www.tourism.gov.mv/dms/document/629df33203a52282d500db5cb605788b.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Safari vessels cruise the atolls and anchor at dive sites and uninhabited islands, mainly serving divers, surfers and adventure travellers.",
+   "src": "https://www.tourism.gov.mv/dms/document/629df33203a52282d500db5cb605788b.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Registered safari vessel numbers have stayed in the roughly 130–170 range since 2012 (157 in 2022).",
+   "src": "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.2.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "The Maldives Recreational Diving Regulation (Ministry of Tourism, 2003) sets 30 m as the maximum depth for all recreational diving, and this applies to safari and liveaboard vessels without exception.",
+   "src": "https://old.mvlaw.gov.mv/pdf/gavaid/minTourism/10.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Only no-decompression diving is allowed in the Maldives; decompression dives are prohibited.",
+   "src": "https://old.mvlaw.gov.mv/pdf/gavaid/minTourism/10.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Entry-level divers are limited to 20 m unless they have done deep-diving training.",
+   "src": "https://old.mvlaw.gov.mv/pdf/gavaid/minTourism/10.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Solo diving is prohibited under any circumstances.",
+   "src": "https://old.mvlaw.gov.mv/pdf/gavaid/minTourism/10.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "A safety stop of at least 3 minutes at 5 m is required after every dive.",
+   "src": "https://old.mvlaw.gov.mv/pdf/gavaid/minTourism/10.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Diving is prohibited less than 12 hours before a flight.",
+   "src": "https://old.mvlaw.gov.mv/pdf/gavaid/minTourism/10.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Dive computers are 'highly recommended' for all divers under the regulation, and night divers must carry a torch, a signalling device and a surface marker buoy.",
+   "src": "https://old.mvlaw.gov.mv/pdf/gavaid/minTourism/10.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Divers may be asked for an orientation dive if they haven't dived in 3 months or can't show at least 30 logged dives.",
+   "src": "https://old.mvlaw.gov.mv/pdf/gavaid/minTourism/10.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Tourist vessels may not pump sewage or waste into lagoons or protected areas and must store waste on board until it reaches a designated site.",
+   "src": "https://old.mvlaw.gov.mv/pdf/gavaid/minTourism/11.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Vessels may not anchor in protected areas and must use mooring buoys where they are provided.",
+   "src": "https://old.mvlaw.gov.mv/pdf/gavaid/minTourism/11.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Foreign-flagged tourist yachts need Ministry permission and a local agent before cruising Maldivian waters.",
+   "src": "https://old.mvlaw.gov.mv/pdf/gavaid/minTourism/12.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Most liveaboard routes run through the central atolls, with some trips covering the northern and southern atolls; a standard trip lasts about a week.",
+   "src": "https://visitmaldives.com/en/experience/live-aboard-a-liveaboard"
+  },
+  {
+   "topic": "other",
+   "fact": "Dive-focused itineraries can offer up to four dives a day, and liveaboard stops can include South Ari (whale sharks), Hanifaru Bay (mantas), Banana Reef and the British Loyalty wreck in Addu.",
+   "src": "https://visitmaldives.com/en/experience/whats-life-like-aboard-a-liveaboard"
+  },
+  {
+   "topic": "other",
+   "fact": "Liveaboards use support dive boats that carry equipment and take guests to dive and snorkel sites while the main ship stays at anchor.",
+   "src": "https://visitmaldives.com/en/experience/live-aboard-a-liveaboard"
+  },
+  {
+   "topic": "other",
+   "fact": "January to April, the northeast monsoon, is described as the best liveaboard period, with calm seas and plankton-rich water that draw mantas and whale sharks; diving is possible year-round.",
+   "src": "https://blog.padi.com/the-best-liveaboards-in-the-maldives/"
+  },
+  {
+   "topic": "other",
+   "fact": "Some itineraries have strong, unpredictable channel currents that suit only intermediate and advanced divers; some remote trips run up to 14 nights.",
+   "src": "https://blog.padi.com/the-best-liveaboards-in-the-maldives/"
+  }
+ ],
+ "fishing": [
+  {
+   "topic": "other",
+   "fact": "Fishing is the Maldives' second-largest industry after tourism, and skipjack and yellowfin tuna are the most important fish.",
+   "src": "https://visitmaldives.com/en/experience/fishing-the-lifeline-of-maldives"
+  },
+  {
+   "topic": "other",
+   "fact": "Pole and line is the most common Maldivian method, used for over 65% of skipjack and 55% of yellowfin tuna fishing.",
+   "src": "https://visitmaldives.com/en/experience/fishing-the-lifeline-of-maldives"
+  },
+  {
+   "topic": "other",
+   "fact": "In pole-and-line fishing the crew scatter live baitfish and spray water to bring a tuna school to the surface, then hook and land each fish one at a time on a pole, which keeps bycatch very low.",
+   "src": "https://www.msc.org/fishers-stories/tuna-fishing-in-the-maldives"
+  },
+  {
+   "topic": "other",
+   "fact": "The Maldives pole-and-line skipjack fishery was MSC-certified in 2012.",
+   "src": "https://www.msc.org/fishers-stories/tuna-fishing-in-the-maldives"
+  },
+  {
+   "topic": "other",
+   "fact": "Pole-and-line boats catch fresh live bait (small fish such as sprats) before almost every trip.",
+   "src": "https://www.fao.org/4/A0477E/a0477e0y.htm"
+  },
+  {
+   "topic": "other",
+   "fact": "A small handline fleet targets large yellowfin tuna in nearshore waters for export.",
+   "src": "https://www.fao.org/4/A0477E/a0477e0y.htm"
+  },
+  {
+   "topic": "other",
+   "fact": "Big-game fishing and night fishing are the most popular fishing excursions for visitors.",
+   "src": "https://visitmaldives.com/en/experience/fishing-the-lifeline-of-maldives"
+  },
+  {
+   "topic": "other",
+   "fact": "Big-game trips can catch tuna, barracuda, dorado, sailfish and wahoo; night fishing typically brings barracuda, snappers, emperors and squirrelfish.",
+   "src": "https://visitmaldives.com/en/experience/fishing-the-lifeline-of-maldives"
+  },
+  {
+   "topic": "other",
+   "fact": "Shore fishing is banned at most resorts, so visitors should ask before fishing from the beach.",
+   "src": "https://visitmaldives.com/en/experience/fishing-the-lifeline-of-maldives"
+  },
+  {
+   "topic": "other",
+   "fact": "Under the Fisheries Act (Law 14/2019), purse seine, gillnet, trawl nets, other net fishing (except bait and personal use) and fishing with explosives or poison are banned throughout Maldivian waters.",
+   "src": "https://faolex.fao.org/docs/pdf/mdv195984.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "The Fisheries Act defines 'fish' broadly enough to include turtles, lobsters and crabs, and covers recreational and sport fishing as a category.",
+   "src": "https://faolex.fao.org/docs/pdf/mdv195984.pdf"
+  },
+  {
+   "topic": "sharks",
+   "fact": "Shark fishing was banned throughout the Maldives' Exclusive Economic Zone in 2010, after a reef shark fishing ban in 2009 and a 1998 moratorium in seven tourist atolls.",
+   "src": "https://iotc.org/sites/default/files/documents/2014/10/IOTC-2014-WPEB10-16_-_Maldives_shark_fishery_ban.pdf"
+  },
+  {
+   "topic": "sharks",
+   "fact": "The Maldives shark sanctuary covers about 916,000 km², and in April 2021 the fisheries ministry confirmed it does not intend to allow a targeted shark fishery.",
+   "src": "https://blog.padi.com/padi-meets-with-maldivian-ministry-to-confirm-protection-of-sharks/"
+  },
+  {
+   "topic": "whalesharks",
+   "fact": "Fishing for whale sharks has been banned since June 1995.",
+   "src": "https://visitmaldives.com/en/experience/fantastic-gentle-giants-and-where-to-find-them"
+  },
+  {
+   "topic": "mantas",
+   "fact": "All rays, including manta and devil rays, have been protected species since 2014.",
+   "src": "https://www.mantatrust.org/maldives"
+  },
+  {
+   "topic": "turtles",
+   "fact": "A 1995 Presidential Decree banned catching and killing sea turtles, and turtle trade and consumption were banned in 2016.",
+   "src": "https://visitmaldives.com/en/experience/encounters-with-the-ancient-sea-turtles-in-the-maldives"
+  },
+  {
+   "topic": "turtles",
+   "fact": "Turtle egg harvesting was banned in 2006.",
+   "src": "https://oliveridleyproject.org/?p=18187"
+  },
+  {
+   "topic": "other",
+   "fact": "Under the Grouper Fishery Management Plan (December 2020) it is illegal to keep 23 grouper species below minimum size, e.g. 60 cm for brown marbled grouper and 40 cm for camouflage grouper.",
+   "src": "https://visitmaldives.com/en/news/new-rules-agreed-to-save-threatened-maldives-grouper-stocks"
+  },
+  {
+   "topic": "other",
+   "fact": "At protected grouper spawning sites only trolling is allowed during the spawning window, and spears and gaffs are banned for targeting spawning groupers.",
+   "src": "https://visitmaldives.com/en/news/new-rules-agreed-to-save-threatened-maldives-grouper-stocks"
+  },
+  {
+   "topic": "other",
+   "fact": "Fishing is banned inside the Hanifaru Bay protected area.",
+   "src": "https://www.cms.int/sites/default/files/publication/Elasmobranch%20Tourism_Factsheets_Hanifaru%20Bay.pdf"
+  },
+  {
+   "topic": "whalesharks",
+   "fact": "Fishing, anchoring and chasing whale sharks are prohibited at Maamigili Beyru in the South Ari protected area.",
+   "src": "https://www.padi.com/dive-site/maldives/maamigili-beyru/"
+  }
+ ],
+ "sandbank": [
+  {
+   "topic": "other",
+   "fact": "The Maldives has 1,192 coral islands in 26 atolls, of which about 200 are inhabited; only 298 km² of its roughly 90,000 km² territory is dry land.",
+   "src": "https://visitmaldives.com/en/maldives/geography"
+  },
+  {
+   "topic": "other",
+   "fact": "'Finolhu' is used in official names of sandbank-type sites, such as Dhashugiri Finolhu in Lhaviyani Atoll, which the EPA protected in 2020.",
+   "src": "https://files.epa.gov.mv/file/3157"
+  },
+  {
+   "topic": "other",
+   "fact": "Several finolhu sites are protected areas, including Naalaa Huraa Finolhu (Shaviyani) and Fohdhipparu Finolhu (Noonu) in 2019, Bodu Finolhu (Laamu) in 2021 and Hingaakulhee Finolhu (Vaavu) in 2023.",
+   "src": "https://files.epa.gov.mv/file/3157"
+  },
+  {
+   "topic": "other",
+   "fact": "Maldivian island beaches shift a lot with the monsoons: in one study, 31–120% of beach area changed between seasons as sand migrated around each island.",
+   "src": "https://ftp.soest.hawaii.edu/coastal/Climate%20Articles/Kench%20&%20Brander%202006%20JGR.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Despite large seasonal sand movement, net yearly change on the studied islands was only about 2–15%, a 'dynamic equilibrium' where one side builds up while another erodes.",
+   "src": "https://ftp.soest.hawaii.edu/coastal/Climate%20Articles/Kench%20&%20Brander%202006%20JGR.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Safari vessels anchor at uninhabited islands, and liveaboard and resort itineraries include sandbank picnics and barbecues.",
+   "src": "https://www.tourism.gov.mv/dms/document/629df33203a52282d500db5cb605788b.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Uninhabited islands used for tourism are leased under the Maldives Uninhabited Islands Act (Law No. 20/98).",
+   "src": "https://old.mvlaw.gov.mv/pdf/gavaid/minTourism/11.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Tourism environment rules require picnic islands to store at least five days of clean water, and trees there can't be felled without Ministry permission.",
+   "src": "https://old.mvlaw.gov.mv/pdf/gavaid/minTourism/11.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "On diving trips with tourists, nothing may be taken or removed from the sites visited.",
+   "src": "https://old.mvlaw.gov.mv/pdf/gavaid/minTourism/11.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Boats may not anchor in protected areas and must use the mooring buoys provided.",
+   "src": "https://old.mvlaw.gov.mv/pdf/gavaid/minTourism/11.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "The EPA's official list counted 93 protected areas as of October 2024, the first declared in 1995.",
+   "src": "https://files.epa.gov.mv/file/3157"
+  },
+  {
+   "topic": "other",
+   "fact": "Protected areas are run under the Protected Areas Regulation (2018/R-78), implemented by the Environmental Protection Agency; entry must follow EPA standards and permits.",
+   "src": "https://faolex.fao.org/docs/pdf/mdv195954.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "In 'strict nature reserve' protected areas, taking, harming or removing natural resources is prohibited.",
+   "src": "https://faolex.fao.org/docs/pdf/mdv195954.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Banana Reef, Hans Hass Place, Kuda Haa and Lions Head (Kaafu Atoll) and Maaya Thila and Fish Head (North Ari) were among the first protected dive sites, declared in 1995.",
+   "src": "https://files.epa.gov.mv/file/3157"
+  },
+  {
+   "topic": "other",
+   "fact": "Nassimo Thila (Kaafu Atoll) was protected in 1999; Hanifaru (Baa) and the South Ari MPA in 2009; Rasdhoo Madivaru, the British Loyalty wreck and Manta Point in Addu in 2018.",
+   "src": "https://files.epa.gov.mv/file/3157"
+  },
+  {
+   "topic": "other",
+   "fact": "The Hanifaru MPA covers the area within 200 m of the outer reef edge, excluding the land of Hanifaru island.",
+   "src": "https://www.cms.int/sites/default/files/publication/%27Investigating%20Tourism%20at%20Hanifaru%20Bay%20marine%20protected%20area%2C%20Maldives%27%20Katie%20Brooks%20%282010%29.pdf"
+  },
+  {
+   "topic": "other",
+   "fact": "Hanifaru was protected in 2009 under the Environment Protection and Preservation Act (Law No. 4/93) to protect the whale sharks and manta rays that visit it.",
+   "src": "https://broffice.gov.mv/en/index.php/12-downloads/images/bbr.png"
+  },
+  {
+   "topic": "turtles",
+   "fact": "Sandy beaches are viable turtle nesting sites, especially for green turtles, which nest across the country.",
+   "src": "https://visitmaldives.com/en/experience/encounters-with-the-ancient-sea-turtles-in-the-maldives"
+  }
+ ],
+ "marine_months": {
+  "_note": "Month notes summarise the sources listed under each animal's 'src'.",
+  "mantas": {
+   "Jan": "West sides of atolls (NE monsoon); e.g. Raa west, Rasfari North (N. Malé), Rangali Madivaru (S. Ari)",
+   "Feb": "West sides of atolls (NE monsoon); e.g. Raa west, Rasfari North (N. Malé), Rangali Madivaru (S. Ari)",
+   "Mar": "West sides of atolls (NE monsoon); e.g. Raa west, Rasfari North (N. Malé), Rangali Madivaru (S. Ari)",
+   "Apr": "West sides of atolls (NE monsoon); e.g. Raa west, Rasfari North (N. Malé), Rangali Madivaru (S. Ari)",
+   "May": "East sides of atolls (SW monsoon); Hanifaru Bay feeding season",
+   "Jun": "East sides of atolls (SW monsoon); Hanifaru Bay feeding season",
+   "Jul": "East sides of atolls (SW monsoon); Hanifaru Bay feeding season",
+   "Aug": "East sides of atolls (SW monsoon); Hanifaru Bay feeding season",
+   "Sep": "East sides of atolls (SW monsoon); Hanifaru Bay feeding season",
+   "Oct": "East sides of atolls (SW monsoon); Hanifaru Bay feeding season",
+   "Nov": "East sides of atolls (SW monsoon); Hanifaru Bay feeding season",
+   "Dec": "West sides (NE monsoon); Hanifaru season tail (Dec per some sources)",
+   "src": [
+    "https://visitmaldives.com/en/experience/encounters-with-the-majestic-manta-rays-101",
+    "https://visitmaldives.com/en/experience/fantastic-gentle-giants-and-where-to-find-them"
+   ]
+  },
+  "whalesharks": {
+   "Jan": "South Ari: year-round",
+   "Feb": "South Ari: year-round",
+   "Mar": "South Ari: year-round",
+   "Apr": "South Ari: year-round",
+   "May": "South Ari: year-round",
+   "Jun": "South Ari: year-round",
+   "Jul": "South Ari: year-round",
+   "Aug": "South Ari: year-round, highest numbers",
+   "Sep": "South Ari: year-round, highest numbers",
+   "Oct": "South Ari: year-round, highest numbers",
+   "Nov": "South Ari: year-round, highest numbers",
+   "Dec": "South Ari: year-round",
+   "src": [
+    "https://visitmaldives.com/en/experience/fantastic-gentle-giants-and-where-to-find-them"
+   ]
+  },
+  "giant_mantas": {
+   "Jan": "",
+   "Feb": "",
+   "Mar": "Seasonal visits of giant (oceanic) mantas",
+   "Apr": "Seasonal visits of giant (oceanic) mantas",
+   "May": "Seasonal visits of giant (oceanic) mantas",
+   "Jun": "",
+   "Jul": "",
+   "Aug": "",
+   "Sep": "",
+   "Oct": "",
+   "Nov": "",
+   "Dec": "",
+   "src": [
+    "https://visitmaldives.com/en/experience/encounters-with-the-majestic-manta-rays-101"
+   ]
+  },
+  "turtle_nesting": {
+   "Jan": "Green turtle nesting possible",
+   "Feb": "Green turtle nesting possible",
+   "Mar": "Green turtle nesting possible",
+   "Apr": "Green turtle nesting possible",
+   "May": "Green turtle nesting possible",
+   "Jun": "Green turtle nesting peak",
+   "Jul": "Green turtle nesting peak",
+   "Aug": "Green turtle nesting peak",
+   "Sep": "Green turtle nesting possible",
+   "Oct": "Green turtle nesting possible",
+   "Nov": "Green turtle nesting possible",
+   "Dec": "Green turtle nesting possible",
+   "src": [
+    "https://oliveridleyproject.org/blog/shifting-sands-what-our-new-study-reveals-about-sea-turtle-nesting-in-the-maldives/"
+   ]
+  },
+  "hammerheads": {
+   "Jan": "Rasdhoo early-morning hammerheads, best season",
+   "Feb": "Rasdhoo early-morning hammerheads, best season",
+   "Mar": "Rasdhoo early-morning hammerheads, best season",
+   "Apr": "Rasdhoo early-morning hammerheads, best season",
+   "May": "",
+   "Jun": "",
+   "Jul": "",
+   "Aug": "",
+   "Sep": "",
+   "Oct": "",
+   "Nov": "",
+   "Dec": "",
+   "src": [
+    "https://blog.padi.com/diving-with-hammerhead-sharks-best-destinations/"
+   ]
+  },
+  "blue_whales": {
+   "Jan": "Blue whales recorded",
+   "Feb": "Blue whales recorded",
+   "Mar": "Blue whales recorded",
+   "Apr": "Blue whales recorded",
+   "May": "",
+   "Jun": "",
+   "Jul": "",
+   "Aug": "",
+   "Sep": "",
+   "Oct": "",
+   "Nov": "Blue whales recorded",
+   "Dec": "Blue whales recorded",
+   "src": [
+    "https://journal.iwc.int/index.php/jcrm/article/view/745"
+   ]
+  },
+  "coral_spawning": {
+   "Jan": "Acropora spawning recorded",
+   "Feb": "Acropora spawning recorded",
+   "Mar": "Acropora spawning peak",
+   "Apr": "Acropora spawning peak",
+   "May": "Acropora spawning recorded",
+   "Jun": "",
+   "Jul": "",
+   "Aug": "",
+   "Sep": "",
+   "Oct": "Acropora spawning peak",
+   "Nov": "Acropora spawning peak",
+   "Dec": "Acropora spawning peak",
+   "src": [
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10621594/"
+   ]
+  }
+ }
+}

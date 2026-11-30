@@ -853,3 +853,10 @@ tr.tfhit th,tr.tfhit td{background:#e9faf7!important}
 /* Batch 23: glossary */
 .gloss{margin:0 0 24px}.gloss dt{font-weight:700;margin-top:16px;scroll-margin-top:90px}.gloss dd{margin:4px 0 0;padding-left:14px;border-left:3px solid var(--line,#e5e7eb)}
 .tline{list-style:none;margin:8px 0 12px;padding:0;position:relative}.tline li{display:flex;gap:14px;position:relative;padding:0 0 18px}.tline li:not(:last-child):before{content:"";position:absolute;left:19px;top:40px;bottom:0;width:2px;background:var(--line,#e5e7eb)}.tl-i{flex:0 0 40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--sand,#f5efe6);font-size:20px}.tline p{margin:2px 0 0;font-size:.95em;opacity:.85}
+/* Batch 24: scrollable fact tables in guides (marine calendar, wellness, holidays) */
+.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:14px 0}
+.tbl{border-collapse:collapse;width:100%;font-size:14px}
+.tbl th,.tbl td{border-bottom:1px solid #e6eef0;padding:8px 6px;text-align:left;vertical-align:top}
+.tbl caption{caption-side:bottom;font-size:12px;color:#5b6b70;padding-top:6px;text-align:left}
+.mcal td{text-align:center;color:#0a8f9c;font-weight:700}
+.mcal th[scope=row]{white-space:nowrap}

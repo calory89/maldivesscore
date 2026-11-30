@@ -10,6 +10,8 @@ SUGGEST = [
     "Best resort for a honeymoon under 1 hour from Malé?",
     "Which resorts have the best house reef for snorkelling?",
     "Where can I see manta rays, and when?",
+    "Where is the nearest hyperbaric chamber if I dive?",
+    "When is Ramadan 2027 and does it affect resorts?",
     "Best family resort with a kids' club and a short transfer?",
     "Is November a good month to go?",
     "Soneva Jani or Gili Lankanfushi?",
@@ -57,6 +59,12 @@ def build(B):
     for g in guides:
         if g["u"] == "/blog/maldives-airport-guide/": g["t"] = g["t"] + [i["fact"] for i in _G23.AP]
     guides += [dict(k="g", n=f"Maldives glossary: {x['term']}" + (f" ({x['alt']})" if x.get("alt") else ""), u="/blog/maldives-glossary/", d=x["def"], t=[]) for x in _G23.G]
+    import guides24 as _G24  # Batch 24: marine calendar, liveaboard, fishing, sandbank, health & etiquette facts
+    _gmap = {"/blog/maldives-marine-life-calendar/": _G24.O["marine"], "/blog/maldives-liveaboard-guide/": _G24.O["liveaboard"],
+             "/blog/maldives-fishing-guide/": _G24.O["fishing"], "/blog/maldives-sandbank-picnic-trips/": _G24.O["sandbank"],
+             "/blog/maldives-health-safety/": _G24.S["health"], "/blog/maldives-etiquette-ramadan/": _G24.S["etiquette"] + [dict(fact=f"{h['name']} 2027: {h['date']} ({h.get('note','')})") for h in _G24.S["holidays_2027"]]}
+    for g in guides:
+        if g["u"] in _gmap: g["t"] = g["t"] + [i["fact"] for i in _gmap[g["u"]]]
     kb = dict(v=B.TODAY, resorts=docs, guides=guides + bests, months=months, atolls=atolls)
     import os
     os.makedirs(f"{B.OUT}/expert", exist_ok=True)

@@ -330,3 +330,7 @@ POSTS.extend(_G22.POSTS)
 
 import guides23 as _G23
 POSTS.extend(_G23.POSTS)
+
+# Batch 24 — marine calendar, liveaboards, fishing, sandbanks, wellness, health & safety, etiquette (ROADMAP 42–44, 46, 47, 52, 53)
+import guides24 as _G24
+POSTS.extend(_G24.POSTS)

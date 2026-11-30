@@ -95,18 +95,18 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 39. Maldives with a baby/toddler guide ✅ (Batch 22: /blog/maldives-with-a-baby-or-toddler/ — kids' club ages/hours/babysitting from official pages, minimum ages)
 40. Maldives for solo travellers ✅ (Batch 23: /blog/maldives-for-solo-travellers/)
 41. Maldives in each month (12 deep pages) — already exist, deepen with sea temperature, rain days, visibility
-42. Marine life calendar: mantas, whale sharks, turtles, dolphins, bioluminescence by atoll and month
-43. Sandbank & picnic island trips guide
-44. Fishing (sunset, big-game) guide
+42. Marine life calendar: mantas, whale sharks, turtles, dolphins, bioluminescence by atoll and month ✅ (done Batch 24: marine-life calendar guide with month table, 40 sourced facts; Hanifaru/South Ari notes on every reef sub-page)
+43. Sandbank & picnic island trips guide ✅ (done Batch 24: sandbank & picnic-island guide (EPA protected areas, sand movement))
+44. Fishing (sunset, big-game) guide ✅ (done Batch 24: fishing guide (pole-and-line, protected species))
 45. Surf season by break, boat-trip vs resort
-46. Liveaboard guide (Maldives diving safaris)
-47. Wellness/yoga retreats guide
+46. Liveaboard guide (Maldives diving safaris) ✅ (done Batch 24: liveaboard guide (Tourism Act, 2003 diving regulation))
+47. Wellness/yoga retreats guide ✅ (done Batch 24: wellness & yoga guide: spa/yoga table for 38 resorts from official pages)
 48. Overwater villa guide: what to check (privacy, steps to the lagoon, sunset vs sunrise side) ✅ (Batch 22: /blog/maldives-overwater-villa-guide/ — every overwater category at 24 resorts from official pages)
 49. Maldives vs Bora Bora / vs Seychelles / vs Mauritius / vs Bali comparisons
 50. Climate change & reef health (honest, sourced)
 51. Packing list (reef-safe sunscreen, adapters type D/G) ✅ (Batch 22: /blog/maldives-packing-list/ — IEC plugs 230 V, currency, reef-safe advice, dress codes, CAA drone rules)
-52. Health & safety: travel insurance, hyperbaric chambers, sun, currents
-53. Etiquette & Ramadan/Eid dates
+52. Health & safety: travel insurance, hyperbaric chambers, sun, currents ✅ (done Batch 24: health & safety guide (911, hospitals, chambers, insurance, medicines); nearest chamber on every reef sub-page)
+53. Etiquette & Ramadan/Eid dates ✅ (done Batch 24: etiquette & Ramadan 2027 guide with 2027 public holidays)
 54. Atoll guide for all 20 atolls (not only where we have resorts)
 55. Glossary: atoll, faru, thila, kandu, giri… ✅ (Batch 23: /blog/maldives-glossary/ — 46 terms, each with an authoritative source; also in the Expert)
 
@@ -159,7 +159,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 
 ### H. Trust & E-E-A-T
 95. Author page with real person (Carlos) and editorial team, photo, credentials ⏸ (needs Carlos)
-96. "How we score" with worked example per sub-score
+96. "How we score" with worked example per sub-score ✅ (done Batch 24: worked example table with official evidence per sub-score on /methodology/)
 97. Last-verified date on every fact block + source link
 98. Corrections log public ✅ (already live: /corrections/ — fact fixes, open questions, rebrands, audits)
 99. Contact + press page
