@@ -860,3 +860,6 @@ tr.tfhit th,tr.tfhit td{background:#e9faf7!important}
 .tbl caption{caption-side:bottom;font-size:12px;color:#5b6b70;padding-top:6px;text-align:left}
 .mcal td{text-align:center;color:#0a8f9c;font-weight:700}
 .mcal th[scope=row]{white-space:nowrap}
+
+/* Batch 25: long source names never push the page wider on phones */
+.ticks li{overflow-wrap:anywhere}

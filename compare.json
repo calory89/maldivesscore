@@ -1,0 +1,334 @@
+{
+ "checked": "2026-11-30",
+ "facts": [
+  {
+   "dest": "Maldives",
+   "field": "islands",
+   "value": "1,192 islands in a double chain of 26 atolls; about 200 inhabited",
+   "src": "https://visitmaldives.com/en/maldives/geography",
+   "publisher": "Visit Maldives (official tourism board)"
+  },
+  {
+   "dest": "Maldives",
+   "field": "land_area_km2",
+   "value": "298 km² of dry land (country spans approx. 90,000 km²)",
+   "src": "https://visitmaldives.com/en/maldives/geography",
+   "publisher": "Visit Maldives (official tourism board)"
+  },
+  {
+   "dest": "Maldives",
+   "field": "main_airport",
+   "value": "Velana International Airport (main gateway); capital Malé",
+   "src": "https://visitmaldives.com/en/maldives",
+   "publisher": "Visit Maldives (official tourism board)"
+  },
+  {
+   "dest": "Maldives",
+   "field": "visa",
+   "value": "Tourist visa granted on arrival; no pre-approval needed. Requires passport with MRZ and at least 1 month validity, confirmed return ticket, prepaid booking at a registered facility, sufficient funds, and an IMUGA Traveller Declaration within 96 hours before arrival (free). Israeli passports refused entry from 15 April 2025.",
+   "src": "https://immigration.gov.mv/visa/tourist-visa",
+   "publisher": "Maldives Immigration (Government of Maldives)",
+   "note": "The official page (updated 10/09/2026) does not state a stay length or that the visa is free; do not write '30 days free' from this source."
+  },
+  {
+   "dest": "Maldives",
+   "field": "tourism_tax",
+   "value": "Green tax USD 12 per day of stay (resorts, hotels, guesthouses, vessels) and USD 6 per day for hotels/guesthouses on inhabited islands with 50 or fewer rooms, from 1 January 2025",
+   "src": "https://www.mira.gov.mv/ContentItems/View/circular-re-changes-to-grt-rates-on-20250101-news",
+   "publisher": "Maldives Inland Revenue Authority (MIRA)",
+   "note": "Read via WebFetch summary (MIRA blocks direct curl with 403). CONFLICT: visitmaldives travel-information still says USD 6 / USD 3."
+  },
+  {
+   "dest": "Maldives",
+   "field": "tourism_tax",
+   "value": "Tourism Goods and Services Tax (TGST) 17% from 1 July 2025",
+   "src": "https://www.mira.gov.mv/ContentItems/View/circular-issued-changes-to-tgst-rate",
+   "publisher": "Maldives Inland Revenue Authority (MIRA)",
+   "note": "Read via WebFetch summary. CONFLICT: visitmaldives still says 16%."
+  },
+  {
+   "dest": "Maldives",
+   "field": "tourism_tax",
+   "value": "(Outdated) TGST 16%; Green Tax USD 6 per person per day at resorts/large hotels, USD 3 at guesthouses/hotels with 50 or fewer rooms",
+   "src": "https://visitmaldives.com/en/maldives/travel-information",
+   "publisher": "Visit Maldives (official tourism board)",
+   "note": "Superseded by MIRA circulars; kept only to document the conflict."
+  },
+  {
+   "dest": "Maldives",
+   "field": "currency",
+   "value": "Maldivian Rufiyaa (MVR); major credit cards accepted",
+   "src": "https://visitmaldives.com/en/maldives/travel-information",
+   "publisher": "Visit Maldives (official tourism board)"
+  },
+  {
+   "dest": "Maldives",
+   "field": "time_zone",
+   "value": "GMT+5 ('5 hours ahead of GMT')",
+   "src": "https://visitmaldives.com/en/maldives/travel-information",
+   "publisher": "Visit Maldives (official tourism board)"
+  },
+  {
+   "dest": "Maldives",
+   "field": "dry_season",
+   "value": "Northeast monsoon November-April generally sunny; Southwest monsoon May-October brings rain",
+   "src": "https://visitmaldives.com/en/maldives/travel-information",
+   "publisher": "Visit Maldives (official tourism board)"
+  },
+  {
+   "dest": "Maldives",
+   "field": "distinctive",
+   "value": "Transfers to resorts by speedboat (near the airport), otherwise seaplane or domestic flight; alcohol available at resorts but personal import not permitted",
+   "src": "https://visitmaldives.com/en/maldives/travel-information",
+   "publisher": "Visit Maldives (official tourism board)"
+  },
+  {
+   "dest": "Maldives",
+   "field": "distinctive",
+   "value": "About five percent of the planet's reefs; manta rays and whale sharks",
+   "src": "https://visitmaldives.com/en/maldives/geography",
+   "publisher": "Visit Maldives (official tourism board)"
+  },
+  {
+   "dest": "Seychelles",
+   "field": "islands",
+   "value": "115 islands (42 granitic, 73 outer coralline) over 1.3 million km² of ocean; main islands Mahé, Praslin, La Digue",
+   "src": "https://tourism.gov.sc/wp-content/uploads/2023/11/Tourism-Master-Plan-Part-1-Situational-Analysis-For-A-Sustainable-and-Responsible-Tourismupdated-2018_.pdf",
+   "publisher": "Seychelles Department of Tourism, Tourism Master Plan Part 1 (2018 update)",
+   "note": "CONFLICT: National Statistics census page says 116 islands (43 granitic + more than 73 coralline)."
+  },
+  {
+   "dest": "Seychelles",
+   "field": "islands",
+   "value": "116 islands (43 granitic, land 245 km²; more than 73 coralline, land 210 km²)",
+   "src": "http://www.misd.gov.sc/sdas/Census_Geography.htm",
+   "publisher": "Government of Seychelles, Management & Information Systems Division (census pages, older)"
+  },
+  {
+   "dest": "Seychelles",
+   "field": "land_area_km2",
+   "value": "455 km²",
+   "src": "https://tourism.gov.sc/wp-content/uploads/2023/11/Tourism-Master-Plan-Part-1-Situational-Analysis-For-A-Sustainable-and-Responsible-Tourismupdated-2018_.pdf",
+   "publisher": "Seychelles Department of Tourism",
+   "note": "Census page agrees (455 km²)."
+  },
+  {
+   "dest": "Seychelles",
+   "field": "main_airport",
+   "value": "Seychelles International Airport on Mahé; capital Victoria",
+   "src": "http://www.misd.gov.sc/sdas/Census_Geography.htm",
+   "publisher": "Government of Seychelles (MISD census geography)",
+   "note": "Airport name also in SCAA AIP: https://www.scaa.sc/files/AIP%20AMDT%200114%20GEN.pdf"
+  },
+  {
+   "dest": "Seychelles",
+   "field": "visa",
+   "value": "No visa required; Visitor's Permit issued on arrival free of charge for up to 3 months (extendable in 3-month steps to 12 months, SCR 5,000 per extension). Requires return/onward ticket, confirmed accommodation, sufficient funds. All visitors must hold an Electronic Travel Authorisation (ETA) obtained via seychelles.govtas.com before departure.",
+   "src": "https://www.ics.gov.sc/permits/visitors-permit",
+   "publisher": "Seychelles Immigration and Civil Status",
+   "note": "ETA fee not shown on the pages read. ics.gov.sc 'Visiting Seychelles' page cites minimum funds of US$150/day: https://www.ics.gov.sc/visa-and-travel/visiting-seychelles"
+  },
+  {
+   "dest": "Seychelles",
+   "field": "tourism_tax",
+   "value": "Tourism Environmental Sustainability Levy, per person per night, from 1 Jan 2026: SCR 75 (medium establishments, 25-50 rooms), SCR 100 (large, >50 rooms), SCR 100 (yachts and island resorts); small establishments exempt; children 12 and under exempt",
+   "src": "https://tourism.gov.sc/?p=8950",
+   "publisher": "Seychelles Department of Tourism"
+  },
+  {
+   "dest": "Seychelles",
+   "field": "currency",
+   "value": "Seychelles Rupee (SCR)",
+   "src": "https://www.scaa.sc/files/AIP%20AMDT%200114%20GEN.pdf",
+   "publisher": "Seychelles Civil Aviation Authority (AIP)",
+   "note": "Currency named as 'Seychelles Rupees' in the AIP charges section; SCR used on tourism.gov.sc levy page."
+  },
+  {
+   "dest": "Seychelles",
+   "field": "time_zone",
+   "value": "UTC+4 ('Local time in Seychelles is UTC plus 4 hours')",
+   "src": "https://www.scaa.sc/files/AIP%20AMDT%200114%20GEN.pdf",
+   "publisher": "Seychelles Civil Aviation Authority (AIP GEN, amendment dated 2006)"
+  },
+  {
+   "dest": "Seychelles",
+   "field": "dry_season",
+   "value": "Southeast trade winds blow steadily May-September, 'the most pleasant time of the year'; Nov-April light northwest winds, very humid; December-January wettest, June-July driest",
+   "src": "http://www.misd.gov.sc/sdas/Census_Geography.htm",
+   "publisher": "Government of Seychelles (MISD census geography)",
+   "note": "Not from the tourism board: seychelles.travel was down (HTTP 522) during research."
+  },
+  {
+   "dest": "Mauritius",
+   "field": "land_area_km2",
+   "value": "Island of Mauritius covers 2,030 km² (about 45 km east-west, 61 km north-south)",
+   "src": "https://mauritiusnow.com/mauritius-island/",
+   "publisher": "Mauritius Tourism Promotion Authority (mauritiusnow.com)",
+   "note": "Island only; Republic also includes Rodrigues and other outlying territories. No official island count found."
+  },
+  {
+   "dest": "Mauritius",
+   "field": "main_airport",
+   "value": "Sir Seewoosagur Ramgoolam International Airport (the only international airport); capital Port Louis",
+   "src": "https://mauritiusnow.com/mauritius-island/",
+   "publisher": "Mauritius Tourism Promotion Authority (mauritiusnow.com)"
+  },
+  {
+   "dest": "Mauritius",
+   "field": "visa",
+   "value": "Tourist visa allows a short vacation stay; maximum 6 months in a calendar year, granted case by case. Visa-on-arrival vs prior visa depends on nationality (country list on Travel Requirements page). Stays under 180 days: tourist visa granted on arrival per MTPA.",
+   "src": "https://passport.govmu.org/passport/?page_id=605",
+   "publisher": "Passport and Immigration Office, Government of Mauritius",
+   "note": "Nationality list: https://passport.govmu.org/passport/?page_id=587 ; MTPA wording: https://mauritiusnow.com/mauritius-visa/"
+  },
+  {
+   "dest": "Mauritius",
+   "field": "tourism_tax",
+   "value": "Tourist Fee EUR 3 per night per tourist aged 12+, staying in tourist accommodation on the island of Mauritius, from 1 October 2025",
+   "src": "https://www.mra.mu/download/NoticeTourists061025.pdf",
+   "publisher": "Mauritius Revenue Authority",
+   "note": "Guide (March 2026): https://www.mra.mu/download/GuideTouristFee.pdf"
+  },
+  {
+   "dest": "Mauritius",
+   "field": "currency",
+   "value": "Mauritian rupee",
+   "src": "https://mauritiusnow.com/useful-tips/",
+   "publisher": "Mauritius Tourism Promotion Authority (mauritiusnow.com)"
+  },
+  {
+   "dest": "Mauritius",
+   "field": "time_zone",
+   "value": "UTC+4",
+   "src": "https://mauritiusnow.com/useful-tips/",
+   "publisher": "Mauritius Tourism Promotion Authority (mauritiusnow.com)"
+  },
+  {
+   "dest": "Mauritius",
+   "field": "dry_season",
+   "value": "Two seasons: winter May-October (coastal daytime 22-28 °C) and summer November-April; 'year-round destination'",
+   "src": "https://mauritiusnow.com/best-time-to-visit-mauritius/",
+   "publisher": "Mauritius Tourism Promotion Authority (mauritiusnow.com)",
+   "note": "Board frames seasons as winter/summer, not dry/wet."
+  },
+  {
+   "dest": "Bora Bora (French Polynesia)",
+   "field": "islands",
+   "value": "118 islands in 5 archipelagos (Society, Tuamotu, Gambier, Marquesas, Austral)",
+   "src": "https://www.tahititourisme.com/",
+   "publisher": "Tahiti Tourisme (official tourism board)",
+   "note": "Also stated by Government of French Polynesia DIREN PDF below."
+  },
+  {
+   "dest": "Bora Bora (French Polynesia)",
+   "field": "land_area_km2",
+   "value": "3,521 km² of emerged land (lagoons approx. 15,000 km²; EEZ approx. 5,000,000 km²)",
+   "src": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2019/05/CHAPITRE-01-pr%C3%A9sentation-du-territoire.pdf",
+   "publisher": "Direction de l'environnement (DIREN), Government of French Polynesia",
+   "note": "Tahiti Tourisme gives only the ocean extent ('4 million km²') with a typo ('1,6 square miles')."
+  },
+  {
+   "dest": "Bora Bora (French Polynesia)",
+   "field": "main_airport",
+   "value": "Tahiti Faa'a International Airport (the territory's only international airport); Bora Bora is a 50-minute domestic flight from Tahiti",
+   "src": "https://www.tahititourisme.com/islands/bora-bora/",
+   "publisher": "Tahiti Tourisme (official tourism board)"
+  },
+  {
+   "dest": "Bora Bora (French Polynesia)",
+   "field": "visa",
+   "value": "EU/French citizens need no visa; many countries exempt for tourist stays under 3 months; check France-Visas / French embassy for your nationality",
+   "src": "https://www.tahititourisme.com/preparing-you-trip/visa-formalites-dentree/",
+   "publisher": "Tahiti Tourisme (official tourism board)"
+  },
+  {
+   "dest": "Bora Bora (French Polynesia)",
+   "field": "currency",
+   "value": "Pacific Franc (XPF / CFP); US dollar notes and coins not accepted",
+   "src": "https://www.tahititourisme.com/preparing-you-trip/exchange-currency/",
+   "publisher": "Tahiti Tourisme (official tourism board)"
+  },
+  {
+   "dest": "Bora Bora (French Polynesia)",
+   "field": "time_zone",
+   "value": "Same time zone as Hawaii; 3 hours behind Los Angeles",
+   "src": "https://www.tahititourisme.com/preparing-you-trip/where-are-the-islands-of-tahiti/",
+   "publisher": "Tahiti Tourisme (official tourism board)",
+   "note": "Source gives no numeric UTC offset."
+  },
+  {
+   "dest": "Bora Bora (French Polynesia)",
+   "field": "dry_season",
+   "value": "Dry season May-October; wet season November-April (wetter in Dec-Feb); 20-30 °C year-round. High season June-September",
+   "src": "https://www.tahititourisme.com/preparing-you-trip/when-to-visit-the-islands-of-tahiti/",
+   "publisher": "Tahiti Tourisme (official tourism board)"
+  },
+  {
+   "dest": "Bora Bora (French Polynesia)",
+   "field": "distinctive",
+   "value": "Overwater bungalows, lagoon ringed by motu; Mount Otemanu; humpback whales July-November",
+   "src": "https://www.tahititourisme.com/islands/bora-bora/",
+   "publisher": "Tahiti Tourisme (official tourism board)",
+   "note": "Whale months from when-to-visit page (it gives both 'August to November' and 'July to November')."
+  },
+  {
+   "dest": "Bali",
+   "field": "islands",
+   "value": "Bali Province comprises approximately 85 islands, including uninhabited ones (e.g. Nusa Penida, Nusa Lembongan, Nusa Ceningan, Serangan)",
+   "src": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali",
+   "publisher": "Indonesia Travel (Ministry of Tourism, Republic of Indonesia)"
+  },
+  {
+   "dest": "Bali",
+   "field": "land_area_km2",
+   "value": "Approx. 559,001.27 hectares of land (= approx. 5,590 km²) plus 915,254.10 ha of coastal waters",
+   "src": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali",
+   "publisher": "Indonesia Travel (Ministry of Tourism, Republic of Indonesia)",
+   "note": "km² figure is a unit conversion of the published hectares."
+  },
+  {
+   "dest": "Bali",
+   "field": "main_airport",
+   "value": "Ngurah Rai International Airport; provincial capital Denpasar; airport closes for 24 hours once a year for Nyepi",
+   "src": "https://www.indonesia.travel/ru/en/destination/bali-nusa-tenggara/bali/bali",
+   "publisher": "Indonesia Travel (Ministry of Tourism, Republic of Indonesia)"
+  },
+  {
+   "dest": "Bali",
+   "field": "visa",
+   "value": "Visa on Arrival (B1) for eligible nationalities: up to 30 days, extendable once for 30 days; IDR 500,000; available as e-VoA online",
+   "src": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/B1?lang=en-US",
+   "publisher": "Directorate General of Immigration, Republic of Indonesia"
+  },
+  {
+   "dest": "Bali",
+   "field": "tourism_tax",
+   "value": "Bali Foreign Tourist Levy IDR 150,000 (Bali Provincial Regulation No. 2 of 2025 amending No. 6 of 2023), paid via Love Bali",
+   "src": "https://lovebali.baliprov.go.id/",
+   "publisher": "Bali Provincial Government (Love Bali)",
+   "note": "Page does not say 'per entry' explicitly in the text read."
+  },
+  {
+   "dest": "Bali",
+   "field": "currency",
+   "value": "Indonesian Rupiah (IDR, symbol Rp)",
+   "src": "https://www.indonesia.travel/th/en/general-information/currency",
+   "publisher": "Indonesia Travel (Ministry of Tourism, Republic of Indonesia)"
+  },
+  {
+   "dest": "Bali",
+   "field": "time_zone",
+   "value": "WITA (Indonesia Central Standard Time), one hour ahead of WIB",
+   "src": "https://www.indonesia.travel/gb/en/general-information/time-differences",
+   "publisher": "Indonesia Travel (Ministry of Tourism, Republic of Indonesia)",
+   "note": "Source gives no numeric UTC offset."
+  },
+  {
+   "dest": "Bali",
+   "field": "dry_season",
+   "value": "Dry season April-October; wet season November-March (Java and Bali); seasons less predictable with global warming",
+   "src": "https://www.indonesia.travel/gb/en/general-information/weather-climate-seasons",
+   "publisher": "Indonesia Travel (Ministry of Tourism, Republic of Indonesia)"
+  }
+ ]
+}

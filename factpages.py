@@ -228,6 +228,8 @@ def glance(r):
     if t.get("notes"): li.append(f'<li><a href="{base}getting-there/"><b>Transfer rules:</b></a> {E(_v(t["notes"]))}</li>')
     if f.get("sustainability"): li.append(f'<li><a href="{base}facilities/"><b>Sustainability:</b></a> {len(f["sustainability"])} programmes listed by the resort.</li>')
     if not li: return ""
+    import guides25 as _G25; _x = _G25.atoll_rec(r["atoll"])  # Batch 25
+    if _x: li.append(f'<li><a href="{base}location/#aoff"><b>Atoll:</b></a> {E(r["atoll"])} — officially {E(_x["name"])} ({E(_x.get("code_letter") or "")}), the code on addresses and transfer tickets.</li>')
     li.append(f'<li><a href="{base}getting-there/#timeline"><b>Arrival:</b></a> step by step from Velana airport to the jetty ({E(r["transfer"].lower())}, ~{r["mins"]} min).</li>')
     return f'<div class="panel" id="official"><h2>📋 Official facts at a glance</h2><ul class="ticks">{"".join(li)}</ul><p class="muted fsrc">From the resort&#39;s own website, checked {CHECKED}. Each line links to the page with the full detail and sources.</p></div>'
 
@@ -241,7 +243,10 @@ def vs_rows(a, b):
     def pools(f): return str(sum(1 for x in f.get("villas") or [] if x.get("private_pool") is True)) if f.get("villas") else "—"
     def kc(f): k = f.get("kids_club") or {}; return (k.get("name", "") + (f" ({_v(k['ages'])})" if k.get("ages") else "")) or "—"
     def dv(f): return _v((f.get("dive_centre") or {}).get("operator") or "—")
-    rows = [("Villa categories", str(len(fa.get("villas") or [])) or "—", str(len(fb.get("villas") or [])) or "—"), ("Villa sizes", sz(fa), sz(fb)), ("Categories with a private pool", pools(fa), pools(fb)),
+    def at(r):  # Batch 25: administrative atoll (census 2022)
+        import guides25 as _G25; x = _G25.atoll_rec(r["atoll"])
+        return f'{r["atoll"]}' + (f' — {x["name"]} ({x.get("code_letter")}), capital {x.get("capital")}' if x else "")
+    rows = [("Atoll (official name)", at(a), at(b)), ("Villa categories", str(len(fa.get("villas") or [])) or "—", str(len(fb.get("villas") or [])) or "—"), ("Villa sizes", sz(fa), sz(fb)), ("Categories with a private pool", pools(fa), pools(fb)),
             ("Restaurants & bars", str(len(fa.get("restaurants") or [])), str(len(fb.get("restaurants") or []))), ("Kids club", kc(fa), kc(fb)), ("Dive centre", dv(fa), dv(fb)), ("Transfer", f'{a["transfer"]}, ~{a["mins"]} min', f'{b["transfer"]}, ~{b["mins"]} min')]
     return (f'<div class="panel" id="official-vs"><h2>Official facts side by side</h2><div class="tscroll"><table class="cmptable"><thead><tr><th scope="col">Fact</th><th scope="col">{E(a["name"])}</th><th scope="col">{E(b["name"])}</th></tr></thead><tbody>'
             + "".join(f'<tr><th scope="row">{E(x)}</th><td>{E(y)}</td><td>{E(z)}</td></tr>' for x, y, z in rows) + f'</tbody></table></div><p class="muted fsrc">From each resort&#39;s website, checked {CHECKED}. Details: <a href="/resorts/{a["slug"]}/villas/">{E(a["name"])} villas</a> · <a href="/resorts/{b["slug"]}/villas/">{E(b["name"])} villas</a> · <a href="/blog/maldives-airport-guide/">arriving at Velana airport</a>.</p></div>')

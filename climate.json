@@ -1,0 +1,992 @@
+{
+ "checked": "2026-11-30",
+ "note": "Climate normals (WMO 1991-2020 via NOAA NCEI, superseded WWIS normals), NOAA Coral Reef Watch SST climatology, monsoon facts, and reef/climate facts. Values copied as published; nothing estimated.",
+ "months": [
+  {
+   "station": "Hulhulé (Malé / Velana Intl Airport)",
+   "wmo_id": "43555",
+   "period": "1991-2020",
+   "src": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Maldives/CSV/Hulhule_43555.csv",
+   "publisher": "World Meteorological Organization 1991-2020 Climate Normals (submitted by Maldives Meteorological Service), archived by NOAA NCEI accession 0253808 v6.6",
+   "units": {
+    "max_c": "mean daily max air temp °C",
+    "min_c": "mean daily min air temp °C",
+    "mean_c": "mean daily air temp °C",
+    "rain_mm": "mean monthly precipitation total mm",
+    "rain_days_ge1mm": "mean days with precipitation >= 1 mm",
+    "sun_hours": "mean monthly total sunshine hours"
+   },
+   "annual": {
+    "rain_mm": 1983.0,
+    "rain_days_ge1mm": 133.0,
+    "max_c": 30.9,
+    "min_c": 26.1,
+    "mean_c": 28.7,
+    "sun_hours": 2800.8
+   },
+   "values": {
+    "Jan": {
+     "max_c": 30.6,
+     "min_c": 26.0,
+     "mean_c": 28.2,
+     "rain_mm": 86.8,
+     "rain_days_ge1mm": 5.5,
+     "sun_hours": 258.4
+    },
+    "Feb": {
+     "max_c": 31.0,
+     "min_c": 26.3,
+     "mean_c": 28.6,
+     "rain_mm": 37.9,
+     "rain_days_ge1mm": 3.2,
+     "sun_hours": 263.5
+    },
+    "Mar": {
+     "max_c": 31.6,
+     "min_c": 26.8,
+     "mean_c": 29.2,
+     "rain_mm": 48.6,
+     "rain_days_ge1mm": 4.5,
+     "sun_hours": 287.9
+    },
+    "Apr": {
+     "max_c": 31.9,
+     "min_c": 27.1,
+     "mean_c": 29.6,
+     "rain_mm": 127.2,
+     "rain_days_ge1mm": 8.5,
+     "sun_hours": 259.6
+    },
+    "May": {
+     "max_c": 31.5,
+     "min_c": 26.6,
+     "mean_c": 29.3,
+     "rain_mm": 238.2,
+     "rain_days_ge1mm": 15.0,
+     "sun_hours": 222.6
+    },
+    "Jun": {
+     "max_c": 31.1,
+     "min_c": 26.4,
+     "mean_c": 29.0,
+     "rain_mm": 146.1,
+     "rain_days_ge1mm": 12.9,
+     "sun_hours": 210.5
+    },
+    "Jul": {
+     "max_c": 30.8,
+     "min_c": 25.9,
+     "mean_c": 28.7,
+     "rain_mm": 198.1,
+     "rain_days_ge1mm": 13.7,
+     "sun_hours": 212.4
+    },
+    "Aug": {
+     "max_c": 30.7,
+     "min_c": 25.9,
+     "mean_c": 28.6,
+     "rain_mm": 193.2,
+     "rain_days_ge1mm": 13.0,
+     "sun_hours": 229.1
+    },
+    "Sep": {
+     "max_c": 30.5,
+     "min_c": 25.7,
+     "mean_c": 28.4,
+     "rain_mm": 213.7,
+     "rain_days_ge1mm": 15.3,
+     "sun_hours": 208.1
+    },
+    "Oct": {
+     "max_c": 30.5,
+     "min_c": 25.7,
+     "mean_c": 28.3,
+     "rain_mm": 245.4,
+     "rain_days_ge1mm": 15.2,
+     "sun_hours": 229.8
+    },
+    "Nov": {
+     "max_c": 30.4,
+     "min_c": 25.5,
+     "mean_c": 28.1,
+     "rain_mm": 235.6,
+     "rain_days_ge1mm": 14.2,
+     "sun_hours": 203.8
+    },
+    "Dec": {
+     "max_c": 30.4,
+     "min_c": 25.6,
+     "mean_c": 28.0,
+     "rain_mm": 212.2,
+     "rain_days_ge1mm": 12.0,
+     "sun_hours": 215.1
+    }
+   }
+  },
+  {
+   "station": "Gan (Addu Atoll, south)",
+   "wmo_id": "43599",
+   "period": "1991-2020",
+   "src": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Maldives/CSV/Gan_43599.csv",
+   "publisher": "World Meteorological Organization 1991-2020 Climate Normals (submitted by Maldives Meteorological Service), archived by NOAA NCEI accession 0253808 v6.6",
+   "units": {
+    "max_c": "mean daily max air temp °C",
+    "min_c": "mean daily min air temp °C",
+    "mean_c": "mean daily air temp °C",
+    "rain_mm": "mean monthly precipitation total mm",
+    "rain_days_ge1mm": "mean days with precipitation >= 1 mm",
+    "sun_hours": "mean monthly total sunshine hours"
+   },
+   "annual": {
+    "rain_mm": 2283.3,
+    "rain_days_ge1mm": 138.3,
+    "max_c": 30.9,
+    "min_c": 25.1,
+    "mean_c": 28.2,
+    "sun_hours": 2735.3
+   },
+   "values": {
+    "Jan": {
+     "max_c": 30.7,
+     "min_c": 25.2,
+     "mean_c": 28.1,
+     "rain_mm": 203.7,
+     "rain_days_ge1mm": 10.6,
+     "sun_hours": 241.4
+    },
+    "Feb": {
+     "max_c": 31.2,
+     "min_c": 25.6,
+     "mean_c": 28.6,
+     "rain_mm": 79.2,
+     "rain_days_ge1mm": 5.8,
+     "sun_hours": 247.9
+    },
+    "Mar": {
+     "max_c": 31.6,
+     "min_c": 25.5,
+     "mean_c": 28.7,
+     "rain_mm": 120.5,
+     "rain_days_ge1mm": 7.1,
+     "sun_hours": 267.1
+    },
+    "Apr": {
+     "max_c": 31.6,
+     "min_c": 25.5,
+     "mean_c": 28.8,
+     "rain_mm": 172.5,
+     "rain_days_ge1mm": 11.7,
+     "sun_hours": 245.3
+    },
+    "May": {
+     "max_c": 31.3,
+     "min_c": 25.4,
+     "mean_c": 28.6,
+     "rain_mm": 242.9,
+     "rain_days_ge1mm": 13.4,
+     "sun_hours": 231.3
+    },
+    "Jun": {
+     "max_c": 31.2,
+     "min_c": 25.3,
+     "mean_c": 28.4,
+     "rain_mm": 143.7,
+     "rain_days_ge1mm": 9.3,
+     "sun_hours": 217.4
+    },
+    "Jul": {
+     "max_c": 30.8,
+     "min_c": 24.9,
+     "mean_c": 28.0,
+     "rain_mm": 197.6,
+     "rain_days_ge1mm": 11.6,
+     "sun_hours": 204.6
+    },
+    "Aug": {
+     "max_c": 30.7,
+     "min_c": 24.7,
+     "mean_c": 27.9,
+     "rain_mm": 195.5,
+     "rain_days_ge1mm": 11.8,
+     "sun_hours": 211.2
+    },
+    "Sep": {
+     "max_c": 30.6,
+     "min_c": 24.8,
+     "mean_c": 27.8,
+     "rain_mm": 223.6,
+     "rain_days_ge1mm": 12.8,
+     "sun_hours": 196.6
+    },
+    "Oct": {
+     "max_c": 30.6,
+     "min_c": 24.8,
+     "mean_c": 27.9,
+     "rain_mm": 243.8,
+     "rain_days_ge1mm": 14.6,
+     "sun_hours": 219.1
+    },
+    "Nov": {
+     "max_c": 30.5,
+     "min_c": 24.7,
+     "mean_c": 27.8,
+     "rain_mm": 234.8,
+     "rain_days_ge1mm": 15.2,
+     "sun_hours": 224.2
+    },
+    "Dec": {
+     "max_c": 30.5,
+     "min_c": 24.8,
+     "mean_c": 27.8,
+     "rain_mm": 225.5,
+     "rain_days_ge1mm": 14.4,
+     "sun_hours": 229.2
+    }
+   }
+  },
+  {
+   "station": "Hanimaadhoo (north)",
+   "wmo_id": "43533",
+   "period": "1991-2020",
+   "src": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Maldives/CSV/Hanimaadhoo_43533.csv",
+   "publisher": "World Meteorological Organization 1991-2020 Climate Normals (submitted by Maldives Meteorological Service), archived by NOAA NCEI accession 0253808 v6.6",
+   "units": {
+    "max_c": "mean daily max air temp °C",
+    "min_c": "mean daily min air temp °C",
+    "mean_c": "mean daily air temp °C",
+    "rain_mm": "mean monthly precipitation total mm",
+    "rain_days_ge1mm": "mean days with precipitation >= 1 mm",
+    "sun_hours": "mean monthly total sunshine hours"
+   },
+   "annual": {
+    "rain_mm": 1766.7,
+    "rain_days_ge1mm": 119.6,
+    "max_c": 31.2,
+    "min_c": 25.4,
+    "mean_c": 28.6
+   },
+   "values": {
+    "Jan": {
+     "max_c": 30.8,
+     "min_c": 24.5,
+     "mean_c": 27.9,
+     "rain_mm": 38.7,
+     "rain_days_ge1mm": 3.0
+    },
+    "Feb": {
+     "max_c": 31.2,
+     "min_c": 24.6,
+     "mean_c": 28.2,
+     "rain_mm": 29.4,
+     "rain_days_ge1mm": 2.7
+    },
+    "Mar": {
+     "max_c": 32.1,
+     "min_c": 25.6,
+     "mean_c": 29.1,
+     "rain_mm": 32.7,
+     "rain_days_ge1mm": 2.9
+    },
+    "Apr": {
+     "max_c": 32.6,
+     "min_c": 26.6,
+     "mean_c": 29.8,
+     "rain_mm": 67.2,
+     "rain_days_ge1mm": 5.5
+    },
+    "May": {
+     "max_c": 32.0,
+     "min_c": 26.5,
+     "mean_c": 29.5,
+     "rain_mm": 234.5,
+     "rain_days_ge1mm": 13.4
+    },
+    "Jun": {
+     "max_c": 31.0,
+     "min_c": 25.8,
+     "mean_c": 28.8,
+     "rain_mm": 229.2,
+     "rain_days_ge1mm": 17.1
+    },
+    "Jul": {
+     "max_c": 30.7,
+     "min_c": 25.4,
+     "mean_c": 28.4,
+     "rain_mm": 260.5,
+     "rain_days_ge1mm": 16.3
+    },
+    "Aug": {
+     "max_c": 30.6,
+     "min_c": 25.5,
+     "mean_c": 28.3,
+     "rain_mm": 221.5,
+     "rain_days_ge1mm": 15.0
+    },
+    "Sep": {
+     "max_c": 30.7,
+     "min_c": 25.4,
+     "mean_c": 28.3,
+     "rain_mm": 174.3,
+     "rain_days_ge1mm": 13.1
+    },
+    "Oct": {
+     "max_c": 30.8,
+     "min_c": 25.2,
+     "mean_c": 28.2,
+     "rain_mm": 198.5,
+     "rain_days_ge1mm": 12.8
+    },
+    "Nov": {
+     "max_c": 30.8,
+     "min_c": 24.8,
+     "mean_c": 28.1,
+     "rain_mm": 172.4,
+     "rain_days_ge1mm": 10.5
+    },
+    "Dec": {
+     "max_c": 30.7,
+     "min_c": 24.6,
+     "mean_c": 28.0,
+     "rain_mm": 107.8,
+     "rain_days_ge1mm": 7.3
+    }
+   },
+   "note": "No sunshine-hours normals are published for Hanimaadhoo in this dataset; some months computed from 29 years (NOY=29)."
+  },
+  {
+   "station": "Male'",
+   "period": "1981-2000",
+   "src": "https://worldweather.wmo.int/en/json/228_en.json (page: https://worldweather.wmo.int/en/city.html?cityId=228)",
+   "publisher": "WMO World Weather Information Service (data from Maldives Meteorological Service)",
+   "note": "Older normals period; superseded by the 1991-2020 WMO normals above. Rain-day threshold not stated by source.",
+   "values": {
+    "Jan": {
+     "max_c": 30.3,
+     "min_c": 25.7,
+     "rain_mm": 114.2,
+     "rain_days": 6.0
+    },
+    "Feb": {
+     "max_c": 30.7,
+     "min_c": 25.9,
+     "rain_mm": 38.1,
+     "rain_days": 3.0
+    },
+    "Mar": {
+     "max_c": 31.4,
+     "min_c": 26.4,
+     "rain_mm": 73.9,
+     "rain_days": 5.0
+    },
+    "Apr": {
+     "max_c": 31.6,
+     "min_c": 26.8,
+     "rain_mm": 122.5,
+     "rain_days": 9.0
+    },
+    "May": {
+     "max_c": 31.2,
+     "min_c": 26.3,
+     "rain_mm": 218.9,
+     "rain_days": 15.0
+    },
+    "Jun": {
+     "max_c": 30.6,
+     "min_c": 26.0,
+     "rain_mm": 167.3,
+     "rain_days": 13.0
+    },
+    "Jul": {
+     "max_c": 30.5,
+     "min_c": 25.8,
+     "rain_mm": 149.9,
+     "rain_days": 12.0
+    },
+    "Aug": {
+     "max_c": 30.4,
+     "min_c": 25.5,
+     "rain_mm": 175.5,
+     "rain_days": 13.0
+    },
+    "Sep": {
+     "max_c": 30.2,
+     "min_c": 25.3,
+     "rain_mm": 199.0,
+     "rain_days": 15.0
+    },
+    "Oct": {
+     "max_c": 30.2,
+     "min_c": 25.4,
+     "rain_mm": 194.2,
+     "rain_days": 15.0
+    },
+    "Nov": {
+     "max_c": 30.1,
+     "min_c": 25.2,
+     "rain_mm": 231.1,
+     "rain_days": 13.0
+    },
+    "Dec": {
+     "max_c": 30.1,
+     "min_c": 25.4,
+     "rain_mm": 216.8,
+     "rain_days": 12.0
+    }
+   }
+  },
+  {
+   "station": "Gan - Addu Atoll",
+   "period": "1981-2000",
+   "src": "https://worldweather.wmo.int/en/json/589_en.json (page: https://worldweather.wmo.int/en/city.html?cityId=589)",
+   "publisher": "WMO World Weather Information Service (data from Maldives Meteorological Service)",
+   "note": "Older normals period; superseded by the 1991-2020 WMO normals above. Rain-day threshold not stated by source.",
+   "values": {
+    "Jan": {
+     "max_c": 30.7,
+     "min_c": 24.5,
+     "rain_mm": 234.2,
+     "rain_days": 12.0
+    },
+    "Feb": {
+     "max_c": 31.1,
+     "min_c": 25.1,
+     "rain_mm": 110.4,
+     "rain_days": 9.0
+    },
+    "Mar": {
+     "max_c": 31.5,
+     "min_c": 24.7,
+     "rain_mm": 168.0,
+     "rain_days": 9.0
+    },
+    "Apr": {
+     "max_c": 31.6,
+     "min_c": 25.0,
+     "rain_mm": 159.0,
+     "rain_days": 11.0
+    },
+    "May": {
+     "max_c": 31.3,
+     "min_c": 24.9,
+     "rain_mm": 232.0,
+     "rain_days": 14.0
+    },
+    "Jun": {
+     "max_c": 31.2,
+     "min_c": 24.9,
+     "rain_mm": 151.1,
+     "rain_days": 9.0
+    },
+    "Jul": {
+     "max_c": 30.8,
+     "min_c": 24.4,
+     "rain_mm": 183.8,
+     "rain_days": 11.0
+    },
+    "Aug": {
+     "max_c": 30.7,
+     "min_c": 24.1,
+     "rain_mm": 192.6,
+     "rain_days": 12.0
+    },
+    "Sep": {
+     "max_c": 30.5,
+     "min_c": 24.0,
+     "rain_mm": 194.0,
+     "rain_days": 14.0
+    },
+    "Oct": {
+     "max_c": 30.4,
+     "min_c": 24.1,
+     "rain_mm": 273.7,
+     "rain_days": 16.0
+    },
+    "Nov": {
+     "max_c": 30.4,
+     "min_c": 24.2,
+     "rain_mm": 172.7,
+     "rain_days": 14.0
+    },
+    "Dec": {
+     "max_c": 30.3,
+     "min_c": 23.9,
+     "rain_mm": 236.3,
+     "rain_days": 15.0
+    }
+   }
+  },
+  {
+   "station": "Hanimaadhoo",
+   "period": "1998-2017",
+   "src": "https://worldweather.wmo.int/en/json/2882_en.json (page: https://worldweather.wmo.int/en/city.html?cityId=2882)",
+   "publisher": "WMO World Weather Information Service (data from Maldives Meteorological Service)",
+   "note": "Older normals period; superseded by the 1991-2020 WMO normals above. Rain-day threshold not stated by source.",
+   "values": {
+    "Jan": {
+     "max_c": 30.9,
+     "min_c": 24.6,
+     "rain_mm": 45.3,
+     "rain_days": 3.4
+    },
+    "Feb": {
+     "max_c": 31.3,
+     "min_c": 24.5,
+     "rain_mm": 34.2,
+     "rain_days": 3.3
+    },
+    "Mar": {
+     "max_c": 32.1,
+     "min_c": 25.7,
+     "rain_mm": 38.3,
+     "rain_days": 3.2
+    },
+    "Apr": {
+     "max_c": 32.6,
+     "min_c": 26.7,
+     "rain_mm": 59.2,
+     "rain_days": 5.3
+    },
+    "May": {
+     "max_c": 32.0,
+     "min_c": 26.4,
+     "rain_mm": 252.0,
+     "rain_days": 14.2
+    },
+    "Jun": {
+     "max_c": 31.1,
+     "min_c": 25.8,
+     "rain_mm": 215.9,
+     "rain_days": 16.6
+    },
+    "Jul": {
+     "max_c": 30.8,
+     "min_c": 25.5,
+     "rain_mm": 233.5,
+     "rain_days": 15.0
+    },
+    "Aug": {
+     "max_c": 30.7,
+     "min_c": 25.4,
+     "rain_mm": 220.5,
+     "rain_days": 15.4
+    },
+    "Sep": {
+     "max_c": 30.7,
+     "min_c": 25.4,
+     "rain_mm": 184.5,
+     "rain_days": 14.2
+    },
+    "Oct": {
+     "max_c": 30.8,
+     "min_c": 25.3,
+     "rain_mm": 205.8,
+     "rain_days": 12.1
+    },
+    "Nov": {
+     "max_c": 30.9,
+     "min_c": 24.8,
+     "rain_mm": 146.3,
+     "rain_days": 10.2
+    },
+    "Dec": {
+     "max_c": 30.7,
+     "min_c": 24.5,
+     "rain_mm": 116.8,
+     "rain_days": 7.4
+    }
+   }
+  },
+  {
+   "station": "NOAA Coral Reef Watch 'Maldives' regional virtual station (polygon centre 3.30N, 72.95E)",
+   "dataset_type": "sea_surface_temperature",
+   "period": "Climatology derived from 1985-2012 CoralTemp v3.1 satellite SST, re-centred to 1985-1990+1993 baseline (time centre 1988.286)",
+   "src": "https://coralreefwatch.noaa.gov/product/vs/data/maldives.txt",
+   "method_src": "https://coralreefwatch.noaa.gov/product/5km/methodology.php",
+   "publisher": "NOAA Coral Reef Watch (NOAA/NESDIS/STAR)",
+   "note": "Field 'Averaged Monthly Mean (Jan-Dec)' as published (4 decimals); Maximum Monthly Mean 29.6730 °C (April). Baseline is centred on ~1988, so recent years run warmer than this climatology.",
+   "values": {
+    "Jan": {
+     "sst_c": 28.0786
+    },
+    "Feb": {
+     "sst_c": 28.2902
+    },
+    "Mar": {
+     "sst_c": 29.0162
+    },
+    "Apr": {
+     "sst_c": 29.673
+    },
+    "May": {
+     "sst_c": 29.5891
+    },
+    "Jun": {
+     "sst_c": 28.834
+    },
+    "Jul": {
+     "sst_c": 28.5719
+    },
+    "Aug": {
+     "sst_c": 28.5478
+    },
+    "Sep": {
+     "sst_c": 28.3309
+    },
+    "Oct": {
+     "sst_c": 28.3426
+    },
+    "Nov": {
+     "sst_c": 28.2975
+    },
+    "Dec": {
+     "sst_c": 28.1102
+    }
+   }
+  }
+ ],
+ "monsoon": [
+  {
+   "fact": "Visit Maldives: 'The Southwest monsoon from May to October brings rain and the Northeast monsoon from November to April is generally sunny.' Same page: average high 31.5 °C, average low 26.4 °C.",
+   "months": {
+    "SW": "May-Oct",
+    "NE": "Nov-Apr"
+   },
+   "src": "https://visitmaldives.com/en/maldives/travel-information",
+   "publisher": "Visit Maldives (Maldives Marketing & PR Corporation, official tourism board)"
+  },
+  {
+   "fact": "Hulhangu is the Dhivehi name of the southwest monsoon, lasting May to November; roughly the wet season.",
+   "months": {
+    "hulhangu": "May-Nov"
+   },
+   "src": "https://www.era.gov.mv/assets/publications/Status%20of%20common%20breeding%20and%20migratory%20birds%20in%20the%20Maldives_eng.pdf",
+   "publisher": "Environmental Protection Agency Maldives (report by Univ. of Auckland & Isles Consulting, OCPP-funded), glossary"
+  },
+  {
+   "fact": "Iruvai is the Dhivehi name of the northeast monsoon, lasting mid-December to March; roughly the dry season.",
+   "months": {
+    "iruvai": "mid-Dec-Mar"
+   },
+   "src": "https://www.era.gov.mv/assets/publications/Status%20of%20common%20breeding%20and%20migratory%20birds%20in%20the%20Maldives_eng.pdf",
+   "publisher": "Environmental Protection Agency Maldives (glossary)"
+  },
+  {
+   "fact": "Traditional nakaiy calendar divides the year into 27 seasons of 13-14 days each; Iruvai has 9 nakaiy and Hulhangu 18.",
+   "src": "https://www.era.gov.mv/assets/publications/Status%20of%20common%20breeding%20and%20migratory%20birds%20in%20the%20Maldives_eng.pdf",
+   "publisher": "Environmental Protection Agency Maldives (glossary)"
+  },
+  {
+   "fact": "SW monsoon May-September, NE monsoon December-February; March-April transition (NE to SW) is called Hulhangu Halha, October-November transition (SW to NE) is Iruvai Halha. SW monsoon is generally rougher and wetter than the NE monsoon; cyclones do not reach as far south as the Maldives (citing Ministry of Construction and Public Works, 1999).",
+   "months": {
+    "SW": "May-Sep",
+    "NE": "Dec-Feb",
+    "hulhangu_halha": "Mar-Apr",
+    "iruvai_halha": "Oct-Nov"
+   },
+   "src": "http://sfrdp.fishagri.gov.mv/downloads/pub/sfdp-pub-oj23hbmrcl.pdf",
+   "publisher": "Ministry of Fisheries and Agriculture, Maldives (EIA by LaMer Pvt Ltd)"
+  }
+ ],
+ "reef_climate": [
+  {
+   "topic": "Elevation: highest point",
+   "fact": "The Maldives holds the record for the country with the lowest high point; its maximum natural elevation is 2.4 m (8 ft) above sea level.",
+   "src": "https://guinnessworldrecords.com/world-records/flattest-country",
+   "publisher": "Guinness World Records"
+  },
+  {
+   "topic": "Elevation: mean land height",
+   "fact": "IUCN's 2016 bleaching-survey release gives the mean land height of the Maldives as 1.5 m above sea level.",
+   "src": "https://www.iucn.org/news/secretariat/201608/maldives-coral-reefs-under-stress-climate-change-research-survey-reveals-over-60-corals-bleached",
+   "publisher": "IUCN",
+   "date": "2016-08-08"
+  },
+  {
+   "topic": "Elevation: low-lying islands",
+   "fact": "About 80% of Maldivian islands sit less than one metre above sea level, according to World Bank economists summarising the 2024 Country Climate and Development Report.",
+   "src": "https://blogs.worldbank.org/en/endpovertyinsouthasia/thriving-in-a-warming-world--how-maldives-can-adapt-to-climate-c",
+   "publisher": "World Bank (blog)",
+   "date": "2025-05-20",
+   "conflict": "UNDP Maldives phrases it as about 80% of islands being 'roughly 1 meter' above sea level (https://www.undp.org/maldives/natural-resources-and-climate, undated). Same figure, softer wording; prefer 'about 80% of islands are around or below 1 m'."
+  },
+  {
+   "topic": "Elevation: official framing",
+   "fact": "The Maldives' third NDC (February 2025) describes the country as one of the lowest-lying countries in the world; it gives no numeric elevation figure.",
+   "src": "https://unfccc.int/sites/default/files/2025-02/Maldives’ Third Nationally Determined Contribution.pdf",
+   "publisher": "Government of Maldives / UNFCCC",
+   "date": "2025-02"
+  },
+  {
+   "topic": "Sea-level rise: IPCC global projections",
+   "fact": "IPCC AR6 (Synthesis Report, Fig. 3.4) projects global mean sea level to rise by a likely 0.28–0.55 m by 2100 under very low emissions (SSP1-1.9) and 0.63–1.01 m under very high emissions (SSP5-8.5), relative to 1995–2014.",
+   "src": "https://www.ipcc.ch/report/ar6/syr/figures/figure-3-4",
+   "publisher": "IPCC",
+   "date": "2023"
+  },
+  {
+   "topic": "Sea-level rise: long term and small islands",
+   "fact": "The same IPCC figure notes that sea level keeps rising for centuries (likely 0.98–1.88 m by 2150 under SSP5-8.5) and that beyond 2050 the required adjustments may exceed adaptation limits and pose an existential risk for some small islands and low-lying coasts.",
+   "src": "https://www.ipcc.ch/report/ar6/syr/figures/figure-3-4",
+   "publisher": "IPCC",
+   "date": "2023"
+  },
+  {
+   "topic": "Sea-level rise: Maldives estimate",
+   "fact": "World Bank economists, citing the 2024 Maldives Country Climate and Development Report, say sea levels around the Maldives could rise by 0.5–0.9 m by 2100.",
+   "src": "https://blogs.worldbank.org/en/endpovertyinsouthasia/thriving-in-a-warming-world--how-maldives-can-adapt-to-climate-c",
+   "publisher": "World Bank (blog)",
+   "date": "2025-05-20"
+  },
+  {
+   "topic": "Economic risk of flooding",
+   "fact": "Under high-emission scenarios, coastal flooding could cost the Maldives up to 11% of GDP by 2050; the World Bank says adaptation, reforms and global cooperation could roughly halve that loss.",
+   "src": "https://blogs.worldbank.org/en/endpovertyinsouthasia/thriving-in-a-warming-world--how-maldives-can-adapt-to-climate-c",
+   "publisher": "World Bank (blog)",
+   "date": "2025-05-20"
+  },
+  {
+   "topic": "1998 bleaching: coral loss",
+   "fact": "The 1998 El Niño-linked mass bleaching cut Maldivian coral cover from roughly 40% to below 2%, and recovery took about 10 years.",
+   "src": "https://documents1.worldbank.org/curated/en/099120224122531951/pdf/P180529-cfd196cd-80e4-498d-a2d4-8d1030d906de.pdf",
+   "publisher": "World Bank (Roadmap for Fostering Coral Reef Resilience in Maldives)",
+   "date": "2024-10",
+   "conflict": "MMRI, as reported by The Maldives Republic (2024-03-23), says live coral cover fell to as low as about 1% in 1998 (https://mvrepublic.com/news/dire-outlook-for-coral-reefs-in-maldives-warns-mmri). Use 'to around 1–2%' or attribute each figure."
+  },
+  {
+   "topic": "1998 bleaching: severity",
+   "fact": "A UN ESCAP analysis says the 1998 marine heatwave killed up to 90% of corals in some shallow reef areas of the Maldives.",
+   "src": "https://maldives.un.org/en/node/316976",
+   "publisher": "UN Maldives / UN ESCAP",
+   "date": "2026-06-09"
+  },
+  {
+   "topic": "1998 bleaching: not everywhere",
+   "fact": "Visit Maldives (the national tourism board) says Addu Atoll's reefs were not affected by the 1998 bleaching that hit the rest of the country.",
+   "src": "https://visitmaldives.com/en/places/dive-addu-atoll",
+   "publisher": "Visit Maldives"
+  },
+  {
+   "topic": "2016 bleaching: field survey",
+   "fact": "At the height of the 2016 event, a survey of North Ari Atoll by the Marine Research Centre and EPA with IUCN found about 60% of coral colonies bleached, reaching up to 90% at some sites; every reef surveyed was affected.",
+   "src": "https://www.iucn.org/news/secretariat/201608/maldives-coral-reefs-under-stress-climate-change-research-survey-reveals-over-60-corals-bleached",
+   "publisher": "IUCN",
+   "date": "2016-08-08",
+   "conflict": "An MMRI report cited by The Edition (undated article) gives 73% of corals bleached in 2016 (https://edition.mv/news/32366). UN ESCAP gives 66% of shallow reefs and 77% of deeper (7–13 m) reefs affected (https://maldives.un.org/en/node/316976). Figures differ by method and area surveyed; attribute each."
+  },
+  {
+   "topic": "2016 bleaching: share of reefs affected",
+   "fact": "UN ESCAP reports that in 2016, 66% of shallow reefs and 77% of deeper reefs (7–13 m) in the Maldives were affected by bleaching, with further events in 2019 and 2020 hitting reefs that had only partly recovered.",
+   "src": "https://maldives.un.org/en/node/316976",
+   "publisher": "UN Maldives / UN ESCAP",
+   "date": "2026-06-09"
+  },
+  {
+   "topic": "2016 bleaching: coral cover loss",
+   "fact": "A peer-reviewed study of Maldivian reefs found mean coral cover at 5 m fell from 29.4% (February 2016) to 5.6% (October 2017); branching and tabular Acropora were hardest hit while massive Porites fared better.",
+   "src": "https://link.springer.com/10.1038/s41598-019-44809-9",
+   "publisher": "Scientific Reports (Pisapia, Burn & Pratchett)",
+   "date": "2019-06-10"
+  },
+  {
+   "topic": "2016 bleaching: heat stress and juveniles",
+   "fact": "The same study recorded water temperatures of 31.5 °C in April–May 2016 and a NOAA peak of about 10.4 degree heating weeks (above the 8 DHW level linked to widespread mortality); juvenile coral density in October 2017 was 2.88 per m², versus about 70.9 per m² at comparable sites in 2015.",
+   "src": "https://link.springer.com/10.1038/s41598-019-44809-9",
+   "publisher": "Scientific Reports (Pisapia, Burn & Pratchett)",
+   "date": "2019-06-10"
+  },
+  {
+   "topic": "Global bleaching event #4 declared",
+   "fact": "NOAA and the International Coral Reef Initiative (ICRI) announced on 15 April 2024 that the world was in its fourth global coral bleaching event, the second in ten years, with mass bleaching confirmed in at least 53 countries, territories and local economies since early 2023, including parts of the Western Indian Ocean.",
+   "src": "https://icriforum.org/4gbe/",
+   "publisher": "ICRI",
+   "date": "2024-04-15",
+   "note": "NOAA NESDIS also published a confirmation article dated 2024-04-26 (https://www.nesdis.noaa.gov/news/noaa-confirms-fourth-global-coral-bleaching-event)."
+  },
+  {
+   "topic": "Global bleaching history",
+   "fact": "NOAA lists the earlier global bleaching events as 1998, 2010 and 2014–2017.",
+   "src": "https://www.nesdis.noaa.gov/news/worlds-fourth-mass-coral-bleaching-event-likely-ended-2025",
+   "publisher": "NOAA NESDIS",
+   "date": "2026-06-02"
+  },
+  {
+   "topic": "Global bleaching event #4: scale",
+   "fact": "NOAA reported in June 2026 that the fourth global event likely ended in 2025; from early 2023 to mid-2025, bleaching-level heat stress hit 84% of the world's reef area and mass bleaching was confirmed in at least 83 countries and territories.",
+   "src": "https://www.nesdis.noaa.gov/news/worlds-fourth-mass-coral-bleaching-event-likely-ended-2025",
+   "publisher": "NOAA NESDIS",
+   "date": "2026-06-02",
+   "note": "ICRI had already announced the 84% figure in April 2025 (https://www.pbs.org/newshour/science/84-of-the-worlds-coral-reefs-hit-by-worst-bleaching-event-on-record)."
+  },
+  {
+   "topic": "2024 in the Maldives: early warning",
+   "fact": "In March 2024 MMRI reported Maldivian reefs at a 'watch' level, with NOAA forecasts showing escalation to Alert Level 2, the highest level, within nine to twelve weeks.",
+   "src": "https://mvrepublic.com/news/dire-outlook-for-coral-reefs-in-maldives-warns-mmri",
+   "publisher": "The Maldives Republic (reporting MMRI)",
+   "date": "2024-03-23"
+  },
+  {
+   "topic": "2024 in the Maldives: MMRI response",
+   "fact": "In May 2024 the Maldives Marine Research Institute called for a temporary halt to dredging, land reclamation and beach nourishment while bleaching continued, warning that such work slows natural reef recovery; the report calls 2024 the fourth extensive bleaching in the Maldives since 1998.",
+   "src": "https://www.plus.mv/?p=85416",
+   "publisher": "PSM / MV+ (reporting MMRI)",
+   "date": "2024-05-04"
+  },
+  {
+   "topic": "2024 in the Maldives: measured impact",
+   "fact": "A 2026 Coral Reefs study resurveyed 18 reefs and found that the 2024 heatwave (SST 31.5 °C, more than 9 °C-weeks) cut live hard coral cover in the central atolls by over 40% on average, up to 57% on one Ari Atoll lagoon reef, with Acropora hit hardest.",
+   "src": "https://link.springer.com/10.1007/s00338-026-02850-x",
+   "publisher": "Coral Reefs (Montefalcone et al.)",
+   "date": "2026"
+  },
+  {
+   "topic": "2024 in the Maldives: north-south gradient",
+   "fact": "The same study found no detectable mortality in southern Huvadhoo Atoll, where coral cover actually rose by 12–23%; it says the 2024 event matched 2016 in extent and approached 1998 in intensity, and recommends protecting resilient southern reefs as climate refuges.",
+   "src": "https://link.springer.com/10.1007/s00338-026-02850-x",
+   "publisher": "Coral Reefs (Montefalcone et al.)",
+   "date": "2026"
+  },
+  {
+   "topic": "Recovery after 1998",
+   "fact": "National monitoring reported to ICRI shows coral cover at monitored sites rising from 0% after 1998 to about 60% in some areas by 2009.",
+   "src": "https://icriforum.org/wp-content/uploads/2019/12/ICRIGM26-IO-Monitoring_a_Maldives.pdf",
+   "publisher": "ICRI / Marine Research Centre, Maldives",
+   "date": "c. 2010 (latest data year 2009)"
+  },
+  {
+   "topic": "Recovery capacity",
+   "fact": "MMRI states that Maldivian corals recover faster than corals in many other countries, but that human disturbance during bleaching periods slows that recovery.",
+   "src": "https://www.plus.mv/?p=85416",
+   "publisher": "PSM / MV+ (reporting MMRI)",
+   "date": "2024-05-04"
+  },
+  {
+   "topic": "National reef monitoring",
+   "fact": "The national coral reef monitoring programme run by the Marine Research Centre set up its current sites after the 1998 bleaching and has surveyed most of them every year since: six regions, three shallow reefs each, using line transects at 3–10 m.",
+   "src": "https://icriforum.org/wp-content/uploads/2019/12/ICRIGM26-IO-Monitoring_a_Maldives.pdf",
+   "publisher": "ICRI / Marine Research Centre, Maldives",
+   "date": "c. 2010"
+  },
+  {
+   "topic": "MMRI long-term data",
+   "fact": "MMRI has published a report on hard coral cover trends in the Maldives covering 1998 to 2021.",
+   "src": "https://mvrepublic.com/news/dire-outlook-for-coral-reefs-in-maldives-warns-mmri",
+   "publisher": "The Maldives Republic (reporting MMRI)",
+   "date": "2024-03-23"
+  },
+  {
+   "topic": "Citizen reporting",
+   "fact": "MMRI asks the public, including divers, to report sightings of white (bleached) coral by email or through its website.",
+   "src": "https://edition.mv/news/32366",
+   "publisher": "The Edition (reporting MMRI)"
+  },
+  {
+   "topic": "NDC 2020 target",
+   "fact": "The Maldives' updated NDC (2020) commits to a 26% emissions cut below business-as-usual by 2030, conditional on international support.",
+   "src": "https://unfccc.int/sites/default/files/NDC/2022-06/Maldives Nationally Determined Contribution 2020.pdf",
+   "publisher": "Ministry of Environment, Maldives / UNFCCC",
+   "date": "2020"
+  },
+  {
+   "topic": "Net-zero target as stated officially",
+   "fact": "The 2020 NDC says the government aims to reach net-zero by 2030 if it gets extensive support from the international community.",
+   "src": "https://unfccc.int/sites/default/files/NDC/2022-06/Maldives Nationally Determined Contribution 2020.pdf",
+   "publisher": "Ministry of Environment, Maldives / UNFCCC",
+   "date": "2020",
+   "conflict": "The third NDC (February 2025) does not repeat a net-zero year. Present 2030 as a conditional aim from the 2020 NDC."
+  },
+  {
+   "topic": "NDC 3.0 target",
+   "fact": "The third NDC (February 2025) targets a cut of 1.52 million tonnes CO2e in 2035 against a business-as-usual projection of 6.03 million tonnes (about 25%), conditional on finance, technology and capacity-building support.",
+   "src": "https://unfccc.int/sites/default/files/2025-02/Maldives’ Third Nationally Determined Contribution.pdf",
+   "publisher": "Government of Maldives / UNFCCC",
+   "date": "2025-02"
+  },
+  {
+   "topic": "Protected areas",
+   "fact": "According to the third NDC, the Maldives has 93 designated protected areas, including 3 UNESCO Biosphere Reserves.",
+   "src": "https://unfccc.int/sites/default/files/2025-02/Maldives’ Third Nationally Determined Contribution.pdf",
+   "publisher": "Government of Maldives / UNFCCC",
+   "date": "2025-02"
+  },
+  {
+   "topic": "Share of world reefs",
+   "fact": "IUCN says the Maldives holds about 3% of the world's coral reefs.",
+   "src": "https://www.iucn.org/news/secretariat/201608/maldives-coral-reefs-under-stress-climate-change-research-survey-reveals-over-60-corals-bleached",
+   "publisher": "IUCN",
+   "date": "2016-08-08",
+   "conflict": "Visit Maldives says 'about five percent of the planet's reefs' (https://visitmaldives.com/en/maldives/geography), and the 2025 NDC calls it 'the seventh-largest reef system'. Prefer the IUCN figure or the NDC wording, with attribution."
+  },
+  {
+   "topic": "Baa Atoll Biosphere Reserve",
+   "fact": "UNESCO designated Baa Atoll a Biosphere Reserve in 2011. It covers 139,714 ha with 3,916.2 ha of core areas, 75 islands (13 inhabited) and about 250 coral species and 1,200 reef-associated fish species.",
+   "src": "https://en.unesco.org/biosphere/aspac/baa-atoll",
+   "publisher": "UNESCO",
+   "date": "2011 designation"
+  },
+  {
+   "topic": "Baa core areas",
+   "fact": "Visit Maldives says the Baa reserve has nine core areas where extraction of any kind is prohibited.",
+   "src": "https://visitmaldives.com/en/places/baa-atoll-biosphere-reserve",
+   "publisher": "Visit Maldives"
+  },
+  {
+   "topic": "Hanifaru Bay MPA",
+   "fact": "Hanifaru Bay in Baa Atoll was declared a Marine Protected Area on 8 June 2009 and is a core zone of the biosphere reserve; reef mantas and whale sharks gather there to feed during the southwest monsoon (May–December).",
+   "src": "https://www.cms.int/sites/default/files/publication/Elasmobranch%20Tourism_Factsheets_Hanifaru%20Bay.pdf",
+   "publisher": "CMS (Manta Trust / Project AWARE / WWF factsheet)",
+   "date": "2016"
+  },
+  {
+   "topic": "Hanifaru visitor rules",
+   "fact": "The 2016 factsheet lists the Hanifaru rules: scuba diving and fishing banned, at most 5 vessels and 80 tourists in the bay at once, one certified guide per 10 snorkellers, and a US$20 fee paid to the Baa Atoll Conservation Fund.",
+   "src": "https://www.cms.int/sites/default/files/publication/Elasmobranch%20Tourism_Factsheets_Hanifaru%20Bay.pdf",
+   "publisher": "CMS (Manta Trust / Project AWARE / WWF factsheet)",
+   "date": "2016",
+   "note": "These rules date from 2016; check the current Baa Atoll Biosphere Reserve rules before you go."
+  },
+  {
+   "topic": "South Ari MPA whale sharks",
+   "fact": "Visit Maldives says South Ari Marine Protected Area (SAMPA) has whale sharks year-round and the highest re-sighting rate of any whale shark hotspot in the world.",
+   "src": "https://visitmaldives.com/en/places/whale-sharks-south-ari-atoll",
+   "publisher": "Visit Maldives"
+  },
+  {
+   "topic": "Tourism depends on reefs",
+   "fact": "The World Bank says more than 60% of tourists visiting the Maldives come for underwater attractions, and that more than 10 km² of lagoon has been lost to land reclamation since 2002.",
+   "src": "https://documents1.worldbank.org/curated/en/099120224122531951/pdf/P180529-cfd196cd-80e4-498d-a2d4-8d1030d906de.pdf",
+   "publisher": "World Bank",
+   "date": "2024-10"
+  },
+  {
+   "topic": "Future heat stress",
+   "fact": "UN ESCAP projects that under a high-emissions scenario (SSP5-8.5), up to 93% of Maldivian reef areas could face very high heat stress by 2080, while a moderate scenario keeps most reefs at low risk until about 2040.",
+   "src": "https://maldives.un.org/en/node/316976",
+   "publisher": "UN Maldives / UN ESCAP",
+   "date": "2026-06-09"
+  },
+  {
+   "topic": "What tourists can do",
+   "fact": "NOAA's advice for reef visitors: don't touch corals or wildlife or stir up sediment, don't take coral souvenirs, pack out all trash, keep anchors off reefs, use sunscreen without ingredients harmful to marine life plus UV-protective clothing, and hire local guides.",
+   "src": "https://oceanservice.noaa.gov/facts/thingsyoucando.html",
+   "publisher": "NOAA National Ocean Service",
+   "date": "updated 2026-09-23"
+  }
+ ],
+ "conflicts": [
+  "Maldives green tax/TGST: MIRA (USD 12/6 from 1 Jan 2025; TGST 17% from 1 Jul 2025) vs visitmaldives travel-information (USD 6/3; 16%). Use MIRA.",
+  "Maldives monsoon months differ by source: visitmaldives SW May-Oct / NE Nov-Apr; EPA report hulhangu May-Nov / iruvai mid-Dec-Mar; MoFA EIA SW May-Sep, NE Dec-Feb with transitions Mar-Apr and Oct-Nov.",
+  "Seychelles island count: 115 (Tourism Dept master plan) vs 116 (government census page).",
+  "WMO normals: older WMO WWIS (1981-2000) vs 1991-2020 normals differ noticeably for Malé rainfall (e.g. Jan 114.2 vs 86.8 mm; annual pattern similar). Prefer 1991-2020.",
+  "Tahiti Tourisme humpback whale season stated as both Aug-Nov and Jul-Nov on the same page."
+ ],
+ "gaps": [
+  "Maldives Meteorological Service site (v2.meteorology.gov.mv) is a JavaScript app; its climate pages and PDF reports could not be read. Wayback archive fetch was blocked/failed.",
+  "CIA World Factbook was discontinued on 4 Feb 2026 (cia.gov notice); not used.",
+  "No sea-surface temperature by station from Copernicus; only NOAA CRW regional climatology (one polygon for central Maldives).",
+  "No sunshine-hours normals for Hanimaadhoo; WMO WWIS has no sunshine data.",
+  "Seychelles ETA fee, official Seychelles dry-season wording from seychelles.travel (site down, HTTP 522).",
+  "French Polynesia tourist tax (taxe de séjour) not verified; numeric UTC offsets for French Polynesia and Bali not stated by the sources read.",
+  "Mauritius official island count not found.",
+  "World Bank CCKP not used (WMO 1991-2020 station normals were available)."
+ ]
+}

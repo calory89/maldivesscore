@@ -10,8 +10,8 @@ SUGGEST = [
     "Best resort for a honeymoon under 1 hour from Malé?",
     "Which resorts have the best house reef for snorkelling?",
     "Where can I see manta rays, and when?",
-    "Where is the nearest hyperbaric chamber if I dive?",
-    "When is Ramadan 2027 and does it affect resorts?",
+    "How much does it rain in the Maldives in July?",
+    "Maldives or Seychelles for a honeymoon?",
     "Best family resort with a kids' club and a short transfer?",
     "Is November a good month to go?",
     "Soneva Jani or Gili Lankanfushi?",
@@ -65,6 +65,10 @@ def build(B):
              "/blog/maldives-health-safety/": _G24.S["health"], "/blog/maldives-etiquette-ramadan/": _G24.S["etiquette"] + [dict(fact=f"{h['name']} 2027: {h['date']} ({h.get('note','')})") for h in _G24.S["holidays_2027"]]}
     for g in guides:
         if g["u"] in _gmap: g["t"] = g["t"] + [i["fact"] for i in _gmap[g["u"]]]
+    import guides25 as _G25  # Batch 25: climate normals, reef & climate, all atolls, destination comparison
+    _g25 = _G25.kb_map()
+    for g in guides:
+        if g["u"] in _g25: g["t"] = g["t"] + _g25[g["u"]]
     kb = dict(v=B.TODAY, resorts=docs, guides=guides + bests, months=months, atolls=atolls)
     import os
     os.makedirs(f"{B.OUT}/expert", exist_ok=True)

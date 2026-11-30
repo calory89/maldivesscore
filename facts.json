@@ -11619,5 +11619,2589 @@
    "src": "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/rooms/overview/",
    "src_2": "https://marriott.com/hotels/fact-sheet/travel/mlewh-w-maldives"
   }
+ },
+ "heritance-aarah": {
+  "villas": [
+   {
+    "name": "Beach Villa",
+    "size_m2": 92,
+    "size_note": "92 sqm on the villa page and the factsheet (interior/total not specified); 51 units per both",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront villa with direct sand access, a large sun deck with two loungers, an open veranda, king bed plus oversized daybed and an ensuite with a tropical outdoor shower; butler service and snorkel gear included.",
+    "src": "https://www.heritancehotels.com/aarah/accommodation/beach-villas/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf",
+    "occupancy_note": "3 adults, or 2 adults + 1-2 children under 12; bedroom count not stated (single room with one king bed)"
+   },
+   {
+    "name": "Ocean Villa",
+    "size_m2": 91,
+    "size_note": "91 sqm on the villa page and the factsheet (interior/total not specified); 56 units per both",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa above the sea with a glass floor panel, private sun deck with two loungers and steps straight into the water; king bed plus oversized daybed, butler service.",
+    "src": "https://www.heritancehotels.com/aarah/accommodation/ocean-villas/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf",
+    "occupancy_note": "3 adults, or 2 adults + 1-2 children under 12; bedroom count not stated (single room with one king bed)"
+   },
+   {
+    "name": "Sunset Pool Beach Villa",
+    "size_m2": 110,
+    "size_note": "110 sqm on the villa page and the factsheet (factsheet name: 'Pool Beach Villa'); private plunge pool 9 sqm; 10 units per both",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "West-facing beach villa with a 9 sqm plunge pool, deck and beach loungers, king bed plus daybed, and a bathroom with tub and outdoor tropical shower.",
+    "src": "https://www.heritancehotels.com/aarah/accommodation/sunset-pool-and-beach-villas/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf",
+    "occupancy_note": "3 adults, or 2 adults + 1-2 children under 12; bedroom count not stated"
+   },
+   {
+    "name": "Two Bedroom Family Pool Beach Villa",
+    "size_m2": 207,
+    "size_note": "207 sqm on the villa page and the factsheet; private plunge pool 9 sqm. Unit count conflict: villa page says '02 Rooms', factsheet and homepage say 7",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-room family villa on the beach near the Koka Kids Club: one room with a king bed and one with twin beds (each with a daybed), 9 sqm plunge pool, bathroom with jacuzzi tub and outdoor shower, sun decks and two bicycles.",
+    "src": "https://www.heritancehotels.com/aarah/accommodation/two-bedroom-family-pool-beach-villas/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf",
+    "occupancy_note": "3 adults + 3 children or 4 adults + 2 children (children under 12); factsheet max 6"
+   },
+   {
+    "name": "Overwater Ocean Suite with Infinity Pool",
+    "size_m2": 180,
+    "size_note": "180 sqm on the suite page and the factsheet; private infinity plunge pool 17 sqm; 25 units per both",
+    "private_pool": true,
+    "max_occupancy": 2,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Two-level overwater suite for two with a 17 sqm infinity pool, living room and pantry, a bathroom on each floor, swing deck plus lounger deck, in-villa wine cellar and pillow menu; gives access to the Ocean Wing venues (Baani, Udaras, Falhu).",
+    "src": "https://www.heritancehotels.com/aarah/accommodation/overwater-ocean-suites-with-infinity-pool/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf",
+    "occupancy_note": "2 adults; duplex with one king bed (bedroom count not stated)"
+   },
+   {
+    "name": "Ocean Residence with Infinity Lap Pool",
+    "size_m2": 298,
+    "size_note": "298 sqm on the residence page and the factsheet; private infinity pool 36 sqm; 1 unit per both",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "The single two-bedroom overwater residence in the adults-friendly zone: 36 sqm infinity lap pool, living and separate dining rooms, pantry, staff room, jacuzzi, bathtubs on both floors and an extra-large deck with a Maldivian swing.",
+    "src": "https://www.heritancehotels.com/aarah/accommodation/ocean-residences-with-infinity-lap-pool/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf",
+    "occupancy_note": "Conflict: residence page says 'Max 06 Adults with an Extra Bed'; factsheet says maximum occupancy 5. Beds: two kings and a single"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Ranba Restaurant",
+    "cuisine": "International buffet with East Asian hawker-style stalls and Western market-style counters",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daily: breakfast 07:00-10:00, lunch 12:30-14:30, dinner 19:30-22:00",
+    "setting": "main buffet restaurant with beach views",
+    "description": "Main buffet restaurant for all three meals, open to all guests.",
+    "src": "https://www.heritancehotels.com/aarah/dining/ranba-restaurant/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf"
+   },
+   {
+    "name": "Ralu Overwater Restaurant",
+    "cuisine": "Mediterranean, inspired by French and Italian Riviera brasseries; live cooking stations",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "snacks",
+     "dinner"
+    ],
+    "hours": "breakfast 10:00-11:30, lunch 12:00-15:00, snacks 15:00-18:00, dinner 19:00-22:00",
+    "setting": "overwater, next to Ralu Overwater Lounge Bar",
+    "description": "All-day a la carte overwater restaurant with sommelier pairings; open to all guests, reservations recommended.",
+    "src": "https://www.heritancehotels.com/aarah/dining/ralu-overwater-restaurant/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf"
+   },
+   {
+    "name": "Ginifati Private Dining",
+    "cuisine": "Seafood: the day's catch cooked to order",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:00",
+    "setting": "private dining pods by the water",
+    "description": "Pod-style private seafood dinners; open to all guests (factsheet: reservations recommended).",
+    "src": "https://www.heritancehotels.com/aarah/dining/ginifati-private-dining/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf",
+    "meals_note": "dinner per factsheet; venue page gives only evening hours"
+   },
+   {
+    "name": "Ambula Overwater Restaurant",
+    "cuisine": "Contemporary Sri Lankan and Maldivian; vegan menu available",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:00",
+    "setting": "overwater, beneath Sky Overwater Bar",
+    "description": "Eight-course tasting menu with sommelier wine pairings and narrated courses; open to all guests by reservation only.",
+    "src": "https://www.heritancehotels.com/aarah/dining/ambula-overwater-restaurant/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf"
+   },
+   {
+    "name": "Hathaa Overwater Japanese Restaurant",
+    "cuisine": "Japanese teppanyaki and street food",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:00",
+    "setting": "overwater",
+    "description": "Interactive teppanyaki grill over the ocean; reservations only and a supplement applies (amount not stated).",
+    "src": "https://www.heritancehotels.com/aarah/dining/hathaa-overwater-restaurant/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf"
+   },
+   {
+    "name": "Pizza Shack",
+    "cuisine": "Hand-made oven pizzas and a la carte snacks",
+    "meals": [
+     "lunch",
+     "snacks"
+    ],
+    "hours": "10:00-19:00 (venue page); factsheet says 10:00-18:00",
+    "setting": "casual poolside spot with ocean views",
+    "description": "Laid-back, kid-friendly pizza and snack stop open to all guests.",
+    "src": "https://www.heritancehotels.com/aarah/dining/pizza-shack/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf",
+    "hours_note": "conflict: venue page 10.00 a.m - 7.00 p.m vs factsheet 10 a.m - 6 p.m; venue page kept",
+    "meals_note": "no meal periods named; daytime hours"
+   },
+   {
+    "name": "Baani Overwater Fine Dining",
+    "cuisine": "Contemporary fusion",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "07:00-22:00",
+    "setting": "overwater, Ocean Wing",
+    "description": "All-day overwater venue with a la carte breakfast and lunch and a six-course dinner; exclusive to Ocean Suite and Ocean Residence guests; factsheet: reservations recommended.",
+    "src": "https://www.heritancehotels.com/aarah/dining/baani-overwater-fine-dining/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf"
+   },
+   {
+    "name": "Bandhi Pool Bar",
+    "cuisine": "Cocktails, shisha and snacks; pizza in the afternoon",
+    "meals": [
+     "drinks",
+     "snacks"
+    ],
+    "hours": "10:00-midnight (pizza 10:00-19:00)",
+    "setting": "poolside under tropical greenery",
+    "description": "Main pool bar for all guests, with live music and flair bartending in the evening.",
+    "src": "https://www.heritancehotels.com/aarah/dining/bandhi-pool-bar/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf"
+   },
+   {
+    "name": "Sky Overwater Bar",
+    "cuisine": "Smoked and molecular cocktails, spirits",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "18:00-midnight",
+    "setting": "overwater, on top of Ambula",
+    "description": "Evening rooftop bar for sunsets and stargazing, open to all guests.",
+    "src": "https://www.heritancehotels.com/aarah/dining/sky-overwater-bar/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf"
+   },
+   {
+    "name": "Ralu Overwater Lounge Bar",
+    "cuisine": "Rum selection and rum-based tiki cocktails",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "09:00-midnight",
+    "setting": "overwater lounge beside Ralu restaurant",
+    "description": "Rum-focused overwater lounge bar for all guests.",
+    "src": "https://www.heritancehotels.com/aarah/dining/ralu-overwater-lounge-bar/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf"
+   },
+   {
+    "name": "Udaras Overwater Infinity Pool Bar",
+    "cuisine": "Beers and spirits",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "10:00-19:00",
+    "setting": "overwater infinity pool bar with swing seats",
+    "description": "Daytime pool bar exclusive to Ocean Suite and Ocean Residence guests (spelled 'Udaras' on the venue page and factsheet, 'Undaras' in the site menu).",
+    "src": "https://www.heritancehotels.com/aarah/dining/udaras-overwater-infinity-pool-bar/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf"
+   },
+   {
+    "name": "Falhu Overwater Bar",
+    "cuisine": "Premium whisky (48 varieties), cognac, organic and biodynamic wines",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "09:00-midnight",
+    "setting": "overwater, lagoon-inspired design",
+    "description": "Whisky and wine bar with regular tastings, exclusive to Ocean Suite and Ocean Residence guests; factsheet: reservations recommended.",
+    "src": "https://www.heritancehotels.com/aarah/dining/falhu-overwater-bar/",
+    "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf"
+   }
+  ],
+  "dress_code": {
+   "note": "No dress code stated on the homepage FAQ, dining overview or any venue page read.",
+   "src": "https://www.heritancehotels.com/aarah/dining/"
+  },
+  "meal_plans": {
+   "offered": [
+    "Premium All-Inclusive"
+   ],
+   "notes": "The resort is sold as premium all-inclusive. Includes all seven restaurants and five bars (Hathaa carries a supplement; Baani, Udaras and Falhu are reserved for Ocean Suite/Residence guests), signature cocktails, in-villa minibar, guided house-reef snorkelling, non-motorised water sports, tastings and cooking classes, Maldivian Village tours, a free IASO face scan and wellness consultation, and complimentary group excursions (two for 3+ nights, four for 6+ nights). Beach/Ocean Villas: minibar restocked daily, two bottles of wine and two spirits daily. Ocean Suites/Residence: minibar restocked twice daily, 16-bottle wine cellar, in-villa dining. No B&B or half-board plan is listed. Exclusions not stated on the page.",
+   "src": "https://www.heritancehotels.com/aarah/premium-all-inclusive-packages/",
+   "src_2": "https://www.heritancehotels.com/aarah"
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "domestic flight + speedboat"
+   ],
+   "duration_min": 40,
+   "duration_note": "Seaplane about 40 minutes from Male (homepage and factsheet). Domestic-flight + speedboat duration and the domestic airport are not stated on pages read (transfers page could not be fetched).",
+   "notes": "Factsheet: 154 km from Velana (Male) International Airport. Transfers are charged; some booking conditions include them.",
+   "src": "https://www.heritancehotels.com/aarah",
+   "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf"
+  },
+  "house_reef": {
+   "description": "The site does not describe the house reef in detail; the all-inclusive page lists guided house-reef snorkelling and snorkel gear is provided in villas. Distance and access not stated. The snorkelling page names turtle trips and Hanifaru Bay tours, and manta points within 45 minutes.",
+   "src": "https://www.heritancehotels.com/aarah/premium-all-inclusive-packages/",
+   "src_2": "https://www.heritancehotels.com/aarah/experiences/snorkeling/"
+  },
+  "dive_centre": {
+   "operator": "not named on the site (diving presented as a resort experience); PADI status not stated",
+   "courses": [
+    "not listed"
+   ],
+   "sites": [
+    "manta points within max. 45 minutes on both sides of the atoll",
+    "grey reef shark sites 15-20 minutes away",
+    "Labyrinth"
+   ],
+   "src": "https://www.heritancehotels.com/aarah/experiences/diving/"
+  },
+  "kids_club": {
+   "name": "Koka Kids Club",
+   "ages": "not stated",
+   "hours": "not stated",
+   "teen_club": "not stated",
+   "babysitting": "not stated",
+   "features": [
+    "listed under Recreation on the factsheet",
+    "Two Bedroom Family Pool Beach Villas are located near the club",
+    "game and activity room; baby chairs and cots available"
+   ],
+   "src": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf",
+   "src_2": "https://www.heritancehotels.com/aarah/accommodation/two-bedroom-family-pool-beach-villas/",
+   "note": "Kids club page could not be fetched; details beyond the name are not stated on pages read"
+  },
+  "spa_gym": {
+   "spa_name": "IASO Medi Spa",
+   "facilities": [
+    "six treatment rooms set over the lagoon facing the island's east coast",
+    "steam room",
+    "oceanfront hair salon and nail services",
+    "medical-style wellness consultations, fitness assessments and programmes",
+    "product brands not stated"
+   ],
+   "gym": true,
+   "gym_note": "Factsheet lists 'Veeru gym'; facilities page calls it a fully equipped gymnasium; hours not stated",
+   "gym_src": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf",
+   "yoga": "yoga and water aerobics listed among resort activities (factsheet); no pavilion details",
+   "src": "https://www.heritancehotels.com/aarah/iaso-spa/",
+   "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf"
+  },
+  "sustainability": [
+   {
+    "programme": "LEED Gold certified resort (factsheet)",
+    "src": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf"
+   },
+   {
+    "programme": "Living Maldivian Village: recreated traditional homes, crafts and a history gallery showcasing local heritage",
+    "src": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf"
+   }
+  ],
+  "totals": {
+   "villas": 150,
+   "villa_categories": 6,
+   "island": "Aarah island, Raa Atoll; island size not stated; 154 km from Male airport",
+   "note": "Homepage: 124 villas and 26 suites. Factsheet counts: Beach Villa 51, Pool Beach Villa 10, Two Bedroom Family Pool Beach Villa 7, Ocean Villa 56, Ocean Suite with infinity pool 25, Ocean Residence 1 (sum 150). Conflict: the Two Bedroom Family villa page says '02 Rooms'. Seven restaurants and five bars per homepage and all-inclusive page. The resort calls itself an all-villa resort.",
+   "src": "https://www.heritancehotels.com/aarah",
+   "src_2": "https://heritancehotels.eme-devops.com/sites/2/2026/11/Aarah_fact-sheet_26.pdf"
+  }
+ },
+ "hilton-maldives-amingiri": {
+  "villas": [
+   {
+    "name": "One Bedroom Beach Pool Villa",
+    "size_m2": null,
+    "size_note": "Size not stated on hilton.com (villas page, official floorplan PDF has layouts but no measurements) or in the Hilton press release; per-category unit count not stated",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa with private pool, direct access to the sand, deck swing, outdoor dining deck, shoreside gazebo, ocean-facing bathtub and indoor/outdoor rain showers (shared features of the beach villas per homepage and press release).",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/villas/",
+    "src_2": "https://stories.hilton.com/apac/releases/hilton-maldives-amingiri-resort-spa-opens",
+    "occupancy_note": "sleeps 3 per the villas page; bedrooms taken from the category name; bed types not stated"
+   },
+   {
+    "name": "One Bedroom Family Beach Pool Villa",
+    "size_m2": null,
+    "size_note": "Size not stated on hilton.com (villas page, official floorplan PDF has layouts but no measurements) or in the Hilton press release; per-category unit count not stated",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Family version of the one-bedroom beach pool villa, sleeping four; no separate description published. Beach villa with private pool, direct access to the sand, deck swing, outdoor dining deck, shoreside gazebo, ocean-facing bathtub and indoor/outdoor rain showers (shared features of the beach villas per homepage and press release).",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/villas/",
+    "occupancy_note": "sleeps 4 per the villas page; bedrooms taken from the category name; bed types not stated",
+    "category_note": "listed on the villas page but not in the 2022 opening press release"
+   },
+   {
+    "name": "Two Bedroom Beach Pool Villa",
+    "size_m2": null,
+    "size_note": "Size not stated on hilton.com (villas page, official floorplan PDF has layouts but no measurements) or in the Hilton press release; per-category unit count not stated",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom version of the beach pool villa. Beach villa with private pool, direct access to the sand, deck swing, outdoor dining deck, shoreside gazebo, ocean-facing bathtub and indoor/outdoor rain showers (shared features of the beach villas per homepage and press release).",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/villas/",
+    "src_2": "https://stories.hilton.com/apac/releases/hilton-maldives-amingiri-resort-spa-opens",
+    "occupancy_note": "sleeps 6 per the villas page; bedrooms taken from the category name; bed types not stated"
+   },
+   {
+    "name": "One Bedroom Overwater Pool Villa",
+    "size_m2": null,
+    "size_note": "Size not stated on hilton.com (villas page, official floorplan PDF has layouts but no measurements) or in the Hilton press release; per-category unit count not stated",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with private pool, glass floor panel, pool hammock, sun deck with stairs into the lagoon, ocean-facing bathtub and indoor/outdoor rain showers (shared features of the overwater villas per homepage and press release).",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/villas/",
+    "src_2": "https://assets.hiltonstatic.com/images/v1658923419/dx/wp/mleaihi-hilton-maldives-amingiri-resort-and-spa/media-library/Hilton-Maldives-Amingiri-Resort-Floorplans-FINAL-ua/Hilton-Maldives-Amingiri-Resort-Floorplans-FINAL-ua.pdf?_i=AA",
+    "occupancy_note": "sleeps 3 per the villas page; bedrooms taken from the category name; bed types not stated"
+   },
+   {
+    "name": "One Bedroom Overwater Suite with Pool",
+    "size_m2": null,
+    "size_note": "Size not stated on hilton.com (villas page, official floorplan PDF has layouts but no measurements) or in the Hilton press release; per-category unit count not stated",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Larger one-bedroom overwater suite sleeping four; no separate description published. Overwater villa with private pool, glass floor panel, pool hammock, sun deck with stairs into the lagoon, ocean-facing bathtub and indoor/outdoor rain showers (shared features of the overwater villas per homepage and press release).",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/villas/",
+    "src_2": "https://stories.hilton.com/apac/releases/hilton-maldives-amingiri-resort-spa-opens",
+    "occupancy_note": "sleeps 4 per the villas page; bedrooms taken from the category name; bed types not stated"
+   },
+   {
+    "name": "Two Bedroom Overwater Pool Villa",
+    "size_m2": null,
+    "size_note": "Size not stated on hilton.com (villas page, official floorplan PDF has layouts but no measurements) or in the Hilton press release; per-category unit count not stated",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom version of the overwater pool villa. Overwater villa with private pool, glass floor panel, pool hammock, sun deck with stairs into the lagoon, ocean-facing bathtub and indoor/outdoor rain showers (shared features of the overwater villas per homepage and press release).",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/villas/",
+    "src_2": "https://stories.hilton.com/apac/releases/hilton-maldives-amingiri-resort-spa-opens",
+    "occupancy_note": "sleeps 6 per the villas page; bedrooms taken from the category name; bed types not stated"
+   },
+   {
+    "name": "The Residence (Amingiri Residence)",
+    "size_m2": null,
+    "size_note": "size not stated on the Residence page",
+    "private_pool": true,
+    "max_occupancy": 12,
+    "bedrooms": 6,
+    "setting": "beach",
+    "description": "Six-bedroom residence on a secluded cove with its own beach and pier. The two master suites have private pools and beach access; the other four bedrooms open onto decks with steps to the sea. Also has a sunken pool lounge with fire pit, glass-walled lounge, private cinema, music lounge, kids' playroom, spa suite with steam and sauna, gym and open-air yoga pavilion.",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/the-residence/",
+    "src_2": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/",
+    "occupancy_note": "sleeps 12 per the homepage; 6 bedrooms, each with ensuite and open-air shower",
+    "setting_note": "beachfront cove with private pier; some bedroom decks have steps into the sea"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Habitat",
+    "cuisine": "All-day dining; dinner is à la carte (Western, Asian, Middle Eastern and Italian) or a themed buffet on alternating days",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "daily: breakfast 07:00-10:30; dinner 18:00-22:00 (à la carte or themed buffet depending on the day); closed for lunch",
+    "setting": "seaside restaurant with high ceilings and an open kitchen",
+    "description": "Main restaurant serving breakfast and dinner, switching between an à la carte menu and themed buffet nights.",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/dining/",
+    "src_2": "https://stories.hilton.com/apac/releases/hilton-maldives-amingiri-resort-spa-opens",
+    "note": "press release calls it all-day dining; dining page says closed at lunch"
+   },
+   {
+    "name": "Origin",
+    "cuisine": "Mediterranean (Italy, Greece, southern France, Spain): handmade pasta, seafood, premium meats",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "daily 18:30-22:00",
+    "setting": "overwater",
+    "description": "Overwater dinner restaurant; the press release highlights sustainable seafood sourcing, ageing techniques and food upcycling.",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/dining/",
+    "src_2": "https://stories.hilton.com/apac/releases/hilton-maldives-amingiri-resort-spa-opens"
+   },
+   {
+    "name": "Beach Shack",
+    "cuisine": "Wood-fired pizza at lunch; flame-grilled meat and seafood at dinner",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daily: lunch 12:00-14:30; dinner 18:30-22:00",
+    "setting": "on the beach, tables in the sand",
+    "description": "Casual beach restaurant serving pizzas by day and grills at night.",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/dining/",
+    "src_2": "https://stories.hilton.com/apac/releases/hilton-maldives-amingiri-resort-spa-opens"
+   },
+   {
+    "name": "Aura Pool Bar & Cocktail Lab",
+    "cuisine": "Pool bar with a mixology room; fresh, healthy dishes by day; Asian restaurant on select evenings",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "bar 10:00-23:30; lunch 12:00-16:00; tapas 16:00-18:00; dinner on select days 18:30-22:00; pool 10:00-18:00",
+    "setting": "beachside pool bar",
+    "description": "Main pool bar with a cocktail lab that turns into an Asian restaurant on certain nights.",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/dining/",
+    "src_2": "https://stories.hilton.com/apac/releases/hilton-maldives-amingiri-resort-spa-opens",
+    "meals_note": "dinner only on select days"
+   },
+   {
+    "name": "Eden Champagne & Gin Bar",
+    "cuisine": "Champagne and gin bar",
+    "meals": [],
+    "hours": "daily 17:30-23:30",
+    "setting": "overwater, adults only",
+    "description": "Small adults-only overwater bar for champagne and gin.",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/dining/",
+    "src_2": "https://stories.hilton.com/apac/releases/hilton-maldives-amingiri-resort-spa-opens"
+   },
+   {
+    "name": "Sip Tea Lounge",
+    "cuisine": "Teas from around the world and tea-based cocktails",
+    "meals": [],
+    "hours": "daily, '12 am - 6 pm' as printed on the dining page (likely means 12 pm; not confirmed)",
+    "setting": "not stated",
+    "description": "Tea house with a large tea collection.",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/dining/",
+    "src_2": "https://stories.hilton.com/apac/releases/hilton-maldives-amingiri-resort-spa-opens"
+   },
+   {
+    "name": "Skye",
+    "cuisine": "Healthy drinks (protein shakes, kombucha, mocktails)",
+    "meals": [],
+    "hours": "daily 16:00-19:00",
+    "setting": "overwater deck at Amingiri Spa",
+    "description": "Spa deck bar for healthy drinks, which also offers 30-minute express treatments.",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/dining/",
+    "src_2": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/spa/"
+   },
+   {
+    "name": "Re:Fuel",
+    "cuisine": "Rooftop lounge; family activities such as outdoor movie nights and milkshake workshops",
+    "meals": [],
+    "hours": "daily 11:00-18:00",
+    "setting": "rooftop with ocean views, reached by a private entrance",
+    "description": "Rooftop hangout with activities for younger guests.",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/dining/",
+    "src_2": "https://stories.hilton.com/apac/releases/hilton-maldives-amingiri-resort-spa-opens",
+    "note": "press release calls it a rooftop bar for teenagers with a hidden entrance; dining page calls it family-friendly"
+   }
+  ],
+  "dress_code": {
+   "note": "not stated: no dress code on the homepage, dining, resort or venue information read",
+   "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/dining/"
+  },
+  "meal_plans": {
+   "offered": [
+    "not stated"
+   ],
+   "notes": "hilton.com does not describe B&B/half board/full board/all-inclusive options; meal plans are mentioned only as part of a package. Daily drinks packages are sold (Tropical 110: alcoholic and soft drinks; Tropical 75: soft drinks only). The Residence includes daily breakfast in the residence.",
+   "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/dining/",
+   "src_2": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/resort/"
+  },
+  "transfer": {
+   "types": [
+    "speedboat (shared)",
+    "private speedboat"
+   ],
+   "duration_min": 20,
+   "duration_note": "Location page: 20-minute speedboat ride to/from Velana International Airport; homepage and press release also say 20 minutes",
+   "notes": "Speedboat transfers are mandatory and arranged by the resort; outside transport is not permitted. Runs 24 hours a day; a concierge meets guests at the airport. Distance not stated.",
+   "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/hotel-location/",
+   "src_2": "https://stories.hilton.com/apac/releases/hilton-maldives-amingiri-resort-spa-opens"
+  },
+  "house_reef": {
+   "description": "not stated: hilton.com does not mention a house reef. The Things To Do page says snorkelling in the resort lagoon can turn up eagle rays and reef fish.",
+   "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/things-to-do/"
+  },
+  "dive_centre": {
+   "operator": "on-site dive centre (operator name and certification not stated)",
+   "courses": [
+    "not stated"
+   ],
+   "sites": [
+    "over 30 dive sites in North Malé Atoll (not named)"
+   ],
+   "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/things-to-do/",
+   "src_2": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/"
+  },
+  "kids_club": {
+   "name": "Krakengiri Kids' Club",
+   "ages": "not stated",
+   "hours": "not stated",
+   "teen_club": "teen zone with games, mocktail classes and sports competitions; Re:Fuel rooftop lounge",
+   "babysitting": "not stated (homepage amenities list 'childcare')",
+   "features": [
+    "children's pool (Krakengiri Pool)",
+    "mini splash park",
+    "daily schedule: pirate cruises, treasure hunts, arts and crafts",
+    "Young Zen spa and wellness programme for ages 5-18"
+   ],
+   "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/things-to-do/",
+   "src_2": "https://stories.hilton.com/apac/releases/hilton-maldives-amingiri-resort-spa-opens",
+   "name_note": "press release spells it 'Krakengiri'; the Things To Do page as read may spell it 'Krakegiri'"
+  },
+  "spa_gym": {
+   "spa_name": "Amingiri Spa & Hammam",
+   "facilities": [
+    "hammam rituals and a hammam room",
+    "sauna (homepage)",
+    "in-villa bath rituals",
+    "salon and grooming",
+    "Skye Deck overwater deck for 30-minute express treatments",
+    "Young Zen programme for ages 5-18",
+    "treatment room count, product brands and spa hours not stated"
+   ],
+   "gym": true,
+   "gym_note": "fully equipped gym open 24/7 with personal trainers available; classes include aqua aerobics, HIIT, Pilates and Tabata; size not stated",
+   "gym_src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/things-to-do/",
+   "yoga": "yoga pavilion open 24 hours; sunrise and sunset yoga, private aerial yoga, in-villa yoga",
+   "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/spa/",
+   "src_2": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/"
+  },
+  "sustainability": [
+   {
+    "programme": "Works with local partners on recycling and wastewater treatment, cutting single-use plastic, reducing food waste and buying food locally where possible",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/resort/"
+   },
+   {
+    "programme": "Resident marine biologist leading weekly conservation talks (sharks, corals, turtle research), dolphin cruises and turtle trips",
+    "src": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/things-to-do/"
+   },
+   {
+    "programme": "Origin restaurant: sustainable seafood sourcing and food upcycling",
+    "src": "https://stories.hilton.com/apac/releases/hilton-maldives-amingiri-resort-spa-opens"
+   }
+  ],
+  "totals": {
+   "villas": 109,
+   "villa_categories": 7,
+   "island": "Amingiri island, North Malé Atoll; island size not stated",
+   "note": "2022 opening press release: 109 beach and overwater villas, all with private pools; it does not say whether the six-bedroom Residence is part of that 109, and the current website gives no total. Categories: 6 on the villas page plus The Residence = 7. The press release listed 5 villa categories (no One Bedroom Family Beach Pool Villa). No villa sizes are published on hilton.com.",
+   "src": "https://stories.hilton.com/apac/releases/hilton-maldives-amingiri-resort-spa-opens",
+   "src_2": "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/villas/"
+  }
+ },
+ "huvafen-fushi": {
+  "villas": [
+   {
+    "name": "Lagoon Bungalow with Pool",
+    "size_m2": 130,
+    "size_note": "130 sqm on the villa page and the 2026 factsheet (interior/total not specified); 12 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater bungalow facing the sunrise, with a private deck, a freshwater plunge pool and steps straight into the lagoon; bathtub and rain shower inside.",
+    "src": "https://www.huvafenfushi.com/accommodation/lagoon-bungalow-with-pool",
+    "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/04/Huvafen-Factsheet-2026.pdf",
+    "occupancy_note": "maximum 3 adults; 1 bedroom, 1 bathroom; lagoon view, sunrise-oriented"
+   },
+   {
+    "name": "Deluxe Beach Bungalow with Pool",
+    "size_m2": 196,
+    "size_note": "196 sqm on the villa page and the factsheet; 16 units per the factsheet. The villa page titles it 'Deluxe Beach Bungalow with Pools' (plural) and lists two freshwater plunge pools; factsheet: a 12 sqm courtyard plunge pool plus a 17 sqm plunge pool facing the ocean",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront bungalow with its own stretch of beach, two plunge pools (one in a courtyard, one facing the sea), an open-air bathroom with tub and waterfall shower, and a deck with loungers.",
+    "src": "https://www.huvafenfushi.com/accommodation/deluxe-beach-bungalow-with-pool",
+    "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/04/Huvafen-Factsheet-2026.pdf",
+    "occupancy_note": "maximum 3 adults; 1 bedroom, 1 bathroom; ocean-view beachfront"
+   },
+   {
+    "name": "Ocean Bungalow with Pool",
+    "size_m2": 160,
+    "size_note": "160 sqm on the villa page and the factsheet; 12 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing overwater bungalow with decks on three levels, a freshwater infinity plunge pool, lagoon access, a separate living area and a dining/sunbathing terrace.",
+    "src": "https://www.huvafenfushi.com/accommodation/ocean-bungalow-with-pool",
+    "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/04/Huvafen-Factsheet-2026.pdf",
+    "occupancy_note": "maximum 3 adults; 1 bedroom, 1 bathroom; ocean view, sunset-oriented"
+   },
+   {
+    "name": "Two Bedroom Ocean Pavilion with Indoor-Outdoor Pool",
+    "size_m2": 330,
+    "size_note": "330 sqm on the villa page and the factsheet. The factsheet lists '4 Two-Bedroom Ocean Pavilions with Pool' (330 sqm) set about 200 m beyond the lagoon and the Ocean Bungalows, with sunset- and sunrise-oriented pavilions; the website splits these into this indoor-outdoor pool (sunset) version and the outdoor pool (sunrise) version, without a per-version unit count",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Large sunset-facing overwater pavilion with two bedrooms and two bathrooms, living and dining rooms, a kitchen and a freshwater pool that runs from inside to the deck, with direct lagoon access and dedicated butler service.",
+    "src": "https://www.huvafenfushi.com/accommodation/two-bedroom-ocean-pavilion-with-pool",
+    "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/04/Huvafen-Factsheet-2026.pdf",
+    "occupancy_note": "maximum 6 adults; 2 bedrooms, 2 bathrooms"
+   },
+   {
+    "name": "Two Bedroom Ocean Pavilion with Outdoor Pool",
+    "size_m2": 330,
+    "size_note": "330 sqm on the villa page (URL 'lagoon-pavilion-with-pool'); the body text calls it the 'Two Bedroom Lagoon Pavilion'. Counted within the factsheet's 4 Two-Bedroom Ocean Pavilions (no separate count)",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Sunrise-facing overwater pavilion looking over the central lagoon, with two bedrooms, two bathrooms, living and dining rooms, a kitchen, an outdoor freshwater pool and steps into the water; butler service included.",
+    "src": "https://www.huvafenfushi.com/accommodation/lagoon-pavilion-with-pool",
+    "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/04/Huvafen-Factsheet-2026.pdf",
+    "occupancy_note": "maximum 6 adults; 2 bedrooms, 2 bathrooms; lagoon view, sunrise-oriented"
+   },
+   {
+    "name": "Two Bedroom Beach House with Pool",
+    "size_m2": 800,
+    "size_note": "800 sqm on the villa page and the factsheet; 1 unit per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Single beachfront house with two bedrooms (factsheet: master bedroom raised with a balcony), living and dining areas, a kitchen and a black lava-stone infinity pool just off the sand.",
+    "src": "https://www.huvafenfushi.com/accommodation/the-beach-house",
+    "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/04/Huvafen-Factsheet-2026.pdf",
+    "occupancy_note": "maximum 6 adults; 2 bedrooms, 2 bathrooms plus an extra WC"
+   },
+   {
+    "name": "Three Bedroom Beach Pavilion with Pool",
+    "size_m2": 800,
+    "size_note": "800 sqm on the villa page and the factsheet; 1 unit per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 9,
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "The resort's largest stay: a sunset-facing beachfront pavilion with three bedrooms, a private beach, open-air and indoor bathrooms, an outdoor spa treatment area and an infinity pool facing the ocean.",
+    "src": "https://www.huvafenfushi.com/accommodation/three-bedroom-beach-pavilion-with-pool",
+    "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/04/Huvafen-Factsheet-2026.pdf",
+    "occupancy_note": "maximum 9 adults; 3 bedrooms, 3 bathrooms"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Celsius",
+    "cuisine": "International dishes with Maldivian touches; breakfast (juices, acai bowls, waffles) and a dinner menu of meat, local fish and Asian-spiced dishes",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "not stated (breakfast and dinner service)",
+    "setting": "overwater restaurant with limited seating",
+    "description": "The resort's main overwater restaurant, used for the daily breakfast included in one-bedroom bungalow stays and for relaxed dinners.",
+    "src": "https://www.huvafenfushi.com/dining/celsius",
+    "src_2": "https://www.huvafenfushi.com/dining"
+   },
+   {
+    "name": "SALT",
+    "cuisine": "Japanese izakaya-style dining with Latin American influences",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "not stated (evenings)",
+    "setting": "overwater",
+    "description": "Sunset dinner venue over the sea pairing Japanese small plates with Latin flavours.",
+    "src": "https://www.huvafenfushi.com/dining/salt",
+    "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/04/Huvafen-Factsheet-2026.pdf"
+   },
+   {
+    "name": "Vinum",
+    "cuisine": "Wine cellar: tastings, degustation menus and six-course dinners",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "not stated; reservations required",
+    "setting": "underground wine cellar (venue page: eight metres below the surface)",
+    "description": "Below-ground cellar with more than 600 labels and about 5,000 bottles (venue page), hosting daily wine-and-cheese tastings and multi-course gourmet dinners.",
+    "src": "https://www.huvafenfushi.com/dining/vinum",
+    "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/04/Huvafen-Factsheet-2026.pdf"
+   },
+   {
+    "name": "RAW",
+    "cuisine": "100% raw, organic bistro food; juices; ingredients from the chef's garden",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "not stated",
+    "setting": "overwater bistro above the lagoon",
+    "description": "Light, health-focused lunch spot over the lagoon serving raw organic dishes and fresh juices.",
+    "src": "https://www.huvafenfushi.com/dining/raw",
+    "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/04/Huvafen-Factsheet-2026.pdf"
+   },
+   {
+    "name": "Fogliani's",
+    "cuisine": "Contemporary Mediterranean / Italian: wood-fired pizza, handmade pasta, fusion dishes",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "not stated",
+    "setting": "beachside under a coconut grove",
+    "description": "Casual beach restaurant built around a wood-fired oven, with weekly live cooking shows.",
+    "src": "https://www.huvafenfushi.com/dining/foglianis",
+    "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/04/Huvafen-Factsheet-2026.pdf"
+   },
+   {
+    "name": "UMBAR",
+    "cuisine": "Bar: signature cocktails, snacks and small bites",
+    "meals": [
+     "drinks",
+     "snacks"
+    ],
+    "hours": "not stated",
+    "setting": "beach bar beside the pool",
+    "description": "Poolside beach bar for cocktails and bites, with a weekly gin tasting and live music.",
+    "src": "https://www.huvafenfushi.com/dining/umbar",
+    "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/04/Huvafen-Factsheet-2026.pdf"
+   },
+   {
+    "name": "RAW Sunset Deck",
+    "cuisine": "Bar: sunset cocktails, aperitifs and chef's canapes",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "not stated (sunset)",
+    "setting": "wooden overwater deck under a thatched palm roof",
+    "description": "Boho-style overwater deck for sundowners and canapes.",
+    "src": "https://www.huvafenfushi.com/dining/raw-sunset-deck"
+   },
+   {
+    "name": "Immerse... Latitude 4°",
+    "cuisine": "Private underwater dining with a fully customisable menu",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "not stated; by reservation",
+    "setting": "underwater, about eight metres below the surface, beside the reef",
+    "description": "Private underwater room with a table for diners and reef views; listed among the resort's 'Enchanting Feasts' private-dining experiences rather than as a daily restaurant.",
+    "src": "https://www.huvafenfushi.com/dining/immerse-latitude-4",
+    "meals_note": "lunch/dinner not specified on the venue page; the dining page links an 'underwater dinner' version"
+   },
+   {
+    "name": "Cardamom",
+    "cuisine": "Tandoor feast cooked by a personal chef",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "not stated; by arrangement",
+    "setting": "outdoor, around an open-air tandoor oven",
+    "description": "Shared private-dining feast around an outdoor tandoor; listed with the factsheet's restaurants but presented on the dining page as an 'Enchanting Feast'.",
+    "src": "https://www.huvafenfushi.com/dining",
+    "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/04/Huvafen-Factsheet-2026.pdf",
+    "meals_note": "meal period not stated; 'feast' format implies an evening experience but this is not confirmed"
+   }
+  ],
+  "restaurants_note": "Other bookable private-dining 'Enchanting Feasts' listed on the dining page (not standing venues): Digging Beach Dinner (sunken table carved in the sand), Infinity Seafood Sensation (by the infinity pool), Sandbank Lunch, Sandbank Dinner, Arabian Dinner, Rock Dinner. In-bungalow dining is available 24 hours (factsheet). No opening hours are published on the venue pages or menus.",
+  "restaurants_src": "https://www.huvafenfushi.com/dining",
+  "dress_code": {
+   "note": "No formal dress code. Useful-information page: light, loose clothing by day; smart casual recommended at dining venues in the evening, with suitable footwear.",
+   "src": "https://www.huvafenfushi.com/useful-information"
+  },
+  "meal_plans": {
+   "offered": [
+    "not stated"
+   ],
+   "notes": "No meal plans (B&B, half board, full board, all-inclusive) are described on the official site. Villa pages list daily breakfast at Celsius as a complimentary inclusion for the one-bedroom bungalows, and in-villa breakfast on request for the two- and three-bedroom pavilions and Beach House.",
+   "src": "https://www.huvafenfushi.com/accommodation/lagoon-bungalow-with-pool",
+   "src_2": "https://www.huvafenfushi.com/accommodation/two-bedroom-ocean-pavilion-with-pool"
+  },
+  "transfer": {
+   "types": [
+    "shared speedboat",
+    "private luxury speedboat (upgrade on request)",
+    "private luxury yacht (on request)"
+   ],
+   "duration_min": 30,
+   "duration_note": "Location page, useful-information page and factsheet all give about 30 minutes by speedboat; the island is 26 km from Velana International Airport. The location page also says guests are on the beach 'within an hour' of landing (including lounge time).",
+   "notes": "Airport team meets guests in the arrivals hall and escorts them to a private Huvafen lounge at the airport. Standard transfers are shared with other guests arriving at similar times; private transfers on advance request and included as an upgrade for the two- and three-bedroom pavilions and Beach House (villa pages). Transfers available day or night. No seaplane.",
+   "src": "https://www.huvafenfushi.com/location",
+   "src_2": "https://www.huvafenfushi.com/useful-information"
+  },
+  "house_reef": {
+   "description": "House reef rings the island about 25 m from shore and is reached by swimming from the beach. Complimentary snorkel sets; guided house-reef and night snorkelling trips run by the FLOAT team. Around 300 coral frames planted under the Coral Adoption programme since 2014 (sustainability page).",
+   "src": "https://www.huvafenfushi.com/useful-information",
+   "src_2": "https://www.huvafenfushi.com/sustainability"
+  },
+  "dive_centre": {
+   "operator": "FLOAT (Huvafen Fushi's in-house dive, water-sports and adventure centre); factsheet describes it as a fully accredited PADI dive centre; open 08:00-18:00 (FLOAT brochure)",
+   "courses": [
+    "PADI Discover Scuba Diving and Repeat Discover Scuba",
+    "PADI Scuba Diver",
+    "PADI Open Water Diver and Scuba Diver-to-Open Water upgrade",
+    "PADI Advanced Open Water Diver",
+    "PADI Enriched Air (Nitrox) Diver",
+    "PADI Adventure Diver and single Adventure Dives",
+    "PADI Rescue Diver",
+    "PADI specialty courses; Diver Propulsion Vehicle dives",
+    "Bubblemaker session for ages 8-9 in the lagoon (minimum age for diving otherwise 10)"
+   ],
+   "sites": [
+    "house reef",
+    "daily boat dives to surrounding reefs and thilas (individual dive sites not named)"
+   ],
+   "src": "https://www.huvafenfushi.com/signature-experience/water-adventures",
+   "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/11/FLOAT-Brochure-May-2026.pdf"
+  },
+  "kids_club": {
+   "name": "no kids club stated",
+   "ages": "children welcome (booking engine accepts children aged 0-11); no minimum age stated",
+   "hours": "not applicable",
+   "teen_club": "not stated",
+   "babysitting": "not stated",
+   "features": [
+    "no kids club mentioned anywhere on the official site",
+    "Bubblemaker scuba session for ages 8-9 (FLOAT brochure)",
+    "two- and three-bedroom pavilions marketed for families"
+   ],
+   "src": "https://www.huvafenfushi.com/useful-information",
+   "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/11/FLOAT-Brochure-May-2026.pdf"
+  },
+  "spa_gym": {
+   "spa_name": "Huvafen Spa",
+   "facilities": [
+    "underwater couple's treatment room with reef views (the site also brands the underwater spa 'SPAQUARIUM')",
+    "two overwater couple's treatment rooms and four overwater single treatment rooms (factsheet)",
+    "manicure/pedicure room",
+    "separate steam and sauna areas for men and women",
+    "retail boutique",
+    "therapists trained in the Beata Aleksandrowicz massage method",
+    "product/treatment partners: Natura Bisse, Aromatherapy Associates, Margaret Dabbs (nails), Obsidian (men)",
+    "outdoor Lonu Veyo saltwater flotation pool (factsheet)"
+   ],
+   "gym": true,
+   "gym_note": "Gym with 24-hour access (spa page); factsheet calls it a fully equipped overwater gymnasium. Size not stated.",
+   "gym_src": "https://www.huvafenfushi.com/spa",
+   "yoga": "Yoga pavilion (factsheet); Indian traditional hatha yoga, private classes on the beach or in an overwater pavilion; group yoga 6 days a week included for one-bedroom bungalow guests (villa pages)",
+   "src": "https://www.huvafenfushi.com/spa",
+   "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/04/Huvafen-Factsheet-2026.pdf",
+   "spa_note": "Naming conflict: the experiences page calls SPAQUARIUM the world's first underwater spa, while the sustainability and water-adventures pages describe SpaQuarium as a marine-biologist-hosted reef education session. Kept the spa name 'Huvafen Spa' from the spa page."
+  },
+  "sustainability": [
+   {
+    "programme": "Coral Adoption: around 300 coral frames planted since 2014; resident marine biologist leads reef restoration, marine education and guided snorkels",
+    "src": "https://www.huvafenfushi.com/sustainability"
+   },
+   {
+    "programme": "On-site water bottling plant (since February 2018) filling about 500 reusable glass bottles a day; no imported plastic bottles; paper straws",
+    "src": "https://www.huvafenfushi.com/sustainability",
+    "src_2": "https://www.huvafenfushi.com/useful-information"
+   },
+   {
+    "programme": "25 Solahart solar water heaters supply guest hot water, cutting water-heating energy by up to 65% versus electric heaters",
+    "src": "https://www.huvafenfushi.com/sustainability"
+   },
+   {
+    "programme": "Desalination and rainwater harvesting; gardens irrigated with treated island water",
+    "src": "https://www.huvafenfushi.com/sustainability",
+    "src_2": "https://www.huvafenfushi.com/useful-information"
+   },
+   {
+    "programme": "Waste separated at source: glass, cans and plastics sent for recycling; green waste composted; residual waste compacted and shipped to Thilafushi weekly",
+    "src": "https://www.huvafenfushi.com/sustainability"
+   },
+   {
+    "programme": "Local sourcing: about 90% of fish from Maldivian waters; seasonal Maldivian produce; hand-woven kajan (palm-frond) thatch bought from island communities",
+    "src": "https://www.huvafenfushi.com/sustainability"
+   },
+   {
+    "programme": "Dream Journey apprenticeship programme offering resort work experience to young community members",
+    "src": "https://www.huvafenfushi.com/useful-information"
+   },
+   {
+    "programme": "Published policies incl. sustainability, sustainable purchasing, waste minimisation, environmental and child protection",
+    "src": "https://www.huvafenfushi.com/sustainability-key-policies"
+   }
+  ],
+  "totals": {
+   "villas": 46,
+   "villa_categories": 7,
+   "island": "Huvafen Fushi, North Male Atoll; approx. 350 m x 150 m, walkable in 10-15 minutes; overwater jetty runs 500 m to the furthest pavilion",
+   "note": "46 bungalows and pavilions, each with its own pool (accommodation page and factsheet). Factsheet counts: Lagoon Bungalows 12, Deluxe Beach Bungalows 16, Ocean Bungalows 12, Two-Bedroom Ocean Pavilions 4, Two-Bedroom Beach House 1, Three-Bedroom Beach Pavilion 1 (sum 46). The website lists 7 categories because it splits the Two-Bedroom Ocean Pavilions into indoor-outdoor pool and outdoor pool versions; the factsheet treats them as one (6 categories). Member of Small Luxury Hotels of the World.",
+   "src": "https://www.huvafenfushi.com/bungalows-pavilions",
+   "src_2": "https://www.huvafenfushi.com/wp-content/uploads/2026/04/Huvafen-Factsheet-2026.pdf",
+   "src_3": "https://www.huvafenfushi.com/useful-information"
+  }
+ },
+ "jumeirah-olhahali": {
+  "villas": [
+   {
+    "name": "One Bedroom Water Villa with Pool",
+    "size_m2": 351,
+    "size_note": "351 sqm on the villa page (interior/total not specified); unit count not stated",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater one-bedroom villa with sea views, with a private pool with a shaded sunken lounge, rooftop terrace, floor-to-ceiling windows and a bathroom with indoor and outdoor showers, double vanity and tub.",
+    "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/accommodation/water-villa-with-pool",
+    "src_2": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island",
+    "occupancy_note": "up to 2 adults + 2 children aged 11 or younger, or 3 adults; king bed; separate living area with powder room and sofa bed"
+   },
+   {
+    "name": "One Bedroom Ocean Villa with Pool",
+    "size_m2": 351,
+    "size_note": "351 sqm on the villa page (interior/total not specified); unit count not stated",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Secluded overwater villa with panoramic sea views, with a private pool with a shaded sunken lounge, rooftop terrace, floor-to-ceiling windows and a bathroom with indoor and outdoor showers, double vanity and tub.",
+    "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/accommodation/one-bedroom-ocean-villa-with-pool",
+    "src_2": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island",
+    "occupancy_note": "up to 2 adults + 2 children aged 11 or younger, or 3 adults; king bed; separate living area with powder room and sofa bed"
+   },
+   {
+    "name": "One Bedroom Lagoon Villa with Pool",
+    "size_m2": 351,
+    "size_note": "351 sqm on the villa page (interior/total not specified); unit count not stated; overwater setting inferred from the villa page (terrace steps into the lagoon) and the overview grouping 'hideaways overwater or on the shore' - the page does not say 'overwater' outright",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Lagoon-view villa whose terrace steps straight into the lagoon for snorkelling, with a private pool with a shaded sunken lounge, rooftop terrace, floor-to-ceiling windows and a bathroom with indoor and outdoor showers, double vanity and tub.",
+    "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/accommodation/one-bedroom-lagoon-villa-with-pool",
+    "src_2": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island",
+    "occupancy_note": "up to 2 adults + 2 children aged 11 or younger, or 3 adults; king bed; separate living area with powder room and sofa bed"
+   },
+   {
+    "name": "One Bedroom Grand Lagoon Villa with Pool",
+    "size_m2": 369,
+    "size_note": "369 sqm on the villa page (interior/total not specified); unit count not stated",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Larger overwater lagoon villa facing back toward the island and the sunset, with extra living space, with a private pool with a shaded sunken lounge, rooftop terrace, floor-to-ceiling windows and a bathroom with indoor and outdoor showers, double vanity and tub.",
+    "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/accommodation/one-bedroom-grand-lagoon-villa-with-pool",
+    "src_2": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island",
+    "occupancy_note": "up to 2 adults + 2 children aged 11 or younger, or 3 adults; king bed; separate living area with powder room and sofa bed"
+   },
+   {
+    "name": "One Bedroom Beach Villa with Pool",
+    "size_m2": 351,
+    "size_note": "351 sqm on the villa page (interior/total not specified); unit count not stated; the FAQ lists this category as 'Beach Villa with pool'",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Shoreline villa set among tropical gardens with sea views, with a private pool with a shaded sunken lounge, rooftop terrace, floor-to-ceiling windows and a bathroom with indoor and outdoor showers, double vanity and tub.",
+    "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/accommodation/beach-villa-with-pool",
+    "src_2": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island",
+    "occupancy_note": "up to 2 adults + 2 children aged 11 or younger, or 3 adults; king bed; separate living area with powder room and sofa bed"
+   },
+   {
+    "name": "Two Bedroom Water Residence with Pool",
+    "size_m2": 680,
+    "size_note": "680 sqm on the villa page; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Overwater two-bedroom residence with wide Indian Ocean views, a family-size dining table, separate living area with powder room, walk-in closet, sunken outdoor lounge and private pool; butler service.",
+    "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/accommodation/two-bedroom-water-residence-with-pool",
+    "src_2": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island",
+    "occupancy_note": "up to 3 adults + 3 children aged 11 or younger, or 5 adults; one king and two twin beds"
+   },
+   {
+    "name": "Two Bedroom Sunrise Beach Residence with Pool",
+    "size_m2": 680,
+    "size_note": "680 sqm on the villa page; unit count not stated. The FAQ calls it 'Two Bedroom Beach Residence with pool'",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Beachfront two-bedroom residence with direct beach and lagoon access, a 14.3 m infinity pool, an extended rooftop terrace and bathrooms opening onto planted courtyards; butler service.",
+    "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/accommodation/two-bedroom-beach-residence-with-pool",
+    "src_2": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/accommodation/",
+    "occupancy_note": "up to 3 adults + 3 children aged 11 or younger, or 5 adults; one king and two twin beds"
+   },
+   {
+    "name": "Two Bedroom Sunset Beach Residence with Pool",
+    "size_m2": 680,
+    "size_note": "Listed as a separate category on the accommodation page, but its detail page (URL two-bedroom-sunset-beach-residence-with-pool) is titled 'Two Bedroom Beach Residence with Pool' and repeats the Sunrise residence's details word for word (680 sqm, 14.3 m pool); not in the FAQ list. Presumably the same layout on the sunset side - not confirmed; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Sunset-side twin of the beach residence: two bedrooms, direct beach and lagoon access, a 14.3 m infinity pool and a large rooftop terrace, with butler service.",
+    "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/accommodation/two-bedroom-sunset-beach-residence-with-pool",
+    "src_2": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/accommodation/",
+    "occupancy_note": "up to 3 adults + 3 children aged 11 or younger, or 5 adults"
+   },
+   {
+    "name": "Three Bedroom Sunset Beach Retreat with Pool",
+    "size_m2": 970,
+    "size_note": "970 sqm on the villa page, which also mentions a 1,000 sqm private beach and an 18 m infinity pool; the page names it the MIRI villa ('young coconut'). URL slug and FAQ use the older name 'Three Bedroom Olhahali Beach Retreat with pool'; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": 8,
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Three-suite beach retreat for groups and families, with a private beach, 18 m infinity pool, double-height living space, private fitness area, rooftop terrace with al fresco dining and a rooftop hammock; butler service.",
+    "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/accommodation/three-bedroom-olhahali-beach-retreat-with-pool",
+    "src_2": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island",
+    "occupancy_note": "up to 8 guests: up to 6 adults + 2 children or 7 adults + 1 child; two king beds and twin beds"
+   },
+   {
+    "name": "Three Bedroom Sunset Water Retreat with Pool",
+    "size_m2": 997,
+    "size_note": "997 sqm on the villa page; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": 8,
+    "bedrooms": 3,
+    "setting": "overwater",
+    "description": "Three-bedroom overwater retreat facing the sunset, with its own yacht docking, rooftop terrace with al fresco dining, wellness/fitness space, double-height living area and a coral garden below; butler service.",
+    "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/accommodation/three-bedroom-sunset-water-retreat-with-pool",
+    "src_2": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island",
+    "occupancy_note": "up to 8 guests: up to 6 adults + 2 children or 7 adults + 1 child"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Kayto",
+    "cuisine": "Nikkei (Japanese-Peruvian), a la carte fine dining",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "daily 18:30-22:00 (also hosting Glow's breakfast 07:00-10:30 and dinner while Glow is temporarily relocated)",
+    "setting": "garden setting",
+    "description": "Signature dinner restaurant blending Japanese technique with Peruvian flavours; reservations required; smart casual.",
+    "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/dining/kayto",
+    "src_2": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/dining/glow"
+   },
+   {
+    "name": "Shimmers",
+    "cuisine": "Greek and Mediterranean, a la carte",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daily 10:00-22:00 per the venue's opening-times box; the same page's FAQ says 10:00-00:00 (midnight). Dinner menu PDF: 18:30-22:00. Also hosting Glow's lunch 12:30-15:00 during Glow's relocation",
+    "hours_note": "conflict on the same page: 22:00 in the opening-times panel vs 00:00 in the FAQ; kept 22:00 (panel, consistent with the dinner-menu PDF)",
+    "setting": "beach club with sea views",
+    "description": "All-day beach club serving Greek and Mediterranean dishes, with a kids' menu; reservations required; smart casual.",
+    "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/dining/shimmers",
+    "src_2": "https://cd-hospitality.jumeirah.com/-/mediadh/dh/hospitality/jumeirah/hotels/maldives/jumeirah-olhahali-island/new-website-content/menus-and-pdfs/shimmers/final-menus/jumeirah-olhahali-island--shimmers-dinner-menupdf.pdf?revision=c56fdf0a-5051-40a5-835d-5a8c547b4d46"
+   },
+   {
+    "name": "Glow",
+    "cuisine": "International, a la carte; bar; breakfast (story page mentions a Maldivian breakfast with reef fish curry and mas huni)",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "temporarily not operating in its own venue: its meals are served at Kayto (breakfast 07:00-10:30, dinner 18:30-22:00) and Shimmers (lunch 12:30-15:00)",
+    "setting": "terrace by the water (when open)",
+    "description": "The resort's main breakfast and all-day restaurant and bar; during the current refurbishment its service has moved to Kayto and Shimmers. Smart casual.",
+    "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/dining/glow",
+    "src_2": "https://www.jumeirah.com/en/article/stories/maldives/the-story-of-olhahali"
+   },
+   {
+    "name": "Cafe Lounge",
+    "cuisine": "Specialty coffee, beverages (incl. alcoholic coffee drinks), small bites, afternoon tea",
+    "meals": [
+     "drinks",
+     "snacks",
+     "afternoon tea"
+    ],
+    "hours": "daily 10:00-19:00",
+    "setting": "not stated",
+    "description": "Coffee-focused lounge for drinks, light bites and afternoon tea; no reservation needed, takeaway available; casual dress, no swimwear.",
+    "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/dining/cafe-lounge"
+   },
+   {
+    "name": "Destination Dining",
+    "cuisine": "International, with signature dishes from Shimmers and Kayto; bespoke menus",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "available 24/7, by reservation",
+    "setting": "private picnics and dinners in secluded spots, or in-villa",
+    "description": "Private-dining programme (picnics, sandbank and in-villa meals) rather than a fixed venue; smart casual.",
+    "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/dining/destination-dining",
+    "meals_note": "the page tags it 'Breakfast' and says available 24/7; lunch/dinner inferred from the 24/7 availability"
+   }
+  ],
+  "restaurants_note": "Venue count conflicts: the dining page lists 5 venues (above); villa pages say 'five restaurants'; the Story of Olhahali page says 'six distinct restaurants and bars'. No standalone bar is named on the current site. A full refurbishment was underway per the 17 Sept 2026 press release, so the line-up may change.",
+  "restaurants_src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/dining",
+  "dress_code": {
+   "note": "Smart casual at Kayto, Shimmers, Glow and Destination Dining; casual at Cafe Lounge (no swimwear). No resort-wide policy stated.",
+   "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/dining/kayto",
+   "src_2": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/dining/cafe-lounge"
+  },
+  "meal_plans": {
+   "offered": [
+    "not stated"
+   ],
+   "notes": "No meal plans (B&B, half board, full board, all-inclusive) are described on the official hotel pages. Rates vary by villa and season (FAQ); details are in each rate's terms.",
+   "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island"
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "speedboat",
+    "private transfer (arranged via reservations)"
+   ],
+   "duration_min": 55,
+   "duration_note": "55 minutes by speedboat or 15 minutes by seaplane from Velana International Airport (overview page and Jumeirah media hub agree). duration_min given for the speedboat.",
+   "notes": "Guests are encouraged to arrange a private transfer through the reservations team. Distance from the airport not stated.",
+   "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island",
+   "src_2": "https://mediahub.jumeirah.com/discovering-jumeirah-olhahali-island/?lang=eng"
+  },
+  "house_reef": {
+   "description": "Villa pages list access to a house reef; the media hub says snorkelling straight from the shore shows schools of reef fish, and the dive page mentions coral gardens around the island. Guided night snorkelling with fluorescence lights is offered. Complimentary snorkel gear (mask, fins, life vest). Distance to the reef not stated.",
+   "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/accommodation/water-villa-with-pool",
+   "src_2": "https://mediahub.jumeirah.com/discovering-jumeirah-olhahali-island/?lang=eng"
+  },
+  "dive_centre": {
+   "operator": "Resort dive centre described as PADI Five Star (media hub); operator name not stated",
+   "courses": [
+    "programmes for beginners and experienced divers (individual courses not listed)",
+    "Bubblemaker for children (kids club page)"
+   ],
+   "sites": [
+    "over 20 nearby dive sites",
+    "Mahal Caves",
+    "Olhahali Thila",
+    "house reef"
+   ],
+   "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/experiences/dive-and-watersports",
+   "src_2": "https://mediahub.jumeirah.com/discovering-jumeirah-olhahali-island/?lang=eng",
+   "other_watersports": "parasailing, jet ski, flyboard, eFoil (paid); kayak, stand-up paddleboard, windsurfing (complimentary); semi-submarine rides (shared Mon/Wed/Fri/Sat, private on request)"
+  },
+  "kids_club": {
+   "name": "Jumeirah Circle (FAQ calls it 'Play Kid's Club')",
+   "ages": "children of all ages; under-4s (FAQ: 'under 3.99 years') must be accompanied by a parent or babysitter",
+   "hours": "daily activities 09:00-18:00",
+   "teen_club": "not stated",
+   "babysitting": "available",
+   "features": [
+    "complimentary access and daily activities (FAQ)",
+    "indoor board-game room, arts and crafts room, baby snooze room",
+    "outdoor play area and sports such as mini football",
+    "Bubblemaker and banana-boat sessions",
+    "advance reservation required"
+   ],
+   "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/experiences/a-world-for-young-explorers",
+   "src_2": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island",
+   "name_note": "Name conflict: villa pages and the kids club page say 'Jumeirah Circle'; the overview FAQ says 'Play Kid's Club'. Kept Jumeirah Circle (more specific page)."
+  },
+  "spa_gym": {
+   "spa_name": "Talise Spa",
+   "facilities": [
+    "overwater treatment villas (media hub: glass floor panels under the treatment beds)",
+    "beauty salon",
+    "sauna room",
+    "signature massages and facials, couples and prenatal massage",
+    "spa open daily 09:00-20:00",
+    "temporarily operating from a Two-Bedroom Beach Residence during the refurbishment (spa page)",
+    "product brands not stated"
+   ],
+   "gym": true,
+   "gym_note": "Talise Fitness: overwater, open 24 hours, Technogym cardio, free weights and Biostrength equipment, personal training, Pilates, separate sauna room; size not stated. Beachfront tennis court with resident coach.",
+   "gym_src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/wellbeing/talise-fitness",
+   "yoga": "Yoga studio; in-house yogi for private and group sessions; villa rooftops used for sunrise/sunset yoga and Pilates",
+   "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/wellbeing/talise-spa",
+   "src_2": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/wellbeing"
+  },
+  "sustainability": [
+   {
+    "programme": "Resident marine biologist: weekly marine talks and private coral-planting workshops",
+    "src": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/experiences/dive-and-watersports"
+   },
+   {
+    "programme": "Rooftop sails on each villa designed to use wind and sun for natural comfort and to aid sustainability",
+    "src": "https://www.jumeirah.com/en/article/stories/maldives/the-story-of-olhahali"
+   },
+   {
+    "programme": "Guided island nature walks and family marine education (Turtle Discovery Talk, Junior Reef Explorers)",
+    "src": "https://www.jumeirah.com/en/article/stories/maldives/the-story-of-olhahali",
+    "src_2": "https://mediahub.jumeirah.com/jumeiraholhahaliisland/?lang=eng"
+   }
+  ],
+  "sustainability_note": "The official pages give no figures or programmes on energy, water, plastics or waste.",
+  "totals": {
+   "villas": 67,
+   "villa_categories": 10,
+   "island": "Olhahali Island, North Male Atoll; island size not stated",
+   "note": "67 beach and overwater villas and residences (Story of Olhahali page, Sneak Peek article and 17 Sept 2026 press release agree); each has a private pool and rooftop terrace. The accommodation page lists 10 categories; the overview FAQ lists 9 (it omits the Sunset Beach Residence and uses older names). No per-category unit counts published. Press release (17 Sept 2026): full refurbishment underway; spa and Glow temporarily relocated. Children 12+ count as adults.",
+   "src": "https://www.jumeirah.com/en/article/stories/maldives/the-story-of-olhahali",
+   "src_2": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island/accommodation/",
+   "src_3": "https://mediahub.jumeirah.com/jumeiraholhahaliisland/?lang=eng"
+  }
+ },
+ "kuramathi": {
+  "villas": [
+   {
+    "name": "Beach Villa",
+    "size_m2": 70,
+    "size_note": "70 sqm on the villa page (interior/total not specified); 71 units per the villa page; factsheet matches (71 units, 70 sqm)",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Lagoon-facing villa set in greenery a few metres from the beach, with a four-poster king bed, rattan daybed, wooden deck with loungers and a semi-open bathroom with outdoor rain shower.",
+    "src": "https://www.nivakuramathi.com/rooms-villas/beach-villa/",
+    "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf",
+    "occupancy_note": "3 adults, or 2 adults + 1 child under 12; bedroom count not stated (single room)"
+   },
+   {
+    "name": "Beach Bungalow",
+    "size_m2": 90,
+    "size_note": "90 sqm on the villa page (interior/total not specified); 33 units per the villa page; factsheet matches (33 units, 90 sqm)",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "island",
+    "description": "Garden bungalow inside the island's vegetation with a four-poster king bed, window daybed, private hot tub in the garden, shaded deck with loungers and an indoor/outdoor shower.",
+    "src": "https://www.nivakuramathi.com/rooms-villas/beach-bungalow/",
+    "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf",
+    "occupancy_note": "3 adults, or 2 adults + 1 child under 12; bedroom count not stated",
+    "setting_note": "described as nestled in the island's gardens, not beachfront"
+   },
+   {
+    "name": "Superior Beach Villa",
+    "size_m2": 90,
+    "size_note": "90 sqm on the villa page (interior/total not specified); 35 units per the villa page; factsheet matches (35 units, 90 sqm)",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront villa with king bed and daybed, open-air bathroom with private hot tub, double vanity, wooden deck with loungers and outdoor daybed, espresso machine.",
+    "src": "https://www.nivakuramathi.com/rooms-villas/superior-beach-villa/",
+    "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf",
+    "occupancy_note": "3 adults, or 2 adults + 1 child under 12; bedroom count not stated"
+   },
+   {
+    "name": "Deluxe Beach Villa",
+    "size_m2": 95,
+    "size_note": "95 sqm on the villa page (interior/total not specified); 31 units per the villa page; factsheet matches (31 units, 95 sqm)",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Lagoon-facing beachfront villa with four-poster king bed and daybed, outdoor hot tub, open-air bathroom with rain shower and a deck with loungers.",
+    "src": "https://www.nivakuramathi.com/rooms-villas/deluxe-beach-villa/",
+    "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf",
+    "occupancy_note": "3 adults, or 2 adults + 1 child under 12; bedroom count not stated"
+   },
+   {
+    "name": "Two Bedroom Beach House",
+    "size_m2": 205,
+    "size_note": "205 sqm on the villa page (interior/total not specified); 35 units per the villa page; factsheet matches (35 units, 205 sqm)",
+    "private_pool": false,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-storey beach house at the island's tip with a separately entered bedroom on each floor (king bed + daybed each), lagoon or reef views from deck/balcony, soaking tub and indoor/outdoor rain showers.",
+    "src": "https://www.nivakuramathi.com/rooms-villas/two-bedroom-beach-house/",
+    "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf",
+    "occupancy_note": "6 adults, or 4 adults + 2 children under 12"
+   },
+   {
+    "name": "Deluxe Water Villa",
+    "size_m2": 115,
+    "size_note": "115 sqm on the villa page (interior/total not specified); 30 units per the villa page; factsheet matches (30 units, 115 sqm)",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa above the lagoon with king bed and sofa, private deck with direct lagoon access, deep soaking tub, outdoor rain shower and an expanded minibar/wine chiller.",
+    "src": "https://www.nivakuramathi.com/rooms-villas/deluxe-water-villa/",
+    "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf",
+    "occupancy_note": "3 adults, or 2 adults + 1 child under 12; bedroom count not stated"
+   },
+   {
+    "name": "Water Bungalow with Pool",
+    "size_m2": 117,
+    "size_note": "117 sqm on the villa page (interior/total not specified); 50 units per the villa page; not in the 2024 factsheet, which instead lists 50 'Water Villas' of 90 sqm (likely the same units before renovation; not confirmed)",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater bungalow above the house reef with a 15 sqm infinity plunge pool, deck with direct reef access, king bed and daybed, soaking tub and rain shower.",
+    "src": "https://www.nivakuramathi.com/rooms-villas/water-bungalow-with-pool/",
+    "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf",
+    "occupancy_note": "3 adults, or 2 adults + 1 child under 12; bedroom count not stated",
+    "pool_note": "15 sqm infinity plunge pool"
+   },
+   {
+    "name": "Water Villa with Pool",
+    "size_m2": 142,
+    "size_note": "142 sqm on the villa page (interior/total not specified); 33 units per the villa page; factsheet matches (33 units, 142 sqm)",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with an 18 sqm infinity pool, large deck with lagoon or house-reef access, king bed and sofa, soaking tub and indoor/outdoor rain showers.",
+    "src": "https://www.nivakuramathi.com/rooms-villas/water-villa-with-pool/",
+    "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf",
+    "occupancy_note": "3 adults, or 2 adults + 1 child under 12; bedroom count not stated",
+    "pool_note": "18 sqm infinity pool"
+   },
+   {
+    "name": "Thundi Water Villa with Pool",
+    "size_m2": 142,
+    "size_note": "142 sqm on the villa page (interior/total not specified); 16 units per the villa page; factsheet matches (16 units, 142 sqm)",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa near the sandbank (Thundi) with an 18 sqm infinity pool, poolside deck giving onto the house reef, freestanding bathtub and outdoor rain shower.",
+    "src": "https://www.nivakuramathi.com/rooms-villas/thundi-water-villa-with-pool/",
+    "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf",
+    "occupancy_note": "3 adults, or 2 adults + 1 child under 12; bedroom count not stated",
+    "pool_note": "18 sqm infinity pool"
+   },
+   {
+    "name": "Pool Villa",
+    "size_m2": 165,
+    "size_note": "165 sqm on the villa page (interior/total not specified); 12 units per the villa page; factsheet matches (12 units, 165 sqm)",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach-edge villa behind a private courtyard with an 18 sqm infinity pool and deck, views over the house reef, soaking tub, walk-in wardrobe and outdoor rain shower.",
+    "src": "https://www.nivakuramathi.com/rooms-villas/pool-villa/",
+    "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf",
+    "occupancy_note": "3 adults, or 2 adults + 1 child under 12; bedroom count not stated",
+    "pool_note": "18 sqm infinity pool"
+   },
+   {
+    "name": "Honeymoon Pool Villa",
+    "size_m2": 310,
+    "size_note": "310 sqm on the villa page (interior/total not specified); 2 units per the villa page; factsheet matches (2 units, 310 sqm)",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "island",
+    "description": "Secluded one-bedroom garden villa under palms with a 10 m lap pool, separate living area, glass-walled air-conditioned outdoor sala and open-air bathroom with soaking tub.",
+    "src": "https://www.nivakuramathi.com/rooms-villas/honeymoon-pool-villa/",
+    "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf",
+    "occupancy_note": "3 adults, or 2 adults + 1 child under 12; one bedroom with separate living space",
+    "pool_note": "10-metre lap pool",
+    "setting_note": "garden setting"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Haruge",
+    "cuisine": "International buffet",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daily: breakfast 07:30-10:00, lunch 12:30-14:00, dinner 19:00-21:00",
+    "setting": "open-air, on the shore near guest villas",
+    "description": "One of three buffet restaurants, each near a villa zone; dress code resort casual. The site describes the three together.",
+    "src": "https://www.nivakuramathi.com/dining/haruge-malaafaiy-and-farivalhu-buffet-restaurants/",
+    "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf"
+   },
+   {
+    "name": "Malaafaiy",
+    "cuisine": "International buffet",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daily: breakfast 07:30-10:00, lunch 12:30-14:00, dinner 19:00-21:00",
+    "setting": "open-air, on the shore near guest villas",
+    "description": "One of three buffet restaurants sharing the same hours and format; dress code resort casual.",
+    "src": "https://www.nivakuramathi.com/dining/haruge-malaafaiy-and-farivalhu-buffet-restaurants/",
+    "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf"
+   },
+   {
+    "name": "Farivalhu",
+    "cuisine": "International buffet",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daily: breakfast 07:30-10:00, lunch 12:30-14:00, dinner 19:00-21:00",
+    "setting": "open-air, on the shore near guest villas",
+    "description": "One of three buffet restaurants sharing the same hours and format; dress code resort casual.",
+    "src": "https://www.nivakuramathi.com/dining/haruge-malaafaiy-and-farivalhu-buffet-restaurants/",
+    "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf"
+   },
+   {
+    "name": "The Reef",
+    "cuisine": "Seafood, European and Mediterranean; grilled wagyu",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:30",
+    "setting": "open-air seating over the water with ocean views",
+    "description": "Fine-dining dinner venue built around the day's catch; dress code resort chic.",
+    "src": "https://www.nivakuramathi.com/dining/the-reef/",
+    "setting_note": "dining index lists it as beachfront; venue page describes seating over the water"
+   },
+   {
+    "name": "Kobe",
+    "cuisine": "Japanese teppanyaki and sushi bar, sake",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:30",
+    "setting": "overwater, marble counter (within The Reef per page metadata)",
+    "description": "Teppanyaki grill cooked in front of guests plus nigiri, maki and sashimi; dress code resort elegant; meal-plans page: guests aged 6+.",
+    "src": "https://www.nivakuramathi.com/dining/kobe/"
+   },
+   {
+    "name": "Island Barbeque",
+    "cuisine": "Grill: steaks (tableside flambe), seafood",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:30",
+    "setting": "beside the main infinity pool, steps from the beach",
+    "description": "Evening grill with tableside flambe and sommelier wines; dress code casual chic; meal-plans page: guests aged 6+.",
+    "src": "https://www.nivakuramathi.com/dining/island-barbeque/"
+   },
+   {
+    "name": "Palm",
+    "cuisine": "Mediterranean with island touches: pizza, fresh pasta, seafood",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch 12:00-17:30, dinner 19:00-22:30",
+    "setting": "open-air terrace under palm trees",
+    "description": "Relaxed Mediterranean restaurant; dress code casual resort-wear.",
+    "src": "https://www.nivakuramathi.com/dining/palm-restaurant/",
+    "hours_note": "dining index shows 11:00-22:30; venue page hours kept"
+   },
+   {
+    "name": "Gelateria at Palm",
+    "cuisine": "Ice cream, sorbets, sundaes, milkshakes",
+    "meals": [
+     "snacks"
+    ],
+    "hours": "11:00-22:30",
+    "setting": "at Palm, tropical open setting",
+    "description": "Gelato counter with house-made ice creams and sorbets (some vegan), sundaes and boozy shakes; dress code 'as you are'.",
+    "src": "https://www.nivakuramathi.com/dining/gelateria-at-palm/"
+   },
+   {
+    "name": "La Belle Vie",
+    "cuisine": "French bistro (listed as European and Mediterranean)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:30",
+    "setting": "small candlelit bistro",
+    "description": "Parisian-style bistro with classics such as onion soup, steak tartare and oysters, wines by a sommelier; dress code casual smart.",
+    "src": "https://www.nivakuramathi.com/dining/la-belle-vie/"
+   },
+   {
+    "name": "Siam Garden",
+    "cuisine": "Thai",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:30",
+    "setting": "tropical garden; herbs from the hydroponic garden",
+    "description": "Thai a la carte and set menus; dress code casual chic.",
+    "src": "https://www.nivakuramathi.com/dining/siam-garden/"
+   },
+   {
+    "name": "Inguru",
+    "cuisine": "Asian street food (Indian subcontinent and South-East Asia); listed as European and Mediterranean",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daytime 11:00-17:00, dinner 19:00-22:30",
+    "setting": "built over the ocean",
+    "description": "Overwater restaurant with street-food-inspired plates, light lunches and dinners; dress code smart casual.",
+    "src": "https://www.nivakuramathi.com/dining/inguru/",
+    "cuisine_note": "page lists 'European & Mediterranean' but describes Asian street-food dishes"
+   },
+   {
+    "name": "Tandoor Mahal",
+    "cuisine": "Indian: tandoor, curries, biryani, thalis",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:30",
+    "setting": "warm, intimate indoor space",
+    "description": "Indian restaurant covering north and south regional dishes; dress code casual resort-wear.",
+    "src": "https://www.nivakuramathi.com/dining/tandoor-mahal/"
+   },
+   {
+    "name": "Island Coffee Shop",
+    "cuisine": "International casual: burgers, sandwiches, tacos, desserts, coffee",
+    "meals": [
+     "lunch",
+     "dinner",
+     "snacks"
+    ],
+    "hours": "09:00-midnight",
+    "setting": "beachfront cafe",
+    "description": "All-day casual cafe; dress code 'island ease'. Listed among cafes/bars on the dining index and as an a la carte restaurant in the factsheet.",
+    "src": "https://www.nivakuramathi.com/dining/island-coffee-shop/",
+    "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf"
+   },
+   {
+    "name": "Private Dining",
+    "cuisine": "International: floating breakfast, beach dinners, lobster, four-course and hot-pot menus",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "guest's choice",
+    "setting": "beach, in-villa or floating in villa pool",
+    "description": "Bespoke private meals at a chosen time and place; extra charge even on Dine Around (meal-plans page).",
+    "src": "https://www.nivakuramathi.com/dining/private-dining/"
+   },
+   {
+    "name": "Fung Bar",
+    "cuisine": "Cocktails",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "09:00-00:30",
+    "setting": "beachside",
+    "description": "Beach party bar that turns into an open-air disco after dark.",
+    "src": "https://www.nivakuramathi.com/dining/fung-bar/"
+   },
+   {
+    "name": "Dhoni Bar",
+    "cuisine": "Classic cocktails, shisha",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "09:00-00:30",
+    "setting": "lagoon view",
+    "description": "Laid-back lagoon-view bar with weekly movie nights.",
+    "src": "https://www.nivakuramathi.com/dining/dhoni-bar/"
+   },
+   {
+    "name": "Laguna Bar",
+    "cuisine": "Cocktails",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "09:00-00:30",
+    "setting": "western edge of the island beside an infinity pool, deck over the lagoon",
+    "description": "Sunset bar with poolside, deck and indoor seating and a resident DJ in the evening.",
+    "src": "https://www.nivakuramathi.com/dining/laguna-bar/"
+   },
+   {
+    "name": "Pool Bar",
+    "cuisine": "Beers, cocktails, juices",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "09:00-18:00",
+    "setting": "poolside next to the Sports Centre",
+    "description": "Daytime pool bar.",
+    "src": "https://www.nivakuramathi.com/dining/pool-bar/"
+   },
+   {
+    "name": "Sand Bar",
+    "cuisine": "Cocktails",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "11:00-17:00 and 20:00-23:00",
+    "setting": "on the beach near the main infinity pool",
+    "description": "Boho beach bar with love seats on the sand.",
+    "src": "https://www.nivakuramathi.com/dining/sand-bar/"
+   },
+   {
+    "name": "Champagne Loft",
+    "cuisine": "Champagne and sparkling wine (40+ labels), white spirits",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "16:30-22:30",
+    "setting": "elevated lounge above the waves with ocean views",
+    "description": "Sunset champagne lounge; dress code chic.",
+    "src": "https://www.nivakuramathi.com/dining/champagne-loft/"
+   },
+   {
+    "name": "Havana Club Wine & Cigar Bar",
+    "cuisine": "Wines, cognac, whisky, rum, Cuban cigars",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "18:00-00:30",
+    "setting": "air-conditioned lounge",
+    "description": "Evening wine and cigar lounge with karaoke nights; dress code smart casual.",
+    "src": "https://www.nivakuramathi.com/dining/havana-club-wine-cigar-bar/"
+   },
+   {
+    "name": "Sky Bar",
+    "cuisine": "Cocktails and champagne",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "private bookings only",
+    "setting": "private deck seven metres above the sea",
+    "description": "Private elevated space for couples' celebrations and tastings; dress code cocktail wear.",
+    "src": "https://www.nivakuramathi.com/dining/sky-bar/"
+   }
+  ],
+  "dress_code": {
+   "note": "No single resort-wide rule on the venue pages; each states its own: buffets 'resort casual', The Reef 'resort chic', Kobe 'resort elegant', Inguru and Havana Club 'smart casual', La Belle Vie 'casual smart', Sky Bar 'cocktail-wear', bars mostly 'as you wish'. The FAQ says smart casual at dinner and no swimwear in restaurants or lounges, but that FAQ mixes in text about other Niva resorts (Velassaru, Dhigali), so treat it with caution.",
+   "src": "https://www.nivakuramathi.com/dining/haruge-malaafaiy-and-farivalhu-buffet-restaurants/",
+   "src_2": "https://www.nivakuramathi.com/faq/"
+  },
+  "meal_plans": {
+   "offered": [
+    "Full Board",
+    "All-Inclusive",
+    "Dine Around All-Inclusive"
+   ],
+   "notes": "Full Board: buffet breakfast, lunch and dinner with tea/coffee and Kuramathi water. All-Inclusive (min. 3 nights): buffet meals, afternoon refreshments, house spirits, cocktails, house wine by the glass, draught beer, soft drinks, minibar (soft drinks, juices, beer), snorkel gear, 1 hour windsurfing per day and one Rasdhoo island visit; premium labels excluded. Dine Around All-Inclusive (min. 4 nights): adds the nine a la carte restaurants (starter, main, dessert; dinner reservations required), curated wine at a la carte dinners and a LIME spa credit; premium dishes and Private Dining extra. The Our Resort page also names half board, but the meal-plans page does not list it.",
+   "src": "https://www.nivakuramathi.com/meal-plans/",
+   "src_2": "https://www.nivakuramathi.com/our-resort/"
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "speedboat"
+   ],
+   "duration_min": 20,
+   "duration_note": "Seaplane: 20-minute flight (FAQ and 2024 factsheet), daylight only, scheduled around international flights. Speedboat: 75-90 minutes (Our Resort page and FAQ); factsheet says approximately 90 minutes.",
+   "notes": "Fixed schedule; guests may wait at the airport. Speedboat frequency conflict: Our Resort page says three times a day, factsheet says twice daily. Flight details required at least 5 days before arrival. 56 km west of Male.",
+   "src": "https://www.nivakuramathi.com/our-resort/",
+   "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf"
+  },
+  "house_reef": {
+   "description": "Coral-garden house reef with year-round green and hawksbill turtles, reef fish and spotted eagle rays; water villas with pools have direct reef access from their decks. Guided snorkelling with the marine biologist (twice a week per the Our Resort page) and guided night dives. Distance and entry points not stated.",
+   "src": "https://www.nivakuramathi.com/experience/house-reef-encounters/",
+   "src_2": "https://www.nivakuramathi.com/our-resort/"
+  },
+  "dive_centre": {
+   "operator": "Resort dive centre (no separate operator named); PADI or SSI instructors; factsheet: one fully equipped PADI/SSI dive centre. The FAQ mentions '5-star PADI' but that FAQ is partly about other Niva resorts",
+   "courses": [
+    "Beginner Diving Course",
+    "advanced dives",
+    "daily guided dives",
+    "night and dawn dives",
+    "certifications and specialties (not itemised)"
+   ],
+   "sites": [
+    "channels, walls, reefs and thilas of North Ari Atoll (no sites named)",
+    "house reef"
+   ],
+   "src": "https://www.nivakuramathi.com/experience-category/diving/",
+   "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf",
+   "note": "Medical centre with hyperbaric (decompression) chamber and two doctors, incl. a diving medical officer (factsheet)"
+  },
+  "kids_club": {
+   "name": "Bageecha Kids Club",
+   "ages": "3-12 (free); creche for under-3s at extra charge (factsheet)",
+   "hours": "daily 08:30-18:30",
+   "teen_club": "not stated",
+   "babysitting": "until midnight with 24 hours' notice",
+   "features": [
+    "arts and crafts",
+    "splash pool",
+    "Eco Centre visits",
+    "shore and botanic walks",
+    "outdoor games, movies and barbecues",
+    "two-week rotating programme",
+    "seasonal events"
+   ],
+   "src": "https://www.nivakuramathi.com/experience/kids-club/",
+   "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf"
+  },
+  "spa_gym": {
+   "spa_name": "LIME Wellbeing",
+   "facilities": [
+    "13 treatment rooms (page calls them overwater), plus beach pavilions and a water pavilion for two",
+    "herbal steam room, sauna, cool dip pool and jacuzzi",
+    "salon menu",
+    "brands: Aromatherapy Associates, Obsidian, Margaret Dabbs London"
+   ],
+   "gym": true,
+   "gym_note": "Gym in the Sports Centre ('state-of-the-art'); hours and equipment not stated. Sports Centre also has a floodlit tennis court, football, a lap pool and a yoga pavilion",
+   "gym_src": "https://www.nivakuramathi.com/experience-category/movement-and-fitness/",
+   "yoga": "yoga pavilion; sunset yoga, vinyasa, Yoga Nidra; schedules not stated",
+   "src": "https://www.nivakuramathi.com/spa-wellness/"
+  },
+  "sustainability": [
+   {
+    "programme": "Eco Centre with resident marine biologist; marine education and guided conservation experiences",
+    "src": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf",
+    "src_2": "https://www.nivakuramathi.com/experiences/"
+   },
+   {
+    "programme": "Coral restoration led by the resident marine biologist",
+    "src": "https://www.nivakuramathi.com/experiences/"
+   },
+   {
+    "programme": "Hydroponic garden growing salads and herbs for the restaurants (incl. Siam Garden)",
+    "src": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf",
+    "src_2": "https://www.nivakuramathi.com/dining/siam-garden/"
+   },
+   {
+    "programme": "Sperm whale skeleton on display",
+    "src": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf"
+   },
+   {
+    "programme": "Environmental awareness work with a local school",
+    "src": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf"
+   }
+  ],
+  "totals": {
+   "villas": 348,
+   "villa_categories": 11,
+   "island": "Kuramathi, over 1.8 km long, with a mile-long sandbank; factsheet says Rasdhoo Atoll, current site says North Ari Atoll; 56 km west of Male",
+   "note": "Resort now trades as Niva Kuramathi Maldives (NIVA brand, Versa Hospitality); kuramathi.com redirects to nivakuramathi.com. No total stated: 348 is the sum of unit counts on the 11 current villa pages ('eleven unique villa styles'). The 2024 factsheet lists 12 categories summing 360, including 12 Garden Villas (45 sqm) and 50 Water Villas (90 sqm) that the current site no longer shows; it does not list the Water Bungalow with Pool (50 units). Dining index: three buffet restaurants, nine a la carte restaurants and seven bars (plus Sky Bar for private bookings); homepage says nine restaurants and seven bars. Factsheet names a Duniye restaurant not on the current site.",
+   "src": "https://www.nivakuramathi.com/rooms-villas/",
+   "src_2": "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf"
+  }
+ },
+ "mirihi-island": {
+  "villas": [
+   {
+    "name": "Overwater Villa",
+    "size_m2": 53,
+    "size_note": "53 m² / 570 sq ft in the room specs; text also says 53 sqm; 30 units per the room page",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Villa on stilts over the lagoon with a private sun deck, timber floors, an open bathroom behind glass doors, direct access to the house reef and butler service. Guests must be 8 or older.",
+    "src": "https://mgallery.accor.com/en/hotels/C4Z3/V1A.room.html",
+    "src_2": "https://mgallery.accor.com/en/hotels/C4Z3.html",
+    "occupancy_note": "3 persons; 1 king bed + 1 single bed; FAQ: overwater villas only take guests aged 8 and over"
+   },
+   {
+    "name": "Beach Villa",
+    "size_m2": 53,
+    "size_note": "53 m² / 570 sq ft in the room specs; text also says 53 sqm; 6 units per the room page",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront villa on the sunset side with a palm-shaded sundeck onto the sand, an open-air bathroom with freshwater shower, Nespresso machine and Bose sound system.",
+    "src": "https://mgallery.accor.com/en/hotels/C4Z3/V1ABH.room.html",
+    "occupancy_note": "3 persons; 1 king bed + 1 single bed"
+   },
+   {
+    "name": "Two Bedroom Overwater Villa",
+    "size_m2": 160,
+    "size_note": "160 m² / 1722 sq ft in the room specs; text also says 160 sqm; described as 'one-of-a-kind' (1 unit)",
+    "private_pool": false,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "The only villa of its type: over the house reef, with two ensuite bedrooms, each with its own sundeck and steps into the lagoon, and an indoor-outdoor living area facing sunrise. Guests must be 8 or older.",
+    "src": "https://mgallery.accor.com/en/hotels/C4Z3/V2COV.room.html",
+    "occupancy_note": "6 persons; text says two ensuite bedrooms but the specs list 3 king beds"
+   },
+   {
+    "name": "Two Bedroom Overwater Villa with Private Pool",
+    "size_m2": 250,
+    "size_note": "250 m² / 2690 sq ft in the room specs (not given in the text); 4 units per the room page",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Overwater villa next to the house reef with a private infinity pool, decks with steps into the water, two ensuite bedrooms and indoor-outdoor living space. Guests must be 8 or older.",
+    "src": "https://mgallery.accor.com/en/hotels/C4Z3/V2CDP.room.html",
+    "occupancy_note": "6 persons; text says two ensuite bedrooms but the specs list 3 king beds"
+   },
+   {
+    "name": "Three Bedroom Beach Residence with Private Pool",
+    "size_m2": 230,
+    "size_note": "CONFLICT on the same page: specs say 230 m² / 2475 sq ft (kept, structured figure); text says it 'spans 180 sqm across two levels'. 1 unit ('the only accommodation of its kind')",
+    "private_pool": true,
+    "max_occupancy": 9,
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Two-level beach residence with a private courtyard garden and pool near the lagoon, three ensuite bedrooms, a living area, kitchenette with dining space and a balcony facing sunset; butler service.",
+    "src": "https://mgallery.accor.com/en/hotels/C4Z3/V3A.room.html",
+    "occupancy_note": "9 persons; 3 king beds"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Dhonveli",
+    "cuisine": "International buffet with live cooking stations (grilled reef fish, handmade pasta, plant-based and wellness dishes); themed dinners (Oriental, Italian, local seafood barbecue)",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "not stated (described as open from sunrise to sunset, with themed dinners each evening)",
+    "setting": "beachfront, sand floors, deck facing the Indian Ocean",
+    "description": "Main all-day restaurant with sand floors; buffet breakfast includes Maldivian mas huni with roshi.",
+    "src": "https://mgallery.accor.com/en/hotels/C4Z3/R001.restaurant.html",
+    "src_2": "https://mgallery.accor.com/en/hotels/C4Z3/breakfast.html",
+    "meals_note": "breakfast and themed dinners stated; lunch inferred from 'all-day dining'"
+   },
+   {
+    "name": "Muraka",
+    "cuisine": "À la carte: refined Maldivian flavours, sustainably sourced seafood, local lobster, Wagyu beef; signature lobster flambéed with Muraka rum",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "not stated",
+    "setting": "overwater above the lagoon and reef",
+    "description": "Small overwater restaurant with only a few tables and sunset cocktails; resting reef sharks can sometimes be seen below. Book ahead.",
+    "src": "https://mgallery.accor.com/en/hotels/C4Z3/R002.restaurant.html",
+    "src_2": "https://mgallery.accor.com/en/hotels/C4Z3/restaurants.html",
+    "meals_note": "evening service implied by 'each evening' and sunset cocktails"
+   },
+   {
+    "name": "AKOYA | Sea Lounge",
+    "cuisine": "Bar: signature cocktails, about 300 rums including the house Muraka rum, light snacks",
+    "meals": [],
+    "hours": "not stated",
+    "setting": "on the shoreline beside the 87 sqm infinity pool",
+    "description": "Sunset bar with live music.",
+    "src": "https://mgallery.accor.com/en/hotels/C4Z3/B001.bar.html",
+    "src_2": "https://mgallery.accor.com/en/hotels/C4Z3/restaurants.html"
+   },
+   {
+    "name": "The Tasting Room",
+    "cuisine": "not stated",
+    "meals": [],
+    "hours": "not stated",
+    "setting": "semi-private space",
+    "description": "Space for small-group dining, cooking classes and tastings, mentioned only in the restaurants FAQ.",
+    "src": "https://mgallery.accor.com/en/hotels/C4Z3/restaurants.html",
+    "note": "not a regular restaurant"
+   }
+  ],
+  "dress_code": {
+   "note": "not stated: no dress code on the MGallery hotel, restaurant or FAQ pages",
+   "src": "https://mgallery.accor.com/en/hotels/C4Z3/restaurants.html"
+  },
+  "meal_plans": {
+   "offered": [
+    "Bed & Breakfast",
+    "Half Board",
+    "Full Board",
+    "All Inclusive (F&B package)"
+   ],
+   "notes": "Restaurants FAQ lists an all-inclusive F&B package alongside B&B, Half Board and Full Board; inclusions not detailed on the pages read. 24-hour in-villa dining through the butler; floating breakfasts and sandbank dinners available.",
+   "src": "https://mgallery.accor.com/en/hotels/C4Z3/restaurants.html"
+  },
+  "transfer": {
+   "types": [
+    "seaplane"
+   ],
+   "duration_min": 30,
+   "duration_note": "homepage 'Getting there': 'a scenic 30-minute flight' by seaplane from Malé",
+   "notes": "Staff meet guests at the airport; Mirihi Lounge with Wi-Fi and refreshments before the flight. Seaplane is the only access mentioned.",
+   "src": "https://mgallery.accor.com/en/hotels/C4Z3.html"
+  },
+  "house_reef": {
+   "description": "House reef next to the island, reached directly from the overwater villas, full of tropical fish (turtles, mantas and whale sharks are seen on guided trips beyond it); the Muraka page says resting reef sharks can be seen. Night snorkelling is offered. Exact distance not stated.",
+   "src": "https://mgallery.accor.com/en/hotels/C4Z3/activities.html",
+   "src_2": "https://mgallery.accor.com/en/hotels/C4Z3/V1A.room.html"
+  },
+  "dive_centre": {
+   "operator": "Ocean Pro Dive Centre (on site)",
+   "courses": [
+    "PADI courses from beginner to advanced (individual courses not listed)"
+   ],
+   "sites": [
+    "over 50 dive sites within an hour by boat (not named)",
+    "house reef"
+   ],
+   "note": "Year-round whale shark, manta ray and turtle encounters in South Ari Atoll; whale shark trips on the Mirihi Thari sailing yacht",
+   "src": "https://mgallery.accor.com/en/hotels/C4Z3/activities.html"
+  },
+  "kids_club": {
+   "name": "not stated",
+   "ages": "children of any age welcome; overwater villas only for guests aged 8 and over",
+   "hours": "not applicable",
+   "teen_club": "not stated",
+   "babysitting": "not stated",
+   "features": [
+    "no kids club described on the official pages read"
+   ],
+   "src": "https://mgallery.accor.com/en/hotels/C4Z3.html"
+  },
+  "spa_gym": {
+   "spa_name": "Mirihi Spa",
+   "facilities": [
+    "beachfront pavilion among trees with two private treatment suites",
+    "hot and cold circuit: infrared sauna and ice baths",
+    "Maldivian botanicals; Balinese massage, body polishes, aromatherapy, facials, sound healing",
+    "on-site wellness practitioner",
+    "87 sqm infinity-style pool next to AKOYA",
+    "product brands and hours not stated"
+   ],
+   "gym": true,
+   "gym_note": "indoor-outdoor gym with Technogym equipment, free weights, functional training and outdoor rig (ropes, ladders, suspension); hours not stated",
+   "gym_src": "https://mgallery.accor.com/en/hotels/C4Z3/wellness/wellness-fitness.html",
+   "yoga": "Bageechaa Pavilion, an open-air studio: sunrise yoga, breathwork, meditation, aerial yoga",
+   "src": "https://mgallery.accor.com/en/hotels/C4Z3/wellness/wellness-spa.html",
+   "src_2": "https://mgallery.accor.com/en/hotels/C4Z3/wellness.html"
+  },
+  "sustainability": [
+   {
+    "programme": "Project HOPE coral nursery run by resident marine scientists; guided snorkelling trips that support whale shark and manta conservation",
+    "src": "https://mgallery.accor.com/en/hotels/C4Z3/story.html"
+   },
+   {
+    "programme": "No single-use plastics policy; bamboo toothbrushes and toothpaste tablets; managed electricity and water use",
+    "src": "https://mgallery.accor.com/en/hotels/C4Z3/story.html"
+   },
+   {
+    "programme": "Locally sourced food, composting and recycling",
+    "src": "https://mgallery.accor.com/en/hotels/C4Z3/story.html"
+   },
+   {
+    "programme": "Partnerships with NGOs supporting women and children on Mirihi and nearby islands",
+    "src": "https://mgallery.accor.com/en/hotels/C4Z3/story.html"
+   },
+   {
+    "programme": "Sustainably sourced timber used in the Studio Gronda redesign; layout keeps existing vegetation",
+    "src": "https://mgallery.accor.com/en/hotels/C4Z3/story.html"
+   }
+  ],
+  "totals": {
+   "villas": 42,
+   "villa_categories": 5,
+   "island": "Mirihi Island, South Ari Atoll; island size not stated (described only as a tiny islet)",
+   "note": "REBRAND: the resort now trades as 'V Villas Maldives at Mirihi - MGallery Collection' (Accor). mirihi.com could not be read (server returned empty replies), so all facts come from Accor's MGallery hotel pages. Accommodation page: 42 overwater and beachfront villas. Counts from room pages: Overwater 30 + Beach 6 + Two Bedroom Overwater 1 + Two Bedroom Overwater with Pool 4 + Three Bedroom Beach Residence 1 = 42. Homepage mentions 'two signature venues' (Dhonveli and Muraka). In-house doctor available 24 hours.",
+   "src": "https://mgallery.accor.com/en/hotels/C4Z3/rooms.html",
+   "src_2": "https://mgallery.accor.com/en/hotels/C4Z3.html"
+  }
+ },
+ "siyam-world": {
+  "villas": [
+   {
+    "name": "Pool Beach Villa",
+    "size_m2": 80,
+    "size_note": "80 sqm on both the villa page and the 2026 factsheet (interior/total not specified); 14 units per the factsheet; private pool per category name and the page's 'beach villa with a pool' tagline",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Entry-level beachfront villa with ocean views, an outdoor terrace and sundeck and a plunge pool; sized for a couple or a small family.",
+    "src": "https://www.sunsiyam.com/siyam-world/accommodation/pool-beach-villa/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "occupancy_note": "villa page: 2 adults & 1 child; factsheet: 2 adults & 1 child OR 3 adults; super king bed"
+   },
+   {
+    "name": "Sunset Pool Beach Villa",
+    "size_m2": 91,
+    "size_note": "91 sqm on both the villa page and the 2026 factsheet (interior/total not specified); 72 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa on the sunset side with a private pool, a sunset-facing terrace and indoor plus outdoor showers.",
+    "src": "https://www.sunsiyam.com/siyam-world/accommodation/sunset-pool-beach-villa/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "occupancy_note": "villa page: 2 adults & 2 children; factsheet: 2 adults & 2 children OR 3 adults; super king bed"
+   },
+   {
+    "name": "Beach Suite with Pool",
+    "size_m2": 102,
+    "size_note": "102 sqm on both the villa page and the 2026 factsheet (interior/total not specified); 54 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 5,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront suite with direct lagoon access, a private pool, outdoor terrace and lounge area, king bed plus sofa bed, and a bathroom with bathtub and indoor and outdoor showers.",
+    "src": "https://www.sunsiyam.com/siyam-world/accommodation/beach-suite-with-pool/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "occupancy_note": "CONFLICT: villa page says 3 adults / 2 adults & 3 children (max 5, kept); factsheet says 2 adults & 2 children OR 3 adults (max 4)"
+   },
+   {
+    "name": "Two Bedroom Pool Beach Villa",
+    "size_m2": 200,
+    "size_note": "200 sqm on both the villa page and the 2026 factsheet (interior/total not specified); 13 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beach villa with two master bedrooms, a private pool and beach views, aimed at families or friends travelling together.",
+    "src": "https://www.sunsiyam.com/siyam-world/accommodation/two-bedroom-pool-beach-villa/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "occupancy_note": "6 adults or 4 adults & 2 children (page and factsheet); super king / twin beds"
+   },
+   {
+    "name": "Three Bedroom Pool Beach Villa",
+    "size_m2": 346,
+    "size_note": "346 sqm on both the villa page and the 2026 factsheet (interior/total not specified); 2 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 9,
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Three-bedroom beach villa with three master bedrooms, private pool, tropical bathrooms, living areas, terrace and a beachfront deck with direct beach access.",
+    "src": "https://www.sunsiyam.com/siyam-world/accommodation/three-bedroom-pool-beach-villa/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "occupancy_note": "8 adults or 6 adults & 3 children (page and factsheet); super king / twin beds"
+   },
+   {
+    "name": "Two Storey Pool Beach Residence",
+    "size_m2": 213,
+    "size_note": "213 sqm on both the villa page and the 2026 factsheet (interior/total not specified); 14 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Two-storey beachfront residence on the sunset side with a private pool, garden, open-air bathroom, sun deck and a large living room; includes a personal Ambassador (butler).",
+    "src": "https://www.sunsiyam.com/siyam-world/accommodation/two-storey-pool-beach-residence/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "occupancy_note": "2 adults & 1 child (page and factsheet); super king bed; part of the 'Residences' collection"
+   },
+   {
+    "name": "Grand Beach Residence with Pool",
+    "size_m2": 391,
+    "size_note": "391 sqm on both the villa page and the 2026 factsheet (interior/total not specified); 2 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Large one-bedroom residence with direct beach access set in its own courtyard and garden, with a large private pool, open-air bathroom, sun deck and indoor living room; personal Ambassador included.",
+    "src": "https://www.sunsiyam.com/siyam-world/accommodation/grand-beach-residence-with-pool/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "occupancy_note": "3 adults or 2 adults & 2 children (page and factsheet); super king bed; part of the 'Residences' collection"
+   },
+   {
+    "name": "Two Bedroom Beach Residence with Pool",
+    "size_m2": 649,
+    "size_note": "649 sqm on both the villa page and the 2026 factsheet (interior/total not specified); 3 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-storey, two-bedroom residence on a secluded part of the island with tropical gardens, private pool, kitchen, indoor living room, open-air bathrooms and a personal Ambassador.",
+    "src": "https://www.sunsiyam.com/siyam-world/accommodation/two-bedroom-beach-residence-with-pool/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "occupancy_note": "6 adults or 4 adults & 2 children (page and factsheet); emperor beds; part of the 'Residences' collection"
+   },
+   {
+    "name": "Four Bedroom Beach Residence with Pool",
+    "size_m2": 712,
+    "size_note": "712 sqm on both the villa page and the 2026 factsheet (interior/total not specified); 3 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 12,
+    "bedrooms": 4,
+    "setting": "beach",
+    "description": "The largest beach residence: split-level indoor and outdoor living with courtyard gardens, a large private pool, kitchen, open-air bathrooms and a personal Ambassador.",
+    "src": "https://www.sunsiyam.com/siyam-world/accommodation/four-bedroom-beach-residence-with-pool/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "occupancy_note": "page: 6 adults / 12 adults / 8 adults & 4 children; factsheet: 8 adults & 4 children OR 12 adults; emperor / twin beds; part of the 'Residences' collection"
+   },
+   {
+    "name": "Water Villa with Pool + Slide",
+    "size_m2": 81,
+    "size_note": "81 sqm on both the villa page and the 2026 factsheet (interior/total not specified); 157 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Entry-level overwater villa with a private pool and its own slide into the lagoon, sundeck with loungers and an indoor shower.",
+    "src": "https://www.sunsiyam.com/siyam-world/accommodation/water-villa-with-pool-slide/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "occupancy_note": "3 adults or 2 adults & 1 child (page and factsheet); super king bed"
+   },
+   {
+    "name": "Lagoon Villa with Pool + Slide",
+    "size_m2": 97,
+    "size_note": "97 sqm on both the villa page and the 2026 factsheet (interior/total not specified); 74 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with a private freshwater pool, slide into the lagoon, sundeck with loungers and a bathtub.",
+    "src": "https://www.sunsiyam.com/siyam-world/accommodation/lagoon-villa-with-pool-slide/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "occupancy_note": "3 adults or 2 adults & 2 children (page and factsheet); super king bed"
+   },
+   {
+    "name": "Ocean Villa with Pool + Slide",
+    "size_m2": 95,
+    "size_note": "95 sqm on both the villa page and the 2026 factsheet (interior/total not specified); 35 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa facing the open ocean with a private pool and slide, sundeck and a standalone bathtub with sea views.",
+    "src": "https://www.sunsiyam.com/siyam-world/accommodation/ocean-villa-with-pool-slide/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "occupancy_note": "page: 3 adults (12 years and above); factsheet: 2 adults OR 3 adults; super king bed"
+   },
+   {
+    "name": "Water Pavilion with Pool + Slide",
+    "size_m2": 179,
+    "size_note": "179 sqm on both the villa page and the 2026 factsheet (interior/total not specified); 2 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Larger overwater pavilion with sunset views, private freshwater pool and slide, outdoor terrace, separate lounge and a master bedroom with indoor and outdoor showers.",
+    "src": "https://www.sunsiyam.com/siyam-world/accommodation/water-pavilion-with-pool-slide/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "occupancy_note": "page: 3 adults (12 years and above); factsheet: 2 adults OR 3 adults; emperor bed"
+   },
+   {
+    "name": "Two Bedroom Lagoon Villa with Pool + Slide",
+    "size_m2": 170,
+    "size_note": "170 sqm on both the villa page and the 2026 factsheet (interior/total not specified); 17 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom overwater villa on the edge of the lagoon with a private freshwater pool, slide, outdoor terrace and two bathrooms.",
+    "src": "https://www.sunsiyam.com/siyam-world/accommodation/two-bedroom-lagoon-villa-with-pool-slide/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "occupancy_note": "6 adults or 4 adults & 2 children (page and factsheet); super king / twin beds"
+   },
+   {
+    "name": "Three Bedroom Lagoon Villa with Pool + Slide",
+    "size_m2": 307,
+    "size_note": "307 sqm on both the villa page and the 2026 factsheet (interior/total not specified); 5 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 12,
+    "bedrooms": 3,
+    "setting": "overwater",
+    "description": "Three-bedroom overwater villa with a large private freshwater pool, slide into the sea, outdoor terrace and three bathrooms, designed for groups and large families.",
+    "src": "https://www.sunsiyam.com/siyam-world/accommodation/three-bedroom-lagoon-villa-with-pool-slide/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "occupancy_note": "CONFLICT: villa page says 9 adults / 6 adults & 6 children (max 12, kept); factsheet says 6 adults & 3 children OR 8 adults (max 9); super king / twin beds"
+   },
+   {
+    "name": "Grand Water Pavilion + Slide",
+    "size_m2": 348,
+    "size_note": "348 sqm on both the villa page and the 2026 factsheet (interior/total not specified); 1 units per the factsheet",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "The single largest overwater unit: two master bedrooms, private freshwater pool and slide, large terrace, kitchen, indoor and outdoor dining and a jetted bathtub; personal Ambassador included.",
+    "src": "https://www.sunsiyam.com/siyam-world/accommodation/grand-water-pavilion-slide/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "occupancy_note": "6 adults or 4 adults & 2 children (page and factsheet); emperor beds; factsheet name 'Grand Water Pavilion with Pool + Slide'"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Tempo",
+    "cuisine": "Global buffet with live cooking and themed dinner evenings",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daily: 06:30-10:00, 12:30-15:00, 18:30-22:00",
+    "setting": "beachfront",
+    "description": "Main all-day buffet restaurant facing the beach, with themed buffets at night.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/tempo/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "dress_code": "casual"
+   },
+   {
+    "name": "Baraabaru",
+    "cuisine": "Breakfast buffet with live cooking",
+    "meals": [
+     "breakfast"
+    ],
+    "hours": "daily: 08:00-10:30",
+    "setting": "beachfront",
+    "description": "Breakfast-only buffet venue; the name means 'excellent' in Dhivehi.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/baraabaru/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "dress_code": "casual"
+   },
+   {
+    "name": "Andalucia",
+    "cuisine": "Spanish (paella, patatas bravas, octopus, gambas)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:30-22:00",
+    "setting": "beachside, near villas and a pool",
+    "description": "Spanish restaurant between the palms and the beach; reservation required.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/andalucia/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "hours_note": "factsheet gives dinner as 18:00-22:00; the venue page says 18:30-22:00 (venue page kept)"
+   },
+   {
+    "name": "Kaage",
+    "cuisine": "Traditional Maldivian",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:30-22:00",
+    "setting": "ocean views",
+    "description": "Home-style Maldivian cooking from family recipes using local ingredients.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/kaage/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "hours_note": "factsheet gives dinner as 18:00-22:00; the venue page says 18:30-22:00 (venue page kept)",
+    "dress_code": "casual"
+   },
+   {
+    "name": "Takrai",
+    "cuisine": "Thai",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:30-22:00",
+    "setting": "overwater",
+    "description": "Overwater Thai restaurant; the name means lemongrass.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/takrai/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "hours_note": "factsheet gives dinner as 18:00-22:00; the venue page says 18:30-22:00 (venue page kept)",
+    "dress_code": "smart casual"
+   },
+   {
+    "name": "Kurry Leaf",
+    "cuisine": "Indian, with many vegetarian dishes",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:30-22:00",
+    "setting": "overwater, family-friendly",
+    "description": "Overwater Indian restaurant serving sharing starters, curries and desserts.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/kurry-leaf/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "hours_note": "factsheet gives dinner as 18:00-22:00; the venue page says 18:30-22:00 (venue page kept)"
+   },
+   {
+    "name": "The Wahoo Grill",
+    "cuisine": "Surf & turf grill (catch of the day, meat cuts, Maldivian lobster, yellowfin tuna)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:30-22:00",
+    "setting": "beachfront terrace/deck",
+    "description": "Beach grill named after the wahoo fish; reservation required.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/the-wahoo-grill/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "hours_note": "factsheet gives dinner as 18:00-22:00; the venue page says 18:30-22:00 (venue page kept)"
+   },
+   {
+    "name": "Arigato",
+    "cuisine": "Japanese (ramen, sashimi, shabu shabu, teppanyaki, yakiniku BBQ)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:30-22:00; chef's table on request",
+    "setting": "not stated",
+    "description": "Japanese restaurant with family-style hotpot and grill options; reservations required.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/arigato/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "hours_note": "CONFLICT: factsheet lists lunch 12:00-14:00 and dinner 18:00-22:00; the venue page lists dinner only, 18:30-22:00 (venue page kept)",
+    "dress_code": "smart casual",
+    "meals_note": "factsheet also lists lunch; the Residences privileges include lunch and dinner at Arigato"
+   },
+   {
+    "name": "Teppanyaki",
+    "cuisine": "Japanese teppanyaki grill (show cooking)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:30-21:00",
+    "setting": "not stated",
+    "description": "Show-cooking grill experience; reservations required.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/teppanyaki/",
+    "hours_note": "listed as its own venue on the website only; not listed separately in the 2026 factsheet (Arigato's factsheet entry mentions teppanyaki)",
+    "dress_code": "casual / smart casual"
+   },
+   {
+    "name": "Barrique",
+    "cuisine": "Chef's tasting menus (3, 5 or 7 courses) with wine pairing",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:30-22:00",
+    "setting": "private table inside the wine cellar",
+    "description": "Intimate private dining for a few guests per evening in the sommelier's wine cellar; reservation required.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/barrique/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "hours_note": "factsheet gives dinner as 18:00-22:00; the venue page says 18:30-22:00 (venue page kept)",
+    "dress_code": "smart casual"
+   },
+   {
+    "name": "The Cube",
+    "cuisine": "Tasting menu by rotating resident chefs",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:30-22:00; 8 guests per night",
+    "setting": "glass-panelled cube on the beach",
+    "description": "Chef's-table concept for eight guests a night, run as a programme of guest-chef residencies; reservation required.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/the-cube/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "hours_note": "factsheet gives dinner as 18:00-22:00; the venue page says 18:30-22:00 (venue page kept)",
+    "dress_code": "smart"
+   },
+   {
+    "name": "Del Mare",
+    "cuisine": "Italian",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:00-22:00 (factsheet)",
+    "setting": "by the beach",
+    "description": "Italian restaurant listed in the 2026 factsheet only.",
+    "src": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "note": "Not listed on the website's Restaurants & Bars page (checked 2026-11-30); may be new or discontinued"
+   },
+   {
+    "name": "Together",
+    "cuisine": "Main pool bar; snacks, light lunch, afternoon tea",
+    "meals": [
+     "lunch",
+     "afternoon tea"
+    ],
+    "hours": "daily from 10:00; lunch 11:00-16:00; afternoon tea 16:00-17:30",
+    "setting": "main pool, sunset views",
+    "description": "Social hub bar of the resort, included in the WOW all-inclusive plan.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/together/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "hours_note": "factsheet gives light lunch 10:30-16:00 and also lists dinner 18:30-22:00; venue page kept",
+    "dress_code": "beachwear"
+   },
+   {
+    "name": "Mint",
+    "cuisine": "Adults-only pool bar: cocktails, shisha",
+    "meals": [],
+    "hours": "daily from 10:00",
+    "setting": "infinity pool and deck with lagoon views",
+    "description": "Adults-only infinity pool bar that also hosts pool parties.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/mint/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "dress_code": "beachwear"
+   },
+   {
+    "name": "Jungali",
+    "cuisine": "Swim-up pool bar; salads, pizzas at lunch",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "bar 10:00-18:00; lunch 11:00-16:00",
+    "setting": "swim-up bar in a family-friendly jungle pool",
+    "description": "Semi-submerged swim-up bar in a meandering family pool among palms.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/jungali/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "hours_note": "factsheet gives lunch 10:30-16:00; venue page kept"
+   },
+   {
+    "name": "Kulhivaru",
+    "cuisine": "24/7 sports and karaoke bar; midnight snacks",
+    "meals": [],
+    "hours": "24 hours; midnight snacks 23:00-03:00",
+    "setting": "not stated",
+    "description": "Round-the-clock sports bar with live sports screenings and karaoke.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/kulhivaru/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "dress_code": "casual (no beachwear)"
+   },
+   {
+    "name": "Shipwrecked",
+    "cuisine": "Beach and pool bar; pizzas and light snacks",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "10:30-midnight; pizzas 10:30-15:00",
+    "setting": "beside an infinity pool overlooking beach and lagoon",
+    "description": "Bar shaped like a traditional wooden boat next to an infinity pool.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/shipwrecked/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "hours_note": "factsheet gives light lunch 10:30-16:00; venue page says pizzas 10:30-15:00 (kept)",
+    "dress_code": "beachwear"
+   },
+   {
+    "name": "The Orchid",
+    "cuisine": "Pool bar: cocktails, shisha and cigar menu",
+    "meals": [],
+    "hours": "from 10:00",
+    "setting": "by the sunset-facing infinity pool",
+    "description": "Infinity pool bar on the sunset side.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/the-orchid/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "dress_code": "beachwear"
+   },
+   {
+    "name": "Good Vibrations",
+    "cuisine": "Beach bar",
+    "meals": [],
+    "hours": "daily 10:00-18:30",
+    "setting": "on the sand near the watersports centre, with swings and bean bags",
+    "description": "Laid-back toes-in-the-sand bar.",
+    "src": "https://www.sunsiyam.com/siyam-world/restaurants-bars/good-vibrations/",
+    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+    "hours_note": "CONFLICT: factsheet says 08:00-18:30; venue page says 10:00-18:30 (kept)",
+    "dress_code": "beachwear"
+   }
+  ],
+  "dress_code": {
+   "note": "No resort-wide dress code; the FAQ says some fine-dining venues are a chance to dress up and points to restaurant pages. Venue pages state: casual (Tempo, Baraabaru, Kaage), smart casual (Arigato, Takrai, Barrique), smart (The Cube), casual/smart casual (Teppanyaki), casual no beachwear (Kulhivaru), beachwear (bars).",
+   "src": "https://www.sunsiyam.com/siyam-world/destination/",
+   "src_2": "https://www.sunsiyam.com/siyam-world/restaurants-bars/"
+  },
+  "meal_plans": {
+   "offered": [
+    "Bed & Breakfast",
+    "Half Board",
+    "Full Board",
+    "All Inclusive (WOW All-Inclusive)"
+   ],
+   "notes": "FAQ lists B&B, Half Board, Full Board and All Inclusive. Factsheet: WOW All-Inclusive is a 24-hour plan: breakfast at Baraabaru or Tempo; lunch at Tempo, Together, Shipwrecked or Jungali; afternoon tea at Together; dinner at a choice of 6 specialty restaurants or the buffet; 24/7 drinks and snacks at Kulhivaru; drinks at 7 bars; minibar replenished daily; plus some excursions, Water World, watersports and kids club activities. The 23 Residences add in-villa breakfast, lunch and dinner at Arigato and an enhanced beverage package.",
+   "src": "https://www.sunsiyam.com/siyam-world/destination/",
+   "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf"
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "domestic flight + speedboat"
+   ],
+   "duration_min": 40,
+   "duration_note": "Seaplane approx. 40 minutes from Velana International Airport (website and factsheet); alternative 30-minute domestic flight to Maafaru Airport plus approx. 15-minute speedboat",
+   "notes": "Transfer must be arranged through the resort. Seaplanes operate 06:00-16:00, latest check-in 15:30; luggage limits 20 kg checked and 5 kg hand per person. Sun Siyam lounge at the seaplane terminal.",
+   "src": "https://www.sunsiyam.com/siyam-world/destination/",
+   "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf"
+  },
+  "house_reef": {
+   "description": "not stated: no house reef is described on the official website or factsheet. A retired tuna freighter has been sunk as a shipwreck dive site and artificial reef.",
+   "src": "https://www.sunsiyam.com/siyam-world/experiences/"
+  },
+  "dive_centre": {
+   "operator": "SSI-certified dive centre (operator name not stated)",
+   "courses": [
+    "Scuba Ranger kids dives",
+    "night dive",
+    "3-dive day trip",
+    "individual certification courses not listed"
+   ],
+   "sites": [
+    "Siyam World Shipwreck (artificial reef)",
+    "Noonu Atoll reefs (not named)"
+   ],
+   "note": "A marine biologist joins dives",
+   "src": "https://www.sunsiyam.com/siyam-world/leisure-activities/diving/",
+   "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf"
+  },
+  "kids_club": {
+   "name": "Kidz World",
+   "ages": "3 to 11.99 years (under-3s must be accompanied)",
+   "hours": "daily 09:00-22:00",
+   "teen_club": "not stated",
+   "babysitting": "yes, book 24 hours ahead, extra charge",
+   "features": [
+    "kids pool",
+    "arts & crafts room",
+    "games and board games room",
+    "movie room",
+    "under-3s room with soft play and reading corner",
+    "babysitting room with nap area",
+    "no food provided unless parents supply it",
+    "twice-monthly Kidz Carnival at Tempo Beach",
+    "kids spa menu"
+   ],
+   "src": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+   "src_2": "https://www.sunsiyam.com/siyam-world/experiences/"
+  },
+  "spa_gym": {
+   "spa_name": "Veyo Spa",
+   "facilities": [
+    "inland among the island's jungle",
+    "hydrotherapy area, steam room, sauna and plunge pools free for spa guests",
+    "Thalgo marine treatments",
+    "Ayurveda menu",
+    "health bar",
+    "beauty salon",
+    "kids spa menu (not suitable for under-3s)",
+    "open daily 09:00-21:00",
+    "number of treatment rooms not stated"
+   ],
+   "gym": true,
+   "gym_note": "gym listed on the factsheet; hours and size not stated",
+   "gym_src": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+   "yoga": "not stated",
+   "src": "https://www.sunsiyam.com/siyam-world/spa-wellness/",
+   "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf"
+  },
+  "sustainability": [
+   {
+    "programme": "Plastic Upcycling Center on Siyam World, run with CLEAN Maldives and the World Bank (stated as the country's first)",
+    "src": "https://www.sunsiyam.com/sun-siyam-care/"
+   },
+   {
+    "programme": "Retired tuna freighter sunk as a shipwreck and artificial reef",
+    "src": "https://www.sunsiyam.com/siyam-world/experiences/"
+   },
+   {
+    "programme": "Group-wide (Sun Siyam Cares): resident marine biologist at each resort leading coral restoration, coral planting and tree planting",
+    "src": "https://www.sunsiyam.com/sun-siyam-care/"
+   },
+   {
+    "programme": "Group-wide: single-use plastics eliminated, in-house water bottling, waste segregation and composting; PLEDGE food-waste programme (a Siyam World food waste reduction report is published)",
+    "src": "https://www.sunsiyam.com/sun-siyam-care/"
+   },
+   {
+    "programme": "Group-wide solar energy rollout; five Maldives resorts hold Green Globe membership and are working towards certification (not yet certified)",
+    "src": "https://www.sunsiyam.com/sun-siyam-care/"
+   }
+  ],
+  "totals": {
+   "villas": 468,
+   "villa_categories": 16,
+   "island": "Siyam World island, Noonu Atoll; CONFLICT on size: website says 54 hectares, 2026 factsheet says 54 acres",
+   "note": "Website and factsheet both say 16 villa categories. Factsheet unit counts add up to 468: beach 177 (14+72+54+13+2+14+2+3+3), overwater 291 (157+74+35+2+17+5+1). No total is printed; 468 is the sum of the factsheet counts. Factsheet says 23 Residences, which matches the 4 'Residence' categories plus the Grand Water Pavilion (14+2+3+3+1). Every category has a private pool.",
+   "src": "https://www.sunsiyam.com/siyam-world/accommodation/",
+   "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf"
+  }
  }
 }

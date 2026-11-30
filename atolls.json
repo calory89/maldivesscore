@@ -1,0 +1,386 @@
+{
+ "checked": "2026-11-30",
+ "meta": {
+  "inhabited_islands_source": "MBS Statistical Yearbook 2024, Table 1.5 (Census 2022 populations by locality; '*' marks atoll capital). Counts are localities listed per atoll. Sum: 186 outside Malé, 187 with Malé.",
+  "code_letter_note": "Codes are the official abbreviations used by the Maldives Bureau of Statistics and the Visit Maldives atoll filter (HA, HDh, Sh...), which come from the Thaana letter names. No reliable source read gives the single Thaana glyphs.",
+  "resorts_source": "Ministry of Tourism via MBS Statistical Yearbook 2023, Table 10.14: resort entries with registered beds at end-2022. My count is 171; Table 10.2 gives 172 registered resorts including marinas, so the per-atoll counts are approximate to ±1.",
+  "atollsofmaldives_caveat": "atollsofmaldives.gov.mv (a Ministry of Fisheries/IFAD site) has descriptive text that looks copied from Wikipedia (it contains '[disambiguation needed]'). It is used here only for history and geography notes, and its island counts conflict with the census in two cases.",
+  "visitmaldives_note": "visitmaldives.com has no page per atoll. Highlights come from its /en/places pages and the atolls.visitmaldives.com microsite (Ari, Addu, Fuvahmulah only). Its geography page says 1,192 islands, 26 natural atolls and 'only 200' inhabited islands, which conflicts with the census list of 187."
+ },
+ "atolls": [
+  {
+   "name": "Haa Alif",
+   "geographic_name": "Thiladhunmathi Uthuruburi (North Thiladhunmathi), including Ihavandhippolhu",
+   "code_letter": "HA",
+   "capital": "Dhidhdhoo",
+   "inhabited_islands": 14,
+   "resorts_note": "2 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "highlights": [
+    "Utheemu Ganduvaru on Utheemu: birthplace of Sultan Mohamed Thakurufaanu, who drove out Portuguese rule in the 16th century (Visit Maldives)",
+    "Ihavandhoo Friday Mosque is one of six on UNESCO's Tentative List entry 'Coral Stone Mosques of Maldives'"
+   ],
+   "note": "Northernmost administrative atoll (atollsofmaldives.gov.mv). Its page says 42 islands, 14 inhabited, which matches the census table. Table 10.14 lists 3 resorts, one with 0 beds in 2022.",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Thiladhunmathi-Uthuruburi-(Haa-Alifu-Atoll)",
+    "https://visitmaldives.com/en/places/utheemu-ganduvaru",
+    "https://whc.unesco.org/fr/listesindicatives/5812"
+   ]
+  },
+  {
+   "name": "Haa Dhaalu",
+   "geographic_name": "Thiladhunmathi Dhekunuburi (South Thiladhunmathi), including Makunudhoo (Malcolm Atoll)",
+   "code_letter": "HDh",
+   "capital": "Kulhudhuffushi",
+   "inhabited_islands": 13,
+   "resorts_note": "1 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "note": "Thiladhunmathi was split into north and south divisions on 21 May 1958 (atollsofmaldives.gov.mv). Hanimaadhoo International Airport is in this atoll (Visit Maldives airport filter).",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Thiladhunmathi-Dhekunuburi-(Haa-Dhaalu-Atoll)"
+   ]
+  },
+  {
+   "name": "Shaviyani",
+   "geographic_name": "Miladhunmadulu Uthuruburi (North Miladhunmadulu)",
+   "code_letter": "Sh",
+   "capital": "Funadhoo",
+   "inhabited_islands": 14,
+   "resorts_note": "2 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Miladhunmadulu-Uthuruburi-(Shaviyani-Atoll)"
+   ]
+  },
+  {
+   "name": "Noonu",
+   "geographic_name": "Miladhunmadulu Dhekunuburi (South Miladhunmadulu)",
+   "code_letter": "N",
+   "capital": "Manadhoo",
+   "inhabited_islands": 13,
+   "resorts_note": "8 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Miladhunmadulu-Dhekunuburi-(Noonu-Atoll)"
+   ]
+  },
+  {
+   "name": "Raa",
+   "geographic_name": "Maalhosmadulu Uthuruburi (North Maalhosmadulu), including Alifushi",
+   "code_letter": "R",
+   "capital": "Ungoofaaru",
+   "inhabited_islands": 15,
+   "resorts_note": "16 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "highlights": [
+    "Meedhoo Friday Mosque is one of six on UNESCO's Tentative List entry 'Coral Stone Mosques of Maldives'"
+   ],
+   "note": "Count includes Dhuvaafaru, settled in 2008 by people from Kandholhudhoo, which the 2004 tsunami destroyed (MBS note).",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Maalhosmadulu-Uthuruburi-(Raa-Atoll)",
+    "https://whc.unesco.org/fr/listesindicatives/5812"
+   ]
+  },
+  {
+   "name": "Baa",
+   "geographic_name": "Maalhosmadulu Dhekunuburi (South Maalhosmadulu), plus Fasdhūtherē and Goifulhafehendhu (Horsburgh) atolls",
+   "code_letter": "B",
+   "capital": "Eydhafushi",
+   "inhabited_islands": 13,
+   "resorts_note": "15 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "highlights": [
+    "UNESCO Biosphere Reserve since 2011: 139,714 ha, nine no-extraction core areas, about 250 coral and 1,200 reef fish species (UNESCO, Visit Maldives)",
+    "Hanifaru Bay: whale sharks and mantas gather for the plankton season, May/June to October/November (Visit Maldives)"
+   ],
+   "note": "UNESCO also gives 75 islands, 13 inhabited, which matches the census table.",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Maalhosmadulu-Dhekunuburi-(Baa-Atoll)",
+    "https://visitmaldives.com/en/places/baa-atoll-biosphere-reserve",
+    "https://visitmaldives.com/en/places/whale-sharks-baa-atoll",
+    "https://en.unesco.org/biosphere/aspac/baa-atoll"
+   ]
+  },
+  {
+   "name": "Lhaviyani",
+   "geographic_name": "Faadhippolhu",
+   "code_letter": "Lh",
+   "capital": "Naifaru",
+   "inhabited_islands": 4,
+   "resorts_note": "11 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "note": "Maafilaafushi is no longer counted as an inhabited island; it is now used by the MNDF (MBS note).",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Faadhippolhu-(Lhaviyani-Atoll)"
+   ]
+  },
+  {
+   "name": "Kaafu",
+   "geographic_name": "Malé Atoll (North and South Malé), Gahaafaru and Kaashidhoo (excludes Malé City)",
+   "code_letter": "K",
+   "capital": "Thulusdhoo",
+   "inhabited_islands": 9,
+   "resorts_note": "56 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "highlights": [
+    "North Malé was the first atoll opened to tourism. Its dive sites include the Maldives Victory wreck (sank 1981, about 35 m) and Manta Point, where mantas feed May–October (Visit Maldives)",
+    "Surf breaks on the eastern rim of North Malé, such as Cokes at Thulusdhoo, Lhohis, Jailbreaks, Honky's and Sultans; season mid-February to November (Visit Maldives)",
+    "Kaashidhoo's Kuruhinna Tharaagandu: ruins of a pre-Islamic Buddhist monastery (Visit Maldives)"
+   ],
+   "note": "Kaafu has the most resorts by far. It held 32% of resort bed capacity in 2021 (Table 10.12). Table 10.14 lists 59 Kaafu entries, 3 with 0 beds in 2022.",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Male-Atholhu-(Kaafu-Atoll)",
+    "https://visitmaldives.com/en/places/male-dive-highlights",
+    "https://visitmaldives.com/en/places/surfing-in-maldives",
+    "https://visitmaldives.com/en/places/kaashidhoo-tharaagandhu",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.12.pdf"
+   ]
+  },
+  {
+   "name": "Alif Alif",
+   "geographic_name": "Ari Atholhu Uthuruburi (North Ari), plus Rasdhukuramathi (Rasdhoo) and Thoddoo",
+   "code_letter": "AA",
+   "capital": "Rasdhoo",
+   "inhabited_islands": 8,
+   "resorts_note": "11 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "note": "Created on 1 March 1984, when Ari Atoll was split in two (atollsofmaldives.gov.mv). The 2016 IUCN/MRC bleaching survey covered this atoll. Visit Maldives promotes Ari as a whole ('one of the largest in the Maldives').",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Ari-Atholhu-Uthuruburi-(Alifu-Alifu-Atoll)",
+    "https://atolls.visitmaldives.com/islands/ari-atoll/"
+   ]
+  },
+  {
+   "name": "Alif Dhaalu",
+   "geographic_name": "Ari Atholhu Dhekunuburi (South Ari)",
+   "code_letter": "ADh",
+   "capital": "Mahibadhoo",
+   "inhabited_islands": 10,
+   "resorts_note": "17 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "highlights": [
+    "South Ari Marine Protected Area (SAMPA): whale sharks year-round and the world's highest re-sighting rate (Visit Maldives)",
+    "Fenfushi Friday Mosque is one of six on UNESCO's Tentative List entry 'Coral Stone Mosques of Maldives'"
+   ],
+   "note": "Table 10.14 lists 18 entries, one with 0 beds in 2022.",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Ari-Atholhu-Dhekunuburi-(Alifu-Dhaalu-Atoll)-",
+    "https://visitmaldives.com/en/places/whale-sharks-south-ari-atoll",
+    "https://whc.unesco.org/fr/listesindicatives/5812"
+   ]
+  },
+  {
+   "name": "Vaavu",
+   "geographic_name": "Felidhe Atholhu (Felidhu Atoll) and Vattaru Reef",
+   "code_letter": "V",
+   "capital": "Felidhoo",
+   "inhabited_islands": 5,
+   "resorts_note": "4 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "note": "The administrative atoll with the smallest population; the easternmost point of the Maldives is Fottheyo Muli (atollsofmaldives.gov.mv). Census 2022 resident population across its 5 islands is 1,995 (sum of the MBS table).",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Felidhe-Atholhu-(Vaavu-Atoll)"
+   ]
+  },
+  {
+   "name": "Meemu",
+   "geographic_name": "Mulaku Atholhu (Mulakatholhu)",
+   "code_letter": "M",
+   "capital": "Muli",
+   "inhabited_islands": 8,
+   "resorts_note": "3 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "note": "Historic mosque on Kolhufushi; site of the 1573 Kalhuohfummi wreck (atollsofmaldives.gov.mv).",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Mulaku-Atholhu-(Meemu-Atoll)"
+   ]
+  },
+  {
+   "name": "Faafu",
+   "geographic_name": "Nilandhe Atholhu Uthuruburi (North Nilandhe)",
+   "code_letter": "F",
+   "capital": "Nilandhoo",
+   "inhabited_islands": 5,
+   "resorts_note": "1 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Nilandhe-Atholhu-Uthuruburi-(Faafu-Atoll)"
+   ]
+  },
+  {
+   "name": "Dhaalu",
+   "geographic_name": "Nilandhe Atholhu Dhekunuburi (South Nilandhe)",
+   "code_letter": "Dh",
+   "capital": "Kudahuvadhoo",
+   "inhabited_islands": 6,
+   "resorts_note": "9 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "conflict": "atollsofmaldives.gov.mv says 7 of 56 islands are inhabited (population about 6,694). The MBS census table lists 6 inhabited islands. Use the census figure.",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Nilandhe-Atholhu-Dhekunuburi-(Dhaalu-Atoll)"
+   ]
+  },
+  {
+   "name": "Thaa",
+   "geographic_name": "Kolhumadulu",
+   "code_letter": "Th",
+   "capital": "Veymandoo",
+   "inhabited_islands": 13,
+   "resorts_note": "1 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "note": "Vilufushi was evacuated after the 2004 tsunami, rebuilt, and resettled by 2014 (MBS note).",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Kolhumadulu-(Thaa-Atoll)"
+   ]
+  },
+  {
+   "name": "Laamu",
+   "geographic_name": "Hadhdhunmathi (Haddhunmathi)",
+   "code_letter": "L",
+   "capital": "Fonadhoo",
+   "inhabited_islands": 11,
+   "resorts_note": "2 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "highlights": [
+    "Isdhoo Old Mosque (built 1701), where the Isdhoo Loamaafaanu copper-plate record (AD 1194), the oldest written record found in the Maldives, was discovered (Visit Maldives). It is on UNESCO's Tentative List entry 'Coral Stone Mosques of Maldives'"
+   ],
+   "note": "Count includes Kalaidhoo, which is treated as a separate administrative island (MBS note).",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Hahdhunmathi-(Laamu-Atoll)",
+    "https://visitmaldives.com/en/places/isdhoo-old-mosque",
+    "https://whc.unesco.org/fr/listesindicatives/5812"
+   ]
+  },
+  {
+   "name": "Gaafu Alif",
+   "geographic_name": "Huvadhu Atholhu Uthuruburi (North Huvadhu)",
+   "code_letter": "GA",
+   "capital": "Vilingili",
+   "inhabited_islands": 9,
+   "resorts_note": "6 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "highlights": [
+    "Huvadhoo offers what many surfers consider the best waves in the Maldives, mostly on the southern rim (Visit Maldives page covers the atoll as a whole)"
+   ],
+   "note": "Created on 8 February 1962, when Huvadhu was split in two (atollsofmaldives.gov.mv). The 2026 Coral Reefs study found no detectable 2024 bleaching mortality in Huvadhoo.",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Huvadhu-Atholhu-Uthuruburi-(Gaafu-Alifu-Atoll)",
+    "https://visitmaldives.com/en/places/surfing-in-maldives"
+   ]
+  },
+  {
+   "name": "Gaafu Dhaalu",
+   "geographic_name": "Huvadhu Atholhu Dhekunuburi (South Huvadhu)",
+   "code_letter": "GDh",
+   "capital": "Thinadhoo",
+   "inhabited_islands": 9,
+   "resorts_note": "3 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "highlights": [
+    "Southern-rim Huvadhoo surf points such as Beacons, Tiger Stripes, Castaways and Two Ways (Visit Maldives; the page does not split the breaks by administrative atoll)"
+   ],
+   "conflict": "atollsofmaldives.gov.mv says 153 islands, 10 of them inhabited. The MBS census table lists 9. Use the census figure.",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Huvadhu-Atholhu-Dhekunuburi-(Gaafu-Dhaalu-Atoll)",
+    "https://visitmaldives.com/en/places/surfing-in-maldives"
+   ]
+  },
+  {
+   "name": "Gnaviyani (Fuvahmulah City)",
+   "geographic_name": "Fuvahmulah (single-island atoll)",
+   "code_letter": "Gn",
+   "capital": "Fuvahmulah",
+   "inhabited_islands": 1,
+   "resorts_note": "No resort is listed for Fuvahmulah in Table 10.14 (2022). Visit Maldives promotes guesthouse stays there.",
+   "highlights": [
+    "Whale sharks year-round, mostly large females averaging about 8 m (Visit Maldives)",
+    "A 'one-island atoll' of green-on-green landscapes (Visit Maldives atolls microsite)"
+   ],
+   "note": "The smallest administrative unit by area (atollsofmaldives.gov.mv). Administered as Fuvahmulah City.",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Fuvahmulah-(Gnaviyani-Atoll)",
+    "https://visitmaldives.com/en/places/whale-sharks-gnaviyani-atoll",
+    "https://atolls.visitmaldives.com/islands/fuvahmulah/"
+   ]
+  },
+  {
+   "name": "Seenu (Addu City)",
+   "geographic_name": "Addu Atholhu",
+   "code_letter": "S",
+   "capital": "Hithadhoo",
+   "inhabited_islands": 6,
+   "resorts_note": "3 resort(s) with registered beds at end-2022 in Ministry of Tourism data (MBS Statistical Yearbook 2023, Table 10.14; count by entry).",
+   "highlights": [
+    "Addu Nature Park (Eydhigali Kilhi wetlands, Koattey, Bedhi mangroves). Visit Maldives says Addu has the second-largest wetland area in the Maldives",
+    "Year-round mantas and the British Loyalty WWII wreck. Visit Maldives says its reefs escaped the 1998 bleaching"
+   ],
+   "note": "The MBS table lists 6 localities (administrative districts). Visit Maldives says Addu has 5 inhabited islands forming 6 districts, linked by a 16 km road from Hithadhoo to Gan. Administered as Addu City, the southernmost atoll.",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://statisticsmaldives.gov.mv/yearbook/2023/wp-content/uploads/sites/10/2023/06/10.14.pdf",
+    "https://visitmaldives.com/en/resorts",
+    "https://www.atollsofmaldives.gov.mv/atolls/Addu-Atholhu-(Seenu-Atoll)",
+    "https://visitmaldives.com/en/places/addu-nature-park",
+    "https://visitmaldives.com/en/places/dive-addu-atoll"
+   ]
+  },
+  {
+   "name": "Malé City",
+   "geographic_name": "Malé island plus Villingili and Hulhumalé (within North Malé Atoll, but not part of Kaafu administratively)",
+   "capital": "Malé (national capital)",
+   "inhabited_islands": 3,
+   "inhabited_islands_note": "The MBS table lists Malé (4 wards), Villingili and Hulhumalé under Malé.",
+   "highlights": [
+    "Hukuru Miskiiy (Friday Mosque, built 1658; minaret 1675), the oldest structures in Malé (Visit Maldives)",
+    "Muleeaage, the official presidential residence, built 1914–1919 (Visit Maldives)"
+   ],
+   "conflict": "Visit Maldives says Hukuru Miskiiy was 'declared a UNESCO World Heritage site in 2008'. UNESCO shows it only on the Tentative List (Malé Friday Mosque added in 2008; 'Coral Stone Mosques of Maldives' entry submitted 2013). Do not call it a World Heritage Site.",
+   "src": [
+    "https://statisticsmaldives.gov.mv/yearbook/2024/wp-content/uploads/sites/11/2024/06/1.5.pdf",
+    "https://visitmaldives.com/en/places/hukuru-miskiiy",
+    "https://visitmaldives.com/en/places/muleeaage",
+    "https://whc.unesco.org/fr/listesindicatives/5812",
+    "https://www.atollsofmaldives.gov.mv/atolls/Male-Atholhu-(Kaafu-Atoll)"
+   ]
+  }
+ ]
+}

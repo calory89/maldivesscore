@@ -94,7 +94,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 38. Budget Maldives: guesthouses + cheapest resorts, real numbers
 39. Maldives with a baby/toddler guide ✅ (Batch 22: /blog/maldives-with-a-baby-or-toddler/ — kids' club ages/hours/babysitting from official pages, minimum ages)
 40. Maldives for solo travellers ✅ (Batch 23: /blog/maldives-for-solo-travellers/)
-41. Maldives in each month (12 deep pages) — already exist, deepen with sea temperature, rain days, visibility
+41. Maldives in each month (12 deep pages) — already exist, deepen with sea temperature, rain days, visibility ✅ (Batch 25: WMO 1991–2020 normals for 3 stations + sea temperature on every month page, new weather-by-month guide)
 42. Marine life calendar: mantas, whale sharks, turtles, dolphins, bioluminescence by atoll and month ✅ (done Batch 24: marine-life calendar guide with month table, 40 sourced facts; Hanifaru/South Ari notes on every reef sub-page)
 43. Sandbank & picnic island trips guide ✅ (done Batch 24: sandbank & picnic-island guide (EPA protected areas, sand movement))
 44. Fishing (sunset, big-game) guide ✅ (done Batch 24: fishing guide (pole-and-line, protected species))
@@ -102,12 +102,12 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 46. Liveaboard guide (Maldives diving safaris) ✅ (done Batch 24: liveaboard guide (Tourism Act, 2003 diving regulation))
 47. Wellness/yoga retreats guide ✅ (done Batch 24: wellness & yoga guide: spa/yoga table for 38 resorts from official pages)
 48. Overwater villa guide: what to check (privacy, steps to the lagoon, sunset vs sunrise side) ✅ (Batch 22: /blog/maldives-overwater-villa-guide/ — every overwater category at 24 resorts from official pages)
-49. Maldives vs Bora Bora / vs Seychelles / vs Mauritius / vs Bali comparisons
-50. Climate change & reef health (honest, sourced)
+49. Maldives vs Bora Bora / vs Seychelles / vs Mauritius / vs Bali comparisons ✅ (Batch 25: Maldives vs Seychelles/Mauritius/Bora Bora/Bali guide from official sources)
+50. Climate change & reef health (honest, sourced) ✅ (Batch 25: climate change & reef health guide, 40 sourced facts)
 51. Packing list (reef-safe sunscreen, adapters type D/G) ✅ (Batch 22: /blog/maldives-packing-list/ — IEC plugs 230 V, currency, reef-safe advice, dress codes, CAA drone rules)
 52. Health & safety: travel insurance, hyperbaric chambers, sun, currents ✅ (done Batch 24: health & safety guide (911, hospitals, chambers, insurance, medicines); nearest chamber on every reef sub-page)
 53. Etiquette & Ramadan/Eid dates ✅ (done Batch 24: etiquette & Ramadan 2027 guide with 2027 public holidays)
-54. Atoll guide for all 20 atolls (not only where we have resorts)
+54. Atoll guide for all 20 atolls (not only where we have resorts) ✅ (Batch 25: all 20 atolls guide + official atoll box on atoll, location and vs pages)
 55. Glossary: atoll, faru, thila, kandu, giri… ✅ (Batch 23: /blog/maldives-glossary/ — 46 terms, each with an authoritative source; also in the Expert)
 
 ### D. Maldives Expert (our free AI guide)
@@ -145,7 +145,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 83. hreflang once ES/DE exist
 84. Unique title + meta per page with the search intent ("X review 2026: villas, food, transfer") ✅ (partly done 30-nov: resort titles carry intent; check other templates)
 85. FAQ schema only where visible; Review/AggregateRating only for real Booking data with source
-86. ImageObject schema with licence/credit
+86. ImageObject schema with licence/credit ✅ (Batch 25: ImageObject with Booking.com credit on resort and photo pages)
 87. Internal linking: every resort links to its atoll, month pages, best-for lists and 5 rivals; guides link to 10+ resorts
 88. Orphan-page check in the build ✅ (done 30-nov: build fails on orphans)
 89. Canonical + trailing-slash consistency check in the build ✅ (done 30-nov: build checks canonical + duplicate robots/titles/descriptions)
@@ -162,5 +162,5 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 96. "How we score" with worked example per sub-score ✅ (done Batch 24: worked example table with official evidence per sub-score on /methodology/)
 97. Last-verified date on every fact block + source link
 98. Corrections log public ✅ (already live: /corrections/ — fact fixes, open questions, rebrands, audits)
-99. Contact + press page
+99. Contact + press page ✅ (Batch 25: /press/ page with datasets, citation and logo; public contact address ⏸ needs Carlos (arrives with the domain))
 100. Reader submissions: "I stayed here" tips (moderated) → real first-hand experience signal

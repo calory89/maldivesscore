@@ -443,3 +443,27 @@ _b24_meth = methodology
 def methodology():
     h = _b24_meth()
     return h.replace('<h2 id="allscores">', _worked_example() + '<h2 id="allscores">', 1)
+
+
+# ---------- press & media (Batch 25, ROADMAP 99) ----------
+def press_page():
+    F25 = {k: v for k, v in json.load(open("facts.json")).items() if not k.startswith("_")}
+    nv = sum(len(F25[s].get("villas") or []) for s in F25)
+    stats = [(str(len(RESORTS)), "resorts scored on 7 criteria"), (str(len(POSTS)), "guides"), (str(len(F25)), "resorts with official fact files"), (str(nv), "villa categories documented")]
+    data = [("/data/house-reef-ranking/", "House-reef ranking", "every resort's house-reef score with transfer data"), ("/data/transfer-times/", "Transfer times", "type and minutes from Velana airport for every resort"),
+            ("/data/price-seasonality/", "Prices by season", "dated Booking.com from-prices for a February, May and August stay"), ("/blog/maldives-weather-by-month/", "Weather by month", "WMO 1991–2020 climate normals for three stations"),
+            ("/blog/all-maldives-atolls/", "All 20 atolls", "codes, capitals and inhabited islands from the 2022 census"), ("/expert/", "Maldives Expert", "a free AI guide that answers only from this site's data")]
+    faq = [("Can I quote MaldivesScore data?", "Yes. Scores, rankings and our datasets are free to quote with a link to the page you used. The datasets are published under CC BY 4.0."),
+           ("Can I use your photos?", "No. Resort photos on this site are Booking.com affiliate content shown under that programme; we cannot license them to anyone."),
+           ("Do resorts pay to appear?", "No. Listings, scores and rankings are never for sale. See how we make money."),
+           ("How do I report a mistake in your data?", "See the corrections page: it lists open questions and every correction we have made.")]
+    ld = [crumbs_ld([("Home", "/"), ("Press & media", "/press/")]), faq_ld(faq), {"@context": "https://schema.org", "@type": "WebPage", "name": "MaldivesScore press & media", "url": SITE + "/press/", "dateModified": TODAY, "publisher": org_ld()}]
+    body = f'''<p class="lead" style="font-size:19px">Writing about the Maldives? Everything on MaldivesScore is free to cite: independent resort scores, official facts with their sources, open datasets and a free AI guide. This page collects what journalists, bloggers and researchers ask for most.</p>
+<h2 id="numbers">The site in numbers</h2>{stat_grid(stats, "c4")}
+<h2 id="data">Free data and tools you can cite</h2><ul class="ticks">{"".join(f'<li><a href="{u}"><b>{E(t)}</b></a> — {E(d)}</li>' for u, t, d in data)}</ul>
+<h2 id="cite">How to cite us</h2><p style="overflow-wrap:anywhere">Use the page title and link, for example: “Source: MaldivesScore, <i>Maldives house-reef ranking</i>, {SITE}/data/house-reef-ranking/ (accessed {nice_date(TODAY)})”. Scores are editorial judgements; facts on resort pages carry their own official source link — please cite that source for a fact, and us for a score or ranking.</p>
+<h2 id="method">Method in one paragraph</h2><p>Each resort is scored 1–10 on villas, house reef, dining, gym &amp; wellness, service, value and families, then weighted to a score out of 100. Facts come from the resort&#39;s own website and fact sheet first; conflicts are shown, not hidden. Full detail: <a href="/methodology/">how we score</a> · <a href="/editorial-standards/">editorial standards</a> · <a href="/corrections/">corrections</a> · <a href="/updates/">public update log</a>.</p>
+<h2 id="contact">Contact</h2><div class="repbox"><p><b>A public press contact arrives with our move to the maldivesscore.com domain.</b> Until then, every figure on this page links to its source, and our update log shows when each page last changed.</p></div>
+<h2 id="brand">Name and logo</h2><p>Please write the name as one word, <b>MaldivesScore</b>. You may use our <a href="/assets/icon-512.png">square logo (PNG, 512 px)</a> when linking to us; please don&#39;t alter it.</p>
+{faq_block(faq)}'''
+    return head("Press & Media: Cite MaldivesScore Data, Rankings and Tools", f"For journalists and researchers: free Maldives datasets (house reefs, transfer times, prices by season, climate normals), how to cite MaldivesScore, our method and logo.", "/press/", "".join(ldtag(x) for x in ld)) + thero("Press &amp; media", "Free Maldives data, rankings and tools to cite.", 3, [("Press & media", None)]) + f'<section style="padding-top:34px"><div class="wrap"><article class="article">{body}</article></div></section>' + foot()

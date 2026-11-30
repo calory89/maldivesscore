@@ -145,7 +145,7 @@ def build_all(B):
         og = B.photo(r, 0) or (TV.get(r["slug"]) or {}).get("photo")
         faqh = ('<div class="panel faq" id="faq"><h2>Questions about this</h2>' + "".join(f"<details><summary>{E(q)}</summary><p>{a}</p></details>" for q, a in faq) + '</div>') if faq else ""
         sticky = f'<div class="mbar"><div><b>{E(r["name"])}</b><span>Score {r["score"]}/100 · {B.TIER[r["tier"]]}</span></div><a class="btn btn-primary" href="{B.aff(r, "sub-" + s + "-bar")}" rel="nofollow sponsored noopener" target="_blank">Check prices</a></div>'
-        words = len(re.sub(r"\s+", " ", re.sub("<[^>]+>", " ", body + faqh)).split())
+        words = len(re.sub(r"\s+", " ", re.sub("<[^>]+>", " ", re.sub(r"<!--nc-->.*?<!--/nc-->", " ", body + faqh, flags=re.S))).split())  # shared (non resort-specific) blocks don't count
         thin = words < MIN_WORDS  # 30-nov audit: thin template pages stay out of the index until they earn it
         STATS.append((path, words))
         html = B.head(title, desc, path, "".join(B.ldtag(x) for x in ld), og=og, robots="noindex,follow" if thin else "index,follow,max-image-preview:large,max-snippet:-1") + f'''
@@ -242,7 +242,8 @@ def build_all(B):
             body = f'<div class="panel"><h2>Photo of {n}</h2><div class="pgrid"><figure><img src="{TV[r["slug"]]["photo"]}" alt="{n}, Maldives — photo via trivago" width="400" height="267" loading="eager" decoding="async" referrerpolicy="no-referrer"><figcaption>Photo · trivago</figcaption></figure></div><p class="muted">{n} is not listed on Booking.com, so we only have this one licensed photo. {cta(r, "sub-photos-more", "Search availability")}</p></div>'
         else:
             body = f'<div class="panel"><h2>Photos</h2><p>We have no licensed photo of {n} yet — we never borrow photos from elsewhere.</p>{cta(r, "sub-photos-more", "Search availability")}</div>'
-        urls.append(shell(r, "photos", f"{r['name']} Photos: Villas, Beach & Restaurants", f"Real photos of {r['name']} in the Maldives — villas, beach, pools and restaurants.", f"{n}: photos", body))
+        _ild = [{"@context": "https://schema.org", "@type": "ImageObject", "contentUrl": u, "url": u, "creditText": "Booking.com", "copyrightNotice": "Photo supplied via Booking.com (affiliate content)", "caption": f"{r['name']}, Maldives — photo {i+1} of {len(ph)}"} for i, u in enumerate(ph)]  # Batch 25: ROADMAP 86
+        urls.append(shell(r, "photos", f"{r['name']} Photos: Villas, Beach & Restaurants", f"Real photos of {r['name']} in the Maldives — villas, beach, pools and restaurants.", f"{n}: photos", body, None, _ild or None))
 
         # 9 facilities & policies
         groups = fac_groups(r)
@@ -269,9 +270,11 @@ def build_all(B):
             mapf = f'<iframe class="osm" title="Map of {n}" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox={bb}&amp;layer=mapnik&amp;marker={c[0]:.5f}%2C{c[1]:.5f}"></iframe><p class="muted"><a href="https://www.openstreetmap.org/?mlat={c[0]:.5f}&amp;mlon={c[1]:.5f}#map=12/{c[0]:.4f}/{c[1]:.4f}" rel="nofollow noopener" target="_blank">Open larger map</a> · GPS {c[0]:.4f}, {c[1]:.4f}</p>'
             nrows = "".join(f'<tr><th scope="row"><a href="/resorts/{x["slug"]}/">{E(x["name"])}</a></th><td>{dk:.0f} km</td><td>{x["score"]}/100</td><td>{E(x["atoll"])}</td></tr>' for x, dk in nb)
             body = (f'<div class="panel"><h2>Where {n} is</h2>{mapf}{B.loc_extra(r)}</div>'
-                    + f'<div class="panel"><h2>Nearest resorts we score</h2><table class="cmptable"><thead><tr><th scope="col">Resort</th><th scope="col">Distance</th><th scope="col">Score</th><th scope="col">Atoll</th></tr></thead><tbody>{nrows}</tbody></table></div>')
+                    + f'<div class="panel"><h2>Nearest resorts we score</h2><div class="tblwrap"><table class="cmptable"><thead><tr><th scope="col">Resort</th><th scope="col">Distance</th><th scope="col">Score</th><th scope="col">Atoll</th></tr></thead><tbody>{nrows}</tbody></table></div></div>')
         else:
             body = f'<div class="panel"><h2>Where {n} is</h2>{B.loc_extra(r)}</div>'
+        import guides25 as _G25  # Batch 25: administrative atoll facts; shared text, excluded from the word count
+        body += "<!--nc-->" + _G25.atoll_panel(r["atoll"]) + "<!--/nc-->"
         geo = [{"@context": "https://schema.org", "@type": "Hotel", "name": r["name"], "url": f"{B.SITE}/resorts/{r['slug']}/", "geo": {"@type": "GeoCoordinates", "latitude": c[0], "longitude": c[1]} if c else None, "address": {"@type": "PostalAddress", "addressRegion": f"{r['atoll']} Atoll", "addressCountry": "MV"}}]
         urls.append(shell(r, "location", f"Where is {r['name']}? Map, Atoll & Nearby Resorts", f"Map and GPS location of {r['name']} in {r['atoll']} Atoll, distance from Malé and the nearest resorts.", f"Where is {n}?", body, None, geo))
 
