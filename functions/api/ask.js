@@ -87,7 +87,7 @@ export async function onRequestPost({ request, env }) {
     ret.guides.slice(0, 5).map(g => `${g.n} (${g.u}): ${g.d}${g.t && g.t.length ? " Key points: " + g.t.join(" ") : ""}${g.top ? " Top 5: " + g.top.join(", ") : ""}`).join("\n"),
   ].join("\n");
 
-  const messages = [{ role: "system", content: SYSTEM + "\n\nCONTEXT (MaldivesScore data, " + KBV + "):\n" + context }, ...hist, { role: "user", content: q }];
+  const messages = [{ role: "system", content: SYSTEM + "\n\nCONTEXT (MaldivesScore data, " + KBV + "):\n" + context }, ...hist, { role: "user", content: q + "\n\n[Answer only with facts from the CONTEXT. No star ratings. Do not describe what a plan includes unless the CONTEXT says it. Link every resort you name, e.g. [Name](/resorts/slug/). Max 170 words.]" }];
   let answer = null, model = null;
   for (const m of MODELS) {
     try {
