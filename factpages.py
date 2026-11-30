@@ -198,6 +198,8 @@ def kb_chunks(r):
     for key, lab, sub in [("meal_plans", "meal plans", "restaurants/"), ("transfer", "transfer", "getting-there/"), ("house_reef", "house reef", "snorkelling-diving/"), ("dive_centre", "dive centre", "snorkelling-diving/"), ("kids_club", "kids club", "kids/"), ("spa_gym", "spa and gym", "spa-gym/"), ("totals", "key facts", "facilities/")]:
         o = f.get(key)
         if isinstance(o, dict): out.append((f"{n} {lab}", url + sub, "; ".join(f"{_lab(k)}: {_v(v)}" for k, v in o.items() if not k.startswith("src"))))
+    pri = {"kids club": 0, "transfer": 1, "meal plans": 2, "dive centre": 3, "house reef": 4, "spa and gym": 5}
+    out.sort(key=lambda t: next((v for k, v in pri.items() if t[0].endswith(k)), 9))
     if f.get("sustainability"): out.append((f"{n} sustainability", url + "facilities/", "; ".join(x.get("programme", "") for x in f["sustainability"])))
     return out
 

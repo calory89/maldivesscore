@@ -37,7 +37,7 @@ function detail(r) {
     `Gym/spa: ${r.gym}${r.spa ? " " + r.spa : ""}`,
     r.kc ? `Kids' club: ${r.kc}.` : "", r.kids && r.kids.length ? `Child beds: ${r.kids.join("; ")}.` : "",
     r.reef ? `House reef: ${r.reef}.` : "",
-    r.of ? `Official facts (resort website): ${r.of.slice(0, 2500)}` : "",
+    r.of ? `Official facts (resort website): ${r.of.slice(0, 4000)}` : "",
     r.pros.length ? `Pros: ${r.pros.join("; ")}.` : "", r.cons.length ? `Cons: ${r.cons.join("; ")}.` : "",
     r.ci ? `Check-in from ${r.ci}, check-out until ${r.co}.` : "",
     r.gs ? `Booking.com guest score ${r.gs}/10 from ${r.gr} reviews.` : "",
