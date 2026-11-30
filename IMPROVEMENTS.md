@@ -407,6 +407,7 @@ Theme (conversion):
 - Compare tool: sticky price bar with a CTA for each resort being compared (colour-keyed to the radar)
 - vs pages: "Check both for your dates" box with one button per resort
 - Atoll pages: dated "Check dates at the top <atoll> resorts" box with the two best-placed resorts
+- Best-for pages: "Check dates at the top 2 for <trip>" box plus the 📅 date chip in the sticky #1 bar
 - Best-for and atoll pages: "💰 Price check" strip — price-band mix and the strongest pick in the cheapest band, with CTA
 - Affiliate disclosure under every availability box ("free to check · you pay the same price · we may earn a commission") and a new "How we make money" section on the methodology page
 Other page types:
