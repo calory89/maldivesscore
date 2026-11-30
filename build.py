@@ -2026,7 +2026,8 @@ def build():
     for g, us in groups.items():
         open(f"{OUT}/sitemap-{g}.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{LM.get(u, {}).get('d', TODAY)}</lastmod>{imgs_for(u)}</url>" for u in us) + "</urlset>")
     open(f"{OUT}/sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<sitemap><loc>{SITE}/sitemap-{g}.xml</loc><lastmod>{max(LM.get(u, {}).get('d', TODAY) for u in us)}</lastmod></sitemap>" for g, us in groups.items()) + "</sitemapindex>")
-    open("indexnow-changed.txt", "w").write("\n".join(SITE + u for u in changed))
+    prev = [l.strip() for l in open("indexnow-changed.txt")] if os.path.exists("indexnow-changed.txt") else []
+    open("indexnow-changed.txt", "w").write("\n".join(dict.fromkeys([x for x in prev if x] + [SITE + u for u in changed])))  # cleared by indexnow.py after a successful ping
     print(f"sitemaps: {len(groups)} files, {len(urls)} urls, {len(changed)} changed since last build")
     items = "".join(f"<item><title>{E(p['title'])}</title><link>{SITE}/blog/{p['slug']}/</link><guid>{SITE}/blog/{p['slug']}/</guid><description>{E(p['desc'])}</description><pubDate>{datetime.datetime.strptime(p.get('date','2026-11-29'),'%Y-%m-%d').strftime('%a, %d %b %Y 08:00:00 +0000')}</pubDate></item>" for p in POSTS)
     open(f"{OUT}/blog/feed.xml", "w").write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>MaldivesScore guides</title><link>{SITE}/blog/</link><description>Practical, honest Maldives planning guides.</description><language>en</language>{items}</channel></rss>')
