@@ -844,3 +844,9 @@ tr.tfhit th,tr.tfhit td{background:#e9faf7!important}
 @media(min-width:821px) and (max-width:1180px){.nav nav{gap:10px;font-size:13.5px}.nav nav a[href="/methodology/"]{display:none}.nsrch span{display:none}}
 .xshare{margin:8px 0 0}.xcopy{background:none;border:0;color:#0a7d72;font:600 13px Inter,sans-serif;cursor:pointer;padding:0}.xmic{border:1px solid #cfdde2;background:#fff;border-radius:14px;width:48px;height:52px;font-size:20px;cursor:pointer}.xmic.on{background:#ffe2e2;border-color:#f08}
 .nav .btn,.nsrch{white-space:nowrap}.nsrch kbd,.nsrch small{display:none}
+
+.fsrc{font-size:12.5px;overflow-wrap:anywhere}.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tscroll .cmptable{min-width:620px}
+.xpage>*{min-width:0}
+.tscroll{max-width:100%}
+@media(max-width:640px){.tscroll .stack{min-width:0}.stack thead{display:none}.stack tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}.stack th,.stack td{display:block;border:0!important;padding:2px 0!important;text-align:left}.stack td::before{content:attr(data-l) ": ";font-weight:600;color:var(--muted)}}

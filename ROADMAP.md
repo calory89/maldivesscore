@@ -53,25 +53,25 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 1. Move to maldivesscore.com (Carlos buys it) + 301 every pages.dev URL — a pages.dev subdomain never ranks like a real domain ⏸ (needs Carlos)
 2. noindex,follow on thin sub-pages until each one passes 600 unique words; sitemap lists only indexable URLs ✅ (done 30-nov)
 3. Sitemap index split by type (resorts, sub-pages, guides, atolls, months, vs) with real lastmod per page ✅ (done 30-nov: 7 sitemaps + index, lastmod from content hash)
-4. Bing Webmaster verified + sitemap (needs Carlos's Microsoft sign-in)
+4. Bing Webmaster verified + sitemap (needs Carlos's Microsoft sign-in) ⏸ (needs Carlos — steps ready in docs/NEEDS-CARLOS.md)
 5. IndexNow ping on every deploy (only changed URLs) ✅ (done 30-nov: indexnow.py pings only changed URLs)
-6. Request indexing in GSC for the 20 money pages (home, best/, top 10 resorts, top guides)
-7. Earned links only (no paid): pitch the free tools/data (Maldives Expert, price calendar, house-reef ranking) to travel journalists and Reddit/forums
-8. Unique, linkable data assets: "Maldives resort transfer-time table", "house reef ranking", "seaplane vs speedboat cost table"
+6. Request indexing in GSC for the 20 money pages (home, best/, top 10 resorts, top guides) ⏸ (needs Carlos — the 20 URLs are listed in docs/NEEDS-CARLOS.md)
+7. Earned links only (no paid): pitch the free tools/data (Maldives Expert, price calendar, house-reef ranking) to travel journalists and Reddit/forums ⏸ (needs Carlos — email + forum drafts ready in docs/NEEDS-CARLOS.md, nothing sent)
+8. Unique, linkable data assets: "Maldives resort transfer-time table", "house reef ranking", "seaplane vs speedboat cost table" ✅ (partly done batch 20: /data/ with transfer-time table + house reef ranking, CSV, CC BY 4.0, Dataset schema; cost table waits for official transfer prices)
 9. Wikipedia-grade citations on every factual claim (official resort pages, Maldives Tourism, Met office)
 10. Google Business-style entity: Organization schema with logo, sameAs (social profiles once created) ✅ (partly done 30-nov: Organization schema on home (sameAs once social profiles exist))
 
 ### B. Content depth per resort (beat every other page on each hotel)
-11. Villa page: every villa category with size (m²), pool yes/no, max occupancy, beach/water, from official fact sheets
-12. Restaurant page: each venue with cuisine, meal times, dress code, adults-only, à la carte vs buffet, signature dish
-13. Meal plans explained per resort: HB/FB/AI, what all-inclusive actually covers
-14. Transfer page: exact seaplane/domestic/speedboat times, luggage limits (seaplane 20 kg), last-seaplane cut-off, daylight rule
+11. Villa page: every villa category with size (m²), pool yes/no, max occupancy, beach/water, from official fact sheets ✅ (partly done batch 20: top 8 resorts, 109 villa categories from official sites in facts.json; 55 resorts to go)
+12. Restaurant page: each venue with cuisine, meal times, dress code, adults-only, à la carte vs buffet, signature dish ✅ (partly done batch 20: top 8 resorts, 74 venues with cuisine/meals/hours/setting/dress code)
+13. Meal plans explained per resort: HB/FB/AI, what all-inclusive actually covers ✅ (partly done batch 20: official meal plans for 5 of the top 8)
+14. Transfer page: exact seaplane/domestic/speedboat times, luggage limits (seaplane 20 kg), last-seaplane cut-off, daylight rule ✅ (partly done batch 20: official transfer rules for top 8)
 15. House reef page: entry points, drop-off distance, current notes, what you'll see, best tide
-16. Dive centre: operator name, PADI/SSI, courses, nearby named dive sites with depth and level
-17. Spa & gym page: treatments list, gym equipment level, classes timetable type, tennis/padel
-18. Kids page: kids club ages, hours, cost (free/paid), babysitting, kids' menu, teen club
+16. Dive centre: operator name, PADI/SSI, courses, nearby named dive sites with depth and level ✅ (partly done batch 20: operator/PADI/courses/sites where the resort states them, top 8)
+17. Spa & gym page: treatments list, gym equipment level, classes timetable type, tennis/padel ✅ (partly done batch 20: spa name, gym, tennis/padel/yoga/golf from official sites, top 8)
+18. Kids page: kids club ages, hours, cost (free/paid), babysitting, kids' menu, teen club ✅ (partly done batch 20: ages/hours/free/teen/babysitting for 7 of the top 8)
 19. Honeymoon page per resort: honeymoon perks, private dining spots, best villa for couples
-20. "Best room to book" verdict per resort (which category is the sweet spot and why)
+20. "Best room to book" verdict per resort (which category is the sweet spot and why) ✅ (partly done batch 20: rule-based verdict from official sizes for top 8)
 21. Real price ranges per season from Booking/trivago snapshots (dated, "from $X/night", never invented)
 22. Price calendar per resort: cheapest months (dated snapshots)
 23. Guest-review summary: what Booking guests praise/complain about (paraphrased themes, with score and count)
@@ -79,7 +79,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 25. Map per resort with nearby dive sites, sandbanks, local islands
 26. "What's new" per resort: renovations, openings (dated, sourced)
 27. Accessibility info per resort (step-free villas, buggies)
-28. Sustainability facts per resort (solar, plastic-free, marine programmes) — sourced
+28. Sustainability facts per resort (solar, plastic-free, marine programmes) — sourced ✅ (partly done batch 20: 31 sourced programmes for the top 8)
 29. Photo page with 15+ photos grouped (villas, food, beach, underwater) — only Booking/trivago licensed
 30. Video embeds from the resort's official YouTube (embed, not copy)
 

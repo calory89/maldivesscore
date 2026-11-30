@@ -1,0 +1,2451 @@
+{
+ "_meta": {
+  "checked": "2026-11-30",
+  "note": "Official-source facts (resort websites / operator press sites), one src URL per object. Prices removed by rule."
+ },
+ "four-seasons-landaa-giraavaru": {
+  "villas": [
+   {
+    "name": "Sunrise Water Villa with Pool",
+    "size_m2": 90,
+    "size_note": "interior; plus 183 m2 outdoor space",
+    "private_pool": true,
+    "max_occupancy": "3 adults, 3 adults + 1 child, 2 adults + 2 children or 1 adult + 3 children",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa on stilts facing sunrise, with its own pool and sundeck; king or twin beds plus a sofabed.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Sunset Water Villa with Pool",
+    "size_m2": 90,
+    "size_note": "interior; plus 183 m2 outdoor space",
+    "private_pool": true,
+    "max_occupancy": "3 adults, 3 adults + 1 child, 2 adults + 2 children or 1 adult + 3 children",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Same layout as the sunrise water villa, on the sunset side.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Water Villa with Pool – Partial Sea View",
+    "size_m2": 90,
+    "size_note": "interior; plus 183 m2 outdoor space",
+    "private_pool": true,
+    "max_occupancy": "3 adults, 3 adults + 1 child, 2 adults + 2 children or 1 adult + 3 children",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Water villa with pool and a partial sea view; one king bed plus a sofabed.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Sunrise Family Water Villa with Pool",
+    "size_m2": 112,
+    "size_note": "interior; plus 183 m2 outdoor space",
+    "private_pool": true,
+    "max_occupancy": "4 adults, 3 adults + 2 children, 2 adults + 3 children or 1 adult + 4 children",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Larger water villa for families: one king bed and two sofabeds, sunrise side.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Sunset Family Water Villa with Pool",
+    "size_m2": 112,
+    "size_note": "interior; plus 183 m2 outdoor space",
+    "private_pool": true,
+    "max_occupancy": "4 adults, 3 adults + 2 children, 2 adults + 3 children or 1 adult + 4 children",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Family water villa on the sunset side; one king bed and two sofabeds.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Premier Oceanfront Bungalow with Pool",
+    "size_m2": 77,
+    "size_note": "interior; plus 91 m2 outdoor space",
+    "private_pool": true,
+    "max_occupancy": "3 adults, 3 adults + 1 child, 2 adults + 2 children or 1 adult + 3 children",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Entry beach-side bungalow with plunge pool; king or twins, sofabed and crib.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Family Oceanfront Bungalow with Pool",
+    "size_m2": 99,
+    "size_note": "interior; plus 91 m2 outdoor space",
+    "private_pool": true,
+    "max_occupancy": "4 adults, 3 adults + 2 children, 2 adults + 3 children or 1 adult + 4 children",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Oceanfront bungalow with pool and two sofabeds for families.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Two-Bedroom Oceanfront Bungalow – Partial Sea View",
+    "size_m2": 287,
+    "size_note": "interior; plus 340 m2 outdoor space",
+    "max_occupancy": "6 adults or 4 adults + 3 children",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom bungalow (king + twins, two sofabeds) with partial sea view.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Two-Bedroom Oceanfront Villa",
+    "size_m2": 312,
+    "size_note": "interior; plus 312 m2 outdoor space",
+    "max_occupancy": "6 adults or 4 adults + 3 children",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom oceanfront villa with king and twin bedrooms and two sofabeds.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Beach Villa with Pool",
+    "size_m2": 137,
+    "size_note": "interior; plus 260 m2 outdoor space",
+    "private_pool": true,
+    "max_occupancy": "3 adults, 3 adults + 1 child, 2 adults + 2 children or 1 adult + 3 children",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa with pool and large garden/outdoor area; king or twins plus sofabed.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Family Beach Villa with Pool",
+    "size_m2": 164,
+    "size_note": "interior; plus 260 m2 outdoor space",
+    "private_pool": true,
+    "max_occupancy": "3 adults, 3 adults + 1 child, 2 adults + 3 children or 1 adult + 4 children",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Larger beach villa with pool for families; king bed, sofabed and crib.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Sunset Two-Bedroom Water Suite",
+    "size_m2": 182,
+    "size_note": "interior; plus 200 m2 outdoor space",
+    "max_occupancy": "6 adults, 5 adults + 1 child or 3 adults + 3 children",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom overwater suite (king + twins), sunset side.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Sunrise Two-Bedroom Water Suite",
+    "size_m2": 182,
+    "size_note": "interior; plus 200 m2 outdoor space",
+    "max_occupancy": "6 adults, 5 adults + 1 child or 3 adults + 3 children",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom overwater suite (king + twins), sunrise side.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Sunset Three-Bedroom Water Suite",
+    "size_m2": 294,
+    "size_note": "interior; plus 397 m2 outdoor space",
+    "max_occupancy": "6 guests, including up to 5 children",
+    "bedrooms": 3,
+    "setting": "overwater",
+    "description": "Three-bedroom overwater suite with two kings and twin beds, sunset side.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Sunrise Three-Bedroom Water Suite",
+    "size_m2": 294,
+    "size_note": "interior; plus 397 m2 outdoor space",
+    "max_occupancy": "6 guests, including up to 5 children",
+    "bedrooms": 3,
+    "setting": "overwater",
+    "description": "Three-bedroom overwater suite, sunrise side.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Two-Bedroom Royal Beach Villa",
+    "size_m2": 310,
+    "size_note": "interior; plus 890 m2 outdoor space",
+    "max_occupancy": "6 adults or 4 adults + 4 children",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-king beach villa with a very large outdoor area.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Four-Bedroom Landaa Estate",
+    "size_m2": 800,
+    "size_note": "interior; plus 2,000 m2 outdoor space",
+    "max_occupancy": "9 adults or 8 adults + 6 children",
+    "bedrooms": 4,
+    "setting": "beach",
+    "description": "The resort's largest residence: three kings and twin beds plus sofabeds.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   },
+   {
+    "name": "Three-Bedroom Land and Ocean Suite",
+    "size_m2": 680,
+    "size_note": "total as stated (no indoor/outdoor split given)",
+    "max_occupancy": "9 guests, including up to 8 children",
+    "bedrooms": 3,
+    "description": "Three-bedroom suite combining land and ocean elements; two kings and twins.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Blu Beach Club",
+    "cuisine": "Italian",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "setting": "beach / poolside",
+    "description": "All-day Italian beach club by the main pool with a separate dinner menu.",
+    "src": "https://www.fourseasons.com/maldiveslg/dining/"
+   },
+   {
+    "name": "Al Barakat",
+    "cuisine": "Levantine / Eastern Mediterranean",
+    "setting": "overwater",
+    "description": "Overwater restaurant serving Levant cuisine; Shisha Bar on its lower level.",
+    "src": "https://www.fourseasons.com/maldiveslg/dining/"
+   },
+   {
+    "name": "Café Landaa",
+    "cuisine": "Asian and local (Maldivian)",
+    "setting": "garden pavilions over reflecting ponds",
+    "description": "Three thatched dining pavilions with a teppanyaki counter in a water garden.",
+    "src": "https://www.fourseasons.com/maldiveslg/dining/"
+   },
+   {
+    "name": "Fuego Grill",
+    "cuisine": "Steak and seafood",
+    "meals": [
+     "dinner"
+    ],
+    "setting": "beach (toes in the sand)",
+    "description": "Outdoor dinner-only grill on the sand (40 outdoor seats per fact sheet).",
+    "src": "https://www.fourseasons.com/maldiveslg/dining/"
+   },
+   {
+    "name": "Seabar",
+    "cuisine": "Drinks and tapas",
+    "setting": "overwater deck",
+    "description": "Bar on an ocean-facing overwater deck.",
+    "src": "https://www.fourseasons.com/maldiveslg/dining/"
+   },
+   {
+    "name": "Blu Bar",
+    "cuisine": "Drinks and casual fare",
+    "setting": "beachfront, lagoon view",
+    "description": "Beachfront bar looking onto the lagoon.",
+    "src": "https://www.fourseasons.com/maldiveslg/dining/"
+   },
+   {
+    "name": "Shisha Bar",
+    "cuisine": "Drinks, shisha",
+    "setting": "over the lagoon (Al Barakat lower level)",
+    "description": "Pre-dinner lounge with curtained sofas, open to the sea.",
+    "src": "https://www.fourseasons.com/maldiveslg/dining/"
+   },
+   {
+    "name": "Poolside Bar",
+    "cuisine": "Drinks and light bites",
+    "setting": "poolside",
+    "description": "Swim-up/poolside bar at the 50 m main pool, open through the day.",
+    "src": "https://www.fourseasons.com/maldiveslg/dining/"
+   },
+   {
+    "name": "In-Villa Dining",
+    "setting": "in villa",
+    "description": "24-hour in-room dining.",
+    "src": "https://www.fourseasons.com/maldiveslg/accommodations/"
+   }
+  ],
+  "transfer": {
+   "types": [
+    "seaplane"
+   ],
+   "duration_min": 35,
+   "duration_note": "35-40 minutes from Male (MLE) depending on conditions",
+   "notes": "Seaplanes operate in daylight hours only; resort clock is one hour ahead of Male.",
+   "src": "https://www.fourseasons.com/maldiveslg/getting-here/"
+  },
+  "dive_centre": {
+   "operator": "Four Seasons (in-house)",
+   "affiliation": "PADI Five-Star IDC Centre",
+   "courses": "Tailored scuba programmes and specialty courses",
+   "src": "https://www.fourseasons.com/maldiveslg/services-and-amenities/"
+  },
+  "house_reef": {
+   "description": "Marine Discovery Centre led by marine biologists offers guest encounters and conservation participation; Manta-On-Call snorkel trips by speedboat with MDC staff in manta season (typically May to December), weather permitting.",
+   "src": "https://press.fourseasons.com/maldiveslg/hotel-news/2026/manta-conservation"
+  },
+  "kids_club": {
+   "name": "Kuda Velaa Kids' Club (\"little turtle\")",
+   "ages": "Passport to Adventure 4-8 (complimentary); Mission: Landaa 9-12 (complimentary)",
+   "teen_club": "Trainee Marine Biologist modules for ages 13-18 (paid, one-to-one day modules)",
+   "babysitting": true,
+   "free": "kids and tween programmes complimentary",
+   "src": "https://press.fourseasons.com/maldiveslg/trending-now/programs-for-younger-guests",
+   "src2": "https://www.fourseasons.com/maldiveslg/services-and-amenities/"
+  },
+  "spa_gym": {
+   "spa": "AyurMa",
+   "spa_notes": "Open-air garden pavilions and overwater treatment pavilions; Ayurvedic programmes, yoga therapy, Rossano Ferretti hairspa",
+   "gym": "Fitness centre with floor-to-ceiling glass walls; certified trainers",
+   "tennis": "1 court (lessons for a fee) per press fact sheet",
+   "padel": "new padel court",
+   "yoga": "daily group yoga on an ocean-facing platform; self-guided Yoga Energy Trail",
+   "pools": "50 m main pool with swim-up bar; 20 m seawater pool; children's pool",
+   "src": "https://press.fourseasons.com/maldiveslg/hotel-facts/",
+   "src2": "https://www.fourseasons.com/maldiveslg/services-and-amenities/"
+  },
+  "sustainability": [
+   {
+    "programme": "Marine Discovery Centre with 14 full-time marine biologists",
+    "src": "https://press.fourseasons.com/maldiveslg/hotel-news/2026/manta-conservation"
+   },
+   {
+    "programme": "Supports the Maldives Manta Conservation Programme / Manta Trust since 2006; co-created the free Manta Story app",
+    "src": "https://press.fourseasons.com/maldiveslg/hotel-news/2026/manta-conservation"
+   },
+   {
+    "programme": "Turtle Rehabilitation Centre, coral transplanting and Fish Lab (used in kids/teen programmes)",
+    "src": "https://press.fourseasons.com/maldiveslg/trending-now/programs-for-younger-guests"
+   },
+   {
+    "programme": "EarthCheck and NOW Force for Good Alliance partner (early 2020)",
+    "src": "https://press.fourseasons.com/maldiveslg/hotel-facts/"
+   }
+  ],
+  "totals": {
+   "villas": 103,
+   "opened": "November 2006",
+   "location": "Baa Atoll UNESCO Biosphere Reserve; former coconut plantation",
+   "src": "https://press.fourseasons.com/maldiveslg/hotel-facts/"
+  }
+ },
+ "soneva-fushi": {
+  "villas": [
+   {
+    "name": "1 Bedroom Crusoe with Pool",
+    "size_m2": 145,
+    "size_note": "as listed on official villa page (indoor/outdoor not specified); sizes vary per villa",
+    "private_pool": true,
+    "max_occupancy": "3 adults or 2 adults + 2 children",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Smallest beach villa type, with its own pool near the beach.",
+    "src": "https://soneva.com/resorts/soneva-fushi/villas/"
+   },
+   {
+    "name": "1 Bedroom Crusoe Suite with Pool",
+    "size_m2": 264,
+    "size_note": "as listed (not specified); varies per villa",
+    "private_pool": true,
+    "max_occupancy": "3 adults or 2 adults + 2 children",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Larger one-bedroom Crusoe with pool near the beach.",
+    "src": "https://soneva.com/resorts/soneva-fushi/villas/"
+   },
+   {
+    "name": "1 Bedroom Soneva Fushi Villa Suite with Pool",
+    "size_m2": 272,
+    "size_note": "as listed (not specified); varies per villa",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 2 children",
+    "bedrooms": 1,
+    "description": "One-bedroom villa suite with private pool.",
+    "src": "https://soneva.com/resorts/soneva-fushi/villas/"
+   },
+   {
+    "name": "1 Bedroom Soneva Fushi Family Suite with Pool",
+    "size_m2": 360,
+    "size_note": "as listed (not specified); varies per villa",
+    "private_pool": true,
+    "max_occupancy": "3 adults or 2 adults + 2 children",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "One-bedroom family suite with pool near the shore.",
+    "src": "https://soneva.com/resorts/soneva-fushi/villas/"
+   },
+   {
+    "name": "1 Bedroom Water Reserve with Slide",
+    "size_m2": 585,
+    "size_note": "as listed (not specified)",
+    "private_pool": true,
+    "max_occupancy": "2 adults (or 2 adults + 2 children)",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with pool and a slide into the lagoon.",
+    "src": "https://soneva.com/resorts/soneva-fushi/villas/"
+   },
+   {
+    "name": "2 Bedroom Water Reserve with Slide",
+    "size_m2": 857,
+    "size_note": "as listed (not specified)",
+    "private_pool": true,
+    "max_occupancy": "5 (4 adults + 2 children)",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom overwater villa with pool and water slide.",
+    "src": "https://soneva.com/resorts/soneva-fushi/villas/"
+   },
+   {
+    "name": "2 Bedroom Crusoe / Crusoe Residence / Soneva Fushi Villa with Pool",
+    "size_m2": 285,
+    "size_note": "smallest two-bedroom listed (285-521 m2 across individual villas); not specified indoor/outdoor",
+    "private_pool": true,
+    "max_occupancy": "5 (4-5 adults + 2 children, varies)",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Several two-bedroom beach villa types with private pools.",
+    "src": "https://soneva.com/resorts/soneva-fushi/villas/"
+   },
+   {
+    "name": "3 Bedroom Beach Retreat",
+    "size_m2": 565,
+    "size_note": "565-884 m2 across individual villas; not specified",
+    "private_pool": true,
+    "max_occupancy": "8-9 (6 adults + 2-3 children)",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Three-bedroom beach villas with private pool.",
+    "src": "https://soneva.com/resorts/soneva-fushi/villas/"
+   },
+   {
+    "name": "3-4 Bedroom Residence",
+    "size_m2": 728,
+    "size_note": "728-1,590 m2 across individual villas; not specified",
+    "max_occupancy": "9-10 (6-8 adults + 3-4 children)",
+    "bedrooms": 3,
+    "description": "Large residences; most listed with private pool, some not stated.",
+    "src": "https://soneva.com/resorts/soneva-fushi/villas/"
+   },
+   {
+    "name": "4 Bedroom Soneva Fushi Villa Suite",
+    "size_m2": 701,
+    "size_note": "701-1,081 m2 across individual villas; not specified",
+    "private_pool": true,
+    "max_occupancy": "8-10",
+    "bedrooms": 4,
+    "setting": "beach",
+    "description": "Four-bedroom villa suites with pool.",
+    "src": "https://soneva.com/resorts/soneva-fushi/villas/"
+   },
+   {
+    "name": "5-9 Bedroom Estate",
+    "size_m2": 1430,
+    "size_note": "1,430-3,048 m2 across individual estates; not specified",
+    "max_occupancy": "12-18 depending on estate",
+    "bedrooms": 5,
+    "setting": "beach",
+    "description": "Multi-bedroom estates (5, 6, 7 and 9 bedrooms); most listed with pool.",
+    "src": "https://soneva.com/resorts/soneva-fushi/villas/"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Out of the Blue",
+    "cuisine": "Asian (grills, sharing plates)",
+    "setting": "overwater",
+    "description": "Restaurant suspended above the sea.",
+    "src": "https://soneva.com/resorts/soneva-fushi/dining/"
+   },
+   {
+    "name": "Flying Sauces",
+    "cuisine": "International",
+    "setting": "treetop (zipline-served)",
+    "description": "Dining platform in the treetops.",
+    "src": "https://soneva.com/resorts/soneva-fushi/dining/"
+   },
+   {
+    "name": "Fresh in the Garden",
+    "cuisine": "International",
+    "meals": [
+     "dinner"
+    ],
+    "setting": "above the organic gardens",
+    "description": "Dinner beneath the canopy above the resort gardens.",
+    "src": "https://soneva.com/resorts/soneva-fushi/dining/"
+   },
+   {
+    "name": "So Hands On by Chef Akira",
+    "cuisine": "Japanese omakase",
+    "description": "Omakase sushi counter.",
+    "src": "https://soneva.com/resorts/soneva-fushi/dining/"
+   },
+   {
+    "name": "By the Bar",
+    "cuisine": "Cocktails and tapas",
+    "meals": [
+     "evening"
+    ],
+    "setting": "beach",
+    "description": "Shoreline bar.",
+    "src": "https://soneva.com/resorts/soneva-fushi/dining/"
+   },
+   {
+    "name": "Cheese & Charcuterie",
+    "cuisine": "Snacks",
+    "description": "Cheese and charcuterie room open around the clock.",
+    "src": "https://soneva.com/resorts/soneva-fushi/dining/"
+   },
+   {
+    "name": "The Treat Room",
+    "cuisine": "Chocolates, ice cream, sorbet",
+    "description": "Treat room (chocolates, ice cream, sorbet) open around the clock.",
+    "src": "https://soneva.com/resorts/soneva-fushi/dining/"
+   },
+   {
+    "name": "Primitive",
+    "cuisine": "Maldivian",
+    "meals": [
+     "dinner"
+    ],
+    "setting": "beach",
+    "description": "Open-flame cooking by the sea in the evenings.",
+    "src": "https://soneva.com/resorts/soneva-fushi/dining/"
+   },
+   {
+    "name": "Carne Diem Grill by Dharshan",
+    "cuisine": "Grill: international, Italian, seafood",
+    "setting": "in villa",
+    "description": "Grill experience served at your villa.",
+    "src": "https://soneva.com/resorts/soneva-fushi/dining/"
+   },
+   {
+    "name": "Once Upon a Table",
+    "cuisine": "International tasting menu",
+    "setting": "intimate dining room",
+    "description": "Small tasting-menu dining room.",
+    "src": "https://soneva.com/resorts/soneva-fushi/dining/"
+   },
+   {
+    "name": "Bespoke",
+    "cuisine": "Japanese teppanyaki",
+    "setting": "open views of Baa Atoll",
+    "description": "Teppanyaki venue.",
+    "src": "https://soneva.com/resorts/soneva-fushi/dining/"
+   },
+   {
+    "name": "Out of the Sea",
+    "cuisine": "Seafood",
+    "meals": [
+     "lunch"
+    ],
+    "setting": "beach shack",
+    "description": "Rustic shoreline seafood shack in the afternoon.",
+    "src": "https://soneva.com/resorts/soneva-fushi/dining/"
+   },
+   {
+    "name": "Mihiree Mithaa",
+    "cuisine": "International",
+    "meals": [
+     "all-day"
+    ],
+    "description": "All-day roaming dining experience across beach, gardens and sea.",
+    "src": "https://soneva.com/resorts/soneva-fushi/dining/"
+   },
+   {
+    "name": "Pasta Counter",
+    "cuisine": "Italian",
+    "meals": [
+     "dinner"
+    ],
+    "description": "Evening pasta counter beside daybeds.",
+    "src": "https://soneva.com/resorts/soneva-fushi/dining/"
+   },
+   {
+    "name": "Down to Earth",
+    "cuisine": "International / Mediterranean",
+    "setting": "sunrise side of the island",
+    "description": "Seasonal dishes on the east side.",
+    "src": "https://soneva.com/resorts/soneva-fushi/dining/"
+   }
+  ],
+  "meal_plans": {
+   "offered": [
+    "Half Board",
+    "Full Board",
+    "Soneva Unlimited"
+   ],
+   "notes": "Half/Full Board cover meals at specified restaurants, beverages charged separately. Soneva Unlimited (ages 12+, priced per adult per night) bundles dining incl. visiting chefs, daily therapies and experiences.",
+   "src": "https://soneva.com/?p=4481"
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "domestic flight + speedboat",
+    "private charter"
+   ],
+   "duration_min": 30,
+   "duration_note": "Seaplane ~30 min from MLE; domestic flight 30-40 min plus 10-12 min speedboat; direct speedboat ~2.5 h (not recommended)",
+   "notes": "Seaplanes fly sunrise to sunset only; last seaplane departs 17:00, so land in Male by 15:30. Luggage 25 kg per person including hand luggage; excess sent on next flight.",
+   "src": "https://soneva.com/resorts/soneva-fushi/your-journey-soneva-fushi/"
+  },
+  "dive_centre": {
+   "operator": "Soleni Dive Centre",
+   "affiliation": "PADI courses offered (affiliation not explicitly stated)",
+   "courses": "Discover Scuba, Bubble Maker, PADI Scuba Diver, Open Water, Advanced, Nitrox, refreshers; rebreather on request",
+   "src": "https://soneva.com/wp-content/uploads/2023/08/12673_Soneva-Fushi-Diving-2022-2023.pdf"
+  },
+  "house_reef": {
+   "description": "House reef used for Bubble Maker, Discover Scuba extra dives and refresher dives; no distance or snorkel trail officially stated.",
+   "src": "https://soneva.com/wp-content/uploads/2023/08/12673_Soneva-Fushi-Diving-2022-2023.pdf"
+  },
+  "kids_club": {
+   "name": "The Den",
+   "size_m2": 1365,
+   "ages": "4 and above (under 4 with parent or babysitter)",
+   "hours": "10:00-17:00 daily",
+   "free": true,
+   "teen_club": "own teen lounge area inside The Den",
+   "babysitting": "available, charged per hour per babysitter",
+   "features": "two shallow pools, 8 m pirate ship, music room, Lego room, cinema; technology-free",
+   "src": "https://soneva.com/resorts/soneva-fushi/family/"
+  },
+  "spa_gym": {
+   "spa": "Soneva Soul",
+   "gym": "on-site gym",
+   "yoga": "daily yoga and breathwork",
+   "other": "observatory (stargazing); glass-blowing studio",
+   "src": "https://soneva.com/?p=4481",
+   "src2": "https://soneva.com/resorts/soneva-fushi/"
+  },
+  "sustainability": [
+   {
+    "programme": "Eco Centro Waste-to-Wealth: recycles 90% of solid waste",
+    "src": "https://soneva.com/?p=18415"
+   },
+   {
+    "programme": "Solar PV: 700 kWp installed (2016)",
+    "src": "https://soneva.com/?p=18415"
+   },
+   {
+    "programme": "Soneva Water bottled in-house since 2008 in reusable glass bottles; aim to eliminate plastic",
+    "src": "https://soneva.com/?p=18415"
+   },
+   {
+    "programme": "On-site coral nursery using Mineral Accretion Technology",
+    "src": "https://soneva.com/?p=18415"
+   },
+   {
+    "programme": "2% environmental levy on room rates funds the Soneva Foundation",
+    "src": "https://soneva.com/?p=18415"
+   },
+   {
+    "programme": "Makers' Place and Soneva Art and Glass Studio turn waste cans, plastic and glass into art",
+    "src": "https://soneva.com/?p=18415"
+   }
+  ],
+  "totals": {
+   "island_size": "1,400 x 400 m (Kunfunadhoo island, Baa Atoll)",
+   "src": "https://soneva.com/?p=4481"
+  }
+ },
+ "soneva-jani": {
+  "villas": [
+   {
+    "name": "1 Bedroom Beach Hideaway",
+    "size_m2": 480,
+    "size_note": "size as listed on soneva.com; interior/total not specified",
+    "private_pool": true,
+    "max_occupancy": "Sleeps 3 (2 adults, 2 children) as printed",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "One-bedroom villa on the island's beach with its own pool.",
+    "src": "https://soneva.com/villa/soneva-jani-1-bedroom-beach-hideaway/"
+   },
+   {
+    "name": "1 Bedroom Water Reserve with Slide",
+    "size_m2": 555,
+    "size_note": "size as listed; interior/total not specified",
+    "private_pool": true,
+    "max_occupancy": "Sleeps 3 (2 adults, 2 children) as printed",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "One-bedroom overwater villa with private pool and a slide into the lagoon.",
+    "src": "https://soneva.com/villa/soneva-jani-1-bedroom-water-reserve-with-slide/"
+   },
+   {
+    "name": "2 Bedroom Water Reserve with Slide",
+    "size_m2": 772,
+    "size_note": "size as listed; interior/total not specified",
+    "private_pool": true,
+    "max_occupancy": "Sleeps 3 (2 adults, 2 children) as printed",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom overwater villa with private pool and water slide.",
+    "src": "https://soneva.com/villa/soneva-jani-2-bedroom-water-reserve-with-slide/"
+   },
+   {
+    "name": "2 Bedroom Sunset Water Reserve with Slide",
+    "size_m2": 772,
+    "size_note": "size as listed; interior/total not specified",
+    "private_pool": true,
+    "max_occupancy": "Sleeps 3 (2 adults, 2 children) as printed",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Sunset-facing two-bedroom overwater villa with private pool and slide.",
+    "src": "https://soneva.com/villa/soneva-jani-2-bedroom-sunset-water-reserve-with-slide/"
+   },
+   {
+    "name": "4 Bedroom Sunset Water Reserve with Slide (Villa 105)",
+    "size_m2": 1421,
+    "size_note": "size as listed; interior/total not specified",
+    "private_pool": true,
+    "max_occupancy": "Sleeps 9 (8 adults, 2 children) as printed",
+    "bedrooms": 4,
+    "setting": "overwater",
+    "description": "Single four-bedroom sunset-side overwater villa with pool and slide.",
+    "src": "https://soneva.com/villa/soneva-jani-4-bedroom-sunset-water-reserve-with-slide-villa-105/"
+   },
+   {
+    "name": "2 Bedroom Island Retreat with Slide",
+    "size_m2": 446,
+    "size_note": "size as listed; interior/total not specified",
+    "private_pool": true,
+    "max_occupancy": "Sleeps 3 (2 adults, 2 children) as printed",
+    "bedrooms": 2,
+    "setting": "island",
+    "description": "Two-bedroom villa on the island with private pool and slide.",
+    "src": "https://soneva.com/villa/soneva-jani-2-bedroom-island-retreat-with-slide/"
+   },
+   {
+    "name": "3 Bedroom Island Retreat with Slide (Villa 29)",
+    "size_m2": 1128,
+    "size_note": "size as listed; interior/total not specified",
+    "private_pool": true,
+    "max_occupancy": "Sleeps 7 (6 adults, 2 children) as printed",
+    "bedrooms": 3,
+    "setting": "island",
+    "description": "Three-bedroom island villa with private pool and slide.",
+    "src": "https://soneva.com/villa/soneva-jani-3-bedroom-island-retreat-with-slide-villa-29/"
+   },
+   {
+    "name": "3 Bedroom Island Retreat with Slide (Villa 30)",
+    "size_m2": 755,
+    "size_note": "size as listed; interior/total not specified",
+    "private_pool": true,
+    "max_occupancy": "Sleeps 7 (6 adults, 2 children) as printed",
+    "bedrooms": 3,
+    "setting": "island",
+    "description": "Smaller three-bedroom island villa with private pool and slide.",
+    "src": "https://soneva.com/villa/soneva-jani-3-bedroom-island-retreat-with-slide-villa-30/"
+   },
+   {
+    "name": "3 Bedroom Island Reserve with Slide (Villa 34)",
+    "size_m2": 1796,
+    "size_note": "size as listed; interior/total not specified",
+    "private_pool": true,
+    "max_occupancy": "Sleeps 7 (6 adults, 2 children) as printed",
+    "bedrooms": 3,
+    "setting": "island",
+    "description": "Large three-bedroom island villa by the beach with pool and slide.",
+    "src": "https://soneva.com/villa/soneva-jani-3-bedroom-island-reserve-with-slide-villa-34/"
+   },
+   {
+    "name": "4 Bedroom Island Reserve with Slide (Villa 28)",
+    "size_m2": 1788,
+    "size_note": "size as listed; interior/total not specified",
+    "private_pool": true,
+    "max_occupancy": "Sleeps 9 (8 adults, 2 children) as printed",
+    "bedrooms": 4,
+    "setting": "island",
+    "description": "Four-bedroom island villa with private pool and slide.",
+    "src": "https://soneva.com/villa/soneva-jani-4-bedroom-island-reserve-with-slide-villa-28/"
+   }
+  ],
+  "villas_note": {
+   "note": "The villas page has a 'Load more' button; only these 10 categories were visible, so the list may be incomplete. Occupancy is printed oddly on soneva.com ('Sleeps 3' alongside '2 adults 2 child').",
+   "src": "https://soneva.com/resorts/soneva-jani/villas/"
+  },
+  "restaurants": [
+   {
+    "name": "SAJI",
+    "cuisine": "Indonesian",
+    "description": "Indonesian restaurant led by Chef Ben.",
+    "src": "https://soneva.com/resorts/soneva-jani/dining/"
+   },
+   {
+    "name": "Primitive",
+    "cuisine": "Maldivian, open-fire cooking",
+    "meals": "dinner",
+    "setting": "beach",
+    "description": "Open-fire Maldivian dinners on the sand.",
+    "src": "https://soneva.com/resorts/soneva-jani/dining/"
+   },
+   {
+    "name": "Crab Shack",
+    "cuisine": "Sri Lankan, seafood",
+    "meals": "lunch and dinner",
+    "setting": "beach with lagoon views",
+    "description": "Seafood-led Sri Lankan venue for long lunches into sunset dinners.",
+    "src": "https://soneva.com/resorts/soneva-jani/dining/"
+   },
+   {
+    "name": "Director's Cut",
+    "cuisine": "Japanese",
+    "setting": "above the lagoon",
+    "description": "Japanese restaurant paired with silent cinema.",
+    "src": "https://soneva.com/resorts/soneva-jani/dining/"
+   },
+   {
+    "name": "Teppanyaki at Director's Cut",
+    "cuisine": "Japanese teppanyaki",
+    "setting": "by the sea",
+    "description": "Teppanyaki grill counter within Director's Cut.",
+    "src": "https://soneva.com/resorts/soneva-jani/dining/"
+   },
+   {
+    "name": "Irori Grill at Director's Cut",
+    "cuisine": "Japanese charcoal hearth",
+    "description": "Charcoal-hearth cooking within Director's Cut.",
+    "src": "https://soneva.com/resorts/soneva-jani/dining/"
+   },
+   {
+    "name": "Asian Kitchen in the Garden",
+    "cuisine": "Asian",
+    "setting": "garden",
+    "description": "Pan-Asian restaurant set among greenery.",
+    "src": "https://soneva.com/resorts/soneva-jani/dining/"
+   },
+   {
+    "name": "The Lagoon Club",
+    "cuisine": "International",
+    "meals": "afternoons/lunch",
+    "setting": "by the water",
+    "description": "International all-day venue by the lagoon.",
+    "src": "https://soneva.com/resorts/soneva-jani/dining/"
+   },
+   {
+    "name": "Chill",
+    "cuisine": "Maldivian and Peruvian",
+    "meals": "lunch (breakfast venue under meal plans)",
+    "setting": "by the water",
+    "description": "Maldivian-Peruvian venue by the water.",
+    "src": "https://soneva.com/resorts/soneva-jani/dining/"
+   },
+   {
+    "name": "Tipsy",
+    "cuisine": "Cocktails",
+    "meals": "evening",
+    "setting": "mobile - delivered by tuk tuk",
+    "description": "Cocktail service brought by tuk tuk to where guests choose.",
+    "src": "https://soneva.com/resorts/soneva-jani/dining/"
+   },
+   {
+    "name": "Cheese & Charcuterie",
+    "cuisine": "Cheese, charcuterie",
+    "meals": "around the clock",
+    "description": "Self-serve gourmet room of cheeses and charcuterie.",
+    "src": "https://soneva.com/resorts/soneva-jani/dining/"
+   },
+   {
+    "name": "The Treat Room",
+    "cuisine": "Chocolate, ice cream, sorbet",
+    "meals": "around the clock",
+    "description": "Gourmet room with chocolates and ice cream.",
+    "src": "https://soneva.com/resorts/soneva-jani/dining/"
+   }
+  ],
+  "meal_plans": {
+   "plans": [
+    "Breakfast",
+    "Half Board",
+    "Full Board",
+    "Soneva Unlimited"
+   ],
+   "half_board": "Breakfast and dinner, food only, with a daily credit for alternative outlets.",
+   "full_board": "Breakfast, lunch and dinner, food only, with a daily credit for alternative outlets.",
+   "soneva_unlimited": "Highest plan; the page states in-villa dining is only included in Soneva Unlimited (2027-28). Full inclusions not spelled out on the page.",
+   "notes": "Meal plans are food only; all beverages charged on consumption. Some outlets (e.g. In-Villa Dining, Irori Grill, Teppanyaki / Chef's Table depending on period) excluded from the credit. All paying guests in a villa must be on the same plan; compulsory Christmas Eve and New Year's Eve supplements.",
+   "src": "https://soneva.com/resorts/soneva-jani/dining/soneva-jani-meal-plans/"
+  },
+  "transfer": {
+   "types": [
+    "seaplane (private Soneva or shared Manta Air)",
+    "domestic flight to Maafaru + speedboat"
+   ],
+   "seaplane_minutes": 40,
+   "domestic_flight_minutes": 30,
+   "speedboat_minutes": 10,
+   "notes": "Seaplanes fly sunrise to sunset only. Seaplane luggage limit 25 kg per person including hand luggage. Domestic flight: 5 kg hand + 20 kg checked, max 32 kg (charges may apply).",
+   "src": "https://soneva.com/resorts/soneva-jani/your-journey-soneva-jani/"
+  },
+  "house_reef": {
+   "description": "No house reef is described on official pages. Guided snorkelling is offered in Medhufaru lagoon (turtles, rays) and on reefs near Kuredu beyond the lagoon.",
+   "src": "https://soneva.com/experience/noonu-atoll-guided-snorkelling/"
+  },
+  "dive_centre": {
+   "operator": "Soleni Dive Centre",
+   "src": "https://soneva.com/experience/diving-2/"
+  },
+  "kids_club": {
+   "name": "The Den",
+   "ages": "4-17",
+   "free": true,
+   "free_note": "Access and daily programme included for children aged 4-17 staying at Soneva Jani",
+   "teen_club": "No separate teen club; teenagers included in The Den",
+   "babysitting": "One-to-one babysitting for under-4s; other childminding arranged via Barefoot Butler (cost not stated)",
+   "facilities": "More than 1,500 sqm; pirate ships, slides, zip wire, music room, Lego/Duplo rooms, art spaces, movie nights",
+   "src": "https://soneva.com/experience/the-den-soneva-jani/"
+  },
+  "spa_gym": {
+   "spa": "Soneva Soul",
+   "treatment_rooms": "Open-air treatment rooms (number not stated)",
+   "tennis_padel": "Tennis and padel courts",
+   "yoga": "Yoga pavilion",
+   "other": "Outdoor cinema (Cinema Paradiso)",
+   "src": "https://soneva.com/resorts/soneva-jani/wellness/"
+  },
+  "sustainability": [
+   {
+    "programme": "Soneva Jani described as the first resort in the Maldives to achieve OECM status (2026), supporting the Maldives 30x30 conservation target",
+    "src": "https://soneva.com/about-soneva/stewardship/"
+   },
+   {
+    "programme": "Group-wide Waste to Wealth: Soneva states 90% of its solid waste is recycled; organic waste composted on-island",
+    "src": "https://soneva.com/about-soneva/stewardship/"
+   }
+  ],
+  "totals": {
+   "atoll": "Noonu Atoll",
+   "note": "Villa count, island size and opening year are not stated on the official pages checked",
+   "src": "https://soneva.com/resorts/soneva-jani/"
+  }
+ },
+ "joali-maldives": {
+  "villas": [
+   {
+    "name": "Water Villa with Pool",
+    "size_m2": 240,
+    "size_note": "100 m2 interior / 240 m2 total",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 1 child, or 3 adults",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Entry overwater villa with private pool.",
+    "src": "https://www.joali.com/joali-maldives/villas-and-residences/"
+   },
+   {
+    "name": "Luxury Water Villa with Pool",
+    "size_m2": 280,
+    "size_note": "108 m2 interior / 280 m2 total",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 2 children, or 3 adults",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Larger overwater villa with private pool.",
+    "src": "https://www.joali.com/joali-maldives/villas-and-residences/luxury-water-villa-with-pool/"
+   },
+   {
+    "name": "Luxury Sunset Water Villa with Pool",
+    "size_m2": 280,
+    "size_note": "108 m2 interior / 280 m2 total; 35 m2 infinity pool",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 2 children, or 3 adults",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing overwater villa with 35 m2 infinity pool.",
+    "src": "https://www.joali.com/joali-maldives/villas-and-residences/luxury-sunset-water-villa/"
+   },
+   {
+    "name": "Beach Villa with Pool",
+    "size_m2": 680,
+    "size_note": "108 m2 interior / 680 m2 total",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 1 child, or 3 adults",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa on a large plot with infinity pool.",
+    "src": "https://www.joali.com/joali-maldives/villas-and-residences/"
+   },
+   {
+    "name": "Luxury Beach Villa with Pool",
+    "size_m2": 865,
+    "size_note": "117 m2 interior / 865 m2 total",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 2 children, or 3 adults",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Larger beach villa with infinity pool.",
+    "src": "https://www.joali.com/joali-maldives/villas-and-residences/"
+   },
+   {
+    "name": "Two Bedroom Water Villa with Pool",
+    "size_m2": 298,
+    "size_note": "145 m2 interior / 298 m2 total",
+    "private_pool": true,
+    "max_occupancy": "4 adults + 2 children, or 5 adults",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom overwater villa with infinity pool.",
+    "src": "https://www.joali.com/joali-maldives/villas-and-residences/two-bedroom-water-villa-with-pool/"
+   },
+   {
+    "name": "Two Bedroom Beach Villa with Pool",
+    "size_m2": 865,
+    "size_note": "157 m2 interior / 865 m2 total",
+    "private_pool": true,
+    "max_occupancy": "4 adults + 2 children, or 5 adults",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beach villa with private pool.",
+    "src": "https://www.joali.com/joali-maldives/villas-and-residences/two-bedroom-beach-villa-with-pool/"
+   },
+   {
+    "name": "Two Bedroom Family Beach Villa with Two Pools",
+    "size_m2": 940,
+    "size_note": "142 m2 interior / 940 m2 total",
+    "private_pool": true,
+    "max_occupancy": "4 adults + 2 children, or 5 adults",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Family beach villa with two pools.",
+    "src": "https://www.joali.com/joali-maldives/villas-and-residences/two-bedroom-family-beach-villa-with-two-pools/"
+   },
+   {
+    "name": "Three Bedroom Ocean Residence with Two Pools",
+    "size_m2": 990,
+    "size_note": "400 m2 interior / 990 m2 total",
+    "private_pool": true,
+    "max_occupancy": "6 adults + 2 children, or 7 adults",
+    "bedrooms": 3,
+    "setting": "overwater",
+    "description": "Three-bedroom overwater residence with two pools.",
+    "src": "https://www.joali.com/joali-maldives/villas-and-residences/three-bedroom-ocean-residence-with-two-pools/"
+   },
+   {
+    "name": "Three Bedroom Beach Residence with Pool",
+    "size_m2": 1113,
+    "size_note": "254 m2 interior / 1,113 m2 total",
+    "private_pool": true,
+    "max_occupancy": "6 adults + 2 children, or 7 adults",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Three-bedroom beach residence with private pool.",
+    "src": "https://www.joali.com/joali-maldives/villas-and-residences/"
+   },
+   {
+    "name": "Four Bedroom Beach Residence with Pool",
+    "size_m2": 1200,
+    "size_note": "500 m2 interior / 1,200 m2 total",
+    "private_pool": true,
+    "max_occupancy": "8 adults + 3 children, or 9 adults",
+    "bedrooms": 4,
+    "setting": "beach",
+    "description": "Largest residence: four bedrooms on the beach with infinity pool.",
+    "src": "https://www.joali.com/joali-maldives/villas-and-residences/"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Saoke",
+    "cuisine": "Japanese",
+    "meals": "dinner 19:15-22:30, selected evenings",
+    "setting": "floating/overwater",
+    "description": "Japanese restaurant in a floating structure.",
+    "src": "https://www.joali.com/joali-maldives/restaurants/"
+   },
+   {
+    "name": "Vandhoo",
+    "cuisine": "Asian (Southeast Asian, Chinese, Indian)",
+    "meals": "breakfast 07:00-10:30, dinner 19:00-22:30",
+    "description": "Main restaurant serving breakfast and pan-Asian dinners.",
+    "src": "https://www.joali.com/joali-maldives/restaurants/"
+   },
+   {
+    "name": "Mura Bar",
+    "cuisine": "Snacks and street food; pool bar",
+    "meals": "lunch 11:00-17:00; pool bar 09:00-24:00",
+    "setting": "poolside / beach",
+    "description": "Pool and beach bar with casual lunch menu.",
+    "src": "https://www.joali.com/joali-maldives/restaurants/"
+   },
+   {
+    "name": "Bellinis",
+    "cuisine": "Italian fine dining",
+    "meals": "dinner 19:00-22:30, selected evenings",
+    "description": "Italian dinner restaurant.",
+    "src": "https://www.joali.com/joali-maldives/restaurants/"
+   },
+   {
+    "name": "TUH'U",
+    "cuisine": "Levantine",
+    "meals": "dinner 19:00-22:30, selected evenings",
+    "setting": "beach",
+    "description": "Alfresco Levantine dinners on the sand.",
+    "src": "https://www.joali.com/joali-maldives/restaurants/"
+   },
+   {
+    "name": "Whisky and Cigar Lounge",
+    "cuisine": "Whisky and cigars",
+    "setting": "inside Mura Bar, ocean views",
+    "description": "Lounge for whisky and cigars.",
+    "src": "https://www.joali.com/joali-maldives/restaurants/"
+   },
+   {
+    "name": "La Joie",
+    "cuisine": "Chocolate and ice cream",
+    "meals": "all day",
+    "description": "Artisanal chocolate and ice-cream spot.",
+    "src": "https://www.joali.com/joali-maldives/restaurants/"
+   },
+   {
+    "name": "Wine Cellar",
+    "cuisine": "Wine tastings",
+    "description": "Cellar used for wine tastings.",
+    "src": "https://www.joali.com/joali-maldives/restaurants/"
+   }
+  ],
+  "meal_plans": {
+   "plans": [
+    "Bed and Breakfast",
+    "Half Board"
+   ],
+   "all_inclusive": "Not offered according to the official restaurants page; a la carte also available",
+   "notes": "Breakfast is semi a la carte with unlimited cold stations and beverages. Christmas Eve (24 Dec) and New Year's Eve (31 Dec) gala dinners are mandatory for in-house guests.",
+   "src": "https://www.joali.com/joali-maldives/restaurants/"
+  },
+  "transfer": {
+   "types": [
+    "seaplane"
+   ],
+   "seaplane_minutes": 45,
+   "notes": "Seaplane transfers available for international arrivals at Velana between 06:00 and 15:30 Male time and for departures after 09:00. Speedboat/yacht transfer stated as 6-8 hours. Maafaru and Velana named as closest private jet airports.",
+   "src": "https://www.joali.com/joali-maldives/"
+  },
+  "house_reef": {
+   "description": "Resort has its own house reef with snorkelling spots; more than 10,000 coral fragments planted over the past two years.",
+   "src": "https://www.joali.com/joali-maldives/"
+  },
+  "dive_centre": {
+   "padi": "PADI courses offered",
+   "nearby_sites": "38 dive sites within 15 minutes to one hour of travel (sites not named)",
+   "notes": "Resident marine biologist leads diving and snorkelling trips; operator name not stated",
+   "src": "https://www.joali.com/joali-maldives/"
+  },
+  "kids_club": {
+   "name": "Muramas Kids Club",
+   "ages": "4-12 (under-4s welcome if supervised by guardian or babysitter)",
+   "hours": "Daily from 09:00; closing time stated as 19:00 on the page and 18:00 in its FAQ (conflicting)",
+   "free": true,
+   "free_note": "Free of charge for children aged 4 to 12",
+   "teen_club": "None mentioned",
+   "facilities": "Kids' Pool, Rainbow Room, Blocks Studio, Craft Room",
+   "src": "https://www.joali.com/joali-maldives/kids-of-joali/"
+  },
+  "spa_gym": {
+   "spa": "JOALI BEING Cure",
+   "treatment_rooms": "Overwater and garden treatment rooms (number not stated); overwater rooms have a private sauna",
+   "facilities": "Hammam, dry sauna, steam room, vitality pool, relaxation lounge, healing garden",
+   "hours": "09:00-21:00 daily",
+   "gym": "Indoor fitness centre with Technogym machines, Reformer Pilates studio, plus open-air gym",
+   "yoga": "Yoga Pavilion with group and private sessions",
+   "tennis": "Tennis lessons and court bookings, kids tennis clinic",
+   "padel": "Padel court with lessons; complimentary Introduction to Padel sessions",
+   "src": "https://www.joali.com/joali-maldives/spa-and-wellness/",
+   "src_sports": "https://www.joali.com/joali-maldives/joyful-experiences/"
+  },
+  "sustainability": [
+   {
+    "programme": "EarthCheck Gold certification (JOALI Maldives)",
+    "src": "https://www.joali.com/sustainability-and-csr-at-joali/"
+   },
+   {
+    "programme": "JOALI Sustainability Fund (announced early 2023) supporting locally led projects in Raa Atoll",
+    "src": "https://www.joali.com/sustainability-and-csr-at-joali/"
+   },
+   {
+    "programme": "Coral restoration: more than 10,000 coral fragments planted on the house reef over the past two years",
+    "src": "https://www.joali.com/joali-maldives/"
+   },
+   {
+    "programme": "Support for female education and vocational training (Joy of Empowering)",
+    "src": "https://www.joali.com/sustainability-and-csr-at-joali/"
+   }
+  ],
+  "totals": {
+   "villas": 73,
+   "atoll": "Raa Atoll",
+   "island": "Muravandhoo",
+   "note": "Island size and opening year not stated on official pages checked",
+   "src": "https://www.joali.com/joali-maldives/"
+  }
+ },
+ "velaa-private-island": {
+  "villas": [
+   {
+    "name": "Deluxe Beach Pool Villa",
+    "size_m2": 313,
+    "size_note": "as stated on villas page (not specified interior/total; likely total footprint)",
+    "private_pool": true,
+    "pool_note": "9 m pool",
+    "max_occupancy": "2+1 Guests",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "One-bedroom beach villa with a 9-metre private pool, the largest of Velaa's one-bedroom villas.",
+    "src": "https://www.velaaprivateisland.com/villas"
+   },
+   {
+    "name": "Beach Pool Villa",
+    "size_m2": 287,
+    "size_note": "as stated (interior/total not specified)",
+    "private_pool": true,
+    "pool_note": "8 m pool",
+    "max_occupancy": "2+1 Guests",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "One-bedroom beachfront villa with an 8-metre private pool.",
+    "src": "https://www.velaaprivateisland.com/villas"
+   },
+   {
+    "name": "Sunset Deluxe Water Pool Villa",
+    "size_m2": 245,
+    "size_note": "as stated (interior/total not specified)",
+    "private_pool": true,
+    "pool_note": "9 m pool",
+    "max_occupancy": "2+1 Guests",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing one-bedroom overwater villa with a 9-metre pool.",
+    "src": "https://www.velaaprivateisland.com/villas"
+   },
+   {
+    "name": "Sunrise Water Pool Villa",
+    "size_m2": 223,
+    "size_note": "as stated (interior/total not specified)",
+    "private_pool": true,
+    "pool_note": "7 m pool",
+    "max_occupancy": "2+1 Guests",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunrise-facing one-bedroom overwater villa with a 7-metre pool; Velaa's entry category.",
+    "src": "https://www.velaaprivateisland.com/villas"
+   },
+   {
+    "name": "Ocean Pool House",
+    "size_m2": 493,
+    "size_note": "as stated (interior/total not specified)",
+    "private_pool": true,
+    "pool_note": "11 m infinity pool",
+    "max_occupancy": "4+1 Guests",
+    "bedrooms": 2,
+    "description": "Two-bedroom house with an 11-metre infinity pool, built for families or two couples.",
+    "src": "https://www.velaaprivateisland.com/villas"
+   },
+   {
+    "name": "Beach Pool House",
+    "size_m2": 581,
+    "size_note": "as stated (interior/total not specified)",
+    "private_pool": true,
+    "pool_note": "10 m infinity pool",
+    "max_occupancy": "4+1 Guests",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beach house with a 10-metre infinity pool.",
+    "src": "https://www.velaaprivateisland.com/villas"
+   },
+   {
+    "name": "Nika Private Residence",
+    "size_m2": 1324,
+    "size_note": "as stated (interior/total not specified)",
+    "private_pool": true,
+    "pool_note": "17 m pool",
+    "max_occupancy": "10 Guests",
+    "bedrooms": 4,
+    "description": "Four-bedroom residence designed by Patricia Urquiola, with a 17-metre pool.",
+    "src": "https://www.velaaprivateisland.com/villas"
+   },
+   {
+    "name": "Kuredhi Private Residence",
+    "size_m2": 1324,
+    "size_note": "as stated (interior/total not specified)",
+    "private_pool": true,
+    "pool_note": "17 m pool",
+    "max_occupancy": "10 Guests",
+    "bedrooms": 4,
+    "description": "Four-bedroom residence designed by Winch Design, with a 17-metre pool.",
+    "src": "https://www.velaaprivateisland.com/villas"
+   },
+   {
+    "name": "Funa Private Residence",
+    "size_m2": 1324,
+    "size_note": "as stated (interior/total not specified)",
+    "private_pool": true,
+    "pool_note": "17 m pool",
+    "max_occupancy": "10 Guests",
+    "bedrooms": 4,
+    "description": "Four-bedroom private residence with a 17-metre pool.",
+    "src": "https://www.velaaprivateisland.com/villas"
+   },
+   {
+    "name": "Nirolhu Private Residence",
+    "size_m2": 1324,
+    "size_note": "as stated (interior/total not specified)",
+    "private_pool": true,
+    "pool_note": "17 m pool",
+    "max_occupancy": "10 Guests",
+    "bedrooms": 4,
+    "description": "Four-bedroom private residence with a 17-metre pool.",
+    "src": "https://www.velaaprivateisland.com/villas"
+   },
+   {
+    "name": "The Romantic Residence",
+    "size_m2": 598,
+    "size_note": "as stated (interior/total not specified)",
+    "private_pool": true,
+    "pool_note": "17 m pool",
+    "max_occupancy": "2+1 Guests",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "setting_note": "official page says 'Accessible by Boat only'; overwater setting inferred from that",
+    "description": "One-bedroom residence reachable only by boat, with a 17-metre pool, made for couples.",
+    "src": "https://www.velaaprivateisland.com/villas"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Aragu",
+    "cuisine": "East-meets-West fine dining",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "7 PM - 11 PM",
+    "description": "Velaa's signature dinner restaurant, East-meets-West menu served in a calm, formal setting.",
+    "src": "https://www.velaaprivateisland.com/dining"
+   },
+   {
+    "name": "Tavaru",
+    "cuisine": "Teppanyaki",
+    "setting": "inside the Tavaru Tower, above the palms",
+    "description": "Teppanyaki dining high up in the island's Tavaru Tower.",
+    "src": "https://www.velaaprivateisland.com/dining"
+   },
+   {
+    "name": "Faiy",
+    "cuisine": "Clean, seasonal, balanced dishes",
+    "setting": "among greenery",
+    "description": "Health-focused restaurant serving balanced, seasonal food in a garden setting.",
+    "src": "https://www.velaaprivateisland.com/dining"
+   },
+   {
+    "name": "Athiri",
+    "cuisine": "Global comfort dishes with local ingredients",
+    "meals": [
+     "lunch",
+     "snacks"
+    ],
+    "description": "Relaxed spot for long lunches and snacks between swims.",
+    "src": "https://www.velaaprivateisland.com/dining"
+   },
+   {
+    "name": "Cru",
+    "cuisine": "Champagne and wine (premium cuvées, rare vintages)",
+    "setting": "by the sea",
+    "description": "Champagne and wine venue with the sea as backdrop.",
+    "src": "https://www.velaaprivateisland.com/dining"
+   },
+   {
+    "name": "Avi & Beach Bar",
+    "cuisine": "Cocktails and light bites",
+    "setting": "poolside / by the water",
+    "description": "Pool and beach bar for sunset cocktails and light bites.",
+    "src": "https://www.velaaprivateisland.com/dining"
+   }
+  ],
+  "transfer": {
+   "types": [
+    "seaplane"
+   ],
+   "duration_min": 45,
+   "notes": "Velaa is in Noonu Atoll; contact page states a 45-minute seaplane from Malé.",
+   "src": "https://www.velaaprivateisland.com/contact"
+  },
+  "kids_club": {
+   "name": "Lha Velaa Kids Club",
+   "facilities": [
+    "water and outdoor play",
+    "energy studio and games",
+    "sensory room (sound, light, motion)",
+    "cooking classes and experiments",
+    "indoor climbing and play spaces",
+    "reading nooks and quiet creative corners"
+   ],
+   "note": "Ages, hours, price, teen club and babysitting not stated on the official page.",
+   "src": "https://www.velaaprivateisland.com/kids-club"
+  },
+  "spa_gym": {
+   "spa_name": "VelaaSpa",
+   "facilities": [
+    "snow room (stated as the Maldives' only snow room experience)",
+    "sauna",
+    "steam",
+    "meditation and yoga",
+    "Cloud 9 and Dream Pod experiences"
+   ],
+   "golf": "Velaa Golf Academy: 9-hole Par-3 course designed by José María Olazábal, one-on-one PGA coaching, TrackMan simulator",
+   "padel": true,
+   "gym": true,
+   "yoga": true,
+   "note": "Treatment room count and tennis not stated on official pages read.",
+   "src": "https://www.velaaprivateisland.com/spa",
+   "src_activities": "https://www.velaaprivateisland.com/activities"
+  },
+  "sustainability": [
+   {
+    "programme": "Coral restoration / regeneration programme",
+    "src": "https://www.velaaprivateisland.com/sustainability"
+   },
+   {
+    "programme": "Supports Fehikuramaa Maldives in Noonu Atoll (since 2021)",
+    "src": "https://www.velaaprivateisland.com/sustainability"
+   }
+  ],
+  "totals": {
+   "atoll": "Noonu Atoll",
+   "largest_residence_m2": 1324,
+   "villa_categories": 11,
+   "note": "Total villa count, island size and opening year not stated on official pages read (an events page mentions a '13th anniversary' but no year is stated, so not used).",
+   "src": "https://www.velaaprivateisland.com/villas"
+  }
+ },
+ "six-senses-laamu": {
+  "villas": [
+   {
+    "name": "Lagoon Water Villa",
+    "size_m2": 108,
+    "size_note": "1,160 sq ft / 108 sq m as stated (interior/total not specified)",
+    "private_pool": false,
+    "max_occupancy": "4",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa above the shallow lagoon with upper and lower decks and a glass-floored sunken bathtub.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "Ocean Water Villa",
+    "size_m2": 108,
+    "size_note": "1,160 sq ft / 108 sq m as stated",
+    "private_pool": false,
+    "max_occupancy": "4",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with sunrise or sunset ocean views, two decks and a sunken glass bathtub.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "Laamu Water Villa",
+    "size_m2": 108,
+    "size_note": "1,160 sq ft / 108 sq m as stated",
+    "private_pool": false,
+    "max_occupancy": "4",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Water villa toward the end of the jetties with panoramic views, two decks and a glass bathtub.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "Sunset Laamu Water Villa",
+    "size_m2": 108,
+    "size_note": "1,160 sq ft / 108 sq m as stated",
+    "private_pool": false,
+    "max_occupancy": "4",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing water villa mid-way along Jetty A, with two decks and a glass bathtub.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "Lagoon Beach Villa with Pool",
+    "size_m2": 238,
+    "size_note": "2,560 sq ft / 238 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "4",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa set in the island's forest opening onto the lagoon, with an elevated panorama deck and pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "Ocean Beach Villa with Pool",
+    "size_m2": 238,
+    "size_note": "2,560 sq ft / 238 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "4",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront villa a few metres from the water, with a private upper deck and pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "Ocean Water Villa with Pool",
+    "size_m2": 126,
+    "size_note": "1,360 sq ft / 126 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "4",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with ocean views, sea access from the lower deck and a private pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "Laamu Water Villa with Pool",
+    "size_m2": 126,
+    "size_note": "1,360 sq ft / 126 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "4",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Jetty water villa with panoramic views, pool deck and glass sunken bathtub.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "Sunset Laamu Water Villa with Pool",
+    "size_m2": 126,
+    "size_note": "1,360 sq ft / 126 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "4",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing water villa at the end of Jetty A with pool deck and glass bathtub.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "Ocean Water Villa Suite with Pool",
+    "size_m2": 149,
+    "size_note": "1,604 sq ft / 149 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "4",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Larger overwater suite facing the ocean, with a private pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "Laamu Water Villa Suite with Pool",
+    "size_m2": 149,
+    "size_note": "1,604 sq ft / 149 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "4",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater suite toward the end of the jetty with open ocean on all sides and a private pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "Horizon Water Villa Suite with Pool",
+    "size_m2": 149,
+    "size_note": "1,604 sq ft / 149 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "4",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunrise-side overwater suite with a private pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "Family Water Villa with Pool",
+    "size_m2": 167,
+    "size_note": "1,798 sq ft / 167 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "5",
+    "bedrooms": 1,
+    "bedrooms_note": "plus a dedicated children's bedroom",
+    "setting": "overwater",
+    "description": "Overwater family villa with a separate children's bedroom and private pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "Family Lagoon Beach Villa with Pool",
+    "size_m2": 253,
+    "size_note": "2,720 sq ft / 253 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "4",
+    "bedrooms": 1,
+    "bedrooms_note": "plus a children's bedroom",
+    "setting": "beach",
+    "description": "Beachfront family villa on the lagoon side with pool, upper deck and treetop deck.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "Family Ocean Beach Villa with Pool",
+    "size_m2": 253,
+    "size_note": "2,720 sq ft / 253 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "4",
+    "bedrooms": 1,
+    "bedrooms_note": "plus a children's bedroom",
+    "setting": "beach",
+    "description": "Ocean-side family beach villa with direct beach access, pool and treetop deck.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "Two-Bedroom Lagoon Beach Villa with Pool",
+    "size_m2": 285,
+    "size_note": "3,070 sq ft / 285 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "6",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beachfront villa with its own pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "Two-Bedroom Ocean Beach Villa with Pool",
+    "size_m2": 730,
+    "size_note": "7,860 sq ft / 730 sq m as stated (much larger than the lagoon-side two-bedroom; figure copied as published)",
+    "private_pool": true,
+    "max_occupancy": "6",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beachfront villa with direct beach access, upper deck and pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "The Retreat - Three-Bedroom",
+    "size_m2": 1377.8,
+    "size_note": "14,830.5 sq ft / 1,377.8 sq m as stated",
+    "private_pool": true,
+    "pool_note": "private lap pool",
+    "max_occupancy": "9",
+    "bedrooms": 3,
+    "setting": "beach",
+    "setting_note": "direct lagoon and beach access",
+    "description": "Three-bedroom retreat on the lagoon with a private lap pool and indoor-outdoor living.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   },
+   {
+    "name": "The Retreat",
+    "size_m2": 1550.75,
+    "size_note": "16,692.13 sq ft / 1,550.75 sq m as stated",
+    "private_pool": true,
+    "pool_note": "private lap pool",
+    "max_occupancy": "12",
+    "bedrooms": 4,
+    "setting": "beach",
+    "setting_note": "overlooks the lagoon with direct lagoon beach access",
+    "description": "Four-bedroom top-tier retreat with a large lap pool and extras such as a sunset dolphin cruise or in-villa barbecue.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Leaf",
+    "cuisine": "Mediterranean, farm-to-fork",
+    "setting": "overlooking the ocean on one side and the organic herb garden on the other",
+    "adults_only": true,
+    "description": "Adults-only Mediterranean restaurant beside the resort's organic garden.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/dining/"
+   },
+   {
+    "name": "Zen",
+    "cuisine": "Japanese",
+    "meals": [
+     "dinner"
+    ],
+    "description": "Japanese restaurant with a chef-curated dinner.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/dining/"
+   },
+   {
+    "name": "Longitude",
+    "cuisine": "International with a South Asian focus",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "setting": "open-air",
+    "description": "Main open-air restaurant for breakfast and international dinners.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/dining/"
+   },
+   {
+    "name": "Chill Bar",
+    "cuisine": "Cocktails and drinks",
+    "setting": "overwater, built over several levels",
+    "description": "Multi-level overwater bar for signature cocktails.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/dining/"
+   },
+   {
+    "name": "Ice & Chocolate Studio",
+    "cuisine": "Homemade ice cream and sorbet",
+    "description": "Open-air ice cream and sorbet parlour made with natural ingredients.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/dining/"
+   },
+   {
+    "name": "Sip Sip",
+    "cuisine": "Pizza, grills, burgers, pasta, juices and cocktails",
+    "setting": "poolside",
+    "description": "Casual poolside all-day venue with pizzas, grills and burgers.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/dining/"
+   },
+   {
+    "name": "Kaji",
+    "cuisine": "Teppanyaki",
+    "description": "Teppanyaki dining.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/dining/"
+   }
+  ],
+  "transfer": {
+   "types": [
+    "seaplane"
+   ],
+   "duration_min": 65,
+   "notes": "Direct seaplane from Velana International Airport (MLE); domestic flight plus speedboat available on request only. Seaplanes fly in daylight only: arrive in the Maldives by 3:00 pm to connect the same day; international departure no earlier than 9:30 am.",
+   "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/destination/how-to-get-there/"
+  },
+  "house_reef": {
+   "description": "Official experiences page refers to a 'coral-rich house reef'.",
+   "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/experiences/"
+  },
+  "dive_centre": {
+   "operator": "Deep Blue Divers",
+   "note": "PADI/SSI, course list and named dive sites not stated on the official page read.",
+   "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/experiences/"
+  },
+  "surf": {
+   "note": "Surfing with Tropicsurf at the Yin Yang break listed on the official experiences page.",
+   "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/experiences/"
+  },
+  "kids_club": {
+   "name": "The Den",
+   "ages": "3 to 12 years",
+   "free": true,
+   "teen_club": false,
+   "teen_note": "No teen club; a three-day Sustainability Camp (two 90-minute sessions a day) is offered for teenage guests and families.",
+   "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/experiences/family/"
+  },
+  "spa_gym": {
+   "spa_name": "Six Senses Spa (page title: Six Senses Laamu Wellness & Spa)",
+   "treatment_rooms": 9,
+   "treatment_rooms_note": "nine treatment nests, on the beach or among landscaping",
+   "facilities": [
+    "nail bar",
+    "consultation room",
+    "juice bar",
+    "relaxation and biohacking area",
+    "Alchemy Bar",
+    "steam room",
+    "separate male and female changing rooms"
+   ],
+   "gym": true,
+   "gym_note": "Fitness Center",
+   "yoga": "Yoga Studio and rooftop yoga pavilion",
+   "note": "Tennis and padel not stated on official spa page.",
+   "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/wellness-spa/"
+  },
+  "sustainability": [
+   {
+    "programme": "Maldives Underwater Initiative (MUI)",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/sustainability/"
+   },
+   {
+    "programme": "Fish for Tomorrow sourcing programme",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/sustainability/"
+   },
+   {
+    "programme": "Hello Hallu education programme",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/sustainability/"
+   },
+   {
+    "programme": "Eku Eky community development",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/sustainability/"
+   }
+  ],
+  "totals": {
+   "villa_categories": 19,
+   "note": "Total villa count, island size and opening year not stated on official pages read.",
+   "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/accommodation/"
+  }
+ },
+ "waldorf-astoria-ithaafushi": {
+  "villas": [
+   {
+    "name": "King Reef Villa with Pool",
+    "size_m2": 279,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "two adults and two children below 12 years",
+    "bedrooms": 1,
+    "setting": "lagoon",
+    "description": "Reef-edge villa with king bed, private pool and steps into the lagoon for snorkelling.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/king-reef-villa-with-pool/"
+   },
+   {
+    "name": "King Grand Reef Villa with Pool",
+    "size_m2": 319,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "two adults, two children under 12 years, and one infant",
+    "bedrooms": 1,
+    "setting": "lagoon",
+    "description": "Larger reef villa with king bed, separate living room and private pool.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/king-grand-reef-villa-with-pool/"
+   },
+   {
+    "name": "Two Queen Bedded Reef Villa with Pool",
+    "size_m2": 286,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "two adults and two children below 12 years",
+    "bedrooms": 1,
+    "setting": "lagoon",
+    "description": "Reef villa with two queen beds and private pool, direct lagoon access.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/two-queen-bedded-reef-villa-with-pool/"
+   },
+   {
+    "name": "Two Queen Bedded Grand Reef Villa with Pool",
+    "size_m2": 319,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "two adults, two children under 12 years, and one infant",
+    "bedrooms": 1,
+    "setting": "lagoon",
+    "description": "Grand-size reef villa with two queen beds and private pool.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/two-queen-bedded-grand-reef-villa-with-pool/"
+   },
+   {
+    "name": "Two Bedroom Reef Villa with Pool",
+    "size_m2": 286,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "four adults and two children below 12 years",
+    "bedrooms": 2,
+    "setting": "lagoon",
+    "description": "Two-bedroom reef villa (king plus two queens) with private pool and jacuzzi.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/two-bedroom-reef-villa-with-pool/"
+   },
+   {
+    "name": "King Overwater Villa with Pool",
+    "size_m2": 283,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "two adults and two children below 12 years",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with king bed, private pool and steps into the sea.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/king-overwater-villa-with-pool/"
+   },
+   {
+    "name": "King Grand Overwater Villa with Pool",
+    "size_m2": 334,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "two adults, two children under 12 years, and one infant",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Larger overwater villa with king bed, living room and private pool.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/king-grand-overwater-villa-with-pool/"
+   },
+   {
+    "name": "Two Queen Bedded Overwater Villa with Pool",
+    "size_m2": 293,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "two adults and two children below 12 years",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with two queen beds and private pool.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/two-queen-bedded-overwater-villa-with-pool/"
+   },
+   {
+    "name": "Two Queen Bedded Grand Overwater Villa with Pool",
+    "size_m2": 346,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "two adults, two children under 12 years, and one infant",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Grand overwater villa with two queen beds, living room and private pool.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/two-queen-bedded-grand-overwater-villa-with-pool/"
+   },
+   {
+    "name": "Two Bedroom Overwater Villa with Pool",
+    "size_m2": 624,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "four adults and two children below 12 years",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom overwater villa (king plus two queens) with private pool and jacuzzi.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/two-bedroom-overwater-villa-with-pool/"
+   },
+   {
+    "name": "Three Bedroom Overwater Villa with Pool",
+    "size_m2": 1113,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "six adults and four children below 12 years",
+    "bedrooms": 3,
+    "setting": "overwater",
+    "description": "Largest overwater villa: three bedrooms (two kings, two queens), pool and jacuzzi.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/three-bedroom-overwater-villa-with-pool/"
+   },
+   {
+    "name": "King Beach Villa with Pool",
+    "size_m2": 234,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "two adults and two children below 12 years",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Garden-shaded beach villa with king bed, private pool, hammock and path to the shore.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/king-beach-villa-with-pool/"
+   },
+   {
+    "name": "King Grand Beach Villa with Pool",
+    "size_m2": 276,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "two adults, two children under 12 years, and one infant",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Larger beach villa with king bed, living room and private pool.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/king-grand-beach-villa-with-pool/"
+   },
+   {
+    "name": "Two Queen Bedded Beach Villa with Pool",
+    "size_m2": 242,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "two adults and two children below 12 years",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa with two queen beds and private pool.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/two-queen-bedded-beach-villa-with-pool/"
+   },
+   {
+    "name": "Two Queen Bedded Grand Beach Villa with Pool",
+    "size_m2": 286,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "two adults, two children under 12 years, and one infant",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Grand beach villa with two queen beds, living room and private pool.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/two-queen-bedded-grand-beach-villa-with-pool/"
+   },
+   {
+    "name": "Two Bedroom Beach Villa with Pool",
+    "size_m2": 599,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "four adults and two children below 12 years",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beach villa (king plus two queens) with private pool and outdoor jacuzzi.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/two-bedroom-beach-villa-with-pool/"
+   },
+   {
+    "name": "Two Bedroom Grand Beach Villa with Pool",
+    "size_m2": 626,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "four adults and two children below 12 years",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Larger two-bedroom beach villa with private pool and jacuzzi.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/two-bedroom-grand-beach-villa-with-pool/"
+   },
+   {
+    "name": "Three Bedroom Grand Beach Villa with Pool",
+    "size_m2": 1023,
+    "size_note": "From (minimum) size as stated on official villa page",
+    "private_pool": true,
+    "max_occupancy": "six adults and three children below 12 years",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Three-bedroom beach villa (two kings, two queens) with a second pool.",
+    "src": "https://www.waldorfastoriamaldives.com/villas/three-bedroom-grand-beach-villa-with-pool/"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Tasting Table",
+    "cuisine": "International",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "setting": "beachside terrace",
+    "dress_code": "Smart Casual",
+    "description": "Main restaurant: breakfast buffet plus à la carte, international à la carte dinner.",
+    "src": "https://www.waldorfastoriamaldives.com/cuisine/tasting-table/",
+    "hours": "Breakfast 6:30-10:30; dinner 18:30-22:00"
+   },
+   {
+    "name": "Zuma Maldives",
+    "cuisine": "Japanese (izakaya)",
+    "meals": [
+     "dinner"
+    ],
+    "setting": "overwater",
+    "dress_code": "Smart Casual",
+    "description": "Zuma's izakaya concept with robata grill, sushi counter and island bar.",
+    "src": "https://www.waldorfastoriamaldives.com/cuisine/zuma-maldives/",
+    "hours": "19:00-22:30"
+   },
+   {
+    "name": "Terra",
+    "cuisine": "Fine dining (tasting menus)",
+    "meals": [
+     "dinner"
+    ],
+    "setting": "treetop bamboo pods",
+    "dress_code": "Smart Casual",
+    "description": "Seven bamboo dining pods at the island's highest point; five- and seven-course menus.",
+    "src": "https://www.waldorfastoriamaldives.com/cuisine/terra/",
+    "hours": "19:00-22:30",
+    "adults_note": "Official FAQ says Terra and The Rock are better suited to adults (not stated as adults-only)"
+   },
+   {
+    "name": "Li Long",
+    "cuisine": "Chinese",
+    "meals": [
+     "dinner"
+    ],
+    "setting": "overwater, lagoon views",
+    "dress_code": "Smart Casual",
+    "description": "Shanghai-inspired restaurant known for wood-fired Beijing duck; five- and seven-course menus plus à la carte.",
+    "src": "https://www.waldorfastoriamaldives.com/cuisine/li-long/",
+    "hours": "18:30-22:00"
+   },
+   {
+    "name": "Glow",
+    "cuisine": "Mediterranean",
+    "meals": [
+     "dinner"
+    ],
+    "setting": "greenhouse-style, by the beach",
+    "dress_code": "Smart Casual",
+    "description": "Mediterranean menu in a greenhouse setting with edible gardens around an open kitchen.",
+    "src": "https://www.waldorfastoriamaldives.com/cuisine/glow/",
+    "hours": "19:00-22:30"
+   },
+   {
+    "name": "The Ledge",
+    "cuisine": "Australian barbecue",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "setting": "beachfront, poolside",
+    "dress_code": "Smart Casual",
+    "description": "Wood-fired barbecue by Chef Dave Pynt (Burnt Ends).",
+    "src": "https://www.waldorfastoriamaldives.com/cuisine/the-ledge/",
+    "hours": "Lunch 12:00-16:00; dinner 19:00-22:30"
+   },
+   {
+    "name": "Nava",
+    "cuisine": "International (beach club)",
+    "meals": [
+     "lunch",
+     "all-day snacks"
+    ],
+    "setting": "beach and pool club",
+    "dress_code": "Smart Casual",
+    "description": "Beach club serving wood-fired pizzas, poke bowls, seafood platters and caviar.",
+    "src": "https://www.waldorfastoriamaldives.com/cuisine/nava/",
+    "hours": "Open 10:00-19:00; lunch 11:30-16:00"
+   },
+   {
+    "name": "Peacock Alley",
+    "cuisine": "Lounge snacks, cocktails",
+    "meals": [
+     "drinks",
+     "light bites"
+    ],
+    "setting": "open-air lounge",
+    "dress_code": "Smart Casual",
+    "description": "Waldorf Astoria's signature lounge with cocktails and live music; Hilton Honors happy hour 21:00-22:00.",
+    "src": "https://www.waldorfastoriamaldives.com/cuisine/peacock-alley/",
+    "hours": "10:00-24:00"
+   },
+   {
+    "name": "Amber",
+    "cuisine": "Champagne bar, small plates",
+    "meals": [
+     "sunset drinks"
+    ],
+    "setting": "sunset lounge",
+    "dress_code": "Smart Casual",
+    "description": "Sunset champagne bar with small plates.",
+    "src": "https://www.waldorfastoriamaldives.com/cuisine/amber/",
+    "hours": "18:00-20:00"
+   },
+   {
+    "name": "The Rock",
+    "cuisine": "Fine dining with wine pairing",
+    "meals": [
+     "dinner"
+    ],
+    "setting": "limestone cave-style private room",
+    "dress_code": "Smart Casual",
+    "description": "Private dining for one party per evening (up to 12 guests) around a 200-year-old jarrah table.",
+    "src": "https://www.waldorfastoriamaldives.com/cuisine/the-rock/",
+    "hours": "Private booking only"
+   },
+   {
+    "name": "Em Sherif",
+    "cuisine": "Lebanese fine dining",
+    "meals": [
+     "dinner"
+    ],
+    "setting": "not stated",
+    "dress_code": "Smart Casual",
+    "description": "Lebanese restaurant listed as 'Coming Soon' (Nov 2026).",
+    "src": "https://www.waldorfastoriamaldives.com/cuisine/em-sherif-maldives/",
+    "status": "coming soon"
+   }
+  ],
+  "restaurants_note": {
+   "text": "Official site states 11 dining venues; 24-hour in-villa dining; dress code Island Chic (Smart Casual), no swimwear/gym wear at dinner; children's menus at all venues.",
+   "src": "https://www.waldorfastoriamaldives.com/cuisine/"
+  },
+  "meal_plans": {
+   "included": "Daily breakfast at Tasting Table generally included (may vary for Hilton Honors redemption stays)",
+   "all_inclusive": "No all-inclusive plan stated; official FAQ says breakfast is generally included and lunch/dinner arranged via Personal Concierge",
+   "kids": "Up to two children under 12 stay free in all villas; in Two- and Three-Bedroom Villas up to two children under 12 also dine free (kids' menu: appetizer, main, dessert)",
+   "src": "https://www.waldorfastoriamaldives.com/",
+   "src_kids": "https://www.waldorfastoriamaldives.com/family/"
+  },
+  "transfer": {
+   "types": [
+    "yacht (shared/private)",
+    "seaplane on request"
+   ],
+   "duration_min": 40,
+   "notes": "Homepage FAQ says 40-minute yacht journey; resort page says 45 minutes. Yacht transfers run 24/7. Transfers are not included in the room rate (separate service).",
+   "src": "https://www.waldorfastoriamaldives.com/",
+   "src_alt": "https://www.waldorfastoriamaldives.com/resort/"
+  },
+  "house_reef": {
+   "description": "House reef reachable directly from Reef and Overwater Villas via private steps; short swim from Beach Villas. Known for tropical fish, reef sharks and sea turtles.",
+   "src": "https://www.waldorfastoriamaldives.com/villas/"
+  },
+  "dive_centre": {
+   "notes": "Official site lists scuba diving and a Watersports Center (shipwreck diving mentioned); operator, PADI/SSI status and named sites not stated.",
+   "src": "https://www.waldorfastoriamaldives.com/experience/under-over-the-blue/"
+  },
+  "kids_club": {
+   "name": "The Stars Club",
+   "ages": "4-11",
+   "hours": "10:00-19:00; 19:00-21:00 on schedule basis",
+   "facilities": "Waterpark with AquaPlay structure and Splash Pad, Adventure Playground, arts & crafts area",
+   "babysitting": "Yes, professional childcare by advance arrangement (Kid Concierge Program)",
+   "src": "https://www.waldorfastoriamaldives.com/kids-club/",
+   "src_alt": "https://www.waldorfastoriamaldives.com/family/"
+  },
+  "spa_gym": {
+   "spa_name": "Waldorf Astoria Spa",
+   "notes": "Wellness Concierge; Aqua Wellness Centre with hydrotherapy pool, ice fountain, steam room and sauna (ages 16-77); couples' treatment villas, some overwater; 2/5/7-day wellness programmes; junior treatments ages 7-15.",
+   "gym": "Fitness Center open 24 hours, Technogym equipment",
+   "tennis": true,
+   "padel": true,
+   "yoga": "Private yoga incl. overwater pavilion",
+   "src": "https://www.waldorfastoriamaldives.com/wellness/",
+   "src_spa_name": "https://www.waldorfastoriamaldives.com/",
+   "src_tennis": "https://www.waldorfastoriamaldives.com/experience/two-types-of-tennis/"
+  },
+  "sustainability": [
+   {
+    "programme": "Marine plastic pollution and conservation commitment (general statement, no named programme)",
+    "src": "https://www.waldorfastoriamaldives.com/resort/"
+   },
+   {
+    "programme": "Guest marine conservation activities incl. coral restoration",
+    "src": "https://www.waldorfastoriamaldives.com/experience/under-over-the-blue/"
+   }
+  ],
+  "totals": {
+   "villas": 117,
+   "villas_note": "Homepage FAQ: 'All 117 villas feature an expansive private infinity pool'. Separate Ithaafushi Private Island: up to 18 guests across three residences.",
+   "islands": "Three-island resort, South Malé Atoll",
+   "src": "https://www.waldorfastoriamaldives.com/",
+   "src_private_island": "https://www.waldorfastoriamaldives.com/villas/"
+  }
+ },
+ "gili-lankanfushi": {
+  "villas": [
+   {
+    "name": "Villa Suite",
+    "size_m2": 210,
+    "size_note": "Total area as stated",
+    "private_pool": false,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Two-level overwater villa with open-air living room, rooftop terrace and catamaran nets.",
+    "src": "https://gili-lankanfushi.com/maldives-luxury-resort/overwater-villa-suite/",
+    "count": 18,
+    "occupancy_note": "Described as perfect for couples"
+   },
+   {
+    "name": "Gili Lagoon Villa",
+    "size_m2": 210,
+    "size_note": "Total area as stated",
+    "private_pool": false,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "West-facing two-level overwater villa with private water hammock and sunset views.",
+    "src": "https://gili-lankanfushi.com/maldives-luxury-resort/gili-lagoon-water-villa/",
+    "count": 5
+   },
+   {
+    "name": "Villa Suite with Pool",
+    "size_m2": 264,
+    "size_note": "Total area as stated",
+    "private_pool": true,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with infinity pool (19 sqm), catamaran nets and rooftop terrace.",
+    "src": "https://gili-lankanfushi.com/maldives-luxury-resort/overwater-villa-suite-with-pool/",
+    "pool_m2": 19
+   },
+   {
+    "name": "Two-Bedroom Villa with Pool",
+    "size_m2": 385,
+    "size_note": "Total area as stated",
+    "private_pool": true,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "East-facing two-bedroom overwater villa with L-shaped pool (32 sqm) and rooftop terrace.",
+    "src": "https://gili-lankanfushi.com/maldives-luxury-resort/two-bedroom-villa-with-pool/",
+    "pool_m2": 32
+   },
+   {
+    "name": "Gili Lagoon Retreat",
+    "size_m2": 369,
+    "size_note": "Total area as stated",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "End-of-jetty retreat with two air-conditioned living rooms, private gym, steam room and access to Three Palm Island.",
+    "src": "https://gili-lankanfushi.com/maldives-luxury-resort/gili-lagoon-retreat/",
+    "pool_note": "No pool listed on official key facts"
+   },
+   {
+    "name": "Residence",
+    "size_m2": 250,
+    "size_note": "Total area as stated",
+    "private_pool": false,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Ocean-facing residence at the end of Jetty 1 with air-conditioned living room; suits families of four.",
+    "src": "https://gili-lankanfushi.com/maldives-luxury-resort/residence/",
+    "count": 2,
+    "occupancy_note": "Large enough for families of four"
+   },
+   {
+    "name": "Residence with Pool",
+    "size_m2": 374,
+    "size_note": "Total area as stated",
+    "private_pool": true,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Residence with oversized infinity pool (24 sqm) and large catamaran net.",
+    "src": "https://gili-lankanfushi.com/maldives-luxury-resort/residence-with-pool/",
+    "pool_m2": 24
+   },
+   {
+    "name": "Gili Lagoon Residence",
+    "size_m2": 250,
+    "size_note": "Total area as stated",
+    "private_pool": false,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Two-floor residence with private water hammock and air-conditioned living room.",
+    "src": "https://gili-lankanfushi.com/maldives-luxury-resort/gili-lagoon-residence/"
+   },
+   {
+    "name": "Sunset Crusoe Residence",
+    "size_m2": 250,
+    "size_note": "Total area as stated",
+    "private_pool": false,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Stand-alone residence a short boat ride from the island; living room converts to second bedroom; own motorised boat or resort pontoon.",
+    "src": "https://gili-lankanfushi.com/maldives-luxury-resort/sunset-crusoe-residence/",
+    "count": 3
+   },
+   {
+    "name": "Crusoe Residence Island View",
+    "size_m2": 250,
+    "size_note": "Total area as stated",
+    "private_pool": false,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Stand-alone boat-access residence with glass floor panels and views to a local island.",
+    "src": "https://gili-lankanfushi.com/maldives-luxury-resort/crusoe-residence-island-view/"
+   },
+   {
+    "name": "The Private Reserve",
+    "size_m2": 1700,
+    "size_note": "Total area as stated",
+    "private_pool": true,
+    "bedrooms": 4,
+    "setting": "overwater",
+    "description": "Multi-level stand-alone overwater villa with infinity pool, spa with sauna/steam, gym, cinema and water slide.",
+    "src": "https://gili-lankanfushi.com/maldives-luxury-resort/the-private-reserve/",
+    "note": "Official site calls it the world's largest stand-alone overwater villa; FAQ calls it a 4-bedroom villa"
+   }
+  ],
+  "villas_note": {
+   "text": "Max occupancy is not stated per villa on official pages; residences have a living room convertible to a second bedroom and suit families of four. Extra beds on request.",
+   "src": "https://gili-lankanfushi.com/maldives-luxury-resort/",
+   "src_faq": "https://gili-lankanfushi.com/faq/"
+  },
+  "restaurants": [
+   {
+    "name": "Kashiveli",
+    "cuisine": "Global/international, night-market concept; plant-based menu",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "Breakfast 7:30-10:30; dinner 19:30-22:30",
+    "setting": "beach, toes-in-sand",
+    "description": "Main restaurant using garden and local produce; dinners rotate global night-market themes.",
+    "src": "https://gili-lankanfushi.com/dine/kashiveli/"
+   },
+   {
+    "name": "By The Sea",
+    "cuisine": "Japanese fusion, teppanyaki",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:30",
+    "setting": "jungle setting with ocean views",
+    "description": "Signature Japanese-fusion restaurant with sushi, sashimi, teppanyaki and a sake list.",
+    "src": "https://gili-lankanfushi.com/dine/by-the-sea/"
+   },
+   {
+    "name": "Overwater Bar (Lava Grill at night)",
+    "cuisine": "Fresh seafood and grill",
+    "meals": [
+     "lunch",
+     "dinner",
+     "drinks"
+    ],
+    "hours": "Lunch 12:30-15:00; dinner 19:30-22:30",
+    "setting": "overwater on stilts",
+    "description": "Overwater bar for light lunches and sunset cocktails; becomes the Lava Grill for dinner.",
+    "src": "https://gili-lankanfushi.com/dine/overwater-bar/"
+   },
+   {
+    "name": "Fini Foni",
+    "cuisine": "Handmade ice cream, popsicles, snacks, cocktails",
+    "meals": [
+     "snacks"
+    ],
+    "setting": "by the pool",
+    "description": "Poolside spot for handmade ice cream and popsicles near the tennis court.",
+    "src": "https://gili-lankanfushi.com/dine/fini-foni/"
+   },
+   {
+    "name": "Underground Wine Cellar",
+    "cuisine": "Wine tastings and pairing dinners",
+    "meals": [
+     "tastings",
+     "wine dinners"
+    ],
+    "setting": "underground cellar",
+    "description": "Cellar with more than 500 wines; wine and chocolate/cheese tastings and pairing dinners.",
+    "src": "https://gili-lankanfushi.com/dine/underground-wine-cellar/"
+   },
+   {
+    "name": "Organic Garden",
+    "cuisine": "Plant-based / garden dining",
+    "meals": [
+     "private dining"
+    ],
+    "setting": "organic garden",
+    "description": "Garden dining amid the crops; plant-based menu of 100+ recipes and vegan cooking classes.",
+    "src": "https://gili-lankanfushi.com/dine/organic-garden/"
+   }
+  ],
+  "transfer": {
+   "types": [
+    "speedboat"
+   ],
+   "duration_min": 30,
+   "notes": "Approximately 20 km from Velana International Airport.",
+   "src": "https://gili-lankanfushi.com/faq/"
+  },
+  "house_reef": {
+   "description": "House reef with a 15-metre drop-off zone; coral walls with small sharks, fish, turtles and rays; guided day and night snorkels with a marine biologist.",
+   "src": "https://gili-lankanfushi.com/experience/snorkelling/"
+  },
+  "dive_centre": {
+   "operator": "Ocean Paradise Dive Centre",
+   "certification": "PADI",
+   "courses": [
+    "PADI Bubble Maker (age 8+)",
+    "PADI Open Water Diver",
+    "PADI Advanced Open Water Diver",
+    "PADI Enriched Air Diver"
+   ],
+   "notes": "Daily boat dives at 8am, 10am and 2pm; Nitrox 32% available; day and night dives.",
+   "nearby_sites": [
+    "Banana Reef",
+    "HP Reef",
+    "Rainbow Reef",
+    "Okobe Thila",
+    "Maagiri",
+    "Manta Point (Lankan Finolhu)",
+    "Nassimo Thila"
+   ],
+   "src": "https://gili-lankanfushi.com/experience/diving/"
+  },
+  "spa_gym": {
+   "spa_name": "Meera Spa",
+   "notes": "Overwater treatment rooms on a secluded bay; Ayurvedic therapy; visiting practitioners.",
+   "gym": "Glass-walled fitness centre",
+   "tennis": "Outdoor tennis court, lessons in partnership with Tipsarevic Luxury Tennis",
+   "yoga": "Complimentary daily sunrise yoga in a seaside champa",
+   "src": "https://gili-lankanfushi.com/wellness/meera-spa/",
+   "src_fitness": "https://gili-lankanfushi.com/wellness/wellbeing/"
+  },
+  "sustainability": [
+   {
+    "programme": "Gili Veshi marine research facility; resident marine biologists since 2012",
+    "src": "https://gili-lankanfushi.com/gili-veshi-environmental-initiatives/"
+   },
+   {
+    "programme": "Coral Lines project (started March 2014), rope-based coral nursery and transplant; resort says it was the first in the Maldives",
+    "src": "https://gili-lankanfushi.com/gili-veshi-environmental-initiatives/"
+   },
+   {
+    "programme": "Data for Manta Trust, Olive Ridley Project and Maldives Whale Shark Research Programme",
+    "src": "https://gili-lankanfushi.com/gili-veshi-environmental-initiatives/"
+   },
+   {
+    "programme": "EarthCheck Gold Benchmarked property",
+    "src": "https://gili-lankanfushi.com/gili-veshi-environmental-initiatives/"
+   },
+   {
+    "programme": "Project AWARE reef clean-ups with the dive centre",
+    "src": "https://gili-lankanfushi.com/gili-veshi-environmental-initiatives/"
+   },
+   {
+    "programme": "Protect Maldives Seagrass pledge (2019)",
+    "src": "https://gili-lankanfushi.com/about-us/"
+   },
+   {
+    "programme": "Own desalination plant for still and sparkling water; refillable earthenware toiletry containers; organic garden and pole-caught seafood",
+    "src": "https://gili-lankanfushi.com/about-us/"
+   }
+  ],
+  "totals": {
+   "villas": 45,
+   "villas_note": "'45 villas and residences'",
+   "atoll": "North Malé Atoll",
+   "src": "https://gili-lankanfushi.com/",
+   "src_alt": "https://gili-lankanfushi.com/plan-your-visit/"
+  }
+ }
+}

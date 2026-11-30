@@ -10,6 +10,11 @@ def _batches():
         h, _, body = part.partition("\n")
         m = re.match(r"Batch (\d+)", h)
         d = re.search(r"(\d{4}-\d{2}-\d{2})", h)
+        if not d:  # "## Batch 19 (30-nov, evening)" style headings
+            dm = re.search(r"\b(\d{1,2})-(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w*\b(?:-(\d{4}))?", h, re.I)
+            if dm:
+                mo = "jan feb mar apr may jun jul aug sep oct nov dec".split().index(dm.group(2).lower()[:3]) + 1
+                d = re.match(r"(.*)", f"{dm.group(3) or 2026}-{mo:02d}-{int(dm.group(1)):02d}")
         theme = re.search(r"^Theme: ([^\n]*)", body, re.M)
         th = theme.group(1) if theme else ""
         audit = ""
@@ -17,7 +22,10 @@ def _batches():
             a = re.search(r"Audit[^:]*?(?:found)?:\s*(.*)", th)
             audit = a.group(1) if a else ""
             th = re.split(r"\.\s*Audit", th)[0]
-        bullets = [b.strip() for b in re.findall(r"^- (.+)$", body, re.M)]
+        bullets = [b.strip() for b in re.findall(r"^(?:- |\d+\. )(.+)$", body, re.M)]
+        if not th:
+            tm = re.search(r"roadmap items? ([\d, ]+)", h)
+            th = ("Roadmap items " + tm.group(1).strip()) if tm else ""
         out.append(dict(n=int(m.group(1)) if m else None, title=h.strip(), date=d.group(1) if d else "", theme=(lambda t: t[:1].upper() + t[1:])(th.strip().rstrip(".")), audit=audit.strip(), bullets=bullets))
     return out[::-1]
 BATCHES = _batches()

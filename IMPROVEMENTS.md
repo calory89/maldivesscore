@@ -621,3 +621,18 @@ Other page types:
 7. Maldives Expert: a "Share this answer" link (/expert/?q=), voice input (mic button), and the retrieve.js import is versioned (assets have a 1-year immutable cache). Permissions-Policy now allows the microphone on our own origin.
 8. The 404 page links to the Maldives Expert.
 9. Nav buttons no longer wrap at 1366 px.
+
+## Batch 20 (30-nov, night): roadmap items 8, 11, 12, 13, 14, 16, 17, 18, 20, 28 (partly) + 4, 6, 7 prepared for Carlos
+1. Build fix: the public update log crashed the build on the Batch 19 heading ("30-nov" date, numbered list). The parser now reads both date styles and numbered lists.
+2. New `facts.json`: official-source facts for the top 8 resorts (Four Seasons Landaa Giraavaru, Soneva Fushi, Soneva Jani, JOALI Maldives, Velaa, Six Senses Laamu, Waldorf Astoria Ithaafushi, Gili Lankanfushi), researched on the resorts' own websites and press sites. Every object has its source URL; prices are stripped by rule.
+3. Villa sub-pages: every category with size (m²), private pool, bedrooms, setting and occupancy as published (109 categories), plus a "What each villa is like" list. On mobile the table turns into cards.
+4. "Which villa to book" verdict on villa pages: entry pool villa, cheapest overwater, most beach space, smallest multi-bedroom — worked out from the official sizes.
+5. Restaurant sub-pages: 74 venues with cuisine, meals or hours, setting and dress code; official meal plans where the resort publishes them.
+6. Getting-there, reef & diving, kids, spa & gym and facilities sub-pages: official transfer rules (daylight seaplanes, luggage), house reef, dive centre (operator, PADI, courses, named sites), kids club ages/hours/free/teen/babysitting, spa/gym/tennis/padel/golf, key facts and sustainability programmes — each block with its sources and "checked" date.
+7. FAQ sub-pages get up to 13 new fact-based answers per resort (villa sizes, pools, meal plans, kids-club ages, dive operator, cuisines, overwater dining, dress code, multi-bedroom villas, spa, sports, sustainability). Indexable sub-pages: 0 → 19 of 819 (they pass 600 words of resort facts).
+8. Resort pages: new "Official facts at a glance" box linking to each sub-page.
+9. New open data section /data/: Maldives resort transfer-time table and house reef ranking, all 63 resorts, CSV downloads, CC BY 4.0, Dataset schema, suggested citation. Linked from the footer, atoll pages, month pages and the seaplane, near-airport, how-to-choose, house-reef and diving guides.
+10. Atoll pages: "transfer and house reef" table for that atoll. Month pages: "Plan with our data" box with an Expert link for that month. Villa-types guide links every official villa table.
+11. vs pages: "Official facts side by side" (villa count, sizes, pools, venues, kids club, dive centre) when both resorts have official facts.
+12. Maldives Expert: the new facts flow into kb.json (`of` field), are searched by retrieve.js and passed to the AI as "Official facts (resort website)"; new suggestion "How big are the villas at JOALI Maldives?". Fixed a 59 px sideways scroll on /expert/ at 390 px.
+13. docs/NEEDS-CARLOS.md: domain-move plan with the ready 301 middleware, Bing steps, the 20 URLs to submit in Search Console, outreach email and forum drafts (not sent), author-page decision.

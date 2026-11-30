@@ -5,6 +5,7 @@ and our own scores. Nothing is invented: when a fact is missing, the page says s
 Usage from build.py: import hotelpages; hotelpages.build_all(sys.modules[__name__])
 """
 import json, math, re, os
+import factpages as FP
 
 BD = json.load(open("booking_details.json")) if os.path.exists("booking_details.json") else {}
 TV = json.load(open("trivago.json")) if os.path.exists("trivago.json") else {}
@@ -140,7 +141,7 @@ def build_all(B):
         body = (f'<div class="panel"><h2>Every villa category at {n}</h2>'
                 + (f'<p><b>{d["villa_count"]} villas</b> in total across {len(vs)} categories.</p>' if d.get("villa_count") else f'<p>{len(vs)} villa categories, by their official names:</p>' if vs else '<p>We could not confirm the villa list from official sources yet.</p>')
                 + ('<table class="cmptable"><thead><tr><th scope="col">#</th><th scope="col">Villa category</th><th scope="col">Setting</th></tr></thead><tbody>' + "".join(f'<tr><td>{i+1}</td><th scope="row">{E(v)}</th><td>{"Overwater / lagoon" if v in wv else "Beach or island"}</td></tr>' for i, v in enumerate(vs)) + '</tbody></table>' if vs else "")
-                + f'<p class="muted">Villas score: <b>{r["s"]["villas"]}/10</b> (size, privacy, pools and design).</p></div>'
+                + f'<p class="muted">Villas score: <b>{r["s"]["villas"]}/10</b> (size, privacy, pools and design).</p></div>' + FP.villas(r)
                 + f'<div class="panel"><h2>Overwater or beach?</h2><p>{n} has <b>{len(wv)}</b> overwater or lagoon categor{"y" if len(wv)==1 else "ies"} and <b>{len(vs)-len(wv)}</b> on the beach or island.'
                 + (" Overwater villas give you the lagoon from your deck; beach villas usually give more space and easy shade." if vs else "") + f' Read <a href="/blog/maldives-villa-types-explained/">villa types explained</a> and <a href="/best/overwater/">the best overwater villas</a>.</p></div>'
                 + f'<div class="panel"><h2>How it compares on villas</h2>{B.rank_table(sorted([r] + [x for x, _ in nb[:4]], key=lambda x: -x["s"]["villas"]), "villas", where="sub-villas-table")}</div>')
@@ -153,7 +154,7 @@ def build_all(B):
         ai = B.AI_PLANS.get(r["slug"])
         body = (f'<div class="panel"><h2>Restaurants & bars at {n}</h2><p>{E(r["dining"])}</p>'
                 + ('<table class="cmptable"><thead><tr><th scope="col">Venue</th><th scope="col">Cuisine / style</th></tr></thead><tbody>' + "".join(f'<tr><th scope="row">{E(x["name"])}</th><td>{E(x.get("style") or "")}</td></tr>' for x in rs) + '</tbody></table>' if rs else '<p>We could not confirm the venue list from official sources yet.</p>')
-                + f'<p class="muted">Dining score: <b>{r["s"]["dining"]}/10</b>. {len(rs)} venues confirmed.</p></div>'
+                + f'<p class="muted">Dining score: <b>{r["s"]["dining"]}/10</b>. {len(rs)} venues confirmed.</p></div>' + FP.restaurants(r)
                 + (f'<div class="panel"><h2>🍹 All-inclusive plan</h2><p><b>{E(ai["plan"])}</b></p>{ul(ai["inc"])}<p><a href="{ai["src"]}" rel="nofollow noopener" target="_blank">Resort source</a> · <a href="/blog/all-inclusive-maldives-resorts-guide/">How plans compare</a></p></div>' if ai else "")
                 + (f'<div class="panel"><h2>🌊 Undersea dining</h2><p>{n} is one of the resorts in our <a href="/blog/underwater-maldives-undersea-restaurants-spas/">undersea restaurants &amp; spas guide</a>.</p></div>' if r["slug"] in B.UNDER else "")
                 + f'<div class="panel"><h2>Food compared with nearby resorts</h2>{B.rank_table(sorted([r] + [x for x, _ in nb[:4]], key=lambda x: -x["s"]["dining"]), "dining", where="sub-dining-table")}<p><a href="/best/food/">Best Maldives resorts for food lovers →</a></p></div>')
@@ -163,7 +164,7 @@ def build_all(B):
 
         # 3 spa-gym
         wel = [f for g, items in fac_groups(r) if g == "Wellness & fitness" for f in items]
-        body = (f'<div class="panel"><h2>Spa, gym & wellness</h2><p>{E(d.get("spa_gym") or "")} {E(r["gym"])}</p><p class="muted">Gym & wellness score: <b>{r["s"]["fitness"]}/10</b>.</p></div>'
+        body = (f'<div class="panel"><h2>Spa, gym & wellness</h2><p>{E(d.get("spa_gym") or "")} {E(r["gym"])}</p><p class="muted">Gym & wellness score: <b>{r["s"]["fitness"]}/10</b>.</p></div>' + FP.spa(r)
                 + (f'<div class="panel"><h2>Wellness facilities listed</h2><div class="vtags">{"".join(f"<span>{E(x)}</span>" for x in wel)}</div><p class="muted">From the resort&#39;s Booking.com listing.</p></div>' if wel else "")
                 + f'<div class="panel"><h2>Gym & wellness compared</h2>{B.rank_table(sorted([r] + [x for x, _ in nb[:4]], key=lambda x: -x["s"]["fitness"]), "fitness", where="sub-gym-table")}<p><a href="/best/gym-wellness/">Best Maldives resorts for gym &amp; wellness →</a></p></div>')
         faq = [(f"Does {r['name']} have a gym?", "Yes — " + E(r["gym"]) if has_fac(r, "fitness") or "gym" in r["gym"].lower() else E(r["gym"])),
@@ -173,7 +174,7 @@ def build_all(B):
 
         # 4 kids
         kc = d.get("kids_club"); kidf = [f for g, items in fac_groups(r) if g == "Kids" for f in items]
-        body = (f'<div class="panel"><h2>Families at {n}</h2><p><b>Kids&#39; club:</b> {E(kc) if kc else ("Adults-only resort." if r["adults"] else "Not confirmed from official sources.")}</p><p><b>Family score:</b> {r["s"]["family"]}/10. <b>Best for:</b> {E(r["best"])}. <b>Skip if:</b> {E(r["notfor"])}.</p></div>'
+        body = (f'<div class="panel"><h2>Families at {n}</h2><p><b>Kids&#39; club:</b> {E(kc) if kc else ("Adults-only resort." if r["adults"] else "Not confirmed from official sources.")}</p><p><b>Family score:</b> {r["s"]["family"]}/10. <b>Best for:</b> {E(r["best"])}. <b>Skip if:</b> {E(r["notfor"])}.</p></div>' + FP.kids(r)
                 + (f'<div class="panel"><h2>Child policies & beds</h2>{ul(pol["beds"])}<p class="muted">Minimum check-in age: {pol["age"] or "not stated"}. From the Booking.com listing — prices for extra beds vary by villa and season.</p></div>' if pol["beds"] else "")
                 + (f'<div class="panel"><h2>Kids&#39; facilities listed</h2><div class="vtags">{"".join(f"<span>{E(x)}</span>" for x in kidf)}</div></div>' if kidf else "")
                 + f'<div class="panel"><h2>Family score compared</h2>{B.rank_table(sorted([r] + [x for x, _ in nb[:4]], key=lambda x: -x["s"]["family"]), "family", where="sub-kids-table")}<p><a href="/best/families/">Best family resorts</a> · <a href="/blog/maldives-with-kids/">Maldives with kids guide</a></p></div>')
@@ -182,7 +183,7 @@ def build_all(B):
 
         # 5 reef & diving
         hr = d.get("house_reef")
-        body = (f'<div class="panel"><h2>House reef</h2><p>{E(hr) if hr else "We could not confirm house-reef details from official sources — ask the resort about snorkelling trips."}</p>{B.resort_water(r)}<p class="muted">Reef & snorkel score: <b>{r["s"]["reef"]}/10</b>.</p></div>'
+        body = (f'<div class="panel"><h2>House reef</h2><p>{E(hr) if hr else "We could not confirm house-reef details from official sources — ask the resort about snorkelling trips."}</p>{B.resort_water(r)}<p class="muted">Reef & snorkel score: <b>{r["s"]["reef"]}/10</b>.</p></div>' + FP.reef(r)
                 + f'<div class="panel"><h2>Dive sites in {E(r["atoll"])} Atoll</h2>{B.dive_sites_table([r["atoll"]], "Named dive sites in " + E(r["atoll"]))}</div>'
                 + f'<div class="panel"><h2>Water conditions by month</h2>{B.month_strip(r)}</div>'
                 + f'<div class="panel"><h2>Reefs compared nearby</h2>{B.rank_table(sorted([r] + [x for x, _ in nb[:4]], key=lambda x: -x["s"]["reef"]), "reef", where="sub-reef-table")}<p><a href="/best/snorkelling/">Best for snorkelling</a> · <a href="/best/diving/">Best for diving</a> · <a href="/blog/scuba-diving-maldives-guide/">Diving guide</a></p></div>')
@@ -194,7 +195,7 @@ def build_all(B):
         body = (f'<div class="panel"><h2>From Malé to {n}</h2><dl class="kv"><dt>Transfer</dt><dd>{E(r["transfer"])}</dd><dt>Time</dt><dd>~{r["mins"]} min</dd>'
                 + (f'<dt>Straight-line distance</dt><dd>{dist:.0f} km from Velana International Airport</dd>' if dist else "")
                 + f'<dt>Late arrivals</dt><dd>{"Usually fine" if ok else "Plan ahead"}</dd></dl><p>{E(B.transfer_txt(r))}</p><p>{E(why)}</p>'
-                + (ul(r["extra"]) if r.get("extra") else "") + '</div>'
+                + (ul(r["extra"]) if r.get("extra") else "") + '</div>' + FP.transfer(r)
                 + f'<div class="panel"><h2>Seaplane or speedboat?</h2><p>Read our <a href="/blog/seaplane-vs-speedboat/">seaplane vs speedboat guide</a> and the <a href="/best/no-seaplane/">best resorts with no seaplane</a>.</p></div>')
         faq = [(f"How long is the transfer to {r['name']}?", f"About {r['mins']} minutes by {r['transfer'].lower()}."), (f"Can I arrive at night at {r['name']}?", E(why))]
         urls.append(shell(r, "getting-there", f"How to Get to {r['name']}: Transfer Time & Tips", f"Transfer type, time and distance from Malé airport to {r['name']}, plus late-arrival rules.", f"Getting to {n}", body, faq))
@@ -220,7 +221,7 @@ def build_all(B):
         fh = "".join(f'<div class="panel"><h2>{E(gname)}</h2><div class="vtags">{"".join(f"<span>{E(x)}</span>" for x in items)}</div></div>' for gname, items in groups)
         prow = [("Check-in from", pol["ci"]), ("Check-out by", pol["co"]), ("Minimum check-in age", pol["age"]), ("Pets", {"no": "Not allowed", "yes": "Allowed", "upon_request": "On request"}.get(pol["pets"], pol["pets"]) if pol["pets"] else None)]
         ptab = '<dl class="kv">' + "".join(f"<dt>{a}</dt><dd>{E(str(b))}</dd>" for a, b in prow if b) + '</dl>'
-        body = (f'<div class="panel"><h2>Key policies</h2>{ptab if any(b for _, b in prow) else "<p>Policies not available from Booking.com for this resort — check with the resort.</p>"}'
+        body = (FP.sustain(r) + f'<div class="panel"><h2>Key policies</h2>{ptab if any(b for _, b in prow) else "<p>Policies not available from Booking.com for this resort — check with the resort.</p>"}'
                 + (ul(pol["beds"]) if pol["beds"] else "") + '</div>' + (fh or '<div class="panel"><p>No facilities list available for this resort yet.</p></div>')
                 + '<p class="muted">Facilities and policies from the resort&#39;s Booking.com listing; they can change — confirm before booking.</p>')
         nf = sum(len(i) for _, i in groups)
@@ -281,6 +282,7 @@ def build_all(B):
             (f"What is the minimum check-in age?", f"{pol['age']}." if pol["age"] else "Not stated."),
             (f"Who is it best for?", E(r["best"])),
             (f"Who should skip it?", E(r["notfor"])),
+            *FP.faq(r),
             (f"What are the closest alternatives?", ", ".join(f'<a href="/resorts/{x["slug"]}/">{E(x["name"])}</a>' for x in B.nearest3(r)) + "."),
         ]
         body = f'<div class="panel"><h2>{len(big)} answers about {n}</h2><p class="muted">Short, factual answers. Each one links to the page with the detail.</p><div class="tocs">' + " · ".join(f'<a href="/resorts/{r["slug"]}/{s}/">{e} {l}</a>' for s, l, e in PAGES if s != "faq") + '</div></div>'

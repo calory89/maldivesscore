@@ -2,6 +2,7 @@
 # Build step: writes dist/expert/kb.json (the knowledge base the /api/ask function and the
 # browser fallback both use) and the /expert/ page. The answering happens in functions/api/ask.js
 # (Cloudflare Pages Function + Workers AI); if AI is unavailable the browser answers from kb.json.
+import factpages as FP
 import json, re
 import hotelpages as HP
 
@@ -12,6 +13,7 @@ SUGGEST = [
     "Best family resort with a kids' club and a short transfer?",
     "Is November a good month to go?",
     "Soneva Jani or Gili Lankanfushi?",
+    "How big are the villas at JOALI Maldives?",
     "Mejor resort todo incluido para ir con niños",
     "All-inclusive resorts with overwater villas",
 ]
@@ -39,7 +41,7 @@ def build(B):
             kc=d.get("kids_club"), reef=d.get("house_reef"), spa=d.get("spa_gym"), pros=d.get("pros") or [], cons=d.get("cons") or [],
             gs=bk.get("score") or tv.get("score"), gr=bk.get("reviews") or tv.get("reviews"),
             bm=B.best_months(r), ci=pol["ci"], co=pol["co"], kids=pol["beds"], age=pol["age"],
-            km=round(HP.km(c, (4.1918, 73.5291))) if c else None, ai=(B.AI_PLANS.get(r["slug"]) or {}).get("plan"),
+            km=round(HP.km(c, (4.1918, 73.5291))) if c else None, of=" | ".join(f"{t}: {x}" for t, u, x in FP.kb_chunks(r)), ai=(B.AI_PLANS.get(r["slug"]) or {}).get("plan"),
         ))
     guides = [dict(k="g", n=p["title"], u=f"/blog/{p['slug']}/", d=p["desc"],
                    t=p["takeaways"] if isinstance(p.get("takeaways"), list) else []) for p in B.POSTS]

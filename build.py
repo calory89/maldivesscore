@@ -185,7 +185,7 @@ def foot():
     return f'''</main><footer><div class="wrap"><div class="cols"><div><a class="logo" href="/" style="color:#fff;opacity:1"><span class="dot"><i style="background:var(--navy);color:#fff">92</i></span><span>Maldives<b>Score</b></span></a><p style="max-width:340px;opacity:.75">The independent, data-driven ranking of Maldives resorts. One score. No fluff. Pick the right island in minutes.</p>
 <p class="follow"><a href="/blog/feed.xml">📰 RSS feed of new guides</a><a href="/updates/">🛠 Public update log</a><a href="/updates/feed.xml">🔔 Updates feed</a><a href="/accessibility/">♿ Accessibility</a></p></div>
 <div><h2 class="fh">Rankings</h2><a href="/#resorts">All resorts</a><a href="/best/honeymoon/">Honeymoon</a><a href="/best/families/">Families</a><a href="/best/snorkelling/">Snorkelling</a><a href="/best/diving/">Diving & marine life</a><a href="/best/overwater/">Overwater villas</a><a href="/best/value/">Best value</a><a href="/best/">All rankings →</a></div>
-<div><h2 class="fh">Plan</h2><a href="/expert/">🏝️ Ask the Maldives Expert (free)</a><a href="/when-to-go/">Month-by-month planner</a><a href="/atolls/">Atoll map</a><a href="/vs/">Resort vs resort</a><a href="/blog/seaplane-vs-speedboat/">Seaplane vs speedboat</a><a href="/blog/maldives-on-a-budget/">Maldives on a budget</a><a href="/compare/">Compare resorts</a></div>
+<div><h2 class="fh">Plan</h2><a href="/expert/">🏝️ Ask the Maldives Expert (free)</a><a href="/when-to-go/">Month-by-month planner</a><a href="/atolls/">Atoll map</a><a href="/vs/">Resort vs resort</a><a href="/blog/seaplane-vs-speedboat/">Seaplane vs speedboat</a><a href="/blog/maldives-on-a-budget/">Maldives on a budget</a><a href="/compare/">Compare resorts</a><a href="/data/">📊 Open data (CSV)</a></div>
 <div><h2 class="fh">MaldivesScore</h2><a href="/methodology/">How we score</a><a href="/about/">About us</a><a href="/editorial-standards/">Editorial standards</a><a href="/corrections/">Corrections</a><a href="/updates/">What&#39;s new</a><a href="/methodology/#money">How we make money</a><a href="/accessibility/">Accessibility</a></div></div>
 <p class="ftrust" aria-label="Our promises"><span>✓ Same method for every resort</span><span>✓ No paid placements</span><span>✓ Facts traced to official sources</span><span>✓ Corrections logged in public</span></p>
 <p class="fpop"><b>Popular searches:</b> {" ".join(f'<a href="/search/?q={_q(p)}">{E(p)}</a>' for p in POPULAR[:8])}</p><p class="fmonths"><b>The Maldives by month:</b> {" ".join(f'<a href="/when-to-go/{m[0].lower()}/">{m[0][:3]}</a>' for m in MONTHS)}</p>
@@ -196,6 +196,25 @@ def foot():
 <div class="modal" id="quiz"><div class="dialog" role="dialog" aria-modal="true" aria-label="Find my resort quiz" tabindex="-1"><button class="x" aria-label="Close">×</button><div class="qbody"></div></div></div>
 <script src="/assets/app.js?v={V}" defer></script><script type="module" src="/assets/expert.js?v={V}"></script></body></html>'''
 
+# ---------- Batch 20: open-data hooks on atoll, month and guide pages ----------
+def atoll_data(a):
+    rs = sorted([r for r in RESORTS if r["atoll"] == a], key=lambda r: (-r["s"]["reef"], r["mins"]))
+    if not rs: return ""
+    rows = "".join(f'<tr><th scope="row"><a href="/resorts/{r["slug"]}/">{E(r["name"])}</a></th><td>{E(r["transfer"])}, ~{r["mins"]} min</td><td>{r["s"]["reef"]}/10</td></tr>' for r in rs)
+    return f'<div class="panel" id="adata"><h2>📊 {E(a)} resorts: transfer and house reef</h2><table class="cmptable"><thead><tr><th scope="col">Resort</th><th scope="col">From Malé</th><th scope="col">Reef score</th></tr></thead><tbody>{rows}</tbody></table><p class="muted">All {len(RESORTS)} resorts: <a href="/data/transfer-times/">transfer-time table</a> · <a href="/data/house-reef-ranking/">house reef ranking</a> (free CSV).</p></div>'
+def month_data(i):
+    m = MONTHS[i][0]
+    return f'<div class="wrap"><div class="panel" style="margin:0 0 28px"><h2>Plan {E(m)} with our data</h2><p>Seaplanes fly in daylight only, so check your landing time against the <a href="/data/transfer-times/">transfer-time table</a>; for snorkelling, start with the <a href="/data/house-reef-ranking/">house reef ranking</a>. Or ask the <a href="/expert/?q={_q("Is " + m + " a good month to go?")}">Maldives Expert about {E(m)}</a>.</p></div></div>'
+GUIDE_DATA = {"seaplane-vs-speedboat": "transfer-times", "maldives-resorts-near-male-airport": "transfer-times", "best-house-reefs-maldives": "house-reef-ranking", "scuba-diving-maldives-guide": "house-reef-ranking", "how-to-choose-a-maldives-resort": "transfer-times", "maldives-villa-types-explained": None}
+def guide_data(p):
+    if p["slug"] not in GUIDE_DATA: return ""
+    k = GUIDE_DATA[p["slug"]]
+    if k is None:
+        import factpages as _FP
+        ls = [r for r in RESORTS if _FP.get(r["slug"]).get("villas")]
+        return '<div class="wrap"><div class="panel" style="margin:0 0 28px"><h2>Villa sizes from official sources</h2><p>Every villa category with its size, pool and occupancy: ' + " · ".join(f'<a href="/resorts/{r["slug"]}/villas/">{E(r["name"])}</a>' for r in ls) + '.</p></div></div>'
+    lab = {"transfer-times": "Maldives resort transfer-time table", "house-reef-ranking": "Maldives house reef ranking"}[k]
+    return f'<div class="wrap"><div class="panel" style="margin:0 0 28px"><h2>📊 Open data: {lab}</h2><p>All {len(RESORTS)} resorts in one table, free to download and cite (CSV, CC BY 4.0): <a href="/data/{k}/">{lab} →</a></p></div></div>'
 import underwater as UWG
 UNDER = {r["slug"] for r, _ in UWG.undersea_restaurants(RESORTS)} | {"huvafen-fushi", "kudadoo-private-island"}  # Batch 15
 # ===== Batch 16: the ocean series — diving, snorkelling, surf, local islands, mantas & whale sharks =====
@@ -1971,20 +1990,22 @@ def build():
         tabs = '<nav class="rtabs" aria-label="' + E(r["name"]) + ' pages"><a href="/resorts/' + r["slug"] + '/" aria-current=page>Overview</a>' + "".join(f'<a href="/resorts/{r["slug"]}/{s_}/">{e_} {l_}</a>' for s_, l_, e_ in hotelpages.PAGES) + '</nav>'
         page = detail(r)
         page = page.replace('<div class="wrap"><div class="dgrid">', '<div class="wrap">' + tabs + '<div class="dgrid">', 1)
+        import factpages as _FP; page = page.replace('<div class="panel" id="villas">', _FP.glance(r) + '<div class="panel" id="villas">', 1)  # Batch 20
         write(f"/resorts/{r['slug']}/", page)
     SUBURLS = hotelpages.build_all(sys.modules[__name__])
     for b in BESTS: write(f"/best/{b['slug']}/", best_page(b))
     write("/best/", best_index())
     write("/compare/", compare())
     write("/blog/", blog_index())
-    for p in POSTS: write(f"/blog/{p['slug']}/", blog_post(p))
+    for p in POSTS: write(f"/blog/{p['slug']}/", blog_post(p).replace('</main><footer>', guide_data(p) + '</main><footer>', 1))  # Batch 20
     pairs = vs_pairs()
-    for k,(a,b) in pairs.items(): write(f"/vs/{k}/", vs_page(a,b))
+    import factpages as _FP
+    for k,(a,b) in pairs.items(): write(f"/vs/{k}/", vs_page(a,b).replace('<div class="panel vsq">', _FP.vs_rows(a, b) + '<div class="panel vsq">', 1))  # Batch 20: official facts row
     write("/vs/", vs_index(pairs))
     write("/atolls/", atolls_index())
-    for a in ATOLLS: write(f"/atolls/{aslug(a)}/", atoll_page(a))
+    for a in ATOLLS: write(f"/atolls/{aslug(a)}/", atoll_page(a).replace('<div class="panel" id="facts">', atoll_data(a) + '<div class="panel" id="facts">', 1))  # Batch 20
     write("/when-to-go/", when_page())
-    for i in range(12): write(murl(i), month_page(i))
+    for i in range(12): write(murl(i), month_page(i).replace('<div class="panel" id="months">', '<div class="panel" id="months">', 1).replace('</main><footer>', month_data(i) + '</main><footer>', 1))  # Batch 20
     write("/methodology/", methodology())
     write("/shortlist/", shortlist_page())
     write("/about/", about())
@@ -1993,6 +2014,7 @@ def build():
     write("404.html", notfound())
     write("/search/", search_page())
     import expert; XURLS = expert.build(sys.modules[__name__])  # 30-nov: Maldives Expert (free AI guide)
+    import datapages; XURLS += datapages.build(sys.modules[__name__])  # Batch 20: open data assets
     urls = ["/", "/best/", "/compare/", "/blog/", "/methodology/", "/about/", "/accessibility/", "/updates/", "/corrections/", "/editorial-standards/", "/atolls/", "/vs/", "/when-to-go/"] + [murl(i) for i in range(12)] + [f"/atolls/{aslug(a)}/" for a in ATOLLS] + [f"/vs/{k}/" for k in pairs] + [f"/resorts/{r['slug']}/" for r in RESORTS] + [f"/best/{b['slug']}/" for b in BESTS] + [f"/blog/{p['slug']}/" for p in POSTS] + XURLS + SUBURLS
     def imgs_for(u):
         ma = re.match(r"^/atolls/([^/]+)/$", u); mb = re.match(r"^/best/([^/]+)/$", u)
@@ -2018,7 +2040,7 @@ def build():
     json.dump(LM, open("lastmod.json", "w"), indent=0, sort_keys=True)
     def grp(u):
         if u.startswith("/resorts/"): return "resorts" if u.count("/") == 3 else "resort-pages"
-        for p, g in (("/blog/", "guides"), ("/best/", "rankings"), ("/atolls/", "atolls"), ("/when-to-go/", "months"), ("/vs/", "comparisons")):
+        for p, g in (("/blog/", "guides"), ("/best/", "rankings"), ("/atolls/", "atolls"), ("/when-to-go/", "months"), ("/vs/", "comparisons"), ("/data/", "data")):
             if u.startswith(p): return g
         return "pages"
     groups = {}
