@@ -386,3 +386,37 @@ Other page types:
 - Search: all 12 month pages are searchable (e.g. "june rain", "december")
 - Sitemap: 12 month pages with Booking.com image entries; footer: "The Maldives by month" links on every page
 - Performance: resort illustration SVGs rewritten as one path per layer — about 41% smaller (home HTML 340 KB → 320 KB)
+
+## Batch 13 — 2026-11-30
+Theme: Conversion. Audit (1366 + 390 px, every page type, no JS errors, no horizontal scroll, no direct Booking.com links) found: every "Check prices" button opened Booking.com without dates, so travellers landed on a page with no prices; no way to remember dates across pages; no price guidance beyond a $$$ band; no help comparing tax-inclusive totals; saved (♥) resorts had nowhere to live; the compare tool had no price CTA once you scrolled; methodology had no next step and the site never explained how it makes money near the buttons. Tax facts re-checked against KPMG/MIRA reporting: T-GST 17% since 1 Jul 2025, green tax US$12 per guest per night at resorts since 1 Jan 2025 (under-twos exempt), 10% service charge at most resorts. No prices, discounts or deals were invented.
+Theme (conversion):
+- Trip dates remembered on the device (check-in, check-out, adults, children) and passed to Booking.com on every CJ "Check prices" link sitewide — including links created later by the lightbox, compare tool and shortlist (checkin/checkout/group_adults/group_children/no_rooms inside the CJ url parameter; sid tracking unchanged)
+- Resort pages: "Check availability" box in the sidebar replaces the single button — live summary ("6 Mar – 13 Mar · 7 nights · 2 adults") and a dated CTA label
+- Resort pages on phones: the same availability box inside the main column (the sidebar sits far below on mobile)
+- Resort sticky price bar: "📅 Add dates" chip that shows the chosen dates and jumps to the date picker
+- Resort pages: "What will you really pay?" true-cost calculator — room, 10% service charge, 17% T-GST, US$12 green tax per guest per night, total and per night; reverse mode for tax-inclusive prices; pre-filled with the saved nights and guests; sourced
+- The same calculator in the budget guide and the all-inclusive guide (#cost), linked from the home page and search
+- Resort pages: "💰 Price guide" panel — price band with the count of resorts in each band, value rank within its band, the two cheapest months to check (with its rank in those months) and a tax reminder
+- Resort pages: "Similar feel for less" — the strongest lower-band alternative with shared traits, with its own CJ button (sid price-alt)
+- Resort FAQ: "How much does <resort> cost?" (in FAQ schema) — band, value score, taxes and cheapest months, no invented prices
+- Month pages: every Check prices link opens a real 7-night stay in that month (next occurrence, from the first Saturday after the 8th, 2 adults), with a visible notice; the user's own dates never override a month page's dates
+- When-to-go hub: new "The cheapest months, ranked" table with the best-value resort each month and a dated "check a week" button
+- Home: "Value radar — best value right now, no fake deals": best-value resort per price band with photo and CTA, cheapest-month chips, calculator link and a search-every-resort date box
+- New /shortlist/ page: every ♥ saved resort with photo, scores, transfer and a dated CTA; compare my top 3, share link (?s=), import a shared list, print, clear; empty state with the top 6 (noindex)
+- Header: ♥ shortlist link with a live count on every page
+- Compare tool: sticky price bar with a CTA for each resort being compared (colour-keyed to the radar)
+- vs pages: "Check both for your dates" box with one button per resort
+- Atoll pages: dated "Check dates at the top <atoll> resorts" box with the two best-placed resorts
+- Best-for and atoll pages: "💰 Price check" strip — price-band mix and the strongest pick in the cheapest band, with CTA
+- Affiliate disclosure under every availability box ("free to check · you pay the same price · we may earn a commission") and a new "How we make money" section on the methodology page
+Other page types:
+- Resort pages: "Facts checked <month> against N official sources" line in the hero (quality-bar last-updated date)
+- Best-for pages: "How much do the top 10 resorts for <trip> cost?" FAQ (in FAQ schema)
+- Atoll pages: "How much do <atoll> resorts cost?" FAQ (in FAQ schema)
+- Guides: "Ready to check dates?" box at the end of every guide, pointing at the guide's top pick (or a Maldives-wide search)
+- Blog index: "Know your dates? Search every Maldives resort" box under the featured guide
+- Methodology: "Your next step" block (top 3 with CTAs, ranking, quiz, compare) — it was the only page with no next step
+- About: "How the site is funded" section with links to the policy, ranking and shortlist
+- Home FAQ: "How much does a Maldives resort cost?" (in FAQ schema) with the tax stack and calculator link
+- 404: link to the shortlist; search: shortlist and calculator are searchable ("green tax", "how much")
+- Mobile: header fits at 390 px with the new heart (tighter gap, Quiz button no longer wraps); new tables and boxes have scoped headers, captions, 44 px touch targets, visible focus rings and aria-live summaries; print styles for the shortlist hide tools and bars

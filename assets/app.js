@@ -4,7 +4,7 @@ const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelecto
 const b=$('.burger');if(b)b.onclick=()=>{const o=$('.nav nav').classList.toggle('open');b.setAttribute('aria-expanded',o)};
 // favourites
 let favs=[];try{favs=JSON.parse(localStorage.getItem('ms_fav')||'[]')}catch(e){}
-function syncFav(){$$('[data-fav]').forEach(x=>x.setAttribute('aria-pressed',favs.includes(x.dataset.fav)));try{localStorage.setItem('ms_fav',JSON.stringify(favs))}catch(e){}}
+function syncFav(){$$('[data-fav]').forEach(x=>x.setAttribute('aria-pressed',favs.includes(x.dataset.fav)));$$('[data-slc]').forEach(x=>x.textContent=favs.length||'');try{localStorage.setItem('ms_fav',JSON.stringify(favs))}catch(e){}}
 $$('[data-fav]').forEach(x=>x.onclick=e=>{e.preventDefault();const k=x.dataset.fav;favs=favs.includes(k)?favs.filter(f=>f!==k):[...favs,k];syncFav();alertMini(favs.includes(k)?'Saved ♥':'Removed from saved');if(window.__apply)window.__apply()});
 syncFav();
 // share
@@ -239,3 +239,38 @@ document.querySelectorAll('table.rankt').forEach(tb=>{const body=tb.tBodies[0];i
 // Batch 11: guide ToC active section + sticky guide price bar
 (()=>{const links=[...document.querySelectorAll('.gside .toc a')];if(links.length&&'IntersectionObserver' in window){const m=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.remove('on'));const a=m.get(e.target.id);a&&a.classList.add('on')}})},{rootMargin:'-80px 0px -70% 0px'});m.forEach((a,id)=>{const el=document.getElementById(id);el&&io.observe(el)})}
 const bar=document.querySelector('.gpbar'),ar=document.querySelector('.article,[data-barzone]');if(!bar||!ar)return;const ft=document.querySelector('footer');const on=()=>{const r=ar.getBoundingClientRect();const f=ft?ft.getBoundingClientRect().top<innerHeight:false;bar.hidden=!(r.top<-300&&!f)};addEventListener('scroll',on,{passive:true});on()})();
+// ===== Batch 13: trip dates (ms_trip) — remembered on this device and passed to Booking.com on every Check prices link =====
+(()=>{const K='ms_trip',p2=n=>String(n).padStart(2,'0'),ymd=x=>x.getFullYear()+'-'+p2(x.getMonth()+1)+'-'+p2(x.getDate()),td=ymd(new Date());
+const add=(d,n)=>{const x=new Date(d+'T00:00');x.setDate(x.getDate()+n);return ymd(x)};
+let T=null;try{T=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}
+const ok=t=>t&&t.ci&&t.co&&t.ci>=td&&t.co>t.ci;if(T&&!ok(T))T=null;
+const nights=t=>Math.round((new Date(t.co+'T00:00')-new Date(t.ci+'T00:00'))/864e5);
+const fmt=d=>new Date(d+'T00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'});
+const pl=(n,w,s='s')=>n+' '+w+(n==1?'':s);
+const lab=t=>`${fmt(t.ci)} – ${fmt(t.co)} · ${pl(nights(t),'night')} · ${pl(+t.ad,'adult')}${+t.ch?' · '+pl(+t.ch,'child','ren'):''}`;
+function dl(a){if(a.dataset.md)return;const o=a.dataset.o||(a.dataset.o=a.getAttribute('href'));if(!T){if(a.getAttribute('href')!==o)a.href=o;return}
+  try{const u=new URL(o),b=new URL(u.searchParams.get('url'));['checkin','checkout','group_adults','group_children','no_rooms'].forEach(k=>b.searchParams.delete(k));
+  b.searchParams.set('checkin',T.ci);b.searchParams.set('checkout',T.co);b.searchParams.set('group_adults',T.ad);b.searchParams.set('group_children',T.ch);b.searchParams.set('no_rooms','1');u.searchParams.set('url',b.toString());a.href=u.toString()}catch(e){}}
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href*="kqzyfj.com"]');if(a)dl(a)},true);
+function sync(){
+  document.querySelectorAll('[data-avail]').forEach(b=>{const f=n=>b.querySelector(`[name=${n}]`);f('ci').min=td;f('co').min=T?add(T.ci,1):add(td,1);
+    if(T){f('ci').value=T.ci;f('co').value=T.co;f('ad').value=T.ad;f('ch').value=T.ch}else{f('ci').value='';f('co').value=''}
+    b.querySelector('.avn').textContent=T?lab(T):'Add your dates to see live prices';b.querySelector('.avx').hidden=!T;
+    const gs=b.querySelectorAll('.avgo');gs.forEach(a=>{if(!a.dataset.t)a.dataset.t=a.textContent;a.textContent=T?(gs.length>1?a.dataset.n:a.dataset.n?'See prices':a.dataset.t)+' · '+fmt(T.ci)+' – '+fmt(T.co):a.dataset.t})});
+  document.querySelectorAll('[data-tripchip]').forEach(c=>c.textContent=T?'📅 '+fmt(T.ci)+' – '+fmt(T.co):'📅 Add dates');
+  document.querySelectorAll('a[href*="kqzyfj.com"]').forEach(dl);
+  document.querySelectorAll('[data-tcalc]').forEach(c=>{if(T&&!c.dataset.touched){c.querySelector('[name=n]').value=nights(T);c.querySelector('[name=g]').value=(+T.ad)+(+T.ch)}c.dispatchEvent(new Event('input'))})}
+document.addEventListener('change',e=>{const b=e.target.closest&&e.target.closest('[data-avail]');if(!b)return;const f=n=>b.querySelector(`[name=${n}]`);
+  let ci=f('ci').value,co=f('co').value;if(ci&&ci<td)ci=td;if(ci&&(!co||co<=ci))co=add(ci,7);
+  if(ci&&co){T={ci,co,ad:f('ad').value,ch:f('ch').value};try{localStorage.setItem(K,JSON.stringify(T))}catch(e){}}else if(T){T.ad=f('ad').value;T.ch=f('ch').value}
+  sync()});
+document.addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('.avx');if(x){T=null;try{localStorage.removeItem(K)}catch(e){}sync();return}
+  const c=e.target.closest&&e.target.closest('[data-tripchip]');if(c){const b=[...document.querySelectorAll('[data-avail]')].find(x=>x.offsetParent!==null);if(b){b.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>{const i=b.querySelector('[name=ci]');i.focus({preventScroll:true});try{i.showPicker&&i.showPicker()}catch(e){}},400)}}});
+// true-cost calculator: 10% service charge, 17% T-GST on price + service charge, US$12 green tax per guest (2+) per night
+document.querySelectorAll('[data-tcalc]').forEach(c=>{const g=n=>c.querySelector(`[name=${n}]`),o=k=>c.querySelector(`[data-o=${k}]`),M=v=>'US$'+Math.round(v).toLocaleString('en-US');
+  c.addEventListener('input',e=>{if(e.isTrusted)c.dataset.touched=1;const r=+g('rate').value,n=Math.max(1,+g('n').value||1),q=Math.max(1,+g('g').value||1),inc=g('inc').checked,green=12*q*n;let room,sc,gst,tot;
+    if(!r){['room','sc','gst','green','tot','pn'].forEach(k=>o(k).textContent='—');c.querySelector('.tcnote').textContent='Type a nightly price to see the total.';return}
+    if(inc){tot=r*n;room=Math.max(0,(tot-green)/1.1/1.17);sc=room*.1;gst=(room+sc)*.17}else{room=r*n;sc=room*.1;gst=(room+sc)*.17;tot=room+sc+gst+green}
+    o('room').textContent=M(room);o('sc').textContent=M(sc);o('gst').textContent=M(gst);o('green').textContent=M(green);o('tot').textContent=M(tot);o('pn').textContent=M(tot/n);
+    c.querySelector('.tcnote').textContent=inc?`Your price already includes taxes: about ${M(room/n)} a night is the room itself, ${M((tot-room)/n)} a night is tax.`:`Taxes and fees add ${M(tot-room)} — ${Math.round((tot-room)/room*100)}% on top of the price you typed.`})});
+sync()})();

@@ -25,7 +25,7 @@ Goal (Carlos, 29-nov-2026): the most complete Maldives site in the world, with t
 10. Compare & vs pages: verdicts, photos ✅ (done in Batch 10)
 11. Pillar guides: honeymoon, families, budget, all-inclusive ✅ (done in Batch 11)
 12. When-to-go: month pages ✅ (done in Batch 12)
-13. Conversion: CTAs, sticky bars, price hints, deal module
+13. Conversion: CTAs, sticky bars, price hints, deal module ✅ (done in Batch 13)
 14. Accessibility + performance pass on every page
 15. 10 more resorts
 16. Guides: diving, snorkelling, surf, local islands
