@@ -528,3 +528,37 @@ Other page types:
 - Best time to visit guide: new "In the water" section linking the water calendar and ocean guides; budget pillar and underwater guide now link to the local-islands, diving and manta guides
 - 404 page: ocean series added to the recovery links
 - Mobile: month water panel uses a compact 2-column grid; single-atoll tables drop the redundant atoll column; water calendar fits 12 months
+
+## Batch 17 — 2026-11-30
+Theme: search — instant search across resorts, atolls and guides. Audit (headless Chrome, one page of every type at 1366 and 390 px; no JS errors, no sideways scroll): search existed only on the home page and the 404 page — 13 of 15 page types had no way to search; exact substring matching meant a typo ("kuramati"), a missing accent ("male") or an everyday word ("kids", "cheap") found nothing; the SearchAction in our schema pointed at the home ranking, not a results page; the 364 restaurants and the kids' clubs we verified were not searchable; search.json sat under the 1-year immutable cache, so returning visitors could keep a stale index after every batch; the compare tool made you scroll a 63-option dropdown; the best-for index, atolls index and methodology had no filter; and the compare presets stacked into a 350 px column on phones.
+Theme (search):
+- 🔍 Search on every page: a header search button (a "Search ⌘K" pill on wide screens, an icon on phones) opens a site-wide search dialog
+- Keyboard first: Ctrl/Cmd+K opens it anywhere; "/" opens it on pages without their own search box; ↑ ↓ Enter Esc, focus trapped and returned, results announced as a listbox
+- Typo-tolerant matching (edit distance with transpositions, prefix-aware): "kuramati", "soneva jany", "gilli lankanfushi", "vilamendo" all find the right resort
+- Accents and everyday words: "male" finds Malé, "kids"/"children" find kids' clubs and family picks, "cheap"/"budget" find value picks, "water villa" finds overwater, "ai" finds all-inclusive, "christmas" finds December, "summer" finds June–August, "underwater" finds every undersea restaurant
+- New /search/ results page (?q= shareable, noindex): results grouped into resorts, atolls, rankings, months, guides & tools, restaurants, dive sites & surf breaks and head-to-heads, with type tabs and live counts, "show all" per group, popular searches and hubs when empty
+- Quick answer: when you search a resort by name, the top result is a card with photo, score, atoll, transfer, price band, Booking.com guest score and a Check prices button (CJ, sid=maldivesscore-search)
+- "Did you mean …?" when nothing matches (closest resort, atoll or month name)
+- Recent searches (kept in your browser only) and popular searches in the dialog and on the results page; matched words highlighted in every result
+- 364 restaurants and bars and every kids' club are now searchable and open the right section of the review (#dining, #families) — e.g. "Ithaa", "Blu", "Krakengiri"
+- Richer, smaller index: resorts carry their transfer type, price band words, adults-only, kids' club, overwater and all-inclusive keywords; duplicate keywords removed; overlay caps head-to-heads and guide sections so they do not crowd out resorts
+- Cache fix: the index is now published as a content-hashed file (search.<hash>.json) referenced from every page, so new resorts and guides are searchable the moment a batch goes live
+- Schema: the WebSite SearchAction now targets /search/?q= (sitelinks search box)
+- 404 page: reads the broken URL and suggests what you were looking for ("/xyz/kuda-huraa" → Four Seasons Kuda Huraa and its head-to-heads); its search box now searches the whole site
+- Home hero suggestions use the new engine, add "All site results" and "Did you mean", and the ranking filter box now forgives typos and understands synonyms
+- Footer on every page: popular searches row
+Other page types:
+- Resort pages: "Compare <resort> with any other resort" — type a name and land on the head-to-head verdict page, or the compare tool if none is written yet; arriving on a section from search (#dining, #reef…) scrolls clear of the sticky bars and briefly highlights the panel
+- Compare: "Add a resort by typing its name" — fills the empty slot or replaces resort 3 and says which one it replaced
+- Compare on phones: the eight quick-start presets are one swipeable row instead of a 350 px stack
+- vs pages: new "Neither feels right? Swap one out" panel with a picker for each side
+- vs index: the 317-match-up filter forgives typos and accents and also matches former resort names
+- Best-for index: filter the 13 rankings by trip type or by resort ("Soneva" shows every ranking that includes a Soneva resort)
+- Best-for pages and the larger atoll pages (North Malé, Baa, South Ari): "Find a resort in this table" above the ranking table, with highlighted matches
+- Atolls index: "Which atoll is my resort in?" — type a resort, jump to its atoll's ranked list
+- When-to-go hub: the month picker is a 6 × 2 grid on phones (was three ragged rows)
+- Guides: every section heading gets a "#" copy-link button; linked sections are highlighted on arrival
+- Blog index: the guide filter is typo-tolerant and also lists matching sections and FAQs "inside the guides" (e.g. "green tax")
+- Methodology: new "Every resort's seven sub-scores" table — all 63 resorts × 7 sub-scores, filterable by resort or atoll and sortable by any column (also searchable from anywhere as "all scores")
+- Shortlist: "Add a resort to this shortlist" picker
+- Mobile header: with the new search icon the bar still fits 390 px (the quiz button becomes ✨ only below 440 px); print styles hide all search UI; accessibility statement updated for Ctrl+K and the search dialog

@@ -104,6 +104,7 @@ draw()})();</script>'''.replace("__D__", json.dumps(data, separators=(",", ":"))
 <section class="dhero{phx(3)}"><div class="wrap"><div class="crumbs"><a href="/">Home</a> / Shortlist</div><h1 style="font-size:clamp(34px,5vw,56px);margin:10px 0">♥ <span id="slh">Your shortlist</span></h1><p style="opacity:.88;max-width:680px;font-size:18px">Tap ♥ on any resort to save it here. Your list stays on this device — share it with a link, compare it, or check prices for your dates.</p></div></section>
 <section style="padding-top:30px"><div class="wrap"><div class="sltools" id="sltools" hidden><a class="btn btn-primary" id="slcmp" href="/compare/">Compare</a><button type="button" class="btn btn-ghost" id="slshare">🔗 Share this list</button><button type="button" class="btn btn-ghost" id="slprint">🖨️ Print</button><button type="button" class="btn btn-ghost" id="slimp" hidden>♥ Save these to my shortlist</button><button type="button" class="btn btn-ghost" id="slclear">Clear</button></div>
 {avail(None, "shortlist-dates", "Set your dates once — every Check prices button uses them")}
+{rpick("fav", "♥ Add a resort to this shortlist", "rpf")}
 <div class="slgrid" id="slgrid"></div>
 <div class="panel slempty" id="slempty" hidden><h2>Nothing saved yet</h2><p>Tap the ♥ on any resort card or resort page. Not sure where to start? Take the <a href="/#quiz" data-quiz>4-question quiz</a> or start with our top 6:</p><div class="minis">{top}</div></div>
 </div></section>{js}''' + foot()

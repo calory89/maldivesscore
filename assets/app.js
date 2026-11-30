@@ -1,5 +1,64 @@
 (function(){
 const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+// ===== Batch 17: one search engine for the whole site (typo- and accent-tolerant, everyday-word synonyms) =====
+const MS=(()=>{let IDX=null,PR=null;
+  const norm=t=>(t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[’']/g,'').replace(/&/g,' and ').replace(/[-_/·,.()]/g,' ');
+  const hnorm=t=>(t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+  const STOP=new Set(['the','a','an','in','at','of','for','and','with','to','on','is','maldives','maldive','maldivian','resort','resorts','best','top','me','my','show','find']);
+  const SYN={kid:'kids',kids:'kids',child:'kids',children:'kids',childrens:'kids',family:'kids',families:'kids',toddler:'kids',baby:'kids',teen:'kids',teens:'kids',
+    cheap:'value',budget:'value',affordable:'value',value:'value',inexpensive:'value',
+    snorkeling:'snorkel',snorkelling:'snorkel',snorkel:'snorkel',reef:'reef',
+    scuba:'diving',dive:'diving',diving:'diving',diver:'diving',divers:'diving',
+    honeymoon:'romance',honeymooners:'romance',romantic:'romance',romance:'romance',couple:'romance',couples:'romance',
+    adult:'adults',adults:'adults',adultsonly:'adults',
+    ai:'allinc',allinclusive:'allinc',inclusive:'allinc',
+    airport:'airport',close:'airport',near:'airport',nearest:'airport',quick:'airport',
+    boat:'speedboat',speedboat:'speedboat',plane:'seaplane',seaplane:'seaplane',seaplanes:'seaplane',
+    underwater:'under',undersea:'under',
+    gym:'gym',fitness:'gym',workout:'gym',yoga:'gym',spa:'spa',wellness:'spa',
+    food:'dining',restaurant:'dining',restaurants:'dining',dining:'dining',eat:'dining',
+    surfing:'surf',surfer:'surf',surfers:'surf',waves:'surf',
+    overwater:'water',bungalow:'water',bungalows:'water',
+    christmas:'dec',xmas:'dec','new year':'dec',easter:'apr',summer:'summer',winter:'winter',
+    whaleshark:'whale',whalesharks:'whale',mantas:'manta',turtles:'turtle',sharks:'shark',
+    luxurious:'lux',luxury:'lux',splurge:'lux',
+    male:'male',vs:'vs',versus:'vs'};
+  const ALT={kids:['kid','children','famil'],value:['value','budget','affordable','cheap'],snorkel:['snorkel','house reef'],reef:['reef'],diving:['diving','dive'],romance:['romance','honeymoon','couples','adults'],adults:['adult'],allinc:['all inclusive'],airport:['airport','short transfer','speedboat'],speedboat:['speedboat','yacht'],seaplane:['seaplane'],under:['underwater','undersea'],gym:['gym','fitness','wellness'],spa:['spa','wellness'],dining:['dining','restaurant'],surf:['surf'],water:['overwater','water villa'],dec:['december'],apr:['april'],summer:['june','july','august'],winter:['december','january','february'],whale:['whale'],manta:['manta'],turtle:['turtle'],shark:['shark'],lux:['luxury'],male:['male'],vs:['vs']};
+  const osa=(a,b)=>{const m=a.length,n=b.length;if(!m)return n;if(!n)return m;let p2=null,p=[...Array(n+1).keys()],c;for(let i=1;i<=m;i++){c=[i];for(let j=1;j<=n;j++){const k=a[i-1]===b[j-1]?0:1;c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+k);if(p2&&i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])c[j]=Math.min(c[j],p2[j-2]+1)}p2=p;p=c}return p[n]};
+  const prep=d=>{d.forEach(x=>{x.tn=norm(x.t);x.n=x.tn+' '+norm(x.s)+' '+norm(x.m);x.w=[...new Set(x.n.split(/\s+/).filter(w=>w.length>2))]});return d};
+  const ver=document.documentElement.dataset.idx;
+  const load=()=>IDX?Promise.resolve(IDX):(PR||(PR=fetch(ver?`/assets/search.${ver}.json`:'/assets/search.json').then(r=>r.json()).then(d=>IDX=prep(d)).catch(()=>IDX=[])));
+  const toks=q=>{const all=norm(q).split(/\s+/).filter(Boolean);const t=all.filter(w=>!STOP.has(w));return(t.length?t:all).map(w=>({w,alts:SYN[w]?[...new Set([w,...ALT[SYN[w]]])]:[w]}))};
+  function tscore(tk,x){let best=0;for(const a of tk.alts){if(x.n.includes(a)){best=Math.max(best,x.tn.includes(a)?1.5:1);if(best>1)return best;continue}
+      if(a.length>=4&&!a.includes(' ')){const tol=a.length>=7?2:1;for(const w of x.w){if(w[0]!==a[0]&&w[1]!==a[1])continue;if(w.length<a.length-tol)continue;const d=Math.min(osa(a,w.slice(0,a.length)),w.length<=a.length+tol?osa(a,w):9);if(d<=tol){best=Math.max(best,x.tn.split(' ').includes(w)?.9:.55);break}}}}
+    return best}
+  const KW={Resort:1.2,'New review':1.2,Atoll:1,Ranking:.9,Month:.8,Guide:.7,Planner:.6,Tool:.5,Site:.3,Restaurant:.4,"Kids' club":.3,'Dive site':.4,'Surf break':.4,'Head-to-head':.1,'Guide section':.15,'Guide FAQ':0};
+  function search(q,lim){if(!IDX)return[];const tk=toks(q);if(!tk.length)return[];const tq=tk.map(t=>t.w).join(' ');const vs=tk.some(t=>t.alts.includes('vs'));const out=[];
+    for(const x of IDX){let s=0,ok=true;for(const t of tk){const v=tscore(t,x);if(!v){ok=false;break}s+=v}if(!ok)continue;s=s/tk.length;
+      if(x.tn===tq)s+=6;else if(x.tn.startsWith(tq))s+=4;else if(x.tn.includes(tq))s+=2.5;
+      s+=KW[x.k]||0;if(vs&&x.k==='Head-to-head')s+=2.5;const sc=/(\d+)\/100/.exec(x.m);if(sc)s+=+sc[1]/400;out.push([s,x])}
+    return out.sort((a,b)=>b[0]-a[0]).slice(0,lim||400).map(a=>a[1])}
+  function suggest(q){if(!IDX)return null;const nq=norm(q).trim();if(nq.length<3)return null;let best=null,bd=99;
+    for(const x of IDX){if(!/Resort|New review|Atoll|Month/.test(x.k))continue;const cand=[x.tn,x.tn.replace(/ atoll$/,''),x.tn.replace(/^the maldives in /,'')];for(const c of cand){const d=Math.min(osa(nq,c),osa(nq,c.slice(0,nq.length))+1);if(d<bd){bd=d;best=x}}}
+    return bd<=Math.max(2,Math.floor(nq.length/3))?best:null}
+  const esc=t=>(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  function hl(t,q){const h=hnorm(t),R=[];toks(q).forEach(tk=>tk.alts.forEach(a=>{if(a.length<2)return;const i=h.indexOf(a);if(i>=0)R.push([i,i+a.length])}));if(!R.length||h.length!==t.length)return esc(t);
+    R.sort((a,b)=>a[0]-b[0]);const M=[];R.forEach(r=>{const l=M[M.length-1];if(l&&r[0]<=l[1])l[1]=Math.max(l[1],r[1]);else M.push([...r])});let o='',p=0;M.forEach(([a,b])=>{o+=esc(t.slice(p,a))+'<mark>'+esc(t.slice(a,b))+'</mark>';p=b});return o+esc(t.slice(p))}
+  const ICON={Atoll:'📍',Ranking:'🏆',Guide:'📖','Guide section':'📖','Guide FAQ':'❓',Planner:'🗓️',Month:'🗓️',Tool:'🧮','Dive site':'🤿','Surf break':'🏄',Restaurant:'🍽️',"Kids' club":'🧒','Head-to-head':'⚖️',Site:'ℹ️'};
+  const GROUP=k=>({'New review':'Resort',"Kids' club":'Resort','Guide section':'Guide','Guide FAQ':'Guide',Planner:'Guide',Tool:'Guide',Site:'Guide','Dive site':'Water','Surf break':'Water'}[k]||k);
+  function li(x,i,pre,q,qa){const pic=x.p?`<img src="${x.p}" alt="" width="${qa?96:44}" height="${qa?72:34}" referrerpolicy="no-referrer" loading="lazy">`:`<i>${ICON[x.k]||'🏝️'}</i>`;
+    return `<li id="${pre}${i}" role="option" aria-selected="false"${qa?' class="qa"':''}><a href="${x.u}" tabindex="-1" data-rec="${esc(x.t)}">${pic}<span><b>${hl(x.t,q)}</b><small>${x.k} · ${esc(x.m)}</small>${qa&&x.x?`<small class="qx">${esc(x.x)}</small>`:''}</span></a>${qa&&x.a?`<a class="btn btn-primary sm qcp" href="${x.a}" target="_blank" rel="nofollow sponsored noopener" tabindex="-1">Check prices</a>`:''}</li>`}
+  const isQA=(x,q)=>x&&/Resort|New review/.test(x.k)&&x.tn.includes(toks(q).map(t=>t.w).join(' '));
+  const REC='ms_rs';const recent=()=>{try{return JSON.parse(localStorage.getItem(REC)||'[]')}catch(e){return[]}};
+  const remember=t=>{t=(t||'').trim();if(t.length<2)return;try{localStorage.setItem(REC,JSON.stringify([t,...recent().filter(x=>x.toLowerCase()!==t.toLowerCase())].slice(0,6)))}catch(e){}};
+  const qmatch=(n,q)=>{let W=null;return toks(q).every(tk=>tk.alts.some(a=>{if(n.includes(a))return true;if(a.length<4||a.includes(' '))return false;const tol=a.length>=7?2:1;W=W||n.split(/\s+/);return W.some(w=>(w[0]===a[0]||w[1]===a[1])&&w.length>=a.length-tol&&osa(a,w.slice(0,a.length))<=tol)}))};
+  return{qmatch,load,search,suggest,li,hl,esc,isQA,GROUP,recent,remember,norm,toks,ready:()=>!!IDX}})();
+window.MS=MS;
+// listbox keyboard helper shared by every search box
+function sNav(inp,box,onAll){let act=-1;const opts=()=>$$('li[role=option]',box);const mark=()=>{opts().forEach((li,i)=>li.setAttribute('aria-selected',i===act));const o=opts()[act];if(o){inp.setAttribute('aria-activedescendant',o.id);o.scrollIntoView({block:'nearest'})}else inp.removeAttribute('aria-activedescendant')};
+  inp.addEventListener('keydown',e=>{const n=opts().length;if(!n)return;if(e.key==='ArrowDown'){e.preventDefault();act=(act+1)%n;mark()}else if(e.key==='ArrowUp'){e.preventDefault();act=(act-1+n)%n;mark()}else if(e.key==='Enter'&&act>=0){e.preventDefault();const a=$('a',opts()[act]);MS.remember(a.dataset.rec||inp.value);if(onAll&&a.getAttribute('href')==='#resorts')onAll();else location.href=a.href}});
+  box.addEventListener('mousedown',e=>{const a=e.target.closest('a');if(a&&a.dataset.rec)MS.remember(a.dataset.rec)});
+  return{reset:()=>{act=-1;mark()}}}
 // mobile nav
 const b=$('.burger');if(b)b.onclick=()=>{const o=$('.nav nav').classList.toggle('open');b.setAttribute('aria-expanded',o)};
 // favourites
@@ -39,7 +98,7 @@ if(grid){
     saved:c=>favs.includes(c.dataset.slug)
   };
   const chipName=k=>{const c=$(`.chip[data-f="${k}"]`);return c?c.firstChild.textContent.trim():k};
-  const match=(c,st)=>[...st.f].every(k=>tests[k](c))&&(!st.q||c.dataset.search.includes(st.q))&&(!st.atoll||c.dataset.atoll===st.atoll)&&(!st.tier||c.dataset.tier===st.tier)&&(!st.mins||+c.dataset.mins<=+st.mins);
+  const match=(c,st)=>[...st.f].every(k=>tests[k](c))&&(!st.q||MS.qmatch(c._n||(c._n=MS.norm(c.dataset.search)),st.q))&&(!st.atoll||c.dataset.atoll===st.atoll)&&(!st.tier||c.dataset.tier===st.tier)&&(!st.mins||+c.dataset.mins<=+st.mins);
   const cnt=st=>cards.filter(c=>match(c,st)).length;
   const clone=()=>({...state,f:new Set(state.f)});
   function pills(){const P=[];state.f.forEach(k=>P.push(['f',k,chipName(k)]));if(state.q)P.push(['q','','“'+state.q+'”']);if(state.atoll)P.push(['atoll','',state.atoll+' Atoll']);if(state.tier)P.push(['tier','','$'.repeat(+state.tier)]);if(state.mins)P.push(['mins','','≤ '+state.mins+' min']);if(state.w)P.push(['w','','Your weights']);return P}
@@ -102,23 +161,82 @@ if(grid){
   apply();apply.ready=true;
   window.__applyQuiz=(fs,sort)=>{state.f=new Set(fs);syncChips();state.sort=sort||'score';$('#sort').value=state.sort;apply();const vis=cards.filter(c=>c.style.display!=='none');if(qb){qb.hidden=false;qb.innerHTML=vis.length?`<b>✨ Your quiz matches:</b> ${vis.length} resort${vis.length===1?'':'s'} — top pick <a href="/resorts/${vis[0].dataset.slug}/">${vis[0].dataset.name}</a> (${vis[0].dataset.score}/100).<button type="button" class="btn btn-ghost clearf" id="qreset">Start over</button>`:'No exact match — showing everything.';const r=$('#qreset');if(r)r.onclick=reset}location.hash='resorts'};
 }
-// ===== instant search suggestions (hero + 404) =====
+// ===== instant search suggestions (home hero) =====
 const sq=$('#heroQ'),sl=$('#sugg');
-if(sq&&sl){let IDX=null,items=[],act=-1;
-  const load=()=>IDX?Promise.resolve(IDX):fetch('/assets/search.json').then(r=>r.json()).then(d=>IDX=d).catch(()=>IDX=[]);
-  sq.addEventListener('focus',load,{once:true});
-  const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const close=()=>{sl.hidden=true;sq.setAttribute('aria-expanded','false');act=-1;sq.removeAttribute('aria-activedescendant')};
-  const mark=()=>{$$('li',sl).forEach((li,i)=>li.setAttribute('aria-selected',i===act));if(act>=0)sq.setAttribute('aria-activedescendant','sg'+act)};
-  async function show(){const q=sq.value.toLowerCase().trim();if(q.length<2){close();return}await load();const ws=q.split(/\s+/);
-    items=IDX.map(x=>{const t=x.t.toLowerCase();let sc=ws.every(w=>x.s.includes(w)||t.includes(w))?1:0;if(sc&&t.startsWith(q))sc+=3;else if(sc&&t.includes(q))sc+=2;if(sc&&x.k==='Resort')sc+=.5;return[sc,x]}).filter(a=>a[0]).sort((a,b)=>b[0]-a[0]).slice(0,7).map(a=>a[1]);
-    sl.innerHTML=items.length?items.map((x,i)=>`<li id="sg${i}" role="option" aria-selected="false"><a href="${x.u}" tabindex="-1">${x.p?`<img src="${x.p}" alt="" width="44" height="34" referrerpolicy="no-referrer" loading="lazy">`:`<i>${{Atoll:'📍',Ranking:'🏆',Guide:'📖',Planner:'🗓️',Tool:'⚖️','Dive site':'🤿','Surf break':'🏄'}[x.k]||'•'}</i>`}<span><b>${esc(x.t)}</b><small>${x.k} · ${esc(x.m)}</small></span></a></li>`).join('')+`<li class="all" role="option" id="sg${items.length}" aria-selected="false"><a href="#resorts" tabindex="-1">See all ranking matches for “${esc(sq.value)}” →</a></li>`:`<li class="none">No match — try an atoll, “surf” or “overwater”.</li>`;
-    sl.hidden=false;sq.setAttribute('aria-expanded','true');act=-1;
-    $$('li a',sl).forEach(a=>a.addEventListener('mousedown',e=>{if(a.getAttribute('href')==='#resorts'){e.preventDefault();close();$('#resorts').scrollIntoView({behavior:'smooth'})}}))}
+if(sq&&sl){
+  sq.addEventListener('focus',MS.load,{once:true});
+  const close=()=>{sl.hidden=true;sq.setAttribute('aria-expanded','false');nav.reset()};
+  const toAll=()=>{close();$('#resorts').scrollIntoView({behavior:'smooth'})};
+  const nav=sNav(sq,sl,toAll);
+  async function show(){const q=sq.value.trim();if(q.length<2){close();return}await MS.load();const items=MS.search(q,7);
+    const dym=!items.length&&MS.suggest(q);
+    sl.innerHTML=items.length?items.map((x,i)=>MS.li(x,i,'sg',q,i===0&&MS.isQA(x,q))).join('')+`<li class="all" role="option" id="sg${items.length}" aria-selected="false"><a href="/search/?q=${encodeURIComponent(q)}" tabindex="-1" data-rec="${MS.esc(q)}">All site results for “${MS.esc(q)}” →</a></li><li class="all" role="option" id="sg${items.length+1}" aria-selected="false"><a href="#resorts" tabindex="-1">Filter the ranking by “${MS.esc(q)}” ↓</a></li>`:(dym?`<li role="option" id="sg0" aria-selected="false"><a href="${dym.u}" tabindex="-1" data-rec="${MS.esc(dym.t)}"><i>💡</i><span><b>Did you mean ${MS.esc(dym.t)}?</b><small>${dym.k} · ${MS.esc(dym.m)}</small></span></a></li>`:`<li class="none">No match — try an atoll, “surf” or “overwater”.</li>`);
+    sl.hidden=false;sq.setAttribute('aria-expanded','true');nav.reset();
+    $$('li a',sl).forEach(a=>{if(a.getAttribute('href')==='#resorts')a.addEventListener('mousedown',e=>{e.preventDefault();toAll()})})}
   sq.addEventListener('input',show);
-  sq.addEventListener('keydown',e=>{const n=$$('li[role=option]',sl).length;if(sl.hidden||!n)return;if(e.key==='ArrowDown'){e.preventDefault();act=(act+1)%n;mark()}else if(e.key==='ArrowUp'){e.preventDefault();act=(act-1+n)%n;mark()}else if(e.key==='Escape'){close()}else if(e.key==='Enter'&&act>=0){e.preventDefault();const a=$('#sg'+act+' a');if(a.getAttribute('href')==='#resorts'){close();$('#resorts').scrollIntoView({behavior:'smooth'})}else location.href=a.href}});
+  sq.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
   sq.addEventListener('blur',()=>setTimeout(close,150));
 }
+// ===== Batch 17: search overlay on every page (header 🔍, "/" or Ctrl/Cmd+K) =====
+const srm=$('#srm');
+if(srm){const q=$('#gsq'),R=$('#gsr'),dlg=$('.sdlg',srm);let opener=null,tm=0;const nav=sNav(q,R);
+  const POP=['Overwater villa','Honeymoon','Kids club','All inclusive','Baa Atoll','Whale sharks','Speedboat','December'];
+  const chips=(l,t)=>l.length?`<li class="sgh" role="presentation">${t}</li>`+l.map((x,i)=>`<li role="option" id="gr${t[0]}${i}" aria-selected="false"><a href="/search/?q=${encodeURIComponent(x)}" tabindex="-1" data-rec="${MS.esc(x)}"><i>${t[0]==='R'?'🕘':'🔥'}</i><span><b>${MS.esc(x)}</b></span></a></li>`).join(''):'';
+  function empty(){R.innerHTML=`<ul role="presentation">${chips(MS.recent(),'Recent searches')}${chips(POP,'Popular searches')}</ul>`;nav.reset()}
+  async function draw(){const v=q.value.trim();if(v.length<2){empty();return}await MS.load();const all=MS.search(v);const cap={'Head-to-head':3,'Guide section':3,'Guide FAQ':2,Restaurant:4,'Dive site':3,'Surf break':3},seen={};const top=all.filter(x=>{seen[x.k]=(seen[x.k]||0)+1;return seen[x.k]<=(cap[x.k]||9)}).slice(0,9);
+    if(!top.length){const d=MS.suggest(v);R.innerHTML=`<ul role="presentation">${d?`<li class="sgh" role="presentation">No exact match</li><li role="option" id="gr0" aria-selected="false"><a href="${d.u}" tabindex="-1" data-rec="${MS.esc(d.t)}"><i>💡</i><span><b>Did you mean ${MS.esc(d.t)}?</b><small>${d.k} · ${MS.esc(d.m)}</small></span></a></li>`:`<li class="none">Nothing found for “${MS.esc(v)}”. Try an atoll, a month, “kids club” or “overwater”.</li>`}${chips(POP.slice(0,5),'Popular searches')}</ul>`;nav.reset();return}
+    let last='';R.innerHTML='<ul role="presentation">'+top.map((x,i)=>{const g=MS.GROUP(x.k);const hd=g!==last&&i>0&&g!==MS.GROUP(top[i-1].k)?'':'';last=g;return hd+MS.li(x,i,'gr',v,i===0&&MS.isQA(x,v))}).join('')+`<li class="all" role="option" id="gr${top.length}" aria-selected="false"><a href="/search/?q=${encodeURIComponent(v)}" tabindex="-1" data-rec="${MS.esc(v)}">See all ${all.length} result${all.length===1?'':'s'} for “${MS.esc(v)}” →</a></li></ul>`;nav.reset()}
+  const open=e=>{if(e){if(e.ctrlKey||e.metaKey||e.shiftKey||e.button===1)return;e.preventDefault()}opener=document.activeElement;srm.classList.add('show');document.documentElement.classList.add('noscroll');MS.load().then(()=>{if(q.value.trim().length>1)draw()});q.focus();q.select();draw()};
+  const close=()=>{srm.classList.remove('show');document.documentElement.classList.remove('noscroll');if(opener&&opener.focus)opener.focus()};
+  window.__openSearch=open;
+  $$('[data-search]').forEach(b=>{b.addEventListener('click',open);['pointerenter','focus','touchstart'].forEach(ev=>b.addEventListener(ev,MS.load,{once:true,passive:true}))});
+  $('.sx',srm).onclick=close;srm.addEventListener('mousedown',e=>{if(e.target===srm)close()});
+  q.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(draw,60)});
+  $('form',srm).addEventListener('submit',()=>MS.remember(q.value));
+  srm.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();close()}if(e.key==='Tab'){const f=$$('input,button',dlg);const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
+  document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&!e.altKey&&e.key.toLowerCase()==='k'){e.preventDefault();srm.classList.contains('show')?close():open()}});
+}
+// ===== Batch 17: full search results page (/search/?q=) =====
+const spq=$('#spq'),spr=$('#spr');
+if(spq&&spr){const p0=$('#sp0'),tabs=$$('[data-st]');let kind='',res=[];
+  const run=async(push)=>{const v=spq.value.trim();if(push!==false){const u=new URL(location);if(v)u.searchParams.set('q',v);else u.searchParams.delete('q');history.replaceState(null,'',u)}
+    document.title=(v?`“${v}” — `:'')+'Search | MaldivesScore';
+    if(v.length<2){spr.innerHTML='';p0.hidden=false;tabs.forEach(t=>$('small',t).textContent='');recentChips();return}
+    p0.hidden=true;await MS.load();res=MS.search(v);const cnt={};res.forEach(x=>{const g=MS.GROUP(x.k);cnt[g]=(cnt[g]||0)+1});
+    tabs.forEach(t=>{const k=t.dataset.st;const n=k?cnt[k]||0:res.length;$('small',t).textContent=n;t.disabled=!!k&&!n;if(k===kind&&!n){kind='';tabs.forEach(x=>{x.classList.toggle('on',!x.dataset.st);x.setAttribute('aria-pressed',!x.dataset.st)})}});
+    const list=kind?res.filter(x=>MS.GROUP(x.k)===kind):res;
+    if(!list.length){const d=MS.suggest(v);spr.innerHTML=`<div class="panel"><h2>No results for “${MS.esc(v)}”</h2>${d?`<p>💡 Did you mean <a href="${d.u}"><b>${MS.esc(d.t)}</b></a>? <a class="chip" href="/search/?q=${encodeURIComponent(d.t)}">Search “${MS.esc(d.t)}”</a></p>`:''}<p class="muted">Try fewer words, an atoll (“Baa”), a month (“March”) or a feature (“kids club”, “overwater”, “undersea”). Or take the <a href="/#quiz" data-quiz>60-second quiz</a>.</p></div>`;p0.hidden=false;return}
+    const G=[['Resort','🏝️ Resorts'],['Atoll','📍 Atolls'],['Ranking','🏆 Rankings'],['Month','🗓️ Months'],['Guide','📖 Guides & tools'],['Restaurant','🍽️ Restaurants & bars'],['Water','🤿 Dive sites & surf breaks'],['Head-to-head','⚖️ Head-to-heads']];
+    let i=0,h=`<p class="spc"><b>${list.length}</b> result${list.length===1?'':'s'} for “${MS.esc(v)}”${kind?' in '+G.find(g=>g[0]===kind)[1].slice(3):''}</p>`;
+    for(const [g,t] of G){const L=list.filter(x=>MS.GROUP(x.k)===g);if(!L.length)continue;const cap=kind?200:(g==='Resort'?12:6);
+      h+=`<section class="spg"><h2>${t} <small>${L.length}</small></h2><ul class="sugg sres">${L.slice(0,cap).map(x=>MS.li(x,i++,'sp',v,g==='Resort'&&L.length<=3||(i===1&&MS.isQA(x,v)))).join('')}</ul>${L.length>cap?`<button type="button" class="btn btn-ghost sm" data-more="${g}">Show all ${L.length} ${t.slice(3).toLowerCase()} →</button>`:''}</section>`}
+    spr.innerHTML=h;$$('.sres a',spr).forEach(a=>a.removeAttribute('tabindex'));
+    $$('[data-more]',spr).forEach(b=>b.onclick=()=>{kind=b.dataset.more;tabs.forEach(x=>{x.classList.toggle('on',x.dataset.st===kind);x.setAttribute('aria-pressed',x.dataset.st===kind)});run(false);scrollTo({top:spr.offsetTop-90,behavior:'smooth'})})};
+  function recentChips(){const r=MS.recent(),c=$('#sprec');if(c)c.innerHTML=r.length?'<h2 style="margin-top:18px">Your recent searches</h2><div class="chips" style="margin:6px 0 0">'+r.map(x=>`<a class="chip" href="/search/?q=${encodeURIComponent(x)}">🕘 ${MS.esc(x)}</a>`).join('')+'</div>':''}
+  tabs.forEach(t=>t.onclick=()=>{kind=t.dataset.st;tabs.forEach(x=>{x.classList.toggle('on',x===t);x.setAttribute('aria-pressed',x===t)});run(false)});
+  let tm=0;spq.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(run,80)});
+  $('#spf').addEventListener('submit',e=>{e.preventDefault();MS.remember(spq.value);run()});
+  spr.addEventListener('mousedown',e=>{const a=e.target.closest('a[data-rec]');if(a)MS.remember(spq.value)});
+  spq.value=new URLSearchParams(location.search).get('q')||'';if(!spq.value)spq.focus();run(false);
+}
+// ===== Batch 17: 404 — guess what the visitor wanted from the broken URL =====
+const nfs=$('#nfsug');
+if(nfs){const seg=decodeURIComponent(location.pathname).split('/').filter(Boolean).pop()||'';const g=seg.replace(/\.html?$/,'').replace(/[-_+]+/g,' ').replace(/\bvs\b/,' vs ').trim();
+  if(g.length>2)MS.load().then(()=>{let L=MS.search(g,5);if(!L.length){const d=MS.suggest(g);if(d)L=[d]}if(!L.length)return;nfs.hidden=false;nfs.innerHTML=`<p style="margin:0 0 8px">Were you looking for one of these?</p><ul class="sugg sres">${L.map((x,i)=>MS.li(x,i,'nf',g,false)).join('')}</ul>`;$$('a',nfs).forEach(a=>a.removeAttribute('tabindex'))})}
+// ===== Batch 17: "pick a resort by typing" boxes (compare, vs pages, resort pages, shortlist) =====
+$$('[data-rp]').forEach(w=>{const inp=$('input',w),box=$('ul',w),mode=w.dataset.rp,base=w.dataset.base||'';const nav=sNav(inp,box);
+  const close=()=>{box.hidden=true;inp.setAttribute('aria-expanded','false')};
+  const choose=async x=>{const s=x.r;MS.remember(x.t);close();
+    if(mode==='cmp'){const sels=$$('.pick');const vals=sels.map(z=>z.value);if(vals.includes(s)){alertMini(x.t+' is already in the comparison');return}const k=vals.indexOf('')>=0?vals.indexOf(''):sels.length-1;const old=sels[k].options[sels[k].selectedIndex];sels[k].value=s;sels[k].dispatchEvent(new Event('change',{bubbles:true}));inp.value='';const lv=$('[data-rpl]',w);if(lv)lv.textContent=`Added ${x.t}${old&&old.value?' in place of '+old.text:''}.`}
+    else if(mode==='vs'){const ab=[base,s].sort();const vs=MS.search(x.t+' vs',400).find(y=>y.k==='Head-to-head'&&y.u==='/vs/'+ab[0]+'-vs-'+ab[1]+'/');location.href=vs?vs.u:'/compare/?r='+base+','+s}
+    else if(mode==='atoll'){const at=x.m.split(' Atoll')[0];location.href='/atolls/'+MS.norm(at).trim().replace(/\s+/g,'-')+'/#ranked'}
+    else if(mode==='fav'){let f=[];try{f=JSON.parse(localStorage.getItem('ms_fav')||'[]')}catch(e){}if(!f.includes(s))f.push(s);try{localStorage.setItem('ms_fav',JSON.stringify(f))}catch(e){}location.reload()}};
+  const show=async()=>{const v=inp.value.trim();if(v.length<2){close();return}await MS.load();const L=MS.search(v,60).filter(x=>x.r&&x.r!==base).slice(0,6);
+    box.innerHTML=L.length?L.map((x,i)=>MS.li(x,i,w.id+'o',v,false)).join(''):`<li class="none">No resort matches “${MS.esc(v)}”.</li>`;box.hidden=false;inp.setAttribute('aria-expanded','true');nav.reset();
+    $$('li[role=option] a',box).forEach((a,i)=>{a.addEventListener('click',e=>{e.preventDefault();choose(L[i])})})};
+  inp.addEventListener('focus',MS.load,{once:true});inp.addEventListener('input',show);inp.addEventListener('blur',()=>setTimeout(close,180));
+  inp.addEventListener('keydown',e=>{if(e.key==='Escape')close();if(e.key==='Enter'){const o=$('li[aria-selected=true] a',box)||$('li[role=option] a',box);if(o){e.preventDefault();e.stopImmediatePropagation();o.click()}}},true);
+});
 // ===== compare =====
 const tray=$('#tray');let picks=[];
 try{picks=JSON.parse(localStorage.getItem('ms_cmp')||'[]')}catch(e){}
@@ -170,8 +288,6 @@ if(modal){
 let rv=[];try{rv=JSON.parse(localStorage.getItem('ms_rv')||'[]')}catch(e){}
 const me=$('#rv');if(me){rv=[{s:me.dataset.slug,n:me.dataset.name,v:me.dataset.score},...rv.filter(x=>x.s!==me.dataset.slug)].slice(0,6);try{localStorage.setItem('ms_rv',JSON.stringify(rv))}catch(e){}}
 const rec=$('#recent');if(rec&&rv.length){rec.hidden=false;rec.innerHTML='<b>🕘 Recently viewed:</b> '+rv.map(x=>`<a class="chip" href="/resorts/${x.s}/">${x.n.replace(/</g,'&lt;')} <small>${+x.v}</small></a>`).join('')}
-// "/" focuses search
-document.addEventListener('keydown',e=>{if(e.key!=='/'||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;const q=$('#resorts .q')||$('.q');if(q){e.preventDefault();q.focus()}});
 // newsletter
 $$('form.news').forEach(f=>f.onsubmit=e=>{e.preventDefault();f.innerHTML='<span style="color:#9be7df;font-weight:600">You\'re in. Watch your inbox 🌊</span>'});
 })();
@@ -285,7 +401,14 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nv.classList.contai
 document.addEventListener('click',e=>{if(nv.classList.contains('open')&&!nv.contains(e.target)&&!b.contains(e.target))set(false)});
 nv.addEventListener('click',e=>{if(e.target.closest('a'))set(false)})})();
 // "/" jumps to the page's search box (like GitHub, YouTube); ignored while typing
-(()=>{const q=document.querySelector('input.q,#gq,input[type=search]');if(!q)return;
-document.addEventListener('keydown',e=>{if(e.key!=='/'||e.ctrlKey||e.metaKey||e.altKey)return;const t=e.target;if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))return;e.preventDefault();q.focus();q.select&&q.select()});
-if(!q.getAttribute('aria-keyshortcuts'))q.setAttribute('aria-keyshortcuts','/');
+// Batch 17: with no search box on the page, "/" opens the site-wide search overlay
+(()=>{const q=document.querySelector('#resorts .q')||[...document.querySelectorAll('input.q,#gq,#vq,#spq,input[type=search]')].find(x=>!x.closest('#srm,[data-rp]'));
+document.addEventListener('keydown',e=>{if(e.key!=='/'||e.ctrlKey||e.metaKey||e.altKey)return;const t=e.target;if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))return;e.preventDefault();if(q){q.focus();q.select&&q.select()}else if(window.__openSearch)window.__openSearch()});
+if(!q)return;if(!q.getAttribute('aria-keyshortcuts'))q.setAttribute('aria-keyshortcuts','/');
 if(!q.title)q.title='Press / to search'})();
+// ===== Batch 17: shareable section links on guides (search deep-links land on these headings) =====
+document.querySelectorAll('.article h2[id]').forEach(h=>{const a=document.createElement('a');a.className='hanc';a.href='#'+h.id;a.textContent='#';a.setAttribute('aria-label','Copy link to “'+h.textContent+'”');a.onclick=e=>{const u=location.origin+location.pathname+'#'+h.id;try{navigator.clipboard.writeText(u);a.textContent='✓ link copied';setTimeout(()=>a.textContent='#',1600)}catch(x){}};h.appendChild(a)});
+// ===== Batch 17: "find a resort in this table" on ranking tables (best-for and atoll pages) =====
+document.querySelectorAll('table.rankt:not(.mtab):not(.atable)').forEach((t,ti)=>{const rows=[...t.tBodies[0].rows];if(rows.length<8)return;const host=t.parentElement.style.overflowX?t.parentElement:t;
+  const w=document.createElement('div');w.className='tfind';w.innerHTML=`<input type="search" id="tf${ti}" placeholder="Find a resort in this table…" aria-label="Find a resort in this table"><span aria-live="polite">${rows.length} resorts</span>`;host.parentNode.insertBefore(w,host);
+  const i=w.querySelector('input'),n=w.querySelector('span');i.addEventListener('input',()=>{const v=i.value.trim();let c=0;rows.forEach(r=>{const ok=!v||(window.MS?MS.qmatch(r._n||(r._n=MS.norm(r.cells[0].textContent)),v):r.cells[0].textContent.toLowerCase().includes(v.toLowerCase()));r.style.display=ok?'':'none';r.classList.toggle('tfhit',!!v&&ok);c+=ok});n.textContent=v?`${c} of ${rows.length} match`:`${rows.length} resorts`})});
