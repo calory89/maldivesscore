@@ -1,0 +1,295 @@
+{
+ "terms": [
+  {
+   "term": "Atoll",
+   "alt": "Atholhu",
+   "category": "geography",
+   "def": "A ring of coral islands and reefs enclosing a lagoon. The English word comes from the Maldivian atholhu, and the Maldives is made up of 26 natural atolls arranged in a double chain.",
+   "src": "https://old.visitmaldives.com/geography-location/"
+  },
+  {
+   "term": "Administrative atoll",
+   "category": "geography",
+   "def": "The Maldives is divided into 20 administrative atolls, which do not map one-to-one onto the 26 natural atolls. Each has an official geographical name (e.g. Male Atholhu) and a common name (e.g. Kaafu Atoll).",
+   "src": "https://www.atollsofmaldives.gov.mv/atolls/links"
+  },
+  {
+   "term": "Atoll letter names (Kaafu, Alifu Alifu, Baa...)",
+   "alt": "Alif Alif, Alif Dhaal",
+   "category": "geography",
+   "def": "Besides its geographical name, each administrative atoll is known by a code letter or letters of the Maldivian (Thaana) script, which is where names like Kaafu, Baa, Raa or Alifu Alifu come from. Kaafu, for example, is Male Atholhu, and Alifu Alifu is the northern part of Ari Atoll.",
+   "src": "https://assets.publishing.service.gov.uk/media/654cffda5d60950011bec8b5/Maldives_Toponymic_Factfile.pdf"
+  },
+  {
+   "term": "Uthuruburi / Dhekunuburi",
+   "category": "geography",
+   "def": "Suffixes in official atoll names that mark the northern and southern parts of a large natural atoll split into two administrative atolls, e.g. Maalhosmadulu Uthuruburi (Raa) and Maalhosmadulu Dhekunuburi (Baa).",
+   "src": "https://www.atollsofmaldives.gov.mv/atolls/links"
+  },
+  {
+   "term": "Dhoo",
+   "category": "geography",
+   "def": "Dhivehi word for island, descended from the Sanskrit dvipa. It survives as an ending in many island names.",
+   "src": "https://maritimeasiaheritage.cseas.kyoto-u.ac.jp/wp-content/uploads/2024/01/Sanskrit-and-Maldivian-13.pdf"
+  },
+  {
+   "term": "Fushi",
+   "category": "geography",
+   "def": "Another Dhivehi word for island (it can also mean seat), common as the ending of island and resort names.",
+   "src": "https://maritimeasiaheritage.cseas.kyoto-u.ac.jp/wp-content/uploads/2024/01/Sanskrit-and-Maldivian-13.pdf"
+  },
+  {
+   "term": "Huraa",
+   "category": "geography",
+   "def": "A low island formed of natural coral rubble and conglomerate built up above high-tide level.",
+   "src": "https://dev-chm.cbd.int/doc/world/mv/mv-nr-05-en.pdf"
+  },
+  {
+   "term": "Finolhu",
+   "alt": "Sandbank",
+   "category": "geography",
+   "def": "A natural sandbank: a bare, unvegetated island of sand.",
+   "src": "https://dev-chm.cbd.int/doc/world/mv/mv-nr-05-en.pdf"
+  },
+  {
+   "term": "Kulhi",
+   "category": "geography",
+   "def": "An enclosed or semi-enclosed brackish pond on an island, the kind of wetland where Maldivian mangroves grow.",
+   "src": "https://dev-chm.cbd.int/doc/world/mv/mv-nr-05-en.pdf"
+  },
+  {
+   "term": "Lagoon",
+   "category": "geography",
+   "def": "The shallow, sheltered water ringing an island inside its reef, known for its very clear water. Atolls also enclose a larger, deeper inner lagoon.",
+   "src": "https://old.visitmaldives.com/geography-location/"
+  },
+  {
+   "term": "Falhu",
+   "category": "geography",
+   "def": "The shallow sandy lagoon between an island and its house reef, one of the four sea zones Maldivian fishermen traditionally recognise.",
+   "src": "https://www.fao.org/docrep/pdf/007/ad894e/AD894E13.pdf"
+  },
+  {
+   "term": "Etherevari",
+   "category": "geography",
+   "def": "The traditional fishermen's term for the deep inner lagoon of an atoll, as opposed to the island lagoon (falhu) or the open sea and channels (kandu).",
+   "src": "https://www.fao.org/docrep/pdf/007/ad894e/AD894E13.pdf"
+  },
+  {
+   "term": "Faru",
+   "category": "reef",
+   "def": "Dhivehi for reef. In traditional fishing zones it is the coral reef beyond an island's sandy lagoon, rich in fish, lobsters and giant clams.",
+   "src": "https://www.fao.org/docrep/pdf/007/ad894e/AD894E13.pdf"
+  },
+  {
+   "term": "Faro",
+   "category": "reef",
+   "def": "A ring-shaped reef with its own sandy lagoon and a rim of living coral that emerges at low tide, a formation considered characteristic of the Maldives.",
+   "src": "https://dev-chm.cbd.int/doc/world/mv/mv-nr-05-en.pdf"
+  },
+  {
+   "term": "Giri",
+   "category": "reef",
+   "def": "A coral patch inside an atoll whose top reaches close to the surface (around 5 m, sometimes exposed at low tide). Shallow and sheltered, giris suit snorkellers and beginner divers.",
+   "src": "https://pros-blog.padi.com/?p=14876"
+  },
+  {
+   "term": "Thila",
+   "category": "reef",
+   "def": "A coral pinnacle that rises from the atoll floor but stays fully submerged, its top usually starting around 12-14 m down. Thilas are often small enough to circle in a single dive.",
+   "src": "https://blog.padi.com/from-thilas-to-kandus-scuba-diving-in-the-maldives/"
+  },
+  {
+   "term": "Kandu",
+   "category": "reef",
+   "def": "A channel through the atoll rim connecting the open ocean with the inner atoll. Strong currents run through kandus, making them ideal for drift dives.",
+   "src": "https://blog.padi.com/from-thilas-to-kandus-scuba-diving-in-the-maldives/"
+  },
+  {
+   "term": "House reef",
+   "category": "reef",
+   "def": "The reef surrounding an island that you can reach straight from the beach, without a boat. House reefs suit snorkellers and divers of all levels.",
+   "src": "https://blog.padi.com/from-thilas-to-kandus-scuba-diving-in-the-maldives/"
+  },
+  {
+   "term": "Outer reef",
+   "category": "reef",
+   "def": "The ocean-facing wall of an atoll, which often drops away to great depths. It has fewer reef fish than inside the atoll but is where larger pelagic species are seen.",
+   "src": "https://blog.padi.com/from-thilas-to-kandus-scuba-diving-in-the-maldives/"
+  },
+  {
+   "term": "Channel dive",
+   "alt": "Drift dive",
+   "category": "reef",
+   "def": "A dive in a kandu, where divers drift with the current along the reef edges while nutrient-rich water draws in fish, sharks and rays.",
+   "src": "https://visitmaldives.com/index.php/en/experience/diving-in-the-maldives-a-guide-to-sharks-mantas-reefs-and-underwater-adventures-1"
+  },
+  {
+   "term": "Dhoni",
+   "category": "travel",
+   "def": "The traditional Maldivian boat, used for trips out to reefs and dive sites and for slower, more relaxed island transfers.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/connectivity/"
+  },
+  {
+   "term": "Sandbank",
+   "alt": "Finolhu",
+   "category": "travel",
+   "def": "A small strip of bare sand in the sea; some resorts set up private meals for guests on a sandbank.",
+   "src": "https://visitmaldives.com/en/experience/all-things-maldives-for-your-first-trip"
+  },
+  {
+   "term": "One island, one resort",
+   "category": "travel",
+   "def": "The Maldivian resort model in which each resort is developed on its own otherwise uninhabited island.",
+   "src": "https://visitmaldives.com/en/experience/all-things-maldives-for-your-first-trip"
+  },
+  {
+   "term": "Overwater villa",
+   "alt": "Water villa",
+   "category": "travel",
+   "def": "A resort villa built over the water rather than on the beach, typically with a deck looking across the lagoon. Most resorts offer a choice of beach or water villas.",
+   "src": "https://corporate.visitmaldives.com/news/six-senses-laamu-unveils-new-overwater-villas-marking-the-first-chapter-of-a-thoughtful-resort-transformation/"
+  },
+  {
+   "term": "Liveaboard",
+   "alt": "Safari boat",
+   "category": "travel",
+   "def": "A boat on which guests sleep and eat while it cruises between islands and dive sites, popular with divers who want to cover several atolls on one trip.",
+   "src": "https://visitmaldives.com/index.php/en/experience/diving-in-the-maldives-a-guide-to-sharks-mantas-reefs-and-underwater-adventures-1"
+  },
+  {
+   "term": "Local island",
+   "category": "travel",
+   "def": "An island inhabited by Maldivians rather than given over to a resort. Staying on one shows everyday Maldivian life, and visitors are expected to dress modestly in public.",
+   "src": "https://visitmaldives.com/en/experience/pick-a-direction-in-maldives-and-lets-go"
+  },
+  {
+   "term": "Guesthouse",
+   "category": "travel",
+   "def": "Small, often boutique accommodation on a local island, giving guests the chance to live alongside Maldivians and experience local culture.",
+   "src": "https://visitmaldives.com/en/experience/all-things-maldives-for-your-first-trip"
+  },
+  {
+   "term": "Bikini beach",
+   "category": "travel",
+   "def": "A beach set aside for tourists on a local island, where swimwear can be worn without offending local customs.",
+   "src": "https://visitmaldives.com/en/experience/pick-a-direction-in-maldives-and-lets-go"
+  },
+  {
+   "term": "Seaplane",
+   "category": "travel",
+   "def": "A floatplane transfer from Velana International Airport straight to an island resort, with aerial views over the atolls on the way. Trans Maldivian Airways runs the largest seaplane fleet.",
+   "src": "https://old.visitmaldives.com/airlines/"
+  },
+  {
+   "term": "Speedboat transfer",
+   "category": "travel",
+   "def": "A fast boat transfer, shared or private, straight from the airport. Speedboats to local islands usually leave from the jetty near Republic Square in Malé.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/connectivity/"
+  },
+  {
+   "term": "Public ferry",
+   "category": "travel",
+   "def": "Scheduled ferries run by MTCC between Malé and islands within each atoll; they are the cheapest way to get around, but slower and less frequent than speedboats.",
+   "src": "https://visitmaldives.com/en/experience/pick-a-direction-in-maldives-and-lets-go"
+  },
+  {
+   "term": "Domestic flight",
+   "category": "travel",
+   "def": "A scheduled wheeled-plane flight from Velana International Airport to one of the domestic airports in the atolls, run by local airlines such as Maldivian and Flyme.",
+   "src": "https://old.visitmaldives.com/airlines/"
+  },
+  {
+   "term": "Velana International Airport",
+   "category": "travel",
+   "def": "The country's main international airport, on Hulhulé island and linked to Malé by bridge since 2018. It was formerly Ibrahim Nasir International Airport, and its Noovilu terminal handles seaplane flights.",
+   "src": "https://velana.macl.aero/our-story"
+  },
+  {
+   "term": "IMUGA / Traveller Declaration",
+   "alt": "Imuga",
+   "category": "travel",
+   "def": "IMUGA is Maldives Immigration's official online portal, where every traveller, children included, must file a free Traveller Declaration within the 96 hours before arrival.",
+   "src": "https://www.immigration.gov.mv/visa/tourist-visa"
+  },
+  {
+   "term": "Tourist visa on arrival",
+   "category": "travel",
+   "def": "Tourists get their visa at the port of entry. You need a valid machine-readable passport, a confirmed onward or return ticket, a prepaid booking at a registered property and a submitted Traveller Declaration.",
+   "src": "https://www.immigration.gov.mv/visa/tourist-visa"
+  },
+  {
+   "term": "Rufiyaa",
+   "alt": "MVR",
+   "category": "money",
+   "def": "The Maldivian currency, issued only by the Maldives Monetary Authority. One rufiyaa is divided into 100 laari.",
+   "src": "https://www.mma.gov.mv/files/mmaact-english.pdf"
+  },
+  {
+   "term": "Laari",
+   "category": "money",
+   "def": "The subunit of the rufiyaa; 100 laari make one rufiyaa.",
+   "src": "https://www.mma.gov.mv/files/mmaact-english.pdf"
+  },
+  {
+   "term": "Green tax",
+   "category": "money",
+   "def": "A per-day tax on tourists, collected by the property. Since 1 January 2025 it is USD 12 per day at resorts, liveaboards and larger hotels, and USD 6 at guesthouses with 50 rooms or fewer on inhabited islands. Children under two are exempt.",
+   "src": "https://mira.gov.mv/Pages/View/whatisgreentax"
+  },
+  {
+   "term": "T-GST",
+   "alt": "TGST, Tourism GST",
+   "category": "money",
+   "def": "Tourism-sector goods and services tax, charged by GST-registered tourism businesses such as resorts. It rose from 16% to 17% on 1 July 2025.",
+   "src": "https://www.mira.gov.mv/ContentItems/View/circular-issued-changes-to-tgst-rate"
+  },
+  {
+   "term": "Dhivehi",
+   "alt": "Maldivian",
+   "category": "culture",
+   "def": "The official language of the Maldives, closely related to Sinhala. English is also widely spoken.",
+   "src": "https://assets.publishing.service.gov.uk/media/654cffda5d60950011bec8b5/Maldives_Toponymic_Factfile.pdf"
+  },
+  {
+   "term": "Thaana",
+   "alt": "Tāna",
+   "category": "culture",
+   "def": "The modern Dhivehi script, written right to left. Its letters derive partly from Arabic and Indic numerals, and their names give the atolls their letter names.",
+   "src": "https://maritimeasiaheritage.cseas.kyoto-u.ac.jp/wp-content/uploads/2024/01/Sanskrit-and-Maldivian-13.pdf"
+  },
+  {
+   "term": "Bodu beru",
+   "alt": "Boduberu",
+   "category": "culture",
+   "def": "Literally 'big drum': the best-known Maldivian music and dance, in which drummers and singers build from a slow rhythm to a fast drumming finale. It is often performed for tourists.",
+   "src": "https://visitmaldives.com/en/experience/local-livelihood-games-and-activities-in-the-maldives"
+  },
+  {
+   "term": "Thaara",
+   "alt": "Thaara jehun",
+   "category": "culture",
+   "def": "A tambourine-drum performance by about 22 men seated in two facing rows, reserved for national events and celebrations.",
+   "src": "https://visitmaldives.com/en/experience/journeying-through-the-rhythm-of-the-islands-maldives-dance-and-musical-traditions"
+  },
+  {
+   "term": "Bandiyaa jehun",
+   "category": "culture",
+   "def": "A dance by young women who sing in two lines while tapping rhythms on metal pots with their fingertips.",
+   "src": "https://visitmaldives.com/en/experience/journeying-through-the-rhythm-of-the-islands-maldives-dance-and-musical-traditions"
+  },
+  {
+   "term": "Dhandi jehun",
+   "category": "culture",
+   "def": "A folk dance performed at festivals such as Eid, in which dancers strike sticks (dhandi) together in time to traditional songs.",
+   "src": "https://visitmaldives.com/en/experience/journeying-through-the-rhythm-of-the-islands-maldives-dance-and-musical-traditions"
+  },
+  {
+   "term": "Bodu Eid",
+   "category": "culture",
+   "def": "The Maldivian name for Eid al-Adha (bodu means big), celebrated with family meals, music and traditional games and dances.",
+   "src": "https://visitmaldives.com/index.php/en/experience/eid-al-adha-or-bodu-eid-as-we-know-it"
+  }
+ ],
+ "checked": "2026-11-30"
+}

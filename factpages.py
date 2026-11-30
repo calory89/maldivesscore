@@ -228,6 +228,7 @@ def glance(r):
     if t.get("notes"): li.append(f'<li><a href="{base}getting-there/"><b>Transfer rules:</b></a> {E(_v(t["notes"]))}</li>')
     if f.get("sustainability"): li.append(f'<li><a href="{base}facilities/"><b>Sustainability:</b></a> {len(f["sustainability"])} programmes listed by the resort.</li>')
     if not li: return ""
+    li.append(f'<li><a href="{base}getting-there/#timeline"><b>Arrival:</b></a> step by step from Velana airport to the jetty ({E(r["transfer"].lower())}, ~{r["mins"]} min).</li>')
     return f'<div class="panel" id="official"><h2>📋 Official facts at a glance</h2><ul class="ticks">{"".join(li)}</ul><p class="muted fsrc">From the resort&#39;s own website, checked {CHECKED}. Each line links to the page with the full detail and sources.</p></div>'
 
 
@@ -241,9 +242,9 @@ def vs_rows(a, b):
     def kc(f): k = f.get("kids_club") or {}; return (k.get("name", "") + (f" ({_v(k['ages'])})" if k.get("ages") else "")) or "—"
     def dv(f): return _v((f.get("dive_centre") or {}).get("operator") or "—")
     rows = [("Villa categories", str(len(fa.get("villas") or [])) or "—", str(len(fb.get("villas") or [])) or "—"), ("Villa sizes", sz(fa), sz(fb)), ("Categories with a private pool", pools(fa), pools(fb)),
-            ("Restaurants & bars", str(len(fa.get("restaurants") or [])), str(len(fb.get("restaurants") or []))), ("Kids club", kc(fa), kc(fb)), ("Dive centre", dv(fa), dv(fb))]
+            ("Restaurants & bars", str(len(fa.get("restaurants") or [])), str(len(fb.get("restaurants") or []))), ("Kids club", kc(fa), kc(fb)), ("Dive centre", dv(fa), dv(fb)), ("Transfer", f'{a["transfer"]}, ~{a["mins"]} min', f'{b["transfer"]}, ~{b["mins"]} min')]
     return (f'<div class="panel" id="official-vs"><h2>Official facts side by side</h2><div class="tscroll"><table class="cmptable"><thead><tr><th scope="col">Fact</th><th scope="col">{E(a["name"])}</th><th scope="col">{E(b["name"])}</th></tr></thead><tbody>'
-            + "".join(f'<tr><th scope="row">{E(x)}</th><td>{E(y)}</td><td>{E(z)}</td></tr>' for x, y, z in rows) + f'</tbody></table></div><p class="muted fsrc">From each resort&#39;s website, checked {CHECKED}. Details: <a href="/resorts/{a["slug"]}/villas/">{E(a["name"])} villas</a> · <a href="/resorts/{b["slug"]}/villas/">{E(b["name"])} villas</a>.</p></div>')
+            + "".join(f'<tr><th scope="row">{E(x)}</th><td>{E(y)}</td><td>{E(z)}</td></tr>' for x, y, z in rows) + f'</tbody></table></div><p class="muted fsrc">From each resort&#39;s website, checked {CHECKED}. Details: <a href="/resorts/{a["slug"]}/villas/">{E(a["name"])} villas</a> · <a href="/resorts/{b["slug"]}/villas/">{E(b["name"])} villas</a> · <a href="/blog/maldives-airport-guide/">arriving at Velana airport</a>.</p></div>')
 
 # ---------- couples / honeymoon (Batch 21, ROADMAP 19) ----------
 import re as _re
@@ -281,3 +282,22 @@ def couples(r):
     return (f'<div class="panel" id="couples"><h2>💑 {n} for couples and honeymooners</h2><p>What the official villa and dining lists offer two people:</p><ul class="ticks">{"".join(li)}</ul>'
             f'<p class="muted">Honeymoon perks and set-up dinners change by offer — ask the resort when you book. Compare in our <a href="/blog/maldives-honeymoon-guide/">honeymoon guide</a> and <a href="/best/honeymoon/">best honeymoon resorts</a>.</p></div>')
 
+
+
+def timeline(r):
+    """Roadmap 24: landing -> transfer -> arrival, built from the transfer type and the airport/TMA rules (travel.json)."""
+    t = r["transfer"].lower(); m = r["mins"]
+    steps = [("🛬", "Land at Velana (Malé)", "Immigration on the ground floor of T1. Your free IMUGA traveller declaration must be filed within 96 hours before arrival."),
+             ("🧳", "Customs & meet the resort", "Collect bags, clear customs (no alcohol allowed in) and look for your resort's representative or counter.")]
+    if "seaplane" in t:
+        steps += [("🚌", "To the Noovilu seaplane terminal", "Check in for the seaplane; bags travel separately and you go by bus or resort vehicle to the seaplane terminal and its lounges."),
+                  ("🛩️", f"Seaplane, about {m} min", "Twin Otter floatplane, daylight only — land at Velana by 15:30 to fly the same day. Luggage limit 20 kg + 5 kg.")]
+    elif "domestic" in t or "flight" in t:
+        steps += [("✈️", "Domestic flight", "Check in at the domestic terminal (T2): Maldivian's check-in opens 2 hours and closes 1 hour before departure."),
+                  ("🚤", f"Boat to the island", f"Speedboat from the domestic airport to the resort jetty; the whole transfer takes about {m} min.")]
+    else:
+        steps += [("🚤", f"Speedboat, about {m} min", "Boats leave from the airport jetty; timings can change with marine weather.")]
+    steps.append(("🏝️", f"Arrive at {r['name']}", "The resort team meets you at the jetty."))
+    li = "".join(f'<li><span class="tl-i" aria-hidden="true">{i}</span><div><b>{E(h)}</b><p>{E(p)}</p></div></li>' for i, h, p in steps)
+    return (f'<div class="panel" id="timeline"><h2>Your arrival, step by step</h2><ol class="tline">{li}</ol>'
+            '<p class="muted">From the airport operator, Maldives Immigration and Trans Maldivian Airways rules; see the <a href="/blog/maldives-airport-guide/">Velana airport guide</a> and <a href="/blog/maldives-seaplane-guide/">seaplane guide</a>.</p></div>')

@@ -62,24 +62,24 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 10. Google Business-style entity: Organization schema with logo, sameAs (social profiles once created) ✅ (partly done 30-nov: Organization schema on home (sameAs once social profiles exist))
 
 ### B. Content depth per resort (beat every other page on each hotel)
-11. Villa page: every villa category with size (m²), pool yes/no, max occupancy, beach/water, from official fact sheets ✅ (partly done batches 20–22: top 24 resorts, 281 villa categories from official sites in facts.json; 39 resorts to go)
-12. Restaurant page: each venue with cuisine, meal times, dress code, adults-only, à la carte vs buffet, signature dish ✅ (partly done batches 20–22: top 24 resorts, 199 venues with cuisine/meals/hours/setting/dress code)
-13. Meal plans explained per resort: HB/FB/AI, what all-inclusive actually covers ✅ (partly done batch 20: official meal plans for 16 of the top 24 (batches 20–22))
-14. Transfer page: exact seaplane/domestic/speedboat times, luggage limits (seaplane 20 kg), last-seaplane cut-off, daylight rule ✅ (partly done batch 20: official transfer rules for top 24 (batches 20–22) + seaplane operator rules)
+11. Villa page: every villa category with size (m²), pool yes/no, max occupancy, beach/water, from official fact sheets ✅ (partly done batches 20–22: top 31 resorts (batch 23 added 7), 336 villa categories from official sites in facts.json; 32 resorts to go)
+12. Restaurant page: each venue with cuisine, meal times, dress code, adults-only, à la carte vs buffet, signature dish ✅ (partly done batches 20–23: top 31 resorts, 250 venues with cuisine/meals/hours/setting/dress code)
+13. Meal plans explained per resort: HB/FB/AI, what all-inclusive actually covers ✅ (partly done batch 20: official meal plans for 16 of the top 31 (batches 20–23))
+14. Transfer page: exact seaplane/domestic/speedboat times, luggage limits (seaplane 20 kg), last-seaplane cut-off, daylight rule ✅ (partly done batch 20: official transfer rules for top 31 (batches 20–23) + seaplane operator rules)
 15. House reef page: entry points, drop-off distance, current notes, what you'll see, best tide
-16. Dive centre: operator name, PADI/SSI, courses, nearby named dive sites with depth and level ✅ (partly done batch 20: operator/PADI/courses/sites where the resort states them, top 24 (batches 20–22))
-17. Spa & gym page: treatments list, gym equipment level, classes timetable type, tennis/padel ✅ (partly done batch 20: spa name, gym, tennis/padel/yoga/golf from official sites, top 24 (batches 20–22))
-18. Kids page: kids club ages, hours, cost (free/paid), babysitting, kids' menu, teen club ✅ (partly done batch 20: kids' club or age policy for 23 of the top 24 (batches 20–22))
+16. Dive centre: operator name, PADI/SSI, courses, nearby named dive sites with depth and level ✅ (partly done batch 20: operator/PADI/courses/sites where the resort states them, top 31 (batches 20–23))
+17. Spa & gym page: treatments list, gym equipment level, classes timetable type, tennis/padel ✅ (partly done batch 20: spa name, gym, tennis/padel/yoga/golf from official sites, top 31 (batches 20–23))
+18. Kids page: kids club ages, hours, cost (free/paid), babysitting, kids' menu, teen club ✅ (partly done batch 20: kids' club or age policy for 23 of the top 31 (batches 20–23))
 19. Honeymoon page per resort: honeymoon perks, private dining spots, best villa for couples ✅ (partly done batch 21: "for couples" block on restaurant pages for the 24 resorts with official facts)
 20. "Best room to book" verdict per resort (which category is the sweet spot and why) ✅ (partly done batch 20: rule-based verdict from official sizes for top 8)
 21. Real price ranges per season from Booking/trivago snapshots (dated, "from $X/night", never invented) ✅ (done batch 21: dated Booking.com from-prices, Feb/May/Aug 2027 stays, 52 of 54 Booking resorts, prices.json)
 22. Price calendar per resort: cheapest months (dated snapshots) ✅ (partly done batch 21: 3-season snapshot per resort on best-time page, resort page, vs, atoll, month pages, /data/price-seasonality/)
 23. Guest-review summary: what Booking guests praise/complain about (paraphrased themes, with score and count)
-24. Getting-there timeline graphic: landing → transfer lounge → seaplane → arrival
+24. Getting-there timeline graphic: landing → transfer lounge → seaplane → arrival ✅ (Batch 23: step-by-step arrival timeline on all 63 getting-there pages, from MACL/Immigration/TMA rules)
 25. Map per resort with nearby dive sites, sandbanks, local islands
 26. "What's new" per resort: renovations, openings (dated, sourced)
 27. Accessibility info per resort (step-free villas, buggies)
-28. Sustainability facts per resort (solar, plastic-free, marine programmes) — sourced ✅ (partly done batch 20: 106 sourced programmes for the top 24 (batches 20–22))
+28. Sustainability facts per resort (solar, plastic-free, marine programmes) — sourced ✅ (partly done batch 20: 106 sourced programmes for the top 31 (batches 20–23))
 29. Photo page with 15+ photos grouped (villas, food, beach, underwater) — only Booking/trivago licensed
 30. Video embeds from the resort's official YouTube (embed, not copy)
 
@@ -89,11 +89,11 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 33. Visa & entry (free 30-day on arrival, IMUGA form) from official sources ✅ (done batch 21: /blog/maldives-visa-entry-requirements/ (Velana airport + UK FCDO))
 34. Alcohol rules (resorts yes, local islands no) ✅ (done batch 21: alcohol section in the entry guide (airport rules, resorts licensed, local islands dry))
 35. Seaplane guide: how it works, weight limits, schedules, no night flights ✅ (Batch 22: /blog/maldives-seaplane-guide/ — TMA + Manta Air official rules, every resort's own transfer rules, all seaplane resorts)
-36. Malé & Velana airport guide: terminals, lounges, transit hotels
+36. Malé & Velana airport guide: terminals, lounges, transit hotels ✅ (Batch 23: /blog/maldives-airport-guide/ — 44 sourced facts from MACL, Immigration, President's Office, Visit Maldives)
 37. Local islands guide expanded per island (Maafushi, Thulusdhoo, Dhigurah, Ukulhas, Fulidhoo…)
 38. Budget Maldives: guesthouses + cheapest resorts, real numbers
 39. Maldives with a baby/toddler guide ✅ (Batch 22: /blog/maldives-with-a-baby-or-toddler/ — kids' club ages/hours/babysitting from official pages, minimum ages)
-40. Maldives for solo travellers
+40. Maldives for solo travellers ✅ (Batch 23: /blog/maldives-for-solo-travellers/)
 41. Maldives in each month (12 deep pages) — already exist, deepen with sea temperature, rain days, visibility
 42. Marine life calendar: mantas, whale sharks, turtles, dolphins, bioluminescence by atoll and month
 43. Sandbank & picnic island trips guide
@@ -108,7 +108,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 52. Health & safety: travel insurance, hyperbaric chambers, sun, currents
 53. Etiquette & Ramadan/Eid dates
 54. Atoll guide for all 20 atolls (not only where we have resorts)
-55. Glossary: atoll, faru, thila, kandu, giri…
+55. Glossary: atoll, faru, thila, kandu, giri… ✅ (Batch 23: /blog/maldives-glossary/ — 46 terms, each with an authoritative source; also in the Expert)
 
 ### D. Maldives Expert (our free AI guide)
 56. Ask-anything chat page /expert/ answering only from our verified data, with links to resorts and guides ✅ (started 30-nov)
@@ -133,7 +133,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 73. Mobile bottom nav (Search · Expert · Shortlist · Deals)
 74. Dark mode
 75. Breadcrumbs everywhere + "next best page" at the end of every page
-76. Table of contents with scroll spy on long pages
+76. Table of contents with scroll spy on long pages ✅ (partly: guides have a sticky TOC with scroll spy; resort pages to do)
 77. Instant search includes sub-pages and FAQ answers
 78. 404 with search + Expert ✅ (done 30-nov)
 79. Print/PDF trip plan

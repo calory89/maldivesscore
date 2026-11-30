@@ -54,7 +54,15 @@
   "power": {
     "voltage": "230 V",
     "frequency": "50 Hz",
-    "plug_types": ["A", "C", "D", "G", "J", "K", "L"],
+    "plug_types": [
+      "A",
+      "C",
+      "D",
+      "G",
+      "J",
+      "K",
+      "L"
+    ],
     "note": "IEC World Plugs and Velana airport (MACL) both give 230 V / 50 Hz; visitmaldives.com's travel-information page says 240 V. Use IEC (authoritative) and advise a universal adapter since several plug types are in use (UK-style type G is listed among them).",
     "src": [
       "http://pubweb2.iec.ch/worldplugs/typeG.htm",
@@ -86,6 +94,238 @@
     "altitude": "Flights must stay below 400 feet.",
     "src": [
       "https://www.caa.gov.mv/operations/flying-remotely-piloted-aircraft-(drones)-in-the-maldives"
+    ]
+  },
+  "airport": {
+    "items": [
+      {
+        "topic": "terminals",
+        "fact": "Velana International Airport is on Hulhulé island; the Sinamalé Bridge, opened in 2018, linked Hulhulé by road to Malé and Hulhumalé for the first time after decades of boat-only access.",
+        "src": "https://velana.macl.aero/our-story"
+      },
+      {
+        "topic": "terminals",
+        "fact": "The new passenger terminal (T1) was inaugurated on the evening of 26 July 2025, timed to the Maldives' 60th Independence Day, replacing the original terminal opened in 1981.",
+        "src": "https://presidency.gov.mv/Press/Article/34426"
+      },
+      {
+        "topic": "terminals",
+        "fact": "The President's Office lists the new terminal with 47 check-in counters, six self-service kiosks, 20 departure immigration counters, six boarding gates and 12 aerobridges.",
+        "src": "https://presidency.gov.mv/Press/Article/34426"
+      },
+      {
+        "topic": "terminals",
+        "fact": "Visit Maldives describes the new terminal as 72,000 square metres with 24 dedicated seaplane check-in counters alongside 47 regular check-in counters, plus e-gates at immigration.",
+        "src": "https://corporate.visitmaldives.com/news/press-release/maldives-tourism-gears-up-for-new-era-with-velana-international-airport-new-passenger-terminal-opening/"
+      },
+      {
+        "topic": "terminals",
+        "fact": "Domestic operations started at the renovated, larger Terminal 2 (T2) with a ceremony on 17 February 2026; the renovation and move were completed by MACL.",
+        "src": "https://presidency.gov.mv/Press/Article/36248"
+      },
+      {
+        "topic": "terminals",
+        "fact": "The Noovilu Seaplane Terminal opened in 2022 and was built to hold more than 55 floatplanes at once.",
+        "src": "https://velana.macl.aero/our-story"
+      },
+      {
+        "topic": "terminals",
+        "fact": "A separate VIP/CIP terminal (Phase 1) dates from 2022 and houses the Maamahi Executive Lounge.",
+        "src": "https://velana.macl.aero/our-story"
+      },
+      {
+        "topic": "arrival",
+        "fact": "Arriving passengers go to the Arrival Immigration Halls on the ground floor; First and Business Class and priority cardholders get a FastTrack card on board for a separate queue.",
+        "src": "https://velana.macl.aero/guide/arrival"
+      },
+      {
+        "topic": "arrival",
+        "fact": "Tourist visas are granted on arrival for all nationalities without pre-approval, but the immigration officer makes the final decision on entry.",
+        "src": "https://velana.macl.aero/guide/arrival"
+      },
+      {
+        "topic": "arrival",
+        "fact": "For a tourist visa on arrival you need a machine-readable passport valid for at least one month, a confirmed return ticket, a prepaid confirmed booking at a registered facility, and enough funds for the stay.",
+        "src": "https://www.immigration.gov.mv/visa/tourist-visa"
+      },
+      {
+        "topic": "arrival",
+        "fact": "Maldives Immigration says entry is not granted on Israeli passports from 15 April 2025.",
+        "src": "https://www.immigration.gov.mv/visa/tourist-visa"
+      },
+      {
+        "topic": "arrival",
+        "fact": "Every traveller, including children, must submit an individual Traveller Declaration on the official IMUGA portal within 96 hours before the arrival flight.",
+        "src": "https://imuga.immigration.gov.mv/traveller"
+      },
+      {
+        "topic": "arrival",
+        "fact": "The Traveller Declaration is free of charge; Maldives Immigration warns about websites or individuals charging a fee for it and says travellers should submit it themselves on IMUGA.",
+        "src": "https://www.immigration.gov.mv/traveller-declaration"
+      },
+      {
+        "topic": "arrival",
+        "fact": "In November 2026 Maldives Immigration announced e-Gates for eligible foreign e-passport holders at Velana (35 gates: 20 at arrivals, 15 at departures), initially for 46 nationalities flying on 31 participating airlines.",
+        "src": "https://www.immigration.gov.mv/news/8842"
+      },
+      {
+        "topic": "customs",
+        "fact": "Alcohol bought on the flight or at duty-free shops en route is confiscated on arrival; importing it without prior approval is prohibited, though liquor is served at resorts and tourist hotels.",
+        "src": "https://velana.macl.aero/guide/arrival"
+      },
+      {
+        "topic": "customs",
+        "fact": "Prohibited imports include narcotics, pornographic material, religious materials deemed offensive, live pigs and idols for worship; pork, firearms, pets and live plants need permits.",
+        "src": "https://velana.macl.aero/guide/arrival"
+      },
+      {
+        "topic": "customs",
+        "fact": "The duty-free tobacco allowance is 200 cigarettes, 25 cigars or 250 g of tobacco.",
+        "src": "https://velana.macl.aero/guide/arrival"
+      },
+      {
+        "topic": "customs",
+        "fact": "All arriving passengers must clear customs, and the airport advises declaring items when in doubt to avoid penalties.",
+        "src": "https://velana.macl.aero/guide/security-customs"
+      },
+      {
+        "topic": "departure",
+        "fact": "Most airline counters open at least two hours before departure, and the airport recommends checking in at least two hours before your flight.",
+        "src": "https://velana.macl.aero/guide/departure"
+      },
+      {
+        "topic": "departure",
+        "fact": "Liquids over 100 ml must go in checked baggage, while power banks must stay in hand luggage.",
+        "src": "https://velana.macl.aero/guide/departure"
+      },
+      {
+        "topic": "departure",
+        "fact": "For Maldivian domestic flights, check-in opens two hours before departure and closes one hour before.",
+        "src": "https://maldivian.aero/flying-with-us/faq/general.html"
+      },
+      {
+        "topic": "transit",
+        "fact": "Transfer passengers go to the Transfer Desk in the Arrivals terminal, then through security straight after check-in; bags checked through to the final destination are transferred automatically.",
+        "src": "https://velana.macl.aero/guide/transit"
+      },
+      {
+        "topic": "lounges",
+        "fact": "The Maamahi Executive Lounge is a CIP/VIP lounge, open 05:30 to 23:30, that offers fast track, immigration and baggage clearance, a prayer room and in-lounge duty free for departing guests; access is by CIP service application.",
+        "src": "https://velana.macl.aero/lounges/maamahi"
+      },
+      {
+        "topic": "lounges",
+        "fact": "The Koveli Lounge (05:00 to 23:00) is described as dedicated to domestic travellers; access is by reservation request and lasts three hours as standard.",
+        "src": "https://velana.macl.aero/lounges/koveli"
+      },
+      {
+        "topic": "lounges",
+        "fact": "The Vilu Business Lounge is on Level 1 of the Noovilu Seaplane Terminal, open 05:30 to 21:00, for guests waiting for a seaplane or arriving from a resort; it has complimentary Wi-Fi and a waterfront terrace, and standard access lasts three hours.",
+        "src": "https://velana.macl.aero/lounges/vilu"
+      },
+      {
+        "topic": "lounges",
+        "fact": "While waiting for a seaplane, guests may use a resort lounge, a TMA lounge for selected partner resorts, or MACL's Neeri Lounge, which is open to all guests; the resort says which access is included.",
+        "src": "https://www.transmaldivian.com/faq/"
+      },
+      {
+        "topic": "lounges",
+        "fact": "MACL also lists a Leeli Lounge on Terminal 1 Level 2 for departing international passengers.",
+        "src": "https://www.macl.aero/business/lounges"
+      },
+      {
+        "topic": "facilities",
+        "fact": "Information counters are staffed 24/7 across the terminal, and baggage storage, baggage wrapping, a baby care room and lost and found are also listed as 24/7.",
+        "src": "https://velana.macl.aero/guide/facilities-services"
+      },
+      {
+        "topic": "facilities",
+        "fact": "A 24-hour pharmacy (Green Pharmacy) and the 24-hour Hulhule' Shop convenience store are in T2 Domestic Arrival; there is also a prayer room, designated smoking areas and a kids' play area on T1's first floor airside.",
+        "src": "https://velana.macl.aero/guide/facilities-services"
+      },
+      {
+        "topic": "facilities",
+        "fact": "Medical help is available 24 hours a day through a Terminal 1 clinic, and the airport emergency number is 1556.",
+        "src": "https://velana.macl.aero/guide/medical-care"
+      },
+      {
+        "topic": "facilities",
+        "fact": "Duty Free Maldives is the official duty-free operator; its Dhovemi shop outside the arrivals gate is open 06:00 to 22:30 to passengers and non-passengers alike.",
+        "src": "https://velana.macl.aero/duty-free"
+      },
+      {
+        "topic": "facilities",
+        "fact": "Prepaid tourist SIM cards from the two Maldivian mobile operators are on sale at the airport.",
+        "src": "https://visitmaldives.com/en/maldives/travel-information"
+      },
+      {
+        "topic": "facilities",
+        "fact": "In 2020 Ooredoo opened a 24-hour self-service kiosk in front of Arrivals at Velana that issues tourist SIMs.",
+        "src": "https://corporate.visitmaldives.com/news/ooredoo-maldives-inaugurates-digital-kiosk-for-tourists-at-velana-international-airport/"
+      },
+      {
+        "topic": "facilities",
+        "fact": "The local currency is the Maldivian Rufiyaa (MVR), and all major credit cards are accepted in the country.",
+        "src": "https://visitmaldives.com/en/maldives/travel-information"
+      },
+      {
+        "topic": "facilities",
+        "fact": "Free wheelchair and attendant help is available on request through your airline or at PRM desks at terminal entrances; the airport asks for at least 48 hours' notice.",
+        "src": "https://velana.macl.aero/accessibility"
+      },
+      {
+        "topic": "transport",
+        "fact": "The airport ferry to Malé runs from 05:30 to midnight about every 15 minutes, leaving from the Hulhulé ferry ticket counter near T2 for Malé's Hulhumalé Ferry Terminal; cash and card are accepted.",
+        "src": "https://velana.macl.aero/guide/transport"
+      },
+      {
+        "topic": "transport",
+        "fact": "RTL buses link the airport with Hulhumalé and Malé, with timetables in the RTL Travel app; taxis (Avas Ride, Nala Taxi, Malé Taxi Line) run 24/7 over the bridge.",
+        "src": "https://velana.macl.aero/guide/transport"
+      },
+      {
+        "topic": "transport",
+        "fact": "The Sina-Malé Bridge, about 1 km long, was inaugurated on 31 August 2018 to carry road traffic between Malé, Velana International Airport and Hulhumalé.",
+        "src": "https://presidency.gov.mv/Press/Article/19547"
+      },
+      {
+        "topic": "transport",
+        "fact": "Resorts near the airport are usually reached by speedboat, and the rest by seaplane or domestic flight.",
+        "src": "https://visitmaldives.com/en/maldives/travel-information"
+      },
+      {
+        "topic": "transport",
+        "fact": "Speedboats leave from the airport jetty and Malé terminals, timings can change with marine weather, and 24/7 help desks (+960 3325511) can help arrange other transport.",
+        "src": "https://velana.macl.aero/guide/transport"
+      },
+      {
+        "topic": "late-arrival",
+        "fact": "Trans Maldivian Airways flies seaplanes only from sunrise to sunset; to reach your resort the same day it says to land in the Maldives by 15:30 local time.",
+        "src": "https://www.transmaldivian.com/faq/"
+      },
+      {
+        "topic": "late-arrival",
+        "fact": "TMA says travellers who cannot arrive in time for a same-day seaplane can stay a night in Malé or Hulhumalé.",
+        "src": "https://www.transmaldivian.com/faq/"
+      },
+      {
+        "topic": "late-arrival",
+        "fact": "TMA's standard seaplane baggage allowance is 25 kg per person (20 kg checked plus 5 kg hand), with no single bag over 32 kg and no extra allowance for infants.",
+        "src": "https://www.transmaldivian.com/faq/"
+      },
+      {
+        "topic": "hotels",
+        "fact": "The airport lists Hulhule' Island Hotel as its airport hotel, about a 2-minute walk from Terminal 1, with airport shuttle coordination through its 24/7 reservations team.",
+        "src": "https://velana.macl.aero/experience/airport-hotels"
+      }
+    ],
+    "conflicts": [
+      "Traveller Declaration timing: the MACL arrival and departure guides say 'at least 96 hours before' the flight, but Maldives Immigration's IMUGA page says 'within 96 hours before' arrival. Follow Immigration (within 96 hours). MACL also says the declaration applies to departing travellers, which IMUGA's page does not state.",
+      "Terminal capacity: MACL and Visit Maldives say 7.5 million passengers a year; the President's Office says 7 million. Better to leave the figure out or name the source.",
+      "e-Gates: the MACL arrival and departure guides say automated passport control is only for Maldivian e-passport holders, but Maldives Immigration's 24 Nov 2026 news extends e-Gates to eligible foreign e-passport holders. The MACL page is likely out of date.",
+      "Lounges: the velana.macl.aero/lounges page lists only Vilu, Koveli and Maamahi. The older macl.aero/business/lounges page also lists Leeli (T1, Level 2) and Neeri (Noovilu, 'open to all'). TMA's FAQ confirms Neeri. Koveli is described both as dedicated to domestic travellers and as an 'International Business Lounge', and is placed both in the 'Domestic Terminal' and in 'T1'.",
+      "Maldivian's July 2024 note puts its Moonimaa Lounge in the Domestic Terminal, but that was before domestic flights moved to T2 in Feb 2026, so it may be out of date (not included as an item).",
+      "Bank of Maldives' 2017 note about USD counters opposite Gate 4 refers to the old terminal, so it was not included. No current official page about ATMs or currency exchange in the new terminal was found."
     ]
   }
 }

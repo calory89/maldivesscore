@@ -16,6 +16,8 @@ SUGGEST = [
     "How big are the villas at JOALI Maldives?",
     "Do I need a visa for the Maldives?",
     "What did Soneva Fushi cost in August?",
+    "What is a thila?",
+    "I land at 17:00 — can I still take a seaplane?",
     "Mejor resort todo incluido para ir con niños",
     "All-inclusive resorts with overwater villas",
 ]
@@ -51,6 +53,10 @@ def build(B):
                   top=[x["name"] for x in sorted(R, key=b["key"], reverse=True)[:5]]) for b in B.BESTS]
     months = [dict(k="m", n=m[0], u=B.murl(i), wx=m[1], season=m[2], d=m[3], life=B.MLIFE[i], crowd=B.CROWDS[i]) for i, m in enumerate(B.MONTHS)]
     atolls = [dict(k="a", n=f"{a} Atoll", u=f"/atolls/{B.aslug(a)}/", rs=[x["name"] for x in sorted(R, key=lambda x: -x["score"]) if x["atoll"] == a]) for a in B.ATOLLS]
+    import guides23 as _G23  # Batch 23: airport facts + glossary terms are searchable by the Expert
+    for g in guides:
+        if g["u"] == "/blog/maldives-airport-guide/": g["t"] = g["t"] + [i["fact"] for i in _G23.AP]
+    guides += [dict(k="g", n=f"Maldives glossary: {x['term']}" + (f" ({x['alt']})" if x.get("alt") else ""), u="/blog/maldives-glossary/", d=x["def"], t=[]) for x in _G23.G]
     kb = dict(v=B.TODAY, resorts=docs, guides=guides + bests, months=months, atolls=atolls)
     import os
     os.makedirs(f"{B.OUT}/expert", exist_ok=True)

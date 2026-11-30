@@ -196,8 +196,8 @@ def build_all(B):
         body = (f'<div class="panel"><h2>From Malé to {n}</h2><dl class="kv"><dt>Transfer</dt><dd>{E(r["transfer"])}</dd><dt>Time</dt><dd>~{r["mins"]} min</dd>'
                 + (f'<dt>Straight-line distance</dt><dd>{dist:.0f} km from Velana International Airport</dd>' if dist else "")
                 + f'<dt>Late arrivals</dt><dd>{"Usually fine" if ok else "Plan ahead"}</dd></dl><p>{E(B.transfer_txt(r))}</p><p>{E(why)}</p>'
-                + (ul(r["extra"]) if r.get("extra") else "") + '</div>' + FP.transfer(r)
-                + f'<div class="panel"><h2>Seaplane or speedboat?</h2><p>Read our <a href="/blog/seaplane-vs-speedboat/">seaplane vs speedboat guide</a>, the <a href="/blog/maldives-seaplane-guide/">seaplane rules (luggage, daylight, check-in)</a>, the <a href="/blog/maldives-packing-list/">packing list</a> and the <a href="/best/no-seaplane/">best resorts with no seaplane</a>.</p></div>')
+                + (ul(r["extra"]) if r.get("extra") else "") + '</div>' + FP.timeline(r) + FP.transfer(r)
+                + f'<div class="panel"><h2>Seaplane or speedboat?</h2><p>Read our <a href="/blog/seaplane-vs-speedboat/">seaplane vs speedboat guide</a>, the <a href="/blog/maldives-seaplane-guide/">seaplane rules (luggage, daylight, check-in)</a>, the <a href="/blog/maldives-airport-guide/">Velana airport guide</a>, the <a href="/blog/maldives-packing-list/">packing list</a> and the <a href="/best/no-seaplane/">best resorts with no seaplane</a>.</p></div>')
         faq = [(f"How long is the transfer to {r['name']}?", f"About {r['mins']} minutes by {r['transfer'].lower()}."), (f"Can I arrive at night at {r['name']}?", E(why))]
         urls.append(shell(r, "getting-there", f"How to Get to {r['name']}: Transfer Time & Tips", f"Transfer type, time and distance from Malé airport to {r['name']}, plus late-arrival rules.", f"Getting to {n}", body, faq))
 

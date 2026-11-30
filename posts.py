@@ -327,3 +327,6 @@ POSTS.extend(_G21.POSTS)
 # Batch 22 — seaplane, overwater villas, baby/toddler, packing list, trip cost (ROADMAP 31, 35, 39, 48, 51)
 import guides22 as _G22
 POSTS.extend(_G22.POSTS)
+
+import guides23 as _G23
+POSTS.extend(_G23.POSTS)

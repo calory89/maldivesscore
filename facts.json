@@ -7426,5 +7426,1987 @@
    "note": "Per-category counts from each house page: Ocean House 8, Beach House 9, Ocean Residence 2, Beach Residence 3, Two-Bedroom Beach Residence 2, The Nautilus Retreat 1, The Nautilus Mansion 1 (total 26). Every house has a private pool and butler. Maximum occupancy per category not stated.",
    "src": "https://www.thenautilusmaldives.com/about"
   }
+ },
+ "intercontinental-maamunagau": {
+  "villas": [
+   {
+    "name": "Overwater Pool Villa",
+    "size_m2": 100,
+    "size_note": "100 sqm (1,075 sqft) as stated; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 1 child",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with ocean views from bed, tub and pool, an open-plan bathroom, outdoor shower and a deck with infinity pool, daybed and open-air dining.",
+    "src": "https://maldives.intercontinental.com/villas-residences/villas/overwater-pool-villas/",
+    "pool_note": "private infinity pool (dimensions not stated)",
+    "occupancy_note": "one king bed; all categories include Club InterContinental benefits"
+   },
+   {
+    "name": "Sunset Overwater Pool Villa",
+    "size_m2": 100,
+    "size_note": "100 sqm (1,075 sqft) as stated; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 1 child",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing version of the overwater villa with a sundeck, curved infinity pool, daybed and open-air dining area.",
+    "src": "https://maldives.intercontinental.com/villas-residences/villas/sunset-overwater-pool-villas/",
+    "pool_note": "curved infinity pool (dimensions not stated)",
+    "occupancy_note": "one king bed"
+   },
+   {
+    "name": "One Bedroom Lagoon Pool Villa",
+    "size_m2": 150,
+    "size_note": "150 sqm (1,615 sqft) as stated; 12 lagoon villas per the page",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 2 children or 3 adults",
+    "bedrooms": 1,
+    "setting": "lagoon",
+    "description": "Two-floor villa at the front of the lagoon with an elevated master bedroom, terrace and balcony, and an infinity plunge pool with direct water access.",
+    "src": "https://maldives.intercontinental.com/villas-residences/villas/1-bedroom-lagoon-pool-villas/",
+    "pool_note": "infinity plunge pool (dimensions not stated)",
+    "occupancy_note": "one king bed"
+   },
+   {
+    "name": "One Bedroom Sunset Lagoon Pool Villa",
+    "size_m2": 150,
+    "size_note": "150 sqm (1,615 sqft) as stated; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 2 children or 3 adults",
+    "bedrooms": 1,
+    "setting": "lagoon",
+    "description": "Sunset-facing two-floor lagoon villa with elevated master bedroom, sundeck and infinity plunge pool.",
+    "src": "https://maldives.intercontinental.com/villas-residences/villas/1-bedroom-sunset-lagoon-pool-villas/",
+    "pool_note": "infinity plunge pool (dimensions not stated)",
+    "occupancy_note": "one king bed"
+   },
+   {
+    "name": "Beach Pool Villa",
+    "size_m2": 145,
+    "size_note": "145 sqm (1,560 sqft) as stated; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 1 child",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa set in greenery with a private pool, sundeck, outdoor dining and an open-plan bathroom with indoor and outdoor showers.",
+    "src": "https://maldives.intercontinental.com/villas-residences/villas/beach-pool-villas/",
+    "pool_note": "private infinity pool (dimensions not stated)",
+    "occupancy_note": "king bed; bedroom count not stated explicitly"
+   },
+   {
+    "name": "One Bedroom Sunset Beach Pool Villa",
+    "size_m2": 210,
+    "size_note": "210 sqm (2,260 sqft) as stated; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 2 children or 3 adults",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "West-facing beach villa in tropical gardens with a living area, pantry and powder room, two sundecks and an infinity pool.",
+    "src": "https://maldives.intercontinental.com/villas-residences/villas/1-bedroom-beach-pool-villas/",
+    "pool_note": "private infinity pool (dimensions not stated)",
+    "occupancy_note": "king bedroom"
+   },
+   {
+    "name": "Family Beach Pool Villa",
+    "size_m2": 180,
+    "size_note": "180 sqm (1,940 sqft) as stated; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 2 children or 3 adults",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachside family villa near the kids club with a master bedroom plus an attached extra room with sofa bed and its own bathroom, a garden and a plunge pool.",
+    "src": "https://maldives.intercontinental.com/villas-residences/villas/family-beach-pool-villas/",
+    "pool_note": "page says both 'private infinity pool' and 'private plunge pool' (dimensions not stated)",
+    "occupancy_note": "king bed in master; sofa bed in extra bedroom (IHG lists '1 King, 1 Futon'); bedrooms counted as 1 + extra room"
+   },
+   {
+    "name": "Two Bedroom Family Lagoon Pool Villa",
+    "size_m2": 175,
+    "size_note": "175 sqm (1,885 sqft) as stated; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": "4 adults + 2 children or 6 adults",
+    "bedrooms": 2,
+    "setting": "lagoon",
+    "description": "Two-storey family villa with two bathrooms, terrace and balcony over the manta lagoon, beach access and an infinity plunge pool over the water.",
+    "src": "https://maldives.intercontinental.com/villas-residences/villas/2-bedroom-family-lagoon-pool-villas/",
+    "pool_note": "infinity plunge pool over the water (dimensions not stated)",
+    "occupancy_note": "beds stated as one king and one sofa bed in a separate room, which seems low for the stated 6-adult maximum"
+   },
+   {
+    "name": "Two Bedroom Family Beach Pool Villa",
+    "size_m2": 275,
+    "size_note": "275 sqm (2,960 sqft) as stated; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": "4 adults + 2 children or 6 adults",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Sunset-facing two-bedroom beach villa with two bathrooms, two sundecks, a living area with pantry and an infinity pool.",
+    "src": "https://maldives.intercontinental.com/villas-residences/villas/2-bedroom-family-beach-pool-villas/",
+    "pool_note": "private infinity pool (dimensions not stated)",
+    "occupancy_note": "beds stated as one king and one sofa bed"
+   },
+   {
+    "name": "Two Bedroom Overwater Pool Residence",
+    "size_m2": 295,
+    "size_note": "295 sqm (3,175 sqft) as stated; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": "4 adults + 2 children or 6 adults",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Overwater residence with a curved infinity pool, open-air living and dining pavilion and steps into the sea; master with king bed, second room with twins.",
+    "src": "https://maldives.intercontinental.com/villas-residences/residence/2-bedroom-overwater-pool-villas/",
+    "pool_note": "curved infinity pool (dimensions not stated)",
+    "occupancy_note": "Island Curator and 24-hour e-Curator service (no butler named)"
+   },
+   {
+    "name": "Two Bedroom Beachfront Pool Residence",
+    "size_m2": 535,
+    "size_note": "535 sqm (5,760 sqft) as stated; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": "4 adults + 2 children or 6 adults",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-floor beachfront residence with two bathrooms, a pool with large terrace and garden, and direct beach access.",
+    "src": "https://maldives.intercontinental.com/villas-residences/residence/2-bedroom-beachfront-pool-residence/",
+    "pool_note": "swimming pool (infinity per page metadata; dimensions not stated)",
+    "occupancy_note": "second bedroom has two twin beds; IHG lists 1 king + 2 singles"
+   },
+   {
+    "name": "Three Bedroom Overwater Pool Residence",
+    "size_m2": 460,
+    "size_note": "460 sqm (4,950 sqft) as stated; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": "6 adults + 3 children or 9 adults",
+    "bedrooms": 3,
+    "setting": "overwater",
+    "description": "Overwater residence with a curved infinity pool, overwater hammock, indoor and al fresco dining pavilion and direct ocean access.",
+    "src": "https://maldives.intercontinental.com/villas-residences/residence/3-bedroom-overwater-residence/",
+    "pool_note": "curved infinity pool (dimensions not stated)",
+    "occupancy_note": "IHG lists 2 king + 2 single beds"
+   },
+   {
+    "name": "Three Bedroom Lagoon Pool Residence",
+    "size_m2": 610,
+    "size_note": "610 sqm (6,570 sqft) as stated; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": "6 adults + 3 children or 9 adults",
+    "bedrooms": 3,
+    "setting": "lagoon",
+    "description": "Residence at the end of the lagoon area with sunset views and a large infinity pool and terrace opening onto the lagoon.",
+    "src": "https://maldives.intercontinental.com/villas-residences/residence/3-bedroom-lagoon-residence/",
+    "pool_note": "large infinity pool (dimensions not stated)",
+    "occupancy_note": "IHG lists 2 king + 2 single beds"
+   },
+   {
+    "name": "Three Bedroom Royal Beachfront Pool Residence",
+    "size_m2": 1120,
+    "size_note": "1,120 sqm (12,055 sqft) as stated; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": "6 adults + 3 children or 9 adults",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "The resort's largest residence, on the beachfront in tropical greenery, with a large pool, terrace, garden and indoor/outdoor dining.",
+    "src": "https://maldives.intercontinental.com/villas-residences/residence/3-bedroom-royal-beachfront-residence/",
+    "pool_note": "large swimming pool (dimensions not stated)",
+    "occupancy_note": "IHG lists 2 king + 2 single beds"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Café Umi",
+    "cuisine": "All-day international with Asian dishes and a teppanyaki counter",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast 07:00-11:00, lunch 12:00-15:00, dinner 19:00-22:00",
+    "setting": "relaxed all-day restaurant with morning views",
+    "description": "Main all-day restaurant mixing classic and Asian dishes, and the breakfast venue for every meal plan.",
+    "dress_code": "Island Chic",
+    "src": "https://maldives.intercontinental.com/restaurantsandbars/"
+   },
+   {
+    "name": "The Lighthouse",
+    "cuisine": "Mediterranean",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 19:00-22:00",
+    "setting": "top of the resort's lighthouse, plus terrace and beach tables",
+    "description": "Mediterranean dinner venue set in the lighthouse tower with elevated views.",
+    "dress_code": "Island Chic (no shorts, swimwear or beachwear)",
+    "src": "https://maldives.intercontinental.com/restaurantsandbars/"
+   },
+   {
+    "name": "Fish Market",
+    "cuisine": "Sea-to-table seafood (Southeast Asian influences)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 19:00-22:00",
+    "setting": "interactive open kitchen",
+    "description": "Seafood restaurant where the catch is chosen and cooked in an interactive kitchen.",
+    "dress_code": "Island Chic",
+    "src": "https://maldives.intercontinental.com/restaurantsandbars/"
+   },
+   {
+    "name": "The Collective",
+    "cuisine": "Pizzeria / Italian, afternoon tea and aperitifs",
+    "meals": [
+     "lunch",
+     "afternoon tea",
+     "dinner"
+    ],
+    "hours": "12:00-22:00 (lunch 12:00-15:00, afternoon tea 15:00-17:00, aperitif hour 17:00-19:00)",
+    "setting": "beside the main pool with beach and ocean views; includes retail space",
+    "description": "Poolside pizzeria and social hub that also hosts afternoon tea, aperitif hour and the cooking class.",
+    "dress_code": "Island Chic",
+    "src": "https://maldives.intercontinental.com/restaurantsandbars/"
+   },
+   {
+    "name": "The Retreat",
+    "cuisine": "Finger food, canapés, cheeses and cocktails (Club lounge)",
+    "meals": [
+     "lunch",
+     "afternoon tea",
+     "drinks"
+    ],
+    "hours": "11:00-20:00 (lunch 12:00-17:00, afternoon tea 15:00-17:00, aperitif hour 17:00-19:00)",
+    "setting": "adults-only (18+) overwater enclave with lagoon views",
+    "description": "Adults-only overwater lounge serving light lunches, afternoon tea and Club aperitifs.",
+    "dress_code": "Island Chic",
+    "src": "https://maldives.intercontinental.com/restaurantsandbars/"
+   },
+   {
+    "name": "Teppanyaki Experience",
+    "cuisine": "Japanese-inspired teppanyaki with local seafood",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:30-22:00",
+    "setting": "live hot-iron griddle (counter at Café Umi per the Café Umi description)",
+    "description": "Chef-performed griddle dinner using local seafood.",
+    "dress_code": "Island Chic",
+    "src": "https://maldives.intercontinental.com/restaurantsandbars/"
+   },
+   {
+    "name": "Dining by Design",
+    "cuisine": "Seafood and premium-cut menus with sommelier-selected wine",
+    "meals": [],
+    "hours": "not stated",
+    "setting": "private settings such as a secluded beach, sandbank or the villa",
+    "description": "Bespoke private dining arranged in a location of the guest's choosing.",
+    "src": "https://maldives.intercontinental.com/restaurantsandbars/"
+   },
+   {
+    "name": "Pool Bar",
+    "cuisine": "Cocktails, mocktails and drinks",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "11:00-23:00",
+    "setting": "swim-up bar in the main activity hub near the beach",
+    "description": "Swim-up bar at the main pool.",
+    "dress_code": "Island Chic",
+    "src": "https://maldives.intercontinental.com/restaurantsandbars/"
+   },
+   {
+    "name": "Sunset Bar",
+    "cuisine": "Champagne cocktails and canapés",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "18:30-20:00",
+    "setting": "dhoni-shaped bar facing the sunset",
+    "description": "Short-hours sunset bar built in the shape of a traditional dhoni.",
+    "dress_code": "Island Chic",
+    "src": "https://maldives.intercontinental.com/restaurantsandbars/"
+   },
+   {
+    "name": "Wine Cellar",
+    "cuisine": "Wine",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "16:00-18:00",
+    "setting": "curated wine cellar with staff guidance",
+    "description": "Wine cellar open in the late afternoon for guided selections.",
+    "dress_code": "Island Chic",
+    "src": "https://maldives.intercontinental.com/restaurantsandbars/"
+   }
+  ],
+  "dress_code": {
+   "note": "Island chic resort-wide; at The Lighthouse no shorts, swimwear or beachwear.",
+   "src": "https://maldives.intercontinental.com/frequently-asked-questions/"
+  },
+  "meal_plans": {
+   "offered": [
+    "Bed & Breakfast",
+    "Half Board",
+    "Full Board",
+    "All Inclusive",
+    "Premium All Inclusive"
+   ],
+   "notes": "Breakfast at Café Umi on all plans, plus Club InterContinental afternoon tea, poolside treats and aperitif hour. Half Board adds dinner at Café Umi, Fish Market, The Lighthouse or the pizzeria at The Collective; Full Board adds lunch at Café Umi, The Collective or The Retreat; All Inclusive adds the all-inclusive beverage menu; Premium All Inclusive adds champagne, premium spirits and a daily-restocked minibar. An 'All Inclusive' offer page also lists complimentary non-motorised water sports (catamaran, windsurfing, SUP).",
+   "src": "https://www.ihg.com/intercontinental/hotels/us/en/maamunagau-island/mlemm/hoteldetail/dining/meal-options",
+   "src_2": "https://maldives.intercontinental.com/special-offer/all-inclusive/"
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "domestic flight + speedboat"
+   ],
+   "duration_min": 35,
+   "duration_note": "35-minute seaplane per the resort FAQ, after a 1-2 hour wait in the private seaplane lounge; domestic flight + speedboat is offered per IHG but durations and airport not stated",
+   "notes": "IHG gives the distance from Velana International Airport as about 147 km. Private lounge at the seaplane terminal (Club benefit). Seaplane timing rules and baggage limits not stated on the pages read.",
+   "src": "https://maldives.intercontinental.com/frequently-asked-questions/",
+   "src_2": "https://www.ihg.com/intercontinental/hotels/gb/en/maamunagau-island/mlemm/hoteldetail/directions"
+  },
+  "house_reef": {
+   "description": "House reef reachable steps from the beach for snorkelling, with colourful corals; the lagoon has several snorkel spots with reef fish, blacktip reef sharks, dolphins and turtles. Maamunagau Lagoon is a juvenile manta feeding ground (Manta Trust says January-April; recreation page says December-April). Snorkel gear included in villas.",
+   "src": "https://maldives.intercontinental.com/leisure/water-sports/",
+   "src_2": "https://maldives.intercontinental.com/home/manta-trust/"
+  },
+  "dive_centre": {
+   "operator": "not named on the official pages read (water sports described as managed by Ocean Group)",
+   "courses": [
+    "diving for beginners and experienced divers with guided excursions (no named courses)"
+   ],
+   "sites": [
+    "house reef",
+    "Maamunagau Lagoon (juvenile manta feeding ground)",
+    "nurse shark snorkel near the island"
+   ],
+   "src": "https://maldives.intercontinental.com/leisure/recreation/"
+  },
+  "kids_club": {
+   "name": "Planet Trekkers",
+   "ages": "4-12",
+   "hours": "not stated",
+   "teen_club": "Teen Escapades (teen-only private sessions, group gatherings and outings; ages not stated)",
+   "babysitting": "available at extra charge (FAQ)",
+   "features": [
+    "games, arts and crafts and mini expeditions about the ocean and island life",
+    "indoor and outdoor play area (IHG)",
+    "located near the beach",
+    "floating water park in the lagoon (recreation page)"
+   ],
+   "src": "https://maldives.intercontinental.com/family/"
+  },
+  "spa_gym": {
+   "spa_name": "AVI Spa",
+   "facilities": [
+    "overwater spa on stilts over the lagoon",
+    "six overwater treatment villas",
+    "Sun, Sea and Stillness treatment menu",
+    "visiting practitioner programme",
+    "products by Biologique Recherche and The Organic Pharmacy",
+    "indoor pool (per IHG)"
+   ],
+   "gym": true,
+   "gym_note": "ocean-view gym with free weights, cardio, Smith and cable machines, kettlebells and sandbags; personal training, TRX, boot camp and aerobics; padel court bookable by the hour with resident pro; gym hours not stated",
+   "gym_src": "https://maldives.intercontinental.com/leisure/",
+   "yoga": "ocean-facing yoga pavilion; Hatha, aerial, aqua yoga and floating sound therapy; scheduled group and private sessions (whether complimentary not stated)",
+   "src": "https://maldives.intercontinental.com/spawellness/"
+  },
+  "sustainability": [
+   {
+    "programme": "IHG Green Engage",
+    "src": "https://maldives.intercontinental.com/sustainability/"
+   },
+   {
+    "programme": "Coral reef restoration with rope nurseries and guest coral sponsorship",
+    "src": "https://maldives.intercontinental.com/sustainability/"
+   },
+   {
+    "programme": "Sea turtle nest protection and hatchling releases",
+    "src": "https://maldives.intercontinental.com/sustainability/"
+   },
+   {
+    "programme": "Reduce/reuse/recycle: glass crushing, food-waste monitoring, solar installation, water ultrafiltration",
+    "src": "https://maldives.intercontinental.com/sustainability/"
+   },
+   {
+    "programme": "Manta Trust partnership since 2019 with resident researchers (Raa Atoll project)",
+    "src": "https://maldives.intercontinental.com/home/manta-trust/"
+   }
+  ],
+  "totals": {
+   "villas": 81,
+   "villa_categories": 14,
+   "island": "Maamunagau Island, Raa Atoll; island size not stated",
+   "note": "IHG states 81 beach, lagoon and overwater villas and residences; per-category counts not stated except 12 One Bedroom Lagoon Pool Villas. Official site lists 9 villa and 5 residence categories (page text mentions '6 Residences' of 2 or 3 bedrooms). Every villa has a private pool and Club InterContinental benefits.",
+   "src": "https://www.ihg.com/intercontinental/hotels/gb/en/maamunagau-island/mlemm/hoteldetail/rooms"
+  }
+ },
+ "lily-beach": {
+  "villas": [
+   {
+    "name": "Beach Villa",
+    "size_m2": 68,
+    "size_note": "68 sqm as stated; 46 Beach Villas (this count includes the 5 interconnecting pairs sold as Beach Family Villas)",
+    "private_pool": false,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront villa among lush vegetation with a shaded private deck onto the sand and an outdoor bathroom with Jacuzzi bathtub.",
+    "src": "https://www.lilybeachmaldives.com/villas/beach-villa/",
+    "pool_note": "no pool; outdoor Jacuzzi bathtub in the bathroom",
+    "occupancy_note": "maximum occupancy not stated; queen bed (180x200 cm) plus daybed (85x180 cm)"
+   },
+   {
+    "name": "Beach Suite",
+    "size_m2": 76,
+    "size_note": "76 sqm as stated; 2 Beach Suites",
+    "private_pool": false,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Contemporary beach suite with Maldivian decor, a private deck among greenery steps from the sea and a semi-open bathroom; described as suited to couples.",
+    "src": "https://www.lilybeachmaldives.com/villas/beach-suite/",
+    "occupancy_note": "maximum occupancy not stated; queen bed plus daybed; interconnecting rooms listed"
+   },
+   {
+    "name": "Beach Suite with Jacuzzi",
+    "size_m2": 76,
+    "size_note": "76 sqm as stated; 4 villas",
+    "private_pool": false,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront suite whose doors open onto a deck with a private Jacuzzi and direct ocean access, with a semi-open bathroom.",
+    "src": "https://www.lilybeachmaldives.com/villas/beach-suite-with-jacuzzi/",
+    "pool_note": "private deck Jacuzzi (listed as 'Jacuzzi Pool'; dimensions not stated), not a swimming pool",
+    "occupancy_note": "maximum occupancy not stated; queen bed plus daybed; interconnecting rooms listed"
+   },
+   {
+    "name": "Beach Suite with Pool",
+    "size_m2": 76,
+    "size_note": "76 sqm as stated; 6 villas",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront suite with a deck holding a private pool, direct ocean access and a semi-open bathroom.",
+    "src": "https://www.lilybeachmaldives.com/villas/beach-suite-with-pool/",
+    "pool_note": "private pool (dimensions not stated)",
+    "occupancy_note": "maximum occupancy not stated; queen bed plus daybed; interconnecting rooms listed"
+   },
+   {
+    "name": "Beach Family Villa",
+    "size_m2": 136,
+    "size_note": "136 sqm as stated for a set of two interconnecting Beach Villas; 5 sets (drawn from the 46 Beach Villas)",
+    "private_pool": false,
+    "max_occupancy": "not stated",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two interconnecting Beach Villas joined by an internal door, one with a queen bed and one with twin beds, close to the lagoon and facilities.",
+    "src": "https://www.lilybeachmaldives.com/villas/beach-family-villa/",
+    "pool_note": "no pool stated; outdoor Jacuzzi bathtub (the FAQ calls it 'Beach Family Villa with Pool', which the villa page does not support)",
+    "occupancy_note": "maximum occupancy not stated; queen bed + twin beds + daybeds across two villas"
+   },
+   {
+    "name": "Beach Residence with Pool",
+    "size_m2": 225,
+    "size_note": "225 sqm as stated; 1 villa",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Secluded one-bedroom beach house with a living room opening onto a deck and large pool a few steps from the sand, plus butler service.",
+    "src": "https://www.lilybeachmaldives.com/villas/beach-residence/",
+    "pool_note": "private pool 6.4 x 6 m",
+    "occupancy_note": "maximum occupancy not stated; queen bed plus daybed; 24-hour butler for stays of 4+ nights"
+   },
+   {
+    "name": "Lagoon Villa",
+    "size_m2": 90,
+    "size_note": "90 sqm as stated; 16 villas",
+    "private_pool": false,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "beach (lagoon-facing)",
+    "description": "Villa with a private terrace stepping straight into the lagoon and an outdoor Jacuzzi bathtub, close to the island's facilities.",
+    "src": "https://www.lilybeachmaldives.com/villas/lagoon-villa/",
+    "pool_note": "no pool; outdoor Jacuzzi bathtub",
+    "occupancy_note": "maximum occupancy not stated; queen bed plus daybed"
+   },
+   {
+    "name": "Deluxe Water Villa",
+    "size_m2": 126,
+    "size_note": "126 sqm as stated; 36 villas",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with a glass-floor section, private deck with Jacuzzi plunge pool and an in-room Jacuzzi tub, near the reef.",
+    "src": "https://www.lilybeachmaldives.com/villas/deluxe-water-villa/",
+    "pool_note": "7 sqm Jacuzzi plunge pool on the deck",
+    "occupancy_note": "maximum occupancy not stated; queen bed plus oversized daybed (150x180 cm)"
+   },
+   {
+    "name": "Sunset Water Suite",
+    "size_m2": 182,
+    "size_note": "182 sqm as stated; 4 suites",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing overwater suite at the end of the walkway with a private Jacuzzi pool, sundeck steps into the sea and butler service.",
+    "src": "https://www.lilybeachmaldives.com/villas/sunset-water-suite/",
+    "pool_note": "14 sqm private Jacuzzi pool (described as 'private infinity pool' in the text)",
+    "occupancy_note": "maximum occupancy not stated; king bed, oversized daybed and a sofa bed; 24-hour butler for stays of 4+ nights"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Lily Maa",
+    "cuisine": "International buffet with live cooking stations and nightly themed dinners",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast 07:00-10:30, lunch 12:30-14:30, dinner 19:00-21:30",
+    "setting": "main restaurant with sand floor; live lobster tank",
+    "description": "Main buffet restaurant with a different world-cuisine theme each night (e.g. Seafood Extravaganza on Tuesday, Maldivian Night on Friday) and a supplement-charged live-lobster option.",
+    "dress_code": "swimwear covered at all times; 'island casual' at dinner",
+    "src": "https://www.lilybeachmaldives.com/dine/lily-maa/"
+   },
+   {
+    "name": "Tamarind Overwater Restaurant",
+    "cuisine": "Asian signature dining (Thai and Indian)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "not stated (dinner per Platinum Plan page); limited seating, reservation via front office",
+    "setting": "overwater with outdoor dining decks",
+    "description": "Signature overwater restaurant serving Thai and Indian dishes; Platinum Plan includes one à la carte dinner per person per week.",
+    "src": "https://www.lilybeachmaldives.com/dine/tamarind/"
+   },
+   {
+    "name": "Teppanyaki",
+    "cuisine": "Japanese teppanyaki",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "every evening (lunch and dinner menus published); exact hours not stated",
+    "setting": "live teppan station at the AQVA Bar; groups up to 12",
+    "description": "Chef-performed Japanese griddle cooking with lobster and wagyu options, staged nightly at AQVA.",
+    "src": "https://www.lilybeachmaldives.com/dine/teppanyaki/"
+   },
+   {
+    "name": "Les Turquoise D'Aqua",
+    "cuisine": "Contemporary fine dining (five-course degustation; vegetarian menu available)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "not stated",
+    "setting": "romantic, moonlit setting (location not specified)",
+    "description": "Fine-dining venue built around a five-course tasting menu with wine pairing options.",
+    "src": "https://www.lilybeachmaldives.com/les-turquoise/"
+   },
+   {
+    "name": "AQVA Bar",
+    "cuisine": "À la carte lunch, afternoon snacks, cocktails",
+    "meals": [
+     "lunch",
+     "snacks",
+     "drinks"
+    ],
+    "hours": "not stated",
+    "setting": "sunset side with infinity pool; adults-only quiet zone (16+)",
+    "description": "Adults-only sunset bar beside the infinity pool, serving lunch, snacks and unlimited Platinum Plan drinks.",
+    "src": "https://www.lilybeachmaldives.com/aqva-bar/"
+   },
+   {
+    "name": "Vibes Bar",
+    "cuisine": "Light bites and drinks",
+    "meals": [
+     "lunch",
+     "snacks",
+     "drinks"
+    ],
+    "hours": "not stated (light bites throughout the day; live band or DJ twice a week)",
+    "setting": "poolside family hub with two pools, kids' pool, games room and beach volleyball",
+    "description": "Lively family pool bar by day that becomes the island's main entertainment venue at night.",
+    "src": "https://www.lilybeachmaldives.com/vibes-bar/"
+   },
+   {
+    "name": "The Spirit Bar",
+    "cuisine": "Drinks, coffee and signature cocktails; shisha",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "not stated (morning espresso to nightcaps)",
+    "setting": "sand-floor bar with indoor lounge and ocean-view terrace, at the centre of the island",
+    "description": "Central sand-floor bar with lounge and terrace for coffee by day and cocktails by night.",
+    "src": "https://www.lilybeachmaldives.com/dine/spirit-bar/"
+   },
+   {
+    "name": "BeachBar",
+    "cuisine": "Drinks",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "not stated",
+    "setting": "not stated",
+    "description": "Bar listed only in the Platinum Plan inclusions, serving unlimited signature drinks, cocktails, juices and soft drinks; no dedicated page.",
+    "src": "https://www.lilybeachmaldives.com/platinum-plan/"
+   }
+  ],
+  "dress_code": {
+   "note": "No formal dress code; swimwear should not be worn in food and beverage outlets (Lily Maa: covered up at all times) and dinner etiquette applies (no tank tops; 'island casual' at Lily Maa dinner). On local islands women should cover shoulders and knees.",
+   "src": "https://www.lilybeachmaldives.com/faq/"
+  },
+  "meal_plans": {
+   "offered": [
+    "Platinum Plan (all-inclusive)"
+   ],
+   "notes": "All villa categories are sold exclusively on the all-inclusive Platinum Plan; no other meal plans. Includes buffet meals at Lily Maa, one Tamarind dinner per person per week, unlimited drinks at Spirit, AQVA, Vibes and BeachBar, a selection of 80 wines and Taittinger by the glass, daily-replenished minibar, non-motorised water sports and snorkel gear, sunrise yoga, Turtle Kids Club, and three excursions per person per stay. Beach Residence and Sunset Water Suite add butler, unlimited Tamarind access and a private sunset cruise for stays of 4+ nights (FAQ). Teppanyaki, Les Turquoise D'Aqua and the lobster option are not listed as included.",
+   "src": "https://www.lilybeachmaldives.com/platinum-plan/"
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "domestic flight + speedboat"
+   ],
+   "duration_min": 25,
+   "duration_note": "25-minute Trans Maldivian Airways seaplane (FAQ says 20-25 minutes); alternative 25-minute Flyme domestic flight to Villa International Airport (Maamigili) followed by a speedboat (boat time not stated)",
+   "notes": "About 80 km from Malé. Airport team at counter C15; Lily Hotels Lounge at the Noovilu Seaplane Terminal. Seaplanes fly daylight only: for same-day transfer arrive between 06:00 and 15:30 and depart after 09:00. Shared seaplane baggage allowance 20 kg plus 5 kg hand luggage per person.",
+   "src": "https://www.lilybeachmaldives.com/about/maldives-getting-to-lily/",
+   "src_2": "https://www.lilybeachmaldives.com/faq/"
+  },
+  "house_reef": {
+   "description": "A house reef encircles the island and is described as well protected and easily accessible, with good coral and fish life; guided house-reef snorkel tours with a short shallow-water briefing are offered. Turtles and baby sharks are mentioned in the lagoon.",
+   "src": "https://www.lilybeachmaldives.com/snorkeling/"
+  },
+  "dive_centre": {
+   "operator": "Prodivers",
+   "courses": [
+    "Discover Scuba / try diving for beginners",
+    "PADI courses (linked from the dive page; individual courses not listed)",
+    "regular dives for certified divers"
+   ],
+   "sites": [
+    "house reef",
+    "more than 50 dive sites in South Ari Atoll within reach (not named on the page)",
+    "Mahibadhoo shipwreck / Shark Bank (snorkel excursion)",
+    "seasonal whale shark and manta ray excursions (Ocean Adventure)"
+   ],
+   "src": "https://www.lilybeachmaldives.com/maldives-diving/"
+  },
+  "kids_club": {
+   "name": "Turtle Kids Club",
+   "ages": "3-11.99 years",
+   "hours": "09:00-17:30 (FAQ)",
+   "teen_club": "not stated",
+   "babysitting": "available 18:00-00:00 at an extra charge (FAQ)",
+   "features": [
+    "air-conditioned indoor area with day beds, small library, games, toys and kids' movies",
+    "outdoor playground with tree house, slide, swings and basketball court",
+    "daily activity programme (hermit crab races, crafts, treasure hunts, watersports)",
+    "special events in school holidays",
+    "kids' pool at Vibes Bar",
+    "kids' section and seating at Lily Maa",
+    "doctor on the island 24/7"
+   ],
+   "src": "https://www.lilybeachmaldives.com/family/"
+  },
+  "spa_gym": {
+   "spa_name": "Tamara Spa",
+   "facilities": [
+    "overwater spa with glass floor",
+    "one double villa with indoor/outdoor shower, Jacuzzi, sauna and steam",
+    "five double villas with outdoor shower and Jacuzzi",
+    "one double Thai room",
+    "manicure/pedicure room with nail bar",
+    "salon services",
+    "spa boutique (Frella, Babor)"
+   ],
+   "gym": true,
+   "gym_note": "Gym in the Sports Complex (described as state-of-the-art / fully equipped) with floodlit tennis court (RTC coaching), football pitch, table tennis, billiards and beach volleyball; gym hours not stated",
+   "gym_src": "https://www.lilybeachmaldives.com/sports-recreation/",
+   "yoga": "complimentary group sunrise yoga 6 days a week; Hatha/Vinyasa mornings and Yin evenings, Yoga Nidra and meditation, private classes (paid); max 10 per class; held at Tamara Spa lounge, the Yoga Pavilion at Vibes Beach or AQVA beach",
+   "src": "https://www.lilybeachmaldives.com/maldives-spa/"
+  },
+  "sustainability": [
+   {
+    "programme": "Own water bottling plant producing desalinated water to avoid single-use plastic bottles; paper straws",
+    "src": "https://www.lilybeachmaldives.com/sustainability/"
+   },
+   {
+    "programme": "Recycling programme (paper, cardboard, glass, plastic, metal cans, cartridges, food and green waste), refillable amenity containers, energy-saving switches and double glazing",
+    "src": "https://www.lilybeachmaldives.com/sustainability/"
+   },
+   {
+    "programme": "Coral propagation and regular tree planting with guests",
+    "src": "https://www.lilybeachmaldives.com/faq/"
+   }
+  ],
+  "totals": {
+   "villas": 115,
+   "villa_categories": 9,
+   "island": "Huvahendhoo, South Ari Atoll; island size not stated",
+   "note": "Counts from the villas overview: Beach Villa 46 (incl. 5 interconnecting pairs sold as Beach Family Villa), Beach Suite 2, Beach Suite with Jacuzzi 4, Beach Suite with Pool 6, Beach Residence 1, Lagoon Villa 16, Deluxe Water Villa 36, Sunset Water Suite 4 = 115 physical villas. The FAQ states 9 categories (counting Beach Family Villa separately). Total number of villas is not stated directly; 115 is the sum. FAQ says 4 restaurants and 4 bars and mentions 'Italian cuisine', which none of the current outlet pages describe.",
+   "src": "https://www.lilybeachmaldives.com/villas/"
+  }
+ },
+ "milaidhoo-maldives": {
+  "villas": [
+   {
+    "name": "Water Pool Villa",
+    "size_m2": 245,
+    "size_note": "245 sqm as stated (interior/total not specified); 29 Water Pool Villas per the resort's villas blog",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Thatched-roof villa on stilts with an ocean-facing king bed, a sundeck with swing couch and shaded daybed, steps from the pool into the lagoon and an ocean-view bathtub.",
+    "src": "https://www.milaidhoo.com/accommodation/water-pool-villas.html",
+    "pool_note": "private freshwater infinity pool, 42 sqm, depth 1.2 m",
+    "occupancy_note": "max occupancy 3 guests; bedroom count not stated explicitly (one king bed); children aged 8+ only"
+   },
+   {
+    "name": "Beach Pool Villa",
+    "size_m2": 290,
+    "size_note": "290 sqm as stated (interior/total not specified); 18 Beach Pool Villas per the resort's villas blog",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Thatched-roof villa among palms with direct beach access, opening fully onto a large sundeck with outdoor daybed, plus indoor rain shower, deep bathtub and open-air garden shower.",
+    "src": "https://www.milaidhoo.com/accommodation/beach-pool-villas.html",
+    "pool_note": "private freshwater infinity pool, 36 sqm, depth 1.2 m",
+    "occupancy_note": "max occupancy 3 guests; bedroom count not stated explicitly (one king bed)"
+   },
+   {
+    "name": "Beach Pool Residence",
+    "size_m2": 490,
+    "size_note": "490 sqm as stated (interior/total not specified); 2 Beach Residences per the resort's villas blog",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront residence with separate bedroom and circular living room opening to the sand, floor-to-ceiling windows, outdoor dining and indoor and outdoor rain showers.",
+    "src": "https://www.milaidhoo.com/accommodation/beach-residences.html",
+    "pool_note": "private freshwater infinity pool, 60 sqm",
+    "occupancy_note": "max occupancy 3 guests; page describes separate sleeping and living rooms with one king bed but does not state a bedroom count"
+   },
+   {
+    "name": "Two-Bedroom Ocean Residence",
+    "size_m2": 564,
+    "size_note": "564 sqm as stated (interior/total not specified); single unit (count inferred from the blog total of 50 and its 'unique Ocean Residence' wording)",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Overwater residence with two en-suite bedrooms, a separate living room, a rooftop private gym, broad sundeck with direct lagoon access, and a dedicated butler and personal chef.",
+    "src": "https://www.milaidhoo.com/accommodation/ocean-residence.html",
+    "pool_note": "private freshwater infinity pool, 60 sqm ('oversized' on the overview page)",
+    "occupancy_note": "max occupancy 6 guests"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Ba'theli Lounge & Restaurant",
+    "cuisine": "Gourmet island cuisine reinterpreting Spice Route flavours and Maldivian seafood",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner daily 19:00-22:30; lounge opens at sunset until late",
+    "setting": "floating restaurant built on traditional ba'theli boats in the lagoon, with open-air deck, air-conditioned interior and glass floors",
+    "description": "Signature restaurant set on traditional Maldivian trading boats, drawing on the history of the ancient Spice Route.",
+    "src": "https://www.milaidhoo.com/notes-from-a-chef/batheli-lounge-and-restaurant.html"
+   },
+   {
+    "name": "The Shoreline Grill",
+    "cuisine": "Grill: fresh seafood and prime cuts of meat",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner daily 19:00-22:30; lunch on request",
+    "setting": "beachfront; indoors facing the show kitchens or barefoot in private beach pavilions",
+    "description": "Relaxed beach grill focused on simple, high-quality grilled seafood and meats.",
+    "src": "https://www.milaidhoo.com/notes-from-a-chef/the-shoreline-grill.html"
+   },
+   {
+    "name": "Shoreline Grill Chef's Table",
+    "cuisine": "Teppanyaki-style interactive grill, set menu or a la carte",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "not stated separately (listed with the Grill's 19:00-22:30 dinner hours)",
+    "setting": "within The Shoreline Grill",
+    "description": "Intimate counter where guests watch a personalised meal cooked on the grill in front of them.",
+    "src": "https://www.milaidhoo.com/notes-from-a-chef/the-shoreline-grill.html"
+   },
+   {
+    "name": "Shoreline Grill Wine Room",
+    "cuisine": "Wine tastings led by the resident sommelier",
+    "meals": [],
+    "hours": "private bookings only; pre-dinner, afternoon or post-dinner tastings",
+    "setting": "chilled wine room at The Shoreline Grill",
+    "description": "Private tasting room for sommelier-led wine flights, optionally with canapes.",
+    "src": "https://www.milaidhoo.com/notes-from-a-chef/the-shoreline-grill.html"
+   },
+   {
+    "name": "Azure",
+    "cuisine": "Island/Maldivian-inspired casual food (no specific cuisine named)",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "daily 12:00-16:00",
+    "setting": "beach-shack restaurant on the sand among screw pines",
+    "description": "Barefoot beach shack for long, relaxed lunches with island flavours and wine.",
+    "src": "https://www.milaidhoo.com/notes-from-a-chef/azure.html"
+   },
+   {
+    "name": "Ocean Restaurant",
+    "cuisine": "International; breakfast with dishes from around the world, a la carte lunch and dinner",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast daily 07:00-10:30; dinner daily 19:00-22:30; lunch hours not stated",
+    "setting": "beachfront deck by the ocean",
+    "description": "Main all-day restaurant with table-served breakfast and international a la carte menus.",
+    "src": "https://www.milaidhoo.com/notes-from-a-chef/oceanrestaurant.html"
+   },
+   {
+    "name": "Compass Pool Bar",
+    "cuisine": "Cocktails, juices; light meals incl. wood-fired pizza, bento boxes, salads, sandwiches",
+    "meals": [
+     "light meals"
+    ],
+    "hours": "09:00 until late; light meals 12:00-18:00",
+    "setting": "beside the ocean-view infinity pool; chill-out lounge after sunset",
+    "description": "Pool bar serving drinks and light bites by day that turns into a relaxed lounge in the evening.",
+    "src": "https://www.milaidhoo.com/notes-from-a-chef/compass-pool-bar.html"
+   },
+   {
+    "name": "Destination Dining & In-Villa Dining",
+    "cuisine": "Curated menus or chef's choice on request",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "available 24 hours; booking required",
+    "setting": "beach, villa deck, traditional boat or a nearby sandbank",
+    "description": "Private dining options such as sunrise breakfasts, picnic lunches and dinners under the stars, plus in-villa dining on the private deck.",
+    "src": "https://www.milaidhoo.com/notes-from-a-chef/destination-dining"
+   }
+  ],
+  "dress_code": {
+   "note": "No formal dress code at the restaurants; the resort encourages 'barefoot informality'.",
+   "src": "https://www.milaidhoo.com/faq.html"
+  },
+  "meal_plans": {
+   "offered": [
+    "Milaidhoo Gourmet Plan"
+   ],
+   "notes": "The Gourmet Plan is the only named plan. It covers breakfast, a set-menu lunch at Ocean Restaurant, a la carte light meals at Compass Pool Bar, a la carte dinner at Ocean or The Shoreline Grill plus one dinner at Ba'theli every five days, and a broad drinks selection (international and premium spirits, beers, cocktails, sommelier-selected wines, soft drinks, coffees). Excluded: destination dining, special arrangements, in-villa dining, minibar/wine fridge and drinks on excursions. Bed & breakfast, half board and full board are not described on the pages read.",
+   "src": "https://www.milaidhoo.com/notes-from-a-chef/the-milaidhoo-gourmet-plan.html"
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "domestic flight + speedboat",
+    "private seaplane charter"
+   ],
+   "duration_min": 35,
+   "duration_note": "35-minute seaplane flight from Velana International Airport (Male); alternative 15-minute domestic flight to Dharavandhoo Airport plus 15-minute speedboat",
+   "notes": "Seaplanes fly in daylight only; guests landing in Male after 15:30 take the domestic flight. The FAQ says transfers are arranged within two hours of arrival at the seaplane lounge, the earliest guaranteed departure connection is for international flights leaving Male at 09:00, and guests are met outside the arrival hall and taken to a private lounge. Luggage allowance is 25 kg checked plus 5 kg hand luggage per person, with excess charges set by the seaplane operator. Flight details must be sent at least 48 hours before arrival. Distance not stated.",
+   "src": "https://www.milaidhoo.com/your-stay/your-milaidhoo-story/getting-here.html",
+   "src_2": "https://www.milaidhoo.com/faq.html"
+  },
+  "house_reef": {
+   "description": "The resort has its own house reef, which includes the Milaidhoo Caves (FAQ); the reef and lagoon are a marine-protected area with no fishing. The resident marine biologist runs guided house-reef snorkels, where green and hawksbill turtles, spotted eagle rays and grey reef sharks may be seen. Mask and fins are free. Hanifaru Bay manta season runs May to November, with guided trips three times a week. Distance from shore not stated.",
+   "src": "https://www.milaidhoo.com/faq.html",
+   "src_2": "https://www.milaidhoo.com/about-us/environment.html"
+  },
+  "dive_centre": {
+   "operator": "Ocean Stories Aquatic Centre (in-house; PADI Five Star dive centre, Green Fins member)",
+   "courses": [
+    "PADI certification courses and continuing education (individual courses not listed)"
+   ],
+   "sites": [
+    "House reef",
+    "Hanifaru Bay (manta rays; snorkelling excursion)"
+   ],
+   "src": "https://www.milaidhoo.com/things-to-do/diving.html"
+  },
+  "kids_club": {
+   "name": "no kids club (Junior Islanders programme)",
+   "ages": "children aged 8 and above only",
+   "hours": "not stated",
+   "teen_club": "not stated",
+   "babysitting": "not stated",
+   "features": [
+    "no kids club; personalised activities for young guests through the Junior Islanders programme"
+   ],
+   "src": "https://www.milaidhoo.com/faq.html"
+  },
+  "spa_gym": {
+   "spa_name": "Serenity Spa",
+   "facilities": [
+    "four overwater treatment rooms",
+    "oceanfront yoga pavilion",
+    "products by Natura Bisse, Aromatherapy Associates and Obsidian Skincare for Men; Margaret Dabbs London nail and grooming services"
+   ],
+   "gym": true,
+   "gym_note": "24-hour gym (FAQ); Ocean Residence also has its own private rooftop gym; gym size and equipment not stated",
+   "gym_src": "https://www.milaidhoo.com/faq.html",
+   "yoga": "oceanfront yoga pavilion; complimentary daily morning group yoga sessions for direct bookings",
+   "src": "https://www.milaidhoo.com/wellbeing.html"
+  },
+  "sustainability": [
+   {
+    "programme": "Green Globe certification process (described as in progress)",
+    "src": "https://www.milaidhoo.com/about-us/environment.html"
+   },
+   {
+    "programme": "Green Fins membership (Ocean Stories Aquatic Centre)",
+    "src": "https://www.milaidhoo.com/about-us/environment.html"
+   },
+   {
+    "programme": "Coral planting and reef restoration with coral frames; guests can adopt a frame",
+    "src": "https://www.milaidhoo.com/about-us/environment.html"
+   },
+   {
+    "programme": "Milaidhoo Turtle ID programme and data sharing with the Olive Ridley Project",
+    "src": "https://www.milaidhoo.com/about-us/environment.html"
+   },
+   {
+    "programme": "Manta ray photo-ID for the Manta Trust / Maldivian Manta Ray Project",
+    "src": "https://www.milaidhoo.com/about-us/environment.html"
+   },
+   {
+    "programme": "Shark Watch shark counting project",
+    "src": "https://www.milaidhoo.com/about-us/environment.html"
+   },
+   {
+    "programme": "Water and sewage treatment plant with greywater reuse; accredited eco-friendly laundry and cleaning chemicals (no dry cleaning)",
+    "src": "https://www.milaidhoo.com/about-us/environment.html"
+   },
+   {
+    "programme": "Resident marine biologist on the Ocean Stories team",
+    "src": "https://www.milaidhoo.com/about-us/environment.html"
+   }
+  ],
+  "totals": {
+   "villas": 50,
+   "villa_categories": 4,
+   "island": "Milaidhoo Island, Baa Atoll (UNESCO Biosphere Reserve); natural island 300 m x 180 m (5.4 hectares)",
+   "note": "Your Stay page: 47 villas and 3 residences. Villas blog: '50 Villas and Residences in four categories': Water Pool Villas 29, Beach Pool Villas 18, Beach Residences 2, Ocean Residence 1 (the Ocean Residence count is inferred from the total). Every villa has a private pool. Adults and children aged 8+ only.",
+   "src": "https://www.milaidhoo.com/your-stay.html",
+   "src_2": "https://www.milaidhoo.com/blog/villas-and-residences-at-milaidhoo.html"
+  }
+ },
+ "raffles-meradhoo": {
+  "villas": [
+   {
+    "name": "Beach Villa",
+    "size_m2": 220,
+    "size_note": "220 m2 / 2,368 sq ft per Accor's official listing (interior/total not specified); per-category count not stated",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "One-bedroom beach-island villa with a king bed, private pool, large marble bathtub and outdoor shower.",
+    "src": "https://all.accor.com/gb/hotel-B1Y8-raffles-maldives-meradhoo-resort/index.shtml",
+    "pool_note": "Accor states 'Private pool for all villas'; pool size not stated",
+    "occupancy_note": "4 persons max per Accor"
+   },
+   {
+    "name": "Sunset Beach Villa",
+    "size_m2": 220,
+    "size_note": "220 m2 / 2,368 sq ft per Accor (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Same layout as the Beach Villa but facing sunset, with a king bed plus a single sofa bed.",
+    "src": "https://all.accor.com/gb/hotel-B1Y8-raffles-maldives-meradhoo-resort/index.shtml",
+    "pool_note": "Accor states 'Private pool for all villas'; pool size not stated",
+    "occupancy_note": "4 persons max per Accor"
+   },
+   {
+    "name": "Overwater Villa",
+    "size_m2": 230,
+    "size_note": "230 m2 / 2,475 sq ft per Accor (interior/total not specified); the 2019 press release counts 16 overwater villas",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "One-bedroom villa on the separate overwater island with lagoon views, a king bed and a private pool.",
+    "src": "https://all.accor.com/gb/hotel-B1Y8-raffles-maldives-meradhoo-resort/index.shtml",
+    "pool_note": "Accor states 'Private pool for all villas'; pool size not stated",
+    "occupancy_note": "4 persons max per Accor"
+   },
+   {
+    "name": "Sunset Overwater Villa",
+    "size_m2": 230,
+    "size_note": "230 m2 / 2,475 sq ft per Accor (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing version of the Overwater Villa with a king bed and lagoon views.",
+    "src": "https://all.accor.com/gb/hotel-B1Y8-raffles-maldives-meradhoo-resort/index.shtml",
+    "pool_note": "Accor states 'Private pool for all villas'; pool size not stated",
+    "occupancy_note": "4 persons max per Accor"
+   },
+   {
+    "name": "Beach Residence",
+    "size_m2": 260,
+    "size_note": "260 m2 / 2,798 sq ft per Accor (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beach residence (king plus double bed) suited to families or groups.",
+    "src": "https://all.accor.com/gb/hotel-B1Y8-raffles-maldives-meradhoo-resort/index.shtml",
+    "pool_note": "Accor states 'Private pool for all villas'; pool size not stated",
+    "occupancy_note": "6 persons max per Accor; 'two-bedroom residences' are mentioned in the Accor press release"
+   },
+   {
+    "name": "Sunset Beach Residence",
+    "size_m2": 260,
+    "size_note": "260 m2 / 2,798 sq ft per Accor (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Sunset-facing two-bedroom beach residence with king, twin and single sofa bedding.",
+    "src": "https://all.accor.com/gb/hotel-B1Y8-raffles-maldives-meradhoo-resort/index.shtml",
+    "pool_note": "Accor states 'Private pool for all villas'; pool size not stated",
+    "occupancy_note": "6 persons max per Accor"
+   },
+   {
+    "name": "Overwater Residence",
+    "size_m2": 300,
+    "size_note": "300 m2 / 3,229 sq ft per Accor (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom residence on the overwater island (king plus double bed) with lagoon views.",
+    "src": "https://all.accor.com/gb/hotel-B1Y8-raffles-maldives-meradhoo-resort/index.shtml",
+    "pool_note": "Accor states 'Private pool for all villas'; pool size not stated",
+    "occupancy_note": "6 persons max per Accor"
+   },
+   {
+    "name": "Sunset Overwater Residence",
+    "size_m2": 300,
+    "size_note": "300 m2 / 3,229 sq ft per Accor (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Sunset-facing two-bedroom overwater residence with king and double beds.",
+    "src": "https://all.accor.com/gb/hotel-B1Y8-raffles-maldives-meradhoo-resort/index.shtml",
+    "pool_note": "Accor states 'Private pool for all villas'; pool size not stated",
+    "occupancy_note": "6 persons max per Accor"
+   },
+   {
+    "name": "Raffles Royal Residence",
+    "size_m2": null,
+    "size_note": "CONFLICT: Accor booking listing says 1,250 m2 / 13,454 sq ft; the Accor press release says 'over 1,700 square metres'. Single unit on a private stretch of the beach island.",
+    "private_pool": true,
+    "max_occupancy": "not stated consistently",
+    "bedrooms": null,
+    "setting": "beach",
+    "description": "Multi-bedroom estate on its own stretch of the beach island, with interiors by BLINK, a roof terrace with private bar over the lagoon, and a dedicated butler.",
+    "src": "https://press.accor.com/middle-east-africa-turkey-asia-pacific/introducing-raffles-maldives-meradhoos-royal-residence/?lang=en",
+    "src_2": "https://all.accor.com/gb/hotel-B1Y8-raffles-maldives-meradhoo-resort/index.shtml",
+    "pool_note": "40-metre pool per the press release",
+    "occupancy_note": "CONFLICT: the press release describes six bedrooms for up to 15 guests (24 for dining); the Accor listing says 8 persons max (2 king and 1 double bed). An earlier press release described it as three bedrooms."
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Thari",
+    "cuisine": "International all-day dining, including Maldivian specialities",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "all-day; exact hours not stated",
+    "setting": "beach island",
+    "description": "Main all-day restaurant serving breakfast, salads, a la carte dishes and themed dinner nights.",
+    "src": "https://all.accor.com/gb/hotel-B1Y8-raffles-maldives-meradhoo-resort/index.shtml"
+   },
+   {
+    "name": "Yuzu",
+    "cuisine": "Nikkei (Japanese-Peruvian)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "not stated",
+    "setting": "overwater, on the overwater island",
+    "description": "Overwater fine-dining restaurant serving Nikkei cuisine, blending Japanese and Peruvian cooking.",
+    "src": "https://press.accor.com/raffles-maldives-meradhoo-opens-overwater-villas/?lang=en"
+   },
+   {
+    "name": "The Firepit",
+    "cuisine": "Barbecue: flame-grilled seafood and meats",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "not stated",
+    "setting": "outdoors on the beach island shoreline, with tables and chairs carved into the sand",
+    "description": "Open-air barbecue restaurant cooking over charcoal under the night sky.",
+    "src": "https://press.accor.com/raffles-maldives-meradhoo-opens-overwater-villas/?lang=en"
+   },
+   {
+    "name": "Long Bar",
+    "cuisine": "Bar: cocktails incl. the Maldives Sling, extensive wine list",
+    "meals": [],
+    "hours": "not stated",
+    "setting": "beachfront",
+    "description": "Beachfront bar with an extensive wine list, home to the resort's own Maldives Sling (gin, grapefruit, coconut, cinnamon, clove).",
+    "src": "https://all.accor.com/gb/hotel-B1Y8-raffles-maldives-meradhoo-resort/index.shtml"
+   },
+   {
+    "name": "Yapa Sunset Bar",
+    "cuisine": "Bar: South American and Japanese spirits (pisco, sake), cocktails, tacos",
+    "meals": [],
+    "hours": "not stated",
+    "setting": "sunset-facing pool bar on the overwater island",
+    "description": "Sunset pool bar mixing South American and Japanese drinks such as Pisco Sours, served with tacos.",
+    "src": "https://press.accor.com/raffles-maldives-meradhoo-opens-overwater-villas/?lang=en"
+   }
+  ],
+  "dress_code": {
+   "note": "not stated (the official raffles.com pages could not be read; the sustainability plan only notes that guests are reminded the Maldives is predominantly Muslim)",
+   "src": "https://www.raffles.com/content/dam/raffles-aem/pdfs/maldives/RMM_Sustainability%20Policy_2025.pdf"
+  },
+  "meal_plans": {
+   "offered": [],
+   "notes": "No meal plans described on the official pages read. Accor lists breakfast as an on-site service. Private options include sunrise breakfast on a sandbank and Champagne and sashimi on the cruise deck (press release).",
+   "src": "https://all.accor.com/gb/hotel-B1Y8-raffles-maldives-meradhoo-resort/index.shtml"
+  },
+  "transfer": {
+   "types": [
+    "domestic flight + speedboat"
+   ],
+   "duration_min": 60,
+   "duration_note": "about 1-hour domestic flight south from Male to Kaadedhdhoo Airport, then a speedboat to the resort (speedboat duration not stated)",
+   "notes": "The press release says the speedboat from Kaadedhdhoo is complimentary and the domestic flight is chargeable. Accor lists the resort 321 km (199 miles) from Male International Airport. Two islands (beach island and overwater island), linked by a short boat ride. Luggage limits and flight times not stated.",
+   "src": "https://press.accor.com/raffles-maldives-meradhoo-opens-overwater-villas/?lang=en",
+   "src_2": "https://all.accor.com/gb/hotel-B1Y8-raffles-maldives-meradhoo-resort/index.shtml"
+  },
+  "house_reef": {
+   "description": "Two house reefs; every guest is paired with a Marine Butler who leads snorkelling. The press release mentions around 20 resident hawksbill and green turtles. The sustainability plan calls the house reef one of the best snorkelling and diving spots in the Maldives (resort's own claim). Distance from shore not stated.",
+   "src": "https://press.accor.com/raffles-maldives-meradhoo-opens-overwater-villas/?lang=en",
+   "src_2": "https://www.raffles.com/content/dam/raffles-aem/pdfs/maldives/RMM_Sustainability%20Policy_2025.pdf"
+  },
+  "dive_centre": {
+   "operator": "not named; resort dive centre with an on-site marine biologist",
+   "courses": [],
+   "sites": [
+    "two house reefs"
+   ],
+   "src": "https://press.accor.com/raffles-maldives-meradhoo-opens-overwater-villas/?lang=en"
+  },
+  "kids_club": {
+   "name": "not stated (Children's Butlers service)",
+   "ages": "not stated",
+   "hours": "not stated",
+   "teen_club": "not stated",
+   "babysitting": "not stated",
+   "features": [
+    "Children's Butlers who entertain younger guests"
+   ],
+   "src": "https://press.accor.com/raffles-welcomes-new-hotels-in-china-and-the-maldives"
+  },
+  "spa_gym": {
+   "spa_name": "Raffles Spa",
+   "facilities": [
+    "overwater spa (press release places it on the beach island)",
+    "Biologique Recherche facials, Aromatherapy Associates body treatments, Margaret Dabbs London manicures and pedicures",
+    "ocean-facing yoga deck",
+    "jogging route; visiting tai chi and mindfulness practitioners"
+   ],
+   "gym": true,
+   "gym_note": "'expansive gym' per the press release; hours and equipment not stated",
+   "gym_src": "https://press.accor.com/raffles-maldives-meradhoo-opens-overwater-villas/?lang=en",
+   "yoga": "ocean-facing yoga deck; class schedule not stated",
+   "src": "https://press.accor.com/raffles-maldives-meradhoo-opens-overwater-villas/?lang=en"
+  },
+  "sustainability": [
+   {
+    "programme": "Green Globe certification (the 2025 sustainability plan lists renewing it as an objective)",
+    "src": "https://www.raffles.com/content/dam/raffles-aem/pdfs/maldives/SUSTAINABILITY%202025.pdf"
+   },
+   {
+    "programme": "Solar PV: 562 kWp installed in two phases (about 1,000 panels)",
+    "src": "https://www.raffles.com/content/dam/raffles-aem/pdfs/maldives/RMM_Sustainability%20Policy_2025.pdf"
+   },
+   {
+    "programme": "Coral restoration with MARS Incorporated: 100 coral frames with 1,500 fragments placed in September 2024",
+    "src": "https://www.raffles.com/content/dam/raffles-aem/pdfs/maldives/RMM_Sustainability%20Policy_2025.pdf"
+   },
+   {
+    "programme": "In-house marine biologist sharing reef data with the Olive Ridley Project, Manta Trust and Maldives Whale Shark Research Programme",
+    "src": "https://www.raffles.com/content/dam/raffles-aem/pdfs/maldives/RMM_Sustainability%20Policy_2025.pdf"
+   },
+   {
+    "programme": "Marine Butler programme pairing each guest with a guide for responsible snorkelling",
+    "src": "https://www.raffles.com/content/dam/raffles-aem/pdfs/maldives/RMM_Sustainability%20Policy_2025.pdf"
+   },
+   {
+    "programme": "Bio-gas project converting waste to cooking gas; recycling with Parley for the Oceans",
+    "src": "https://www.raffles.com/content/dam/raffles-aem/pdfs/maldives/SUSTAINABILITY%202025.pdf"
+   },
+   {
+    "programme": "Organic garden supplying herbs and fruit",
+    "src": "https://www.raffles.com/content/dam/raffles-aem/pdfs/maldives/SUSTAINABILITY%202025.pdf"
+   }
+  ],
+  "totals": {
+   "villas": null,
+   "villa_categories": 9,
+   "island": "Meradhoo, Gaafu Alifu Atoll (far south of the Maldives); two islands, a beach island and an overwater island; island size not stated",
+   "note": "Current total not stated on the official pages read. The 2019 opening press release lists 21 beach villas and 16 overwater villas (37); the overwater-villas release says the beach island has 'only 21 villas and residences' and adds overwater residences beyond the 16 overwater villas; the Royal Residence came later. So the total is at least 38 but is not confirmed. Categories counted from Accor's listing: 8 villa/residence types plus the Royal Residence (Sunset variants listed separately). Accor: 'Private pool for all villas'; '3 restaurants and 2 bars'.",
+   "src": "https://press.accor.com/raffles-welcomes-new-hotels-in-china-and-the-maldives",
+   "src_2": "https://all.accor.com/gb/hotel-B1Y8-raffles-maldives-meradhoo-resort/index.shtml"
+  }
+ },
+ "kudadoo-private-island": {
+  "villas": [
+   {
+    "name": "One-Bedroom Residence",
+    "size_m2": 310,
+    "size_note": "310 m² total size as stated; 13 one-bedroom residences",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater residence with an open-plan interior, sliding doors on two sides for cross-breeze, a large ocean-view deck and an infinity plunge pool.",
+    "src": "https://www.kudadoo.com/residences/",
+    "pool_note": "44 m² private infinity plunge pool",
+    "occupancy_note": "maximum occupancy and child policy not stated"
+   },
+   {
+    "name": "Two-Bedroom Residence",
+    "size_m2": 390,
+    "size_note": "390 m² total size as stated; 2 two-bedroom residences",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Larger two-bedroom version of the overwater residence with the same open design, deck and infinity plunge pool.",
+    "src": "https://www.kudadoo.com/residences/",
+    "pool_note": "44 m² private infinity plunge pool (stated for residences generally)",
+    "occupancy_note": "maximum occupancy not stated; separate accommodation for a guest's personal staff can be arranged"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Keyolhu Restaurant",
+    "cuisine": "not stated (menus of classics and fine-dining dishes by the Executive Chef; dietary needs catered for)",
+    "meals": [],
+    "hours": "available any time under the 'Anything. Anytime. Anywhere.' concept; fixed hours not stated",
+    "setting": "at The Retreat, over the lagoon with ocean views (the AAA brochure instead places it on the beach beneath palms)",
+    "description": "The island's main restaurant, where the Executive Chef cooks to order at any time of day.",
+    "src": "https://www.kudadoo.com/dining/"
+   },
+   {
+    "name": "The Retreat Bar (Kudadoo Bar)",
+    "cuisine": "Bar: cocktails and mocktails with fresh-pressed juices; light appetisers between meals",
+    "meals": [
+     "snacks"
+    ],
+    "hours": "not stated",
+    "setting": "The Retreat, serving at the bar or by the pool",
+    "description": "Bar inside The Retreat with mixologists using fresh-pressed produce and homemade flavours, plus light bites made to order.",
+    "src": "https://www.kudadoo.com/dining/"
+   },
+   {
+    "name": "In-Residence Dining",
+    "cuisine": "not stated",
+    "meals": [],
+    "hours": "any time",
+    "setting": "in your residence or on its deck",
+    "description": "Meals served privately in the residence.",
+    "src": "https://www.kudadoo.com/dining/"
+   },
+   {
+    "name": "Destination Dining",
+    "cuisine": "not stated",
+    "meals": [],
+    "hours": "on request",
+    "setting": "Dream Island sandbank picnic, candlelit beach dinner, residence deck under the stars; a Jungle Dinner is also mentioned",
+    "description": "Private meals set up in scenic spots around the island and on a nearby sandbank.",
+    "src": "https://www.kudadoo.com/dining/"
+   },
+   {
+    "name": "Cheese Room and Wine Cellar",
+    "cuisine": "Artisan cheeses, charcuterie, wine and champagne",
+    "meals": [],
+    "hours": "any time",
+    "setting": "walk-in cheese cellar and wine cellar; sommelier on hand",
+    "description": "Walk-in cheese room and an inclusive wine list of 80 labels rated 88+ by Wine Spectator, with a separate chargeable owner's cellar of 70 labels.",
+    "src": "https://www.kudadoo.com/wine-cellar/"
+   },
+   {
+    "name": "5.8 Undersea Restaurant (at Hurawalhi)",
+    "cuisine": "Contemporary",
+    "meals": [],
+    "hours": "not stated",
+    "setting": "5.8 metres below the sea at sister resort Hurawalhi, a few minutes away",
+    "description": "All-glass undersea restaurant at Hurawalhi with reef views; excluded from the inclusive package and charged extra.",
+    "src": "https://www.kudadoo.com/dining/"
+   },
+   {
+    "name": "Kashibo (at Hurawalhi)",
+    "cuisine": "not stated",
+    "meals": [],
+    "hours": "not stated",
+    "setting": "sister resort Hurawalhi",
+    "description": "Hurawalhi restaurant that Kudadoo guests can access as part of the inclusive concept.",
+    "src": "https://www.kudadoo.com/download/KUD_AAA.pdf"
+   },
+   {
+    "name": "Canneli (at Hurawalhi)",
+    "cuisine": "not stated",
+    "meals": [],
+    "hours": "not stated",
+    "setting": "sister resort Hurawalhi",
+    "description": "Hurawalhi restaurant that Kudadoo guests can access as part of the inclusive concept.",
+    "src": "https://www.kudadoo.com/download/KUD_AAA.pdf"
+   }
+  ],
+  "dress_code": {
+   "note": "not stated on the official pages read",
+   "src": "https://www.kudadoo.com/"
+  },
+  "meal_plans": {
+   "offered": [
+    "All-inclusive ('Anything. Anytime. Anywhere.' / AAA concept)"
+   ],
+   "notes": "Everything-included concept: unscripted dining anywhere, premium drinks including 80+ wines and inclusive champagnes (the brochure says 6 champagnes; the wine-cellar page names 7), unlimited spa treatments, unlimited water sports, diving and snorkelling, unlimited excursions, private butler. Exclusions: the owner's wine cellar, private yacht hire, items not on the menu, weddings and vow renewals, 5.8 Undersea Restaurant, and PADI Discover Scuba/certification courses.",
+   "src": "https://www.kudadoo.com/all-inclusive/",
+   "src_2": "https://www.kudadoo.com/download/KUD_AAA.pdf"
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "private seaplane charter"
+   ],
+   "duration_min": 40,
+   "duration_note": "approximately 40 minutes by seaplane from Malé (Velana) International Airport, landing next to the island; private seaplane charter can be arranged",
+   "notes": "Met after customs at Malé airport and given access to a private VIP lounge before the seaplane; butler greets on arrival. The site also has private jet charter and luxury yacht pages (not read). Seaplane day-light restrictions and luggage limits not stated.",
+   "src": "https://www.kudadoo.com/journey/"
+  },
+  "house_reef": {
+   "description": "Homepage describes coral reefs 'on your doorstep'; guided snorkelling and diving included. No specific house reef description or entry points stated.",
+   "src": "https://www.kudadoo.com/diving/"
+  },
+  "dive_centre": {
+   "operator": "not stated (dive/snorkel guides mentioned; operator not named)",
+   "courses": [
+    "PADI Discover Scuba (extra charge)",
+    "PADI certification courses (extra charge)",
+    "guided fun dives and snorkel trips (included)",
+    "underwater scooter dives"
+   ],
+   "sites": [
+    "sea turtle resting and feeding spots",
+    "manta point (by jet ski)",
+    "Turtle Airport"
+   ],
+   "src": "https://www.kudadoo.com/diving/"
+  },
+  "kids_club": {
+   "name": "not stated",
+   "ages": "not stated",
+   "hours": "not stated",
+   "teen_club": "not stated",
+   "babysitting": "not stated",
+   "features": [],
+   "src": "https://www.kudadoo.com/"
+  },
+  "spa_gym": {
+   "spa_name": "Sulha Spa",
+   "facilities": [
+    "overwater spa at The Retreat (described by the resort as the highest spa in the Maldives)",
+    "unlimited treatments, also available anywhere on the island",
+    "Lonu Cave Himalayan salt chamber (presented as the Maldives' first)",
+    "sauna and steam room",
+    "wellness ambassador and personalised programmes"
+   ],
+   "gym": true,
+   "gym_note": "state-of-the-art gym at The Retreat with fitness coordinator and personal trainer; professional tennis and padel courts",
+   "gym_src": "https://www.kudadoo.com/wellness/",
+   "yoga": "guided yoga and meditation anywhere, any time",
+   "src": "https://www.kudadoo.com/spa/"
+  },
+  "sustainability": [
+   {
+    "programme": "Fully solar-powered: 984 panels on The Retreat roof (1,643 m²), rated 320 kWp peak and 575 MWh per year",
+    "src": "https://www.kudadoo.com/sustainability/"
+   },
+   {
+    "programme": "Glass-bottled drinking water from a desalination/bottling plant on a nearby sister property",
+    "src": "https://www.kudadoo.com/sustainability/"
+   },
+   {
+    "programme": "No plastic straws or utensils; biodegradable alternatives",
+    "src": "https://www.kudadoo.com/sustainability/"
+   },
+   {
+    "programme": "Sustainably sourced wood (mainly Canada, New Zealand, Indonesia)",
+    "src": "https://www.kudadoo.com/sustainability/"
+   },
+   {
+    "programme": "Locally line-caught fish and seafood where possible",
+    "src": "https://www.kudadoo.com/sustainability/"
+   },
+   {
+    "programme": "Biodegradable Healing Earth amenity collections",
+    "src": "https://www.kudadoo.com/sustainability/"
+   },
+   {
+    "programme": "Resident marine biologist and manta ray research/education",
+    "src": "https://www.kudadoo.com/sustainability/"
+   },
+   {
+    "programme": "Waste sorting and recycling",
+    "src": "https://www.kudadoo.com/sustainability/"
+   }
+  ],
+  "totals": {
+   "villas": 15,
+   "villa_categories": 2,
+   "island": "Kudadoo, Lhaviyani Atoll (private island by Hurawalhi); island size not stated",
+   "note": "13 one-bedroom and 2 two-bedroom overwater residences (15 total); the whole island can be booked for exclusive use. Every residence has a 44 m² infinity plunge pool and a 24-hour private butler. Maximum occupancy not stated.",
+   "src": "https://www.kudadoo.com/residences/"
+  }
+ },
+ "como-maalifushi": {
+  "villas": [
+   {
+    "name": "Beach Suite",
+    "size_m2": 101,
+    "size_note": "101 sqm (1,087 sq ft) as stated on the accommodation overview; units per category not stated",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "One-bedroom garden-set suite with direct beach access, a private terrace with pool and sunrise views.",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/accommodation",
+    "occupancy_note": "up to 4 guests including max 3 children; extra bed option"
+   },
+   {
+    "name": "Beach Villa",
+    "size_m2": 116,
+    "size_note": "116 sqm (1,248 sq ft) as stated on the accommodation overview",
+    "private_pool": null,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "One-bedroom villa on the west (sunset) side of the island with direct beach access, sundecks and a separate living/lounge area.",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/accommodation",
+    "pool_note": "pool not mentioned on the overview; individual page could not be read",
+    "occupancy_note": "up to 4 guests including max 3 children; extra bed option"
+   },
+   {
+    "name": "Water Suite",
+    "size_m2": 107,
+    "size_note": "107 sqm (1,152 sq ft) per accommodation overview; the suite's own page gives no floor area",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater suite on its own jetty facing the sunrise, with a large bedroom-living area, sundeck and direct ocean access.",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/accommodation/water-suite",
+    "pool_note": "private plunge pool 6.6 m x 2.5 m, 1.2 m deep (suite page); the overview does not mention a pool",
+    "occupancy_note": "sleeps 4 including up to 3 children; extra bed optional"
+   },
+   {
+    "name": "Water Villa",
+    "size_m2": 120,
+    "size_note": "120 sqm (1,292 sq ft) as stated on the accommodation overview",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "One-bedroom overwater villa with private pool and sundeck, full-length windows and direct ocean access.",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/accommodation",
+    "occupancy_note": "up to 4 guests including max 3 children; extra bed option"
+   },
+   {
+    "name": "Two-Bedroom Beach Suite",
+    "size_m2": 131,
+    "size_note": "131 sqm (1,408 sq ft) as stated on the accommodation overview",
+    "private_pool": null,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom garden-view suite (one master, one twin room) in a shaded, cooler spot with sunrise views.",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/accommodation",
+    "pool_note": "pool not mentioned on the overview; individual page could not be read",
+    "occupancy_note": "up to 6 guests including max 4 children; extra bed option"
+   },
+   {
+    "name": "Two-Bedroom Beach Villa",
+    "size_m2": 145,
+    "size_note": "145 sqm (1,560 sq ft) as stated on the accommodation overview",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom sunset-side villa with its own beach access, private pool and a living room connecting master and twin rooms.",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/accommodation",
+    "occupancy_note": "up to 6 guests including max 4 children; extra bed option"
+   },
+   {
+    "name": "Two-Bedroom Beach House",
+    "size_m2": 178,
+    "size_note": "178 sqm (1,916 sq ft) as stated on the accommodation overview",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Duplex two-bedroom house with a large private pool, private lawn and sundeck, and direct beach access.",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/accommodation",
+    "occupancy_note": "up to 6 guests including max 4 children; extra bed option"
+   },
+   {
+    "name": "Maalifushi Beach Villa",
+    "size_m2": 296,
+    "size_note": "296 sqm (3,186 sq ft) per accommodation overview; the villa's own page gives no floor area",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Beachfront two-bedroom villa with two en suite king bedrooms, a private lawn, large living room and sunrise ocean views.",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/accommodation/maalifushi-beach-villa",
+    "pool_note": "private pool 11.6 m x 3.6 m, 1.2 m deep (villa page); the overview does not mention a pool",
+    "occupancy_note": "sleeps 6 including up to 4 children"
+   },
+   {
+    "name": "Maalifushi Water Villa",
+    "size_m2": 213,
+    "size_note": "213 sqm (2,293 sq ft) as stated on the accommodation overview",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom overwater bungalow on a secluded jetty with private pool, sundeck and sunset views.",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/accommodation",
+    "occupancy_note": "up to 6 guests including max 4 children; extra bed option"
+   },
+   {
+    "name": "COMO Villa",
+    "size_m2": 408,
+    "size_note": "408 sqm (4,392 sq ft); described as the resort's biggest villa",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "The resort's largest villa: a two-bedroom overwater villa with private pool, butler service and sunset views.",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/accommodation",
+    "occupancy_note": "up to 6 guests including max 4 children; extra bed option"
+   },
+   {
+    "name": "COMO Residence",
+    "size_m2": 356,
+    "size_note": "356 sqm (3,832 sq ft) per accommodation overview; the residence page gives no floor area",
+    "private_pool": true,
+    "max_occupancy": 12,
+    "bedrooms": 4,
+    "setting": "beach",
+    "description": "Four-bedroom duplex beachfront residence with private pool and garden, media room, full kitchen and butler service.",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/accommodation/como-residence",
+    "pool_note": "private pool 13.8 m x 5.1 m, 1.2 m deep",
+    "occupancy_note": "residence page and overview: sleeps 12 including up to 8 children; the family page says up to 13 guests (conflict)"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Madi",
+    "cuisine": "All-day dining built on regional seafood, fruit and vegetables, plus COMO Shambhala Kitchen dishes",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast 7.00-10.30am; lunch 12.00-3.00pm; dinner 7.00-10.00pm",
+    "setting": "main restaurant; Friday seafood barbecue served beside the lagoon",
+    "description": "All-day restaurant named after the Dhivehi word for manta ray, with themed nights (Indian Ocean on Mondays, Thai or Indonesian on Wednesdays, seafood barbecue on Fridays).",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/dining/madi"
+   },
+   {
+    "name": "Tai",
+    "cuisine": "Japanese (sushi, sashimi, tempura, charcoal grill) using sustainable Indian Ocean seafood",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "evenings (exact hours not stated)",
+    "setting": "oceanside, a sunset-cocktail spot; the FAQ calls it overwater",
+    "description": "Japanese restaurant named after the Japanese word for red snapper, also pouring Japanese whiskies, soju and umeshu.",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/dining/tai"
+   },
+   {
+    "name": "Thila",
+    "cuisine": "Bar serving Madi's menu, classic and island-inspired cocktails and mocktails",
+    "meals": [],
+    "hours": "11.00am-11.00pm daily",
+    "setting": "open-air bar with sand floor, pool and beach access; games room",
+    "description": "Laid-back pool-and-beach bar named after the Maldives' underwater rock formations.",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/dining/thila"
+   },
+   {
+    "name": "In-room dining",
+    "cuisine": "Includes COMO Shambhala Kitchen healthy menus",
+    "meals": [],
+    "hours": "not stated",
+    "setting": "in villa",
+    "description": "Healthy COMO Shambhala menus and other dishes delivered to the villa.",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/dining"
+   },
+   {
+    "name": "Private dining",
+    "cuisine": "Chef-prepared menus by arrangement",
+    "meals": [],
+    "hours": "by arrangement",
+    "setting": "villa deck, beach, or a picnic on an uninhabited island",
+    "description": "Butler-served private meals, from candlelit beach dinners to island picnics.",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/dining"
+   }
+  ],
+  "dress_code": {
+   "note": "not stated on the official pages read (dining, venue pages, FAQ, facilities).",
+   "src": "https://www.comohotels.com/maldives/como-maalifushi/about/faq"
+  },
+  "meal_plans": {
+   "offered": [
+    "all-inclusive (package)"
+   ],
+   "notes": "The homepage mentions all-inclusive packages covering daily dining at signature restaurants and a curated beverage selection; other named plans (B&B, half board, full board) not described. Children 6 and under dine free; ages 7-12 get 50% off a la carte.",
+   "src": "https://www.comohotels.com/maldives/como-maalifushi"
+  },
+  "transfer": {
+   "types": [
+    "seaplane"
+   ],
+   "duration_min": 60,
+   "duration_note": "about 60 minutes by seaplane per homepage and About page (daylight only); the FAQ says 30-60 minutes. Private seaplane for groups of up to 10 can be booked.",
+   "notes": "Guests are met at Velana/Male International Airport and taken to the seaplane terminal; the seaplane lands at the resort's jetty. No domestic-flight option mentioned on the pages read.",
+   "src": "https://www.comohotels.com/maldives/como-maalifushi/about",
+   "src_2": "https://www.comohotels.com/maldives/como-maalifushi/about/faq"
+  },
+  "house_reef": {
+   "description": "No named house reef; the resort is described as surrounded by largely untouched coral reefs, with a guided Aqua Safari snorkel led by a marine biologist and weekly family reef talks and snorkels.",
+   "src": "https://www.comohotels.com/maldives/como-maalifushi/facilities-and-services"
+  },
+  "dive_centre": {
+   "operator": "not stated (official pages list a Marine Sports Centre and Watersports Centre but do not name an operator); surfing run with partner Tropicsurf",
+   "courses": [
+    "PADI-certified courses (individual courses not listed)",
+    "private dive charters"
+   ],
+   "sites": [
+    "more than 30 dive sites within a 30-minute boat ride (none named)"
+   ],
+   "src": "https://www.comohotels.com/maldives/como-maalifushi/about/faq"
+  },
+  "kids_club": {
+   "name": "Play by COMO",
+   "ages": "4-12 (per FAQ)",
+   "hours": "9.00am-6.00pm daily",
+   "teen_club": "not stated",
+   "babysitting": "available at extra charge",
+   "features": [
+    "creative, cultural and environmental play",
+    "treasure hunts, Maldivian cooking class, boduberu drumming",
+    "family marine biology reef exploration and guided snorkels",
+    "cinema nights, games and art projects",
+    "children's menu"
+   ],
+   "src": "https://www.comohotels.com/maldives/como-maalifushi/facilities-and-services"
+  },
+  "spa_gym": {
+   "spa_name": "COMO Shambhala Retreat",
+   "facilities": [
+    "overwater treatment rooms (eight double treatment rooms per facilities page)",
+    "open-air yoga pavilion",
+    "steam room, sauna and jacuzzi (homepage)",
+    "personalised fitness programmes and functional training"
+   ],
+   "gym": true,
+   "gym_note": "homepage describes a 24-hour gym; padel court; resort pool 14.6 m x 6 m",
+   "gym_src": "https://www.comohotels.com/maldives/como-maalifushi",
+   "yoga": "yoga pavilion and studio; yoga mats in villas; whether classes are complimentary not stated",
+   "src": "https://www.comohotels.com/maldives/como-maalifushi/wellness"
+  },
+  "sustainability": [
+   {
+    "programme": "EarthCheck Silver certification",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi"
+   },
+   {
+    "programme": "Coral frame planting with marine consultancy Seamarc",
+    "src": "https://www.comohotels.com/maldives/como-maalifushi/facilities-and-services"
+   }
+  ],
+  "totals": {
+   "villas": 65,
+   "villa_categories": 11,
+   "island": "Maalifushi, Thaa Atoll (described as the first resort on Thaa Atoll); island size not stated",
+   "note": "Accommodation page states 65 suites and villas; no per-category counts given. 11 categories listed across one-bedroom, two-bedroom and premium groups.",
+   "src": "https://www.comohotels.com/maldives/como-maalifushi/accommodation"
+  }
+ },
+ "constance-halaveli": {
+  "villas": [
+   {
+    "name": "Water Villa",
+    "size_m2": 100,
+    "size_note": "100 sqm as stated (interior/total not specified); units not stated",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 2 children under 13, or 2 adults + 1 extra adult",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with open-plan sleeping and living space under a high raftered ceiling, plus a furnished terrace with plunge pool.",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/accommodation/",
+    "pool_note": "private plunge pool (dimensions not stated)"
+   },
+   {
+    "name": "Beach Villa",
+    "size_m2": 350,
+    "size_note": "350 sqm as stated (likely total plot incl. garden; not specified)",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 1 child",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Sea-view beach villa with a private garden, sun terrace and private pool.",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/accommodation/",
+    "occupancy_note": "bedrooms not stated; listed as 2 guests plus 1 child"
+   },
+   {
+    "name": "Beach Villa 2 Bedrooms",
+    "size_m2": 508,
+    "size_note": "508 sqm as stated",
+    "private_pool": true,
+    "max_occupancy": "4 adults + 2 children under 13",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beach villa with a lounge, outdoor showers and room for extra beds.",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/accommodation/",
+    "pool_note": "pool not mentioned for this category on the accommodation page; the homepage says all villas have a private pool"
+   },
+   {
+    "name": "Double Storey Beach Villa",
+    "size_m2": 410,
+    "size_note": "410 sqm as stated",
+    "private_pool": true,
+    "max_occupancy": "4 adults + 1 extra person under 18",
+    "bedrooms": null,
+    "setting": "beach",
+    "description": "Two-level beach villa with private garden, sun terrace, alfresco dining area and plunge pool.",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/accommodation/",
+    "pool_note": "private plunge pool",
+    "occupancy_note": "bedrooms not stated"
+   },
+   {
+    "name": "Family Beach Villa",
+    "size_m2": 375,
+    "size_note": "375 sqm as stated",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 2 children under 13 + 1 baby under 2",
+    "bedrooms": null,
+    "setting": "beach",
+    "description": "Beach villa in a lush garden with a dedicated kids' room, furnished terrace and plunge pool.",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/accommodation/",
+    "pool_note": "private plunge pool",
+    "occupancy_note": "bedrooms not stated beyond a dedicated kids' room"
+   },
+   {
+    "name": "Presidential Villa",
+    "size_m2": 700,
+    "size_note": "700 sqm as stated",
+    "private_pool": true,
+    "max_occupancy": "6 adults + 3 children",
+    "bedrooms": null,
+    "setting": "not stated",
+    "description": "The largest villa, with private pool, outdoor jacuzzi, private gym and its own spa treatment room.",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/accommodation/",
+    "occupancy_note": "bedrooms not stated"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Jahaz",
+    "cuisine": "International buffet with themed nights",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast 7.30-10.30am; lunch 12.30-3.00pm; dinner 7.00-10.30pm",
+    "setting": "beachside, indoor and outdoor seating with ocean views",
+    "description": "Main restaurant serving an international buffet all day and themed evenings under the stars.",
+    "dress_code": "breakfast/lunch: swimwear only under a dress or kaftan for women, no swimwear or sleeveless tops for men; dinner: Island Smart Casual",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/restaurants-bars/jahaz/"
+   },
+   {
+    "name": "Jing",
+    "cuisine": "Asian-European fusion with wine pairings",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "7.00-10.30pm, six days a week",
+    "setting": "overwater, midway along the jetty, candlelit with lagoon views",
+    "description": "Overwater fusion restaurant, redesigned in the recent renovation, paired with the Jing wine cellar.",
+    "dress_code": "Island Chic: footwear required; light evening dress, skirt and blouse, trousers or below-knee Bermuda shorts",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/restaurants-bars/jing/"
+   },
+   {
+    "name": "Meeru Beach Grill",
+    "cuisine": "Grilled seafood and premium meats",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "7.00-10.30pm, six days a week",
+    "setting": "open-air on the beach, 70 seats",
+    "description": "Barefoot-chic beach grill serving seafood and meats under the stars.",
+    "dress_code": "Island Smart Casual; barefoot allowed",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/restaurants-bars/meeru/"
+   },
+   {
+    "name": "Kaika Sushi",
+    "cuisine": "Japanese (sushi, sashimi, maki)",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "12.00-3.00pm, six days a week",
+    "setting": "sand-floored sushi bar overlooking the lagoon with an open counter",
+    "description": "Intimate lunchtime sushi bar where chefs roll to order at an open counter.",
+    "dress_code": "casual resort wear; swimwear with a cover-up; barefoot allowed",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/restaurants-bars/kaika-sushi/"
+   },
+   {
+    "name": "Jahaz Bar",
+    "cuisine": "Bar and lounge: cocktails and wines, with the Jahaz wine cellar",
+    "meals": [],
+    "hours": "10.30am-midnight daily",
+    "setting": "beachside by the pool; 56 indoor and 24 beach seats",
+    "description": "Main bar and lounge by the pool and beach for cocktails and fine wines.",
+    "dress_code": "casual resort wear by day; swimwear with a cover-up",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/restaurants-bars/jahaz-bar/"
+   },
+   {
+    "name": "Jing Bar",
+    "cuisine": "Cocktail and wine bar",
+    "meals": [],
+    "hours": "6.30pm-midnight, six days a week",
+    "setting": "overwater beside Jing restaurant; 22 indoor and 28 terrace seats with sea views",
+    "description": "Small, stylish bar for crafted cocktails and wines before or with dinner at Jing.",
+    "dress_code": "Island Chic",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/restaurants-bars/jing-bar/"
+   },
+   {
+    "name": "Beach Hut",
+    "cuisine": "Lunches, drinks and sunset aperitifs (no menu details)",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "not stated",
+    "setting": "on the beach",
+    "description": "New beach hut added in the renovation for lunch, drinks and sunsets.",
+    "src": "https://www.constancehotels.com/en/news/constance-halaveli-maldives-unveils-a-renewed-island-experience/"
+   }
+  ],
+  "dress_code": {
+   "note": "Set per venue: Island Smart Casual at dinner (Jahaz, Meeru), Island Chic at Jing and Jing Bar (footwear, long trousers or below-knee Bermudas), casual resort wear with swimwear covered at lunch venues; no swimwear or sleeveless tops for men at Jahaz breakfast/lunch.",
+   "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/restaurants-bars/jing/"
+  },
+  "meal_plans": {
+   "offered": [
+    "all-inclusive (package, available year-round)"
+   ],
+   "notes": "The homepage says an All-Inclusive package is available on request (details in a PDF not read); other plans not named on pages read. Menus offer vegetarian, vegan and gluten-free options. Wine cellar of over 22,500 bottles.",
+   "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/"
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "speedboat"
+   ],
+   "duration_min": 25,
+   "duration_note": "about 25 minutes by seaplane; about 1 hour 30 minutes by speedboat",
+   "notes": "Guests should contact the resort in advance to confirm arrangements; luggage limits not stated. Check-in 14:00, check-out 12:00.",
+   "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/"
+  },
+  "house_reef": {
+   "description": "No house reef described on the official pages read; the resort promotes North Ari Atoll marine life such as manta rays and turtles, snorkelling trips and free snorkel gear.",
+   "src": "https://www.constancehotels.com/en/hotels-resorts/maldives/halaveli/diving/"
+  },
+  "dive_centre": {
+   "operator": "TGI Diving Centre",
+   "courses": [
+    "specialty courses on sharks, manta rays and the marine environment",
+    "professional-level training"
+   ],
+   "sites": [
+    "North Ari Atoll sites (none named)"
+   ],
+   "src": "https://www.constancehotels.com/en/hotels-resorts/maldives/halaveli/diving/"
+  },
+  "kids_club": {
+   "name": "Coconut Tribe",
+   "ages": "4-11 (supervised activities for under-4s on request)",
+   "hours": "not stated",
+   "teen_club": "not stated",
+   "babysitting": "not stated",
+   "features": [
+    "five pillars: Be Green, Be Kind, Be Well, Be Outdoors, STEAM",
+    "eco workshops, mindful movement, outdoor adventures, creative projects",
+    "Maldives mascot Fredi the Manta Ray"
+   ],
+   "src": "https://www.constancehotels.com/en/news/introducing-coconut-tribe-a-new-kids-club-concept-for-young-explorers/"
+  },
+  "spa_gym": {
+   "spa_name": "Constance Spa",
+   "facilities": [
+    "overwater spa on stilts",
+    "single and double treatment rooms (count not stated)",
+    "sauna",
+    "hot and cold plunge pools",
+    "decked outdoor wet area",
+    "Ocean Salon",
+    "Sisley products",
+    "spa hours 9.00am-8.00pm"
+   ],
+   "gym": true,
+   "gym_note": "24/7 Fitness Centre with keycard access, personal training, group sessions and aqua aerobics; tennis and beach volleyball",
+   "gym_src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/spa/",
+   "yoga": "dedicated studio with guided yoga and pilates for all levels; whether complimentary not stated",
+   "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/spa/"
+  },
+  "sustainability": [
+   {
+    "programme": "Green Globe certification",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/"
+   }
+  ],
+  "totals": {
+   "villas": null,
+   "villa_categories": 6,
+   "island": "Halaveli island, North Ari Atoll (brand Maldives page also says Alifu Alifu Atoll and, in its FAQ, South Ari Atoll - inconsistent); island size not stated",
+   "note": "Total villa count and per-category counts not stated on the official pages read. Six categories on the accommodation page; the renovation news release also names newly introduced Royal Villas, not listed on the accommodation page.",
+   "src": "https://www.constancehotels.com/en/hotels-resorts/halaveli/accommodation/"
+  }
  }
 }
