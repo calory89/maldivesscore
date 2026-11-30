@@ -51,6 +51,7 @@ def bcats(t):
 
 # Factual corrections we have published, traced to the batch that fixed them (from IMPROVEMENTS.md)
 FACT_FIXES = [
+    (20, "JOALI Maldives", "joali-maldives", "Kids' club shown as “all ages”", "Muramas Kids Club is for ages 4–12 and free of charge, per JOALI's kids page (under-4s with a guardian or babysitter)"),
     (1, "Soneva Jani", "soneva-jani", "Seaplane time shown as ~70 min", "Corrected to ~40 min, per Soneva's own page; the domestic-flight alternative added"),
     (1, "Kuramathi", "kuramathi", "Transfer shown as “seaplane/speedboat 20 min”", "Now a ~20 min seaplane, with the ~90 min speedboat shown separately"),
     (1, "Kudadoo Private Island", "kudadoo-private-island", "Listed as adults-only", "No longer adults-only: flag, tags and “skip if” text corrected"),

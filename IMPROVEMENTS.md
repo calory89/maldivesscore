@@ -636,3 +636,4 @@ Other page types:
 11. vs pages: "Official facts side by side" (villa count, sizes, pools, venues, kids club, dive centre) when both resorts have official facts.
 12. Maldives Expert: the new facts flow into kb.json (`of` field), are searched by retrieve.js and passed to the AI as "Official facts (resort website)"; new suggestion "How big are the villas at JOALI Maldives?". Fixed a 59 px sideways scroll on /expert/ at 390 px.
 13. docs/NEEDS-CARLOS.md: domain-move plan with the ready 301 middleware, Bing steps, the 20 URLs to submit in Search Console, outreach email and forum drafts (not sent), author-page decision.
+14. Fact correction: JOALI Maldives kids' club was "all ages"; it is ages 4–12 and free (joali.com). Kids'-club lines for Four Seasons Landaa, Six Senses Laamu, Waldorf Astoria and Soneva Jani now carry the official ages. The Expert now reads kids, transfer and meal-plan facts first.

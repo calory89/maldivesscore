@@ -19,7 +19,7 @@
     "style": "Arabian"
    },
    {
-    "name": "Café Landaa",
+    "name": "Caf\u00e9 Landaa",
     "style": "All-day dining, teppanyaki counter"
    },
    {
@@ -35,7 +35,7 @@
     "style": "Pool bar"
    }
   ],
-  "kids_club": "Kuda Velaa kids' club",
+  "kids_club": "Kuda Velaa kids' club, ages 4\u201312 free; paid marine-biologist modules for 13\u201318",
   "house_reef": null,
   "spa_gym": "AyurMa spa with Ayurvedic retreat and overwater pavilions, plus a fitness centre, daily yoga and a tennis court.",
   "pros": [
@@ -93,7 +93,7 @@
     "style": "Casual beach bar"
    }
   ],
-  "kids_club": "Lha Velaa kids' club, ages 4–12",
+  "kids_club": "Lha Velaa kids' club, ages 4\u201312",
   "house_reef": null,
   "spa_gym": "Velaa Spa with private treatment villas and a snow room, plus a Technogym fitness centre, covered tennis, squash and a golf academy.",
   "pros": [
@@ -204,7 +204,7 @@
     "style": "Overwater bar and observatory"
    }
   ],
-  "kids_club": "Thiththi Boli kids' club, ages 4–12",
+  "kids_club": "Thiththi Boli kids' club, ages 4\u201312",
   "house_reef": "House reef with marine life visible from the SEA underwater restaurant; snorkelling gear is complimentary.",
   "spa_gym": "Anantara Spa, with snorkelling and wellness retreats offered alongside.",
   "pros": [
@@ -242,7 +242,7 @@
     "style": "Far Eastern, sushi and wok"
    },
    {
-    "name": "T•Pan",
+    "name": "T\u2022Pan",
     "style": "Modern Japanese kaiseki"
    },
    {
@@ -272,7 +272,7 @@
   ],
   "cons": [
    "Mandatory shared seaplane transfer is costly",
-   "Late arrivals need an overnight in Malé",
+   "Late arrivals need an overnight in Mal\u00e9",
    "High prices"
   ],
   "sources": [
@@ -318,7 +318,7 @@
   "pros": [
    "Only 26 houses, each with private pool",
    "Dedicated butler for every house",
-   "Own seaplane option from Malé"
+   "Own seaplane option from Mal\u00e9"
   ],
   "cons": [
    "Very high prices",
@@ -417,7 +417,7 @@
   "spa_gym": "Serenity Spa plus a gym and jogging track.",
   "pros": [
    "House reef right off the beach",
-   "Close to Malé airport",
+   "Close to Mal\u00e9 airport",
    "Quiet, couples-focused atmosphere"
   ],
   "cons": [
@@ -465,17 +465,17 @@
     "style": "Oriental, Indian Ocean touch"
    },
    {
-    "name": "Café LUX*",
+    "name": "Caf\u00e9 LUX*",
     "style": "House-roasted coffee"
    }
   ],
-  "kids_club": "PLAY kids' club, ages 3–11, plus a teens' programme",
+  "kids_club": "PLAY kids' club, ages 3\u201311, plus a teens' programme",
   "house_reef": "Complimentary snorkelling gear and snorkelling trips to the house reef.",
   "spa_gym": "LUX* Me Spa plus the LUX* Me Fitness Center.",
   "pros": [
    "Big choice of restaurants and bars",
    "PLAY kids' club and teens' programme",
-   "Short seaplane hop from Malé"
+   "Short seaplane hop from Mal\u00e9"
   ],
   "cons": [
    "Large resort, can feel busy",
@@ -583,7 +583,7 @@
   "house_reef": "Coral house reef with complimentary snorkelling gear and guided trips to outer reefs.",
   "spa_gym": "LIME Wellbeing spa with overwater treatment rooms, plus a fitness centre.",
   "pros": [
-   "Short speedboat transfer from Malé",
+   "Short speedboat transfer from Mal\u00e9",
    "Coral house reef with free snorkelling gear",
    "Varied dining across seven venues"
   ],
@@ -694,7 +694,7 @@
     "style": "Wine tower dinners and tastings"
    }
   ],
-  "kids_club": "The Den kids' club",
+  "kids_club": "The Den kids' club, ages 3\u201312, free",
   "house_reef": "The house reef sits right by the resort (the overwater Chill Bar is metres from it), with complimentary guided snorkels led by a resident marine biologist.",
   "spa_gym": "Six Senses Spa with nine treatment rooms, plus a gym and yoga pavilion with complimentary group yoga.",
   "pros": [
@@ -882,7 +882,7 @@
     "style": "Asian flavours"
    },
    {
-    "name": "Amazònico",
+    "name": "Amaz\u00f2nico",
     "style": "Central and South American"
    }
   ],
@@ -1094,7 +1094,7 @@
    "Kids' and teens' clubs"
   ],
   "cons": [
-   "Close to Malé, less remote feel",
+   "Close to Mal\u00e9, less remote feel",
    "Entry rooms have no private pool"
   ],
   "sources": [
@@ -1194,7 +1194,7 @@
     "style": "Cocktails delivered by tuk-tuk"
    }
   ],
-  "kids_club": "The Den, two-storey kids' club, ages 4+ (toddler and teen areas)",
+  "kids_club": "The Den, two-storey kids' club, ages 4\u201317, free (babysitting for under-4s)",
   "house_reef": "The shallow lagoon is a protected area; the house reef is reached by a short boat ride rather than from shore.",
   "spa_gym": "Spa and gym on the island, with an Ayurvedic doctor and a Wellbeing Studio opening October 2026.",
   "pros": [
@@ -1203,7 +1203,7 @@
    "Wide choice of dining venues across cuisines"
   ],
   "cons": [
-   "Seaplane or flight-plus-boat transfer from Malé",
+   "Seaplane or flight-plus-boat transfer from Mal\u00e9",
    "No walk-in house reef snorkelling from shore",
    "Among the most expensive stays in the Maldives"
   ],
@@ -1251,7 +1251,7 @@
     "style": "Lounge with live music"
    }
   ],
-  "kids_club": "Stars Club for Kids",
+  "kids_club": "The Stars Club for kids aged 4\u201311",
   "house_reef": "The island has a private reef for snorkelling and diving, with guided snorkelling offered.",
   "spa_gym": "Waldorf Astoria Spa, a large spa facility with glass-floored treatment pavilions.",
   "pros": [
@@ -1280,15 +1280,15 @@
   "villa_count": 68,
   "restaurants": [
    {
-    "name": "Flow – B'Well",
+    "name": "Flow \u2013 B'Well",
     "style": "Earth-to-table signature menu"
    },
    {
-    "name": "Flow – Plantae",
+    "name": "Flow \u2013 Plantae",
     "style": "Vegetarian and vegan"
    },
    {
-    "name": "Flow – Su",
+    "name": "Flow \u2013 Su",
     "style": "Pescatarian ocean-to-table"
    },
    {
@@ -1355,7 +1355,7 @@
     "style": "Asian street food"
    }
   ],
-  "kids_club": "Ritz Kids, ages 4–12",
+  "kids_club": "Ritz Kids, ages 4\u201312",
   "house_reef": "The island is encircled by a coral reef, with snorkelling offered as a resort amenity.",
   "spa_gym": "The Ritz-Carlton Spa with nine treatment rooms, plus a fitness center.",
   "pros": [
@@ -1391,7 +1391,7 @@
     "style": "Beachside Italian"
    },
    {
-    "name": "Café Huraa",
+    "name": "Caf\u00e9 Huraa",
     "style": "Modern pan-Asian"
    },
    {
@@ -1409,9 +1409,9 @@
   ],
   "kids_club": "Kids For All Seasons club",
   "house_reef": "Snorkelling trips (including turtle and shark snorkel safaris) explore the reef formations surrounding the island.",
-  "spa_gym": "ŪRJĀ Naturopathy Island spa on its own islet, plus a Fitness Centre with ocean views.",
+  "spa_gym": "\u016aRJ\u0100 Naturopathy Island spa on its own islet, plus a Fitness Centre with ocean views.",
   "pros": [
-   "Short speedboat hop from Malé airport",
+   "Short speedboat hop from Mal\u00e9 airport",
    "Spa on its own private island",
    "Family-friendly with a dedicated kids' programme"
   ],
@@ -1465,15 +1465,15 @@
     "style": "Quiet infinity-pool bar"
    }
   ],
-  "kids_club": "Turtles Kids Club, ages 3–12",
-  "house_reef": "The house reef lies 10–50 metres from shore, with reef sharks, rays and turtles commonly seen.",
+  "kids_club": "Turtles Kids Club, ages 3\u201312",
+  "house_reef": "The house reef lies 10\u201350 metres from shore, with reef sharks, rays and turtles commonly seen.",
   "spa_gym": "Tamara Spa, an overwater spa, plus a fully equipped gym.",
   "pros": [
    "Excellent house reef close to the beach",
-   "Several à la carte restaurants and bars"
+   "Several \u00e0 la carte restaurants and bars"
   ],
   "cons": [
-   "Seaplane transfer from Malé",
+   "Seaplane transfer from Mal\u00e9",
    "Busier, larger resort feel"
   ],
   "sources": [
@@ -1593,7 +1593,7 @@
     "style": "24/7 sports bar, karaoke"
    }
   ],
-  "kids_club": "KIDZ WORLD, ages 3–11",
+  "kids_club": "KIDZ WORLD, ages 3\u201311",
   "house_reef": null,
   "spa_gym": "Veyo Spa, plus a gym and padel, tennis and basketball courts.",
   "pros": [
@@ -1679,7 +1679,7 @@
     "style": "International buffet"
    },
    {
-    "name": "JFK – Junk Food Kitchen",
+    "name": "JFK \u2013 Junk Food Kitchen",
     "style": "Poolside comfort food"
    },
    {
@@ -1742,7 +1742,7 @@
     "style": "Chocolate and ice cream"
    }
   ],
-  "kids_club": "Muramas Kids Club, all ages",
+  "kids_club": "Muramas Kids Club, ages 4\u201312, free of charge (under-4s with a guardian or babysitter)",
   "house_reef": null,
   "spa_gym": "JOALI Spa by ESPA with hammam, sauna, steam room and vitality pool, plus a fitness centre and tennis courts.",
   "pros": [
@@ -1797,7 +1797,7 @@
   "house_reef": "The reef edge can be reached by swimming from shore, with guided snorkel boat trips also offered.",
   "spa_gym": "Meera Spa with overwater glass-floored treatment rooms, plus a fitness centre.",
   "pros": [
-   "Short speedboat transfer from Malé",
+   "Short speedboat transfer from Mal\u00e9",
    "Overwater spa with glass-floored treatment rooms",
    "Organic garden and large underground wine cellar"
   ],
@@ -1851,7 +1851,7 @@
     "style": "Cocktails and live music"
    }
   ],
-  "kids_club": "KidsOnly club, ages 4–11; OneTribe for teens",
+  "kids_club": "KidsOnly club, ages 4\u201311; OneTribe for teens",
   "house_reef": null,
   "spa_gym": "One&Only Spa set in its own gardens, plus a fitness centre with personal trainers.",
   "pros": [
@@ -2102,7 +2102,7 @@
     "style": "Levantine"
    },
    {
-    "name": "ORIGINꓱ",
+    "name": "ORIGIN\ua4f1",
     "style": "Fine-dining tasting menu"
    }
   ],
@@ -2111,11 +2111,11 @@
   "spa_gym": "Elena Elements of Nature Spa with overwater treatment pavilions, plus an overwater gym.",
   "pros": [
    "All-inclusive plan covers dining and drinks",
-   "Short boat transfer from Malé",
+   "Short boat transfer from Mal\u00e9",
    "Kids' club and teen lounge"
   ],
   "cons": [
-   "Close to Malé, so feels less remote",
+   "Close to Mal\u00e9, so feels less remote",
    "All-inclusive pricing is high"
   ],
   "sources": [
@@ -2175,8 +2175,8 @@
     "style": "International and local buffet"
    },
    {
-    "name": "Alizée Restaurant",
-    "style": "Beach grill, à la carte"
+    "name": "Aliz\u00e9e Restaurant",
+    "style": "Beach grill, \u00e0 la carte"
    },
    {
     "name": "Manta Bar",
@@ -2324,7 +2324,7 @@
     "style": "Deli and wood-fired pizza"
    },
    {
-    "name": "Café Umi",
+    "name": "Caf\u00e9 Umi",
     "style": "All-day international"
    },
    {
@@ -2332,8 +2332,8 @@
     "style": "Sunset drinks, evening music"
    }
   ],
-  "kids_club": "Planet Trekkers Kids' Club (ages 4–12) with its own pool; teen programme too",
-  "house_reef": "House reef and lagoon for snorkelling, in a UNESCO Biosphere Reserve atoll next to a manta-ray sanctuary; Manta Ray Experience with the Manta Trust (about January–April).",
+  "kids_club": "Planet Trekkers Kids' Club (ages 4\u201312) with its own pool; teen programme too",
+  "house_reef": "House reef and lagoon for snorkelling, in a UNESCO Biosphere Reserve atoll next to a manta-ray sanctuary; Manta Ray Experience with the Manta Trust (about January\u2013April).",
   "spa_gym": "AVI Spa over the water (yoga and Traditional Chinese Medicine) and a fitness centre.",
   "pros": [
    "Every villa has a private pool and Club InterContinental benefits",
@@ -2356,7 +2356,7 @@
    "Water Villa",
    "Water Villa with Pool",
    "Two-Bedroom Family Villa",
-   "Beach Residences (2–4 bedrooms)"
+   "Beach Residences (2\u20134 bedrooms)"
   ],
   "villa_count": 75,
   "restaurants": [
@@ -2389,7 +2389,7 @@
     "style": "Cigars, whisky, cognac"
    }
   ],
-  "kids_club": "Kuda Fiyo Kids Club (mainly ages 4–12), free, 09:00–18:00",
+  "kids_club": "Kuda Fiyo Kids Club (mainly ages 4\u201312), free, 09:00\u201318:00",
   "house_reef": "The house reef lies beyond the lagoon and is hard to reach from the villas; guests snorkel it on boat trips several times a week (reef sharks, stingrays, occasional turtles).",
   "spa_gym": "Spa with eight sea-view treatment villas on its own island; The Gym (Technogym), yoga pavilion and tennis court.",
   "pros": [
@@ -2406,7 +2406,7 @@
   ]
  },
  "sirru-fen-fushi": {
-  "official_name": "Sirru Fen Fushi – Private Lagoon Resort (formerly Fairmont Maldives Sirru Fen Fushi)",
+  "official_name": "Sirru Fen Fushi \u2013 Private Lagoon Resort (formerly Fairmont Maldives Sirru Fen Fushi)",
   "villas": [
    "Beach Villa",
    "Water Villa",
@@ -2437,8 +2437,8 @@
     "style": "Beach cocktails"
    }
   ],
-  "kids_club": "Kids' Club (ages 4–12) with indoor and outdoor areas",
-  "house_reef": "A house reef of about 9 km — one of the longest in the Maldives — inside a 600-hectare private lagoon, plus the Coralarium underwater art installation.",
+  "kids_club": "Kids' Club (ages 4\u201312) with indoor and outdoor areas",
+  "house_reef": "A house reef of about 9 km \u2014 one of the longest in the Maldives \u2014 inside a 600-hectare private lagoon, plus the Coralarium underwater art installation.",
   "spa_gym": "Arufen Spa; 24-hour gym with a CrossFit area, boxing equipment and personal trainers.",
   "pros": [
    "Coralarium underwater art and coral regeneration",
@@ -2466,7 +2466,7 @@
   "villa_count": 110,
   "restaurants": [
    {
-    "name": "Fushi Café",
+    "name": "Fushi Caf\u00e9",
     "style": "International buffet, themed dinners"
    },
    {
@@ -2534,7 +2534,7 @@
     "style": "Private beach and floating meals"
    }
   ],
-  "kids_club": "Not stated by the resort — check before booking with young children",
+  "kids_club": "Not stated by the resort \u2014 check before booking with young children",
   "house_reef": "The small island is ringed by a house reef just steps from the shore; PADI dive centre and over 40 dive sites nearby.",
   "spa_gym": "Banyan Tree Spa (described by the resort as the first international spa in the Maldives) and a fitness centre.",
   "pros": [
@@ -2587,11 +2587,11 @@
     "style": "Swim-up bar, live music"
    }
   ],
-  "kids_club": "Kokko Club (ages 3–11; babysitting for under-3s at a charge)",
+  "kids_club": "Kokko Club (ages 3\u201311; babysitting for under-3s at a charge)",
   "house_reef": "The resort names its house reef as a highlight, with over 40 dive sites within reach of the Dive Bandos PADI centre.",
   "spa_gym": "Orchid Spa, and a Clubhouse gym with squash, badminton, tennis, sauna and steam rooms.",
   "pros": [
-   "10–15 minute speedboat",
+   "10\u201315 minute speedboat",
    "Many restaurants and bars plus a kids' club",
    "On-site clinic with a decompression chamber"
   ],
@@ -2741,7 +2741,7 @@
     "style": "Ice cream, baked goods and juices"
    }
   ],
-  "kids_club": "Grow With Six Senses Children's Club, ages 3–11 (complimentary); Island Hideout for teens",
+  "kids_club": "Grow With Six Senses Children's Club, ages 3\u201311 (complimentary); Island Hideout for teens",
   "house_reef": "A lagoon reef shelters resident turtles, reef sharks and corals, and the resort's marine biology team runs talks and in-water experiences.",
   "spa_gym": "Six Senses Spa offers eight treatment rooms, separate heat and water facilities, a nail bar, Alchemy Bar and Biohacking Recovery Lounge, plus a gym, yoga studio, beachfront yoga pavilion and tennis and squash courts.",
   "pros": [
@@ -2750,7 +2750,7 @@
    "Extensive spa and fitness facilities"
   ],
   "cons": [
-   "Seaplane-only access from Malé adds cost and limits arrival times",
+   "Seaplane-only access from Mal\u00e9 adds cost and limits arrival times",
    "Large resort can feel less intimate than smaller islands"
   ],
   "sources": [
@@ -2793,17 +2793,17 @@
     "style": "Bar by day, seafood and meat grill by night"
    },
    {
-    "name": "Waves Café",
-    "style": "Light, health-focused café"
+    "name": "Waves Caf\u00e9",
+    "style": "Light, health-focused caf\u00e9"
    },
    {
     "name": "La Vie",
     "style": "Adults-only bar with pool"
    }
   ],
-  "kids_club": "Le Méridien Family Kids Hub / Kids Club, ages 4–12 (under-4s must be accompanied)",
+  "kids_club": "Le M\u00e9ridien Family Kids Hub / Kids Club, ages 4\u201312 (under-4s must be accompanied)",
   "house_reef": "The house reef is home to green and hawksbill turtles and many fish species, and is a popular snorkelling spot.",
-  "spa_gym": "Explore Spa by Le Méridien blends Ayurvedic and modern treatments in overwater rooms with glass-panelled floors; the fitness centre in Waves Lifestyle Hub is complimentary.",
+  "spa_gym": "Explore Spa by Le M\u00e9ridien blends Ayurvedic and modern treatments in overwater rooms with glass-panelled floors; the fitness centre in Waves Lifestyle Hub is complimentary.",
   "pros": [
    "Turtle-rich house reef",
    "Overwater spa with glass floors",
@@ -2820,7 +2820,7 @@
    "https://www.thenationalnews.com/travel/hotels/2022/11/12/hotel-insider-le-meridien-maldives-resort-spa-is-the-ideal-island-getaway"
   ],
   "unconfirmed": [
-   "Kids' club ages (4–12) come from a tour-operator listing; Marriott names the club but gives no ages.",
+   "Kids' club ages (4\u201312) come from a tour-operator listing; Marriott names the club but gives no ages.",
    "Press reports differ on the villa count (134 on Marriott's fact sheet, 141 in 2022 press). We use 134."
   ]
  },
@@ -2909,20 +2909,20 @@
     "style": "Breakfast, poolside international"
    },
    {
-    "name": "Café Lounge",
+    "name": "Caf\u00e9 Lounge",
     "style": "Coffee and light bites"
    }
   ],
-  "kids_club": "Kids Club, ages 4–11",
+  "kids_club": "Kids Club, ages 4\u201311",
   "house_reef": "The overwater villas have steps leading straight down to the house reef.",
   "spa_gym": "Talise Spa has five overwater treatment villas with glass-bottomed rooms, and there is a gym with fitness classes.",
   "pros": [
    "Infinity pool and rooftop in every villa",
-   "Kids' club for ages 4–11",
+   "Kids' club for ages 4\u201311",
    "Glass-floored overwater spa"
   ],
   "cons": [
-   "Fairly long speedboat ride for North Malé",
+   "Fairly long speedboat ride for North Mal\u00e9",
    "Few restaurants to choose from"
   ],
   "sources": [
@@ -2967,7 +2967,7 @@
    },
    {
     "name": "Aroma",
-    "style": "Lakeside speciality coffee café"
+    "style": "Lakeside speciality coffee caf\u00e9"
    },
    {
     "name": "Breeze Pool Bar",
@@ -3058,7 +3058,7 @@
   ],
   "unconfirmed": [
    "No kids' club is mentioned in the resort's own materials.",
-   "The base package is described as full board in one review and as an 'all-inclusive community concept' in the fact sheet — check the board basis when you book."
+   "The base package is described as full board in one review and as an 'all-inclusive community concept' in the fact sheet \u2014 check the board basis when you book."
   ]
  },
  "oblu-select-lobigili": {
@@ -3106,7 +3106,7 @@
   ],
   "unconfirmed": [
    "The minimum age for this adults-only island is not published.",
-   "Its older fact sheet places the PADI dive school at sister island OBLU XPERIENCE Ailafushi, while the current FAQ mentions an on-site dive centre — ask before booking dives."
+   "Its older fact sheet places the PADI dive school at sister island OBLU XPERIENCE Ailafushi, while the current FAQ mentions an on-site dive centre \u2014 ask before booking dives."
   ]
  },
  "hilton-maldives-amingiri": {
@@ -3216,7 +3216,7 @@
     "style": "Sunset bar"
    }
   ],
-  "kids_club": "Koka Kids Club, ages 4–12, plus a teens' games room",
+  "kids_club": "Koka Kids Club, ages 4\u201312, plus a teens' games room",
   "house_reef": "There is a house reef for snorkelling, and snorkel gear is provided in each villa.",
   "spa_gym": "IASO Medi Spa sits over the lagoon and offers wellness consultations and treatments; there is also a fully equipped gym and a recreation centre.",
   "pros": [
@@ -3289,7 +3289,7 @@
   ],
   "unconfirmed": [
    "Villa count (70) and the island/overwater split come from press reviews; Marriott's pages give no total.",
-   "Seaplane time: Marriott says about 30 minutes; one review reports 45–60."
+   "Seaplane time: Marriott says about 30 minutes; one review reports 45\u201360."
   ]
  }
 }
