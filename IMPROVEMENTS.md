@@ -685,3 +685,4 @@ Other page types:
 8. How we score: worked example table for the #1 resort — sub-score × weight with the official evidence behind each criterion (roadmap 96).
 9. Month pages link the marine calendar and the etiquette/Ramadan guide; atoll pages link the marine calendar; home FAQ adds "When can I see mantas and whale sharks?". vs pages gain the 7 new resorts' official facts automatically.
 10. Maldives Expert: the 7 resorts' facts and all 157 new guide facts (marine, liveaboard, fishing, sandbank, health, etiquette, 2027 holidays) flow into kb.json; new suggestions "nearest hyperbaric chamber" and "Ramadan 2027". CSS: new scrollable `.tblwrap/.tbl` tables (fixed a 390 px overflow).
+11. Expert bug fix: the live test answer linked /resorts/kuredu/, a resort we do not cover; /api/ask now strips links to resort pages that are not in kb.json.

@@ -105,6 +105,9 @@ export async function onRequestPost({ request, env }) {
   }
   if (!answer) return json({ answer: null, picks: ret.resorts.slice(0, 3).map(r => r.slug), src: "local" });
 
+  // Batch 24: drop links to resort pages we don't have (the model sometimes guesses a slug, e.g. a resort only named in a guide fact).
+  const known = new Set(KB.resorts.map(r => r.slug));
+  answer = answer.replace(/\[([^\]]+)\]\(\/resorts\/([a-z0-9-]+)\/[^)]*\)/g, (m, t, sl) => known.has(sl) ? m : t);
   // Resort cards = resorts the answer actually names, in the order they appear.
   const na = norm(answer);
   const picks = KB.resorts.map(r => [r.slug, na.indexOf(norm(r.n))]).filter(x => x[1] >= 0).sort((a, b) => a[1] - b[1]).map(x => x[0]).slice(0, 4);
