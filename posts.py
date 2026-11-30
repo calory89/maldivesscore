@@ -106,7 +106,7 @@ POSTS = [
   body=lambda R: """<p>The Maldives is never cheap, but it doesn't have to be outrageous. The biggest levers are: when you go, the transfer type, and the meal plan.</p><h2>Five rules</h2><ol><li>Travel in May, June, September or November.</li><li>Choose speedboat resorts near Malé to save on seaplane fees.</li><li>Do the maths on all-inclusive — drinks in the Maldives are expensive.</li><li>Mix villa types: a few nights in a beach villa, the last nights overwater.</li><li>Watch for 'stay 7 pay 5' and free-upgrade offers.</li></ol><h2>Best-value resorts we rate</h2>""" + _list(R, lambda r: (-r["s"]["value"], -r["score"]), 6)),
  dict(slug="best-restaurants-maldives-resorts", cat="Food", title="Best food in the Maldives: undersea restaurants & resort dining",
   desc="From undersea dining rooms to world-class chefs — where to eat.",
-  body=lambda R: """<p>Dining is one of the biggest differences between Maldives resorts. You will eat every meal on one island, so variety and quality matter.</p>""" + _list(R, lambda r: (-r["s"]["dining"], -r["score"]), 7, lambda r: r["dining"])),
+  body=lambda R: """<p>Dining is one of the biggest differences between Maldives resorts. You will eat every meal on one island, so variety and quality matter.</p><p>Dreaming of dinner below the waterline? Our <a href="/blog/underwater-maldives-undersea-restaurants-spas/">underwater Maldives guide</a> lists every undersea restaurant, the underwater spa room and the glass-floor spas at the resorts we score.</p>""" + _list(R, lambda r: (-r["s"]["dining"], -r["score"]), 7, lambda r: r["dining"])),
  dict(slug="maldives-atolls-explained", cat="Planning", date="2026-11-29", title="The Maldives atolls explained: which area should you stay in?",
   desc="North Malé, Baa, Ari, Noonu, Laamu and more: what each atoll is known for, how you get there, the best months and which resorts to pick.",
   body=lambda R: _atolls(R)),
@@ -309,3 +309,6 @@ POSTS += [
 
 from pillar import apply as _apply
 _apply(POSTS)
+
+from underwater import POST as _UWPOST
+POSTS.append(_UWPOST)

@@ -33,6 +33,8 @@ if(grid){
     value:c=>+c.dataset.value>=8,
     surf:c=>c.dataset.tags.includes('surf'),
     lux:c=>+c.dataset.tier===5,
+    under:c=>c.dataset.under==='1',
+    new:c=>c.dataset.new==='1',
     saved:c=>favs.includes(c.dataset.slug)
   };
   const chipName=k=>{const c=$(`.chip[data-f="${k}"]`);return c?c.firstChild.textContent.trim():k};

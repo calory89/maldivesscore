@@ -2698,5 +2698,598 @@
    "https://www.angsana.com/maldives/velavaru",
    "https://www.angsana.com/assets/2023-02/ANMVVE%20Fact%20Sheet%20EU%2008Feb2023.pdf"
   ]
+ },
+ "six-senses-kanuhura": {
+  "villas": [
+   "Beach Villa",
+   "Beach Villa With Pool",
+   "Deluxe Beach Villa With Pool",
+   "Two Bedroom Beach Villa Suite With Pool",
+   "Water Villa With Pool",
+   "Family Water Villa With Pool",
+   "Beach Retreat With Pool",
+   "Three Bedroom Beach Reserve"
+  ],
+  "villa_count": 85,
+  "restaurants": [
+   {
+    "name": "The Market",
+    "style": "Buffet with rotating Asian, Indian and Japanese-influenced menus"
+   },
+   {
+    "name": "Bottega",
+    "style": "Italian, wood-fired pizza and pasta"
+   },
+   {
+    "name": "The Point",
+    "style": "Spanish-influenced tapas and wine"
+   },
+   {
+    "name": "Sip & Sand",
+    "style": "Pool bar, charcoal grill by day, Japanese by night"
+   },
+   {
+    "name": "Sunset Point",
+    "style": "Pool bar with sunset views"
+   },
+   {
+    "name": "Drift",
+    "style": "Castaway grill of local reef fish"
+   },
+   {
+    "name": "Scoops",
+    "style": "Ice cream, baked goods and juices"
+   }
+  ],
+  "kids_club": "Grow With Six Senses Children's Club, ages 3–11 (complimentary); Island Hideout for teens",
+  "house_reef": "A lagoon reef shelters resident turtles, reef sharks and corals, and the resort's marine biology team runs talks and in-water experiences.",
+  "spa_gym": "Six Senses Spa offers eight treatment rooms, separate heat and water facilities, a nail bar, Alchemy Bar and Biohacking Recovery Lounge, plus a gym, yoga studio, beachfront yoga pavilion and tennis and squash courts.",
+  "pros": [
+   "One of the longest natural beaches in the Maldives plus two private islands",
+   "Strong kids' and teens' clubs",
+   "Extensive spa and fitness facilities"
+  ],
+  "cons": [
+   "Seaplane-only access from Malé adds cost and limits arrival times",
+   "Large resort can feel less intimate than smaller islands"
+  ],
+  "sources": [
+   "https://sixsenses.com/en/resorts/kanuhura",
+   "https://www.sixsenses.com/en/resorts/kanuhura/accommodation",
+   "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/experiences/family",
+   "https://www.hospitalitynet.org/announcement/41010011/six-senses-kanuhura-returns-as-a-reimagined-tropical-beach-escape.html"
+  ],
+  "unconfirmed": [
+   "Villa count: the resort's site now says 85; 2023 reopening press said 91. We use 85.",
+   "No age range is published for the Island Hideout teen club."
+  ]
+ },
+ "le-meridien-maldives": {
+  "villas": [
+   "Beach Villa",
+   "Beach Garden Pool Villa",
+   "Beach Pool Villa",
+   "Overwater Pool Villa",
+   "Two Bedroom Beach Pool Villa",
+   "Two Bedroom Overwater Pool Villa",
+   "Thilamaafushi Villa"
+  ],
+  "villa_count": 134,
+  "restaurants": [
+   {
+    "name": "Turquoise",
+    "style": "All-day international"
+   },
+   {
+    "name": "Tabemasu",
+    "style": "Japanese with French technique"
+   },
+   {
+    "name": "Riviera",
+    "style": "Mediterranean tapas on the beach"
+   },
+   {
+    "name": "Velaa Bar + Grill",
+    "style": "Bar by day, seafood and meat grill by night"
+   },
+   {
+    "name": "Waves Café",
+    "style": "Light, health-focused café"
+   },
+   {
+    "name": "La Vie",
+    "style": "Adults-only bar with pool"
+   }
+  ],
+  "kids_club": "Le Méridien Family Kids Hub / Kids Club, ages 4–12 (under-4s must be accompanied)",
+  "house_reef": "The house reef is home to green and hawksbill turtles and many fish species, and is a popular snorkelling spot.",
+  "spa_gym": "Explore Spa by Le Méridien blends Ayurvedic and modern treatments in overwater rooms with glass-panelled floors; the fitness centre in Waves Lifestyle Hub is complimentary.",
+  "pros": [
+   "Turtle-rich house reef",
+   "Overwater spa with glass floors",
+   "Varied dining including adults-only La Vie"
+  ],
+  "cons": [
+   "Children under 12 cannot stay in overwater villas (per tour operator listing)",
+   "Daylight-only seaplane transfer restricts flight times"
+  ],
+  "sources": [
+   "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/",
+   "https://marriott.com/stay/fact-sheet/MLEMD",
+   "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/rooms/villas",
+   "https://www.thenationalnews.com/travel/hotels/2022/11/12/hotel-insider-le-meridien-maldives-resort-spa-is-the-ideal-island-getaway"
+  ],
+  "unconfirmed": [
+   "Kids' club ages (4–12) come from a tour-operator listing; Marriott names the club but gives no ages.",
+   "Press reports differ on the villa count (134 on Marriott's fact sheet, 141 in 2022 press). We use 134."
+  ]
+ },
+ "huvafen-fushi": {
+  "villas": [
+   "Lagoon Bungalow with Pool",
+   "Deluxe Beach Bungalow with Pool",
+   "Ocean Bungalow with Pool",
+   "Two-Bedroom Ocean Pavilion with Pool",
+   "Two-Bedroom Beach House with Pool",
+   "Three-Bedroom Beach Pavilion with Pool"
+  ],
+  "villa_count": 46,
+  "restaurants": [
+   {
+    "name": "Celsius",
+    "style": "Breakfast and dinner, sea views"
+   },
+   {
+    "name": "Fogliani's",
+    "style": "Contemporary Mediterranean, beachside"
+   },
+   {
+    "name": "Salt",
+    "style": "Japanese-Latin izakaya, overwater"
+   },
+   {
+    "name": "Vinum",
+    "style": "Wine cellar degustation"
+   },
+   {
+    "name": "Raw",
+    "style": "Raw organic bistro lunch"
+   },
+   {
+    "name": "Cardamom",
+    "style": "Outdoor tandoor feasts"
+   },
+   {
+    "name": "UMBar",
+    "style": "Beachfront cocktail bar"
+   }
+  ],
+  "house_reef": "The resort describes its house reef as one of the best in the Maldives for snorkelling, and a marine biologist runs a coral adoption programme.",
+  "spa_gym": "Huvafen Spa has an underwater couple's room, two overwater couple's rooms and four single rooms, with separate steam and sauna for men and women; there is also an overwater gym and a yoga pavilion.",
+  "pros": [
+   "Underwater spa treatment room",
+   "Only 30 minutes by speedboat",
+   "Strong house reef and PADI dive centre"
+  ],
+  "cons": [
+   "No kids' club",
+   "Small island with a limited choice of villa types"
+  ],
+  "sources": [
+   "https://www.huvafenfushi.com/wp-content/uploads/2026/04/Huvafen-Factsheet-2026.pdf",
+   "https://www.huvafenfushi.com/useful-information"
+  ],
+  "unconfirmed": [
+   "The resort does not mention a kids' club or a minimum age for children."
+  ]
+ },
+ "jumeirah-olhahali": {
+  "villas": [
+   "One Bedroom Water Villa with Pool",
+   "One Bedroom Ocean Villa with Pool",
+   "One Bedroom Lagoon Villa with Pool",
+   "One Bedroom Grand Lagoon Villa with Pool",
+   "One Bedroom Beach Villa with Pool",
+   "Two Bedroom Water Residence with Pool",
+   "Two Bedroom Sunset Beach Residence with Pool",
+   "Three Bedroom Sunset Water Retreat with Pool"
+  ],
+  "villa_count": 67,
+  "restaurants": [
+   {
+    "name": "Kayto",
+    "style": "Japanese-Peruvian (Nikkei)"
+   },
+   {
+    "name": "Shimmers",
+    "style": "Mediterranean beach club"
+   },
+   {
+    "name": "GLOW",
+    "style": "Breakfast, poolside international"
+   },
+   {
+    "name": "Café Lounge",
+    "style": "Coffee and light bites"
+   }
+  ],
+  "kids_club": "Kids Club, ages 4–11",
+  "house_reef": "The overwater villas have steps leading straight down to the house reef.",
+  "spa_gym": "Talise Spa has five overwater treatment villas with glass-bottomed rooms, and there is a gym with fitness classes.",
+  "pros": [
+   "Infinity pool and rooftop in every villa",
+   "Kids' club for ages 4–11",
+   "Glass-floored overwater spa"
+  ],
+  "cons": [
+   "Fairly long speedboat ride for North Malé",
+   "Few restaurants to choose from"
+  ],
+  "sources": [
+   "https://www.jumeirah.com/stay/maldives/jumeirah-maldives",
+   "https://www.jumeirah.com/es/stay/maldives/jumeirah-maldives/accommodation",
+   "https://www.jumeirah.com/es/article/facilities/maldives/kids-club",
+   "https://forbestravelguide.com/hotels/maldives-maldives/jumeirah-maldives-olhahali-island"
+  ],
+  "unconfirmed": [
+   "The resort does not name its bars, and only press sources describe the house reef.",
+   "Transfer: about 55 minutes by speedboat or about 15 minutes by seaplane, per the resort."
+  ]
+ },
+ "kandima-maldives": {
+  "villas": [
+   "Beach Studio",
+   "Sky Studio",
+   "Beach Villa with Swirl Pool",
+   "Sunset Beach Pool Villa with Swirl Pool",
+   "Sunrise Beach Pool Villa with Swirl Pool",
+   "Aqua Villa",
+   "Ocean Pool Villa",
+   "2 Bedroom Family Sky Suites"
+  ],
+  "villa_count": 270,
+  "restaurants": [
+   {
+    "name": "Flavour-Zest",
+    "style": "International buffet with live cooking"
+   },
+   {
+    "name": "Azure",
+    "style": "Beachfront Mediterranean, seafood and pizza"
+   },
+   {
+    "name": "Smoked",
+    "style": "Grill, teppanyaki and smoke pit"
+   },
+   {
+    "name": "Sea Dragon",
+    "style": "Asian fusion seafood"
+   },
+   {
+    "name": "Aroma",
+    "style": "Lakeside speciality coffee café"
+   },
+   {
+    "name": "Breeze Pool Bar",
+    "style": "Pool bar with cocktails and live music"
+   },
+   {
+    "name": "Beach Club",
+    "style": "Beach bar with swim-up bar and cabanas"
+   },
+   {
+    "name": "Forbidden Bar",
+    "style": "Adults-only cocktail bar"
+   }
+  ],
+  "kids_club": "Kandiland, ages 6 months to 12 years",
+  "house_reef": "Kandima is not on a house reef, so snorkelling is mainly via lagoon activities and boat excursions run by Aquaholics.",
+  "spa_gym": "esKape spa and a 24/7 fitness centre.",
+  "pros": [
+   "One of the largest kids' clubs in the Maldives",
+   "Wide choice of restaurants and bars",
+   "Masses of activities, from go-karting to an art studio"
+  ],
+  "cons": [
+   "No house reef for snorkelling",
+   "Large and busy, so not for those seeking quiet"
+  ],
+  "sources": [
+   "https://kandima.com/en/explore/about-kandima-maldives",
+   "https://kandima.com/en/dining",
+   "https://kandima.com/en/kool-things/kandima-blog/why-kandima-is-the-ultimate-maldives-family-resort",
+   "https://malaysia.news.yahoo.com/kandima-maldives-hotel-review-relaxed-164717044.html"
+  ],
+  "unconfirmed": [
+   "The resort counts ten dining venues; we list the eight it names most clearly.",
+   "There is no house reef: snorkelling is by boat trip (per a press review; the resort does not mention one)."
+  ]
+ },
+ "nova-maldives": {
+  "villas": [
+   "Beach Villa",
+   "Sunset Beach Villa",
+   "Sunset Beach Villa with Private Jacuzzi",
+   "Family Beach Villa",
+   "2-Bedroom Beach Residence with Pool",
+   "Water Villa",
+   "Water Villa with Private Jacuzzi",
+   "Water Villa with Pool"
+  ],
+  "villa_count": 76,
+  "restaurants": [
+   {
+    "name": "Soul Kitchen",
+    "style": "All-day buffet"
+   },
+   {
+    "name": "Flames",
+    "style": "Grill house, seafood and meat"
+   },
+   {
+    "name": "Mizu",
+    "style": "Overwater teppanyaki"
+   },
+   {
+    "name": "Wink",
+    "style": "Main bar with pizza, live music and DJs"
+   },
+   {
+    "name": "Solis",
+    "style": "Pool bar with swim-up service"
+   }
+  ],
+  "house_reef": "NOVA sits on its own house reef with easy snorkelling, where reef sharks, stingrays and occasionally mantas are seen, though some coral bleaching has been reported.",
+  "spa_gym": "Overwater Eskape Spa with four treatment rooms, a Thai sala and yoga pavilion, plus the 24/7 MUSCLE gym.",
+  "pros": [
+   "Easy house reef snorkelling",
+   "Year-round whale shark sightings nearby",
+   "Short seaplane transfer"
+  ],
+  "cons": [
+   "Small island with limited facilities",
+   "Bar music can carry to the water villas"
+  ],
+  "sources": [
+   "https://joinup.ua/media/2022/02/Nova-Factsheet-.pdf",
+   "https://visitmaldives.com/en/news/welcoming-nova-maldives-the-bright-new-star-among-resorts-in-the-maldives-that-invites-guests-for-good-soul-days",
+   "https://thenationalnews.com/travel/2024/07/12/hotel-review-nova-maldives",
+   "https://uk.news.yahoo.com/nova-maldives-hotel-review-newly-144620237.html"
+  ],
+  "unconfirmed": [
+   "No kids' club is mentioned in the resort's own materials.",
+   "The base package is described as full board in one review and as an 'all-inclusive community concept' in the fact sheet — check the board basis when you book."
+  ]
+ },
+ "oblu-select-lobigili": {
+  "villas": [
+   "Nest Water Villa",
+   "SunNest Water Pool Villa",
+   "SunNest Beach Pool Villa"
+  ],
+  "villa_count": 68,
+  "restaurants": [
+   {
+    "name": "Ylang Ylang",
+    "style": "International all-day dining, pizza and tandoor counters"
+   },
+   {
+    "name": "Only BLU",
+    "style": "Modern cuisine, underwater restaurant"
+   },
+   {
+    "name": "Gaadiya 17",
+    "style": "Food-truck grills on the beach"
+   },
+   {
+    "name": "The Swing Bar",
+    "style": "Main bar by the infinity pool"
+   }
+  ],
+  "kids_club": "No kids' club (adults only)",
+  "house_reef": "The resort has a house reef for snorkelling, with complimentary snorkel gear, though independent reviewers rate it below the Maldives' best and better sites need a boat trip.",
+  "spa_gym": "ELE|NA THE SPA offers couples-focused treatments, and an overwater gym has floor-to-ceiling ocean views.",
+  "pros": [
+   "Very short speedboat transfer",
+   "All-inclusive Lobi Plan with daily-restocked minibar",
+   "Underwater restaurant Only BLU"
+  ],
+  "cons": [
+   "House reef is average for the Maldives",
+   "Only one bar, and specialty dinners are rationed by stay length"
+  ],
+  "sources": [
+   "https://www.coloursofoblu.com/oblu-select-lobigili/faq",
+   "https://www.coloursofoblu.com/oblu-select-lobigili/dining",
+   "https://joinup.ua/media/2022/01/OBLU-SELECT-Lobigili-Factsheet-DEC-2022.pdf",
+   "https://www.countryandtownhouse.com/travel/hotel-review-oblu-select-lobigili-the-maldives"
+  ],
+  "unconfirmed": [
+   "The minimum age for this adults-only island is not published.",
+   "Its older fact sheet places the PADI dive school at sister island OBLU XPERIENCE Ailafushi, while the current FAQ mentions an on-site dive centre — ask before booking dives."
+  ]
+ },
+ "hilton-maldives-amingiri": {
+  "villas": [
+   "One-Bedroom Beach Pool Villa",
+   "One-Bedroom Overwater Pool Villa",
+   "One-Bedroom Overwater Suite with Pool",
+   "Two-Bedroom Beach Pool Villa",
+   "Two-Bedroom Overwater Pool Villa",
+   "Amingiri Residence"
+  ],
+  "villa_count": 109,
+  "restaurants": [
+   {
+    "name": "Habitat",
+    "style": "All-day dining, international buffet and menus"
+   },
+   {
+    "name": "Origin",
+    "style": "Sustainable seafood"
+   },
+   {
+    "name": "Beach Shack",
+    "style": "Rustic beachside restaurant"
+   },
+   {
+    "name": "Aura",
+    "style": "Pool bar and cocktail lab"
+   },
+   {
+    "name": "Eden",
+    "style": "Adults-only overwater champagne and gin bar"
+   },
+   {
+    "name": "Sip Tea Lounge",
+    "style": "Tea house"
+   },
+   {
+    "name": "Re:Fuel",
+    "style": "Teens-only rooftop lounge"
+   }
+  ],
+  "kids_club": "Krakengiri Kids' Club (ages not published)",
+  "house_reef": "There's no standout house reef; independent reviewers rate the snorkelling off the island as fair, with scattered coral and reef sharks often seen near the harbour.",
+  "spa_gym": "Amingiri Spa offers treatments and a hammam, and the ocean-view gym has a steam room, sauna and outdoor yoga platform.",
+  "pros": [
+   "Private pool in every villa",
+   "Short 20-minute speedboat transfer",
+   "Strong kids' and teens' facilities"
+  ],
+  "cons": [
+   "Mandatory resort speedboat transfer is expensive",
+   "Snorkelling is only modest"
+  ],
+  "sources": [
+   "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/",
+   "https://stories.hilton.com/releases/hilton-maldives-amingiri-resort-spa-opens",
+   "https://thepointsguy.com/reviews/hilton-maldives-amingiri/?utm_section=intro",
+   "https://www.maldives.com/resorts/hilton-maldives-amingiri-resort-and-spa"
+  ],
+  "unconfirmed": [
+   "Ages for the kids' club and the teen lounge are not published.",
+   "The gym and house-reef details come from independent reviews; Hilton's pages don't describe them."
+  ]
+ },
+ "heritance-aarah": {
+  "villas": [
+   "Beach Villa",
+   "Ocean Villa",
+   "Sunset Pool Beach Villa",
+   "Two Bedroom Family Pool Beach Villa",
+   "Overwater Ocean Suite with Infinity Pool",
+   "Ocean Residence with Infinity Lap Pool"
+  ],
+  "villa_count": 150,
+  "restaurants": [
+   {
+    "name": "Ranba Restaurant",
+    "style": "All-day buffet"
+   },
+   {
+    "name": "Baani",
+    "style": "Overwater fine dining"
+   },
+   {
+    "name": "Ambula",
+    "style": "Overwater Maldivian & Sri Lankan tasting menu"
+   },
+   {
+    "name": "Hathaa",
+    "style": "Overwater interactive dining"
+   },
+   {
+    "name": "Ralu",
+    "style": "Overwater restaurant and lounge bar"
+   },
+   {
+    "name": "Ginifati",
+    "style": "Private pod dining"
+   },
+   {
+    "name": "Pizza Shack",
+    "style": "Casual pizza"
+   },
+   {
+    "name": "Sky Overwater Bar",
+    "style": "Sunset bar"
+   }
+  ],
+  "kids_club": "Koka Kids Club, ages 4–12, plus a teens' games room",
+  "house_reef": "There is a house reef for snorkelling, and snorkel gear is provided in each villa.",
+  "spa_gym": "IASO Medi Spa sits over the lagoon and offers wellness consultations and treatments; there is also a fully equipped gym and a recreation centre.",
+  "pros": [
+   "Genuinely broad all-inclusive package",
+   "Wide choice of restaurants and bars",
+   "Adults-only suite zone plus family villas and kids' club"
+  ],
+  "cons": [
+   "Large resort with 150 keys, so less intimate",
+   "Some venues are restricted to specific villa categories"
+  ],
+  "sources": [
+   "https://www.heritancehotels.com/aarah",
+   "https://joinup.ua/media/2018/12/Heritance-Aarah-Fact-Sheet.pdf",
+   "https://www.turquoiseholidays.co.uk/blog/maldives-magic-at-heritance-aarah"
+  ],
+  "unconfirmed": [
+   "Kids' club ages and house-reef details come from a tour-operator guide; the resort's fact sheet says only 'The Kids Club'.",
+   "The gym is listed in an older (2018) fact sheet."
+  ]
+ },
+ "westin-maldives-miriandhoo": {
+  "villas": [
+   "Beach Villa with Pool",
+   "Beach Villa with Pool - Deck",
+   "Overwater Villa with Pool",
+   "Two-Bedroom Villa with Pool",
+   "Heavenly Beach Residence"
+  ],
+  "villa_count": 70,
+  "restaurants": [
+   {
+    "name": "The Pearl",
+    "style": "Overwater Japanese"
+   },
+   {
+    "name": "Island Kitchen",
+    "style": "All-day international"
+   },
+   {
+    "name": "Hawker",
+    "style": "Asian street food"
+   },
+   {
+    "name": "Sunset Bar",
+    "style": "Cocktails and tapas"
+   },
+   {
+    "name": "Beach Bar",
+    "style": "Beachside drinks"
+   }
+  ],
+  "kids_club": "Westin Family Kids Club, ages 4+ (younger with a parent), with a pool and pirate-ship playground",
+  "house_reef": "The house reef is good for snorkelling, with reef sharks and turtles regularly seen.",
+  "spa_gym": "Heavenly Spa by Westin offers overwater treatment rooms, alongside the WestinWORKOUT fitness studio, tennis courts and free daily fitness classes.",
+  "pros": [
+   "Every villa has a private pool",
+   "Strong family facilities including the kids' club",
+   "Close to Hanifaru Bay for manta season"
+  ],
+  "cons": [
+   "Limited choice of restaurants",
+   "Small island; restaurants open late for young families"
+  ],
+  "sources": [
+   "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/overview/",
+   "https://www.marriott.com/hotels/hotel-rooms/mlewi-the-westin-maldives-miriandhoo-resort",
+   "https://www.thenationalnews.com/travel/2026/10/14/calm-bolthole-in-the-baa-atoll-a-family-review-of-the-westin-maldives-miriandhoo/",
+   "https://www.womanandhome.com/travel/the-westin-maldives-miriandhoo-hotel-review/"
+  ],
+  "unconfirmed": [
+   "Villa count (70) and the island/overwater split come from press reviews; Marriott's pages give no total.",
+   "Seaplane time: Marriott says about 30 minutes; one review reports 45–60."
+  ]
  }
 }

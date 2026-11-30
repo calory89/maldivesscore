@@ -457,3 +457,38 @@ Other page types:
 - Windows High Contrast / forced-colours mode: score bars, meters, month dots, rainfall bars, selected chips and buttons keep visible outlines and fills
 - Site search (home, 404): the accessibility statement and "How we score" are now searchable ("screen reader", "wcag", "update log")
 Results: Lighthouse accessibility 100 on home, resort, best-for, atoll index, compare, vs index, when-to-go hub and month page, guide, methodology, shortlist and the new statement page (was 91–92); axe-core reports zero violations on every page type at 1366 and 390 px
+
+## Batch 15 — 2026-11-30
+Theme: 10 more resorts. Audit (headless Chrome, one page of every type at 1366 and 390 px; no JS errors): resort, best-for and atoll pages scrolled sideways at 390 px (screen-reader-only table text escaped its scroll box); the mobile sticky price bar's subtitle ran under the "Add dates" chip; the compare price bar cut the second resort name mid-word on phones; the best-for trust pills stacked into a tall column on phones (two components shared one class name); the atoll "at a glance" grid left an orphan card at desktop width; Lhaviyani had no verified marine-life facts; and rebuilding with new resorts would have silently deleted 37 published vs pages.
+Theme (10 more resorts — 63 now; every one with Booking.com photos and guest score in booking.json, facts checked against the resort's own site first, and a list of sources on the page):
+- Six Senses Kanuhura (Lhaviyani) — 85 villas, two castaway islands, Grow With Six Senses kids' club (3–11), Bottega, The Point, Drift and The Market; 82/100, #16
+- Le Méridien Maldives Resort & Spa (Lhaviyani) — 134 villas on Thilamaafushi, turtle house reef, glass-floor Explore Spa, Turquoise, Tabemasu and Riviera; 78/100
+- Huvafen Fushi (North Malé) — 46 pool bungalows and pavilions, the only underwater spa treatment room we score, Vinum wine cellar, 30-min speedboat; 77/100
+- Jumeirah Olhahali Island (North Malé) — 67 villas each with an infinity pool and rooftop, Kayto (Japanese-Peruvian), kids' club 4–11; 77/100
+- Heritance Aarah (Raa) — Premium All-Inclusive with 150 villas, adults-only Ocean Suite zone, Ranba, Baani, Ambula and the Sky Overwater Bar; 77/100
+- Hilton Maldives Amingiri (North Malé) — 109 villas all with private pools, 20-min speedboat, Krakengiri Kids' Club and a teens' rooftop lounge; 76/100
+- The Westin Maldives Miriandhoo (Baa) — 70 pool villas in the UNESCO Biosphere Reserve near Hanifaru Bay, Heavenly Spa, The Pearl, Island Kitchen and Hawker; 75/100
+- NOVA Maldives (South Ari, formerly Vakarufalhi — searchable by either name) — 76 villas, house reef, whale-shark country, Mizu, Flames and Soul Kitchen; 71/100
+- Kandima Maldives (Dhaalu) — 270 studios and villas on a nearly 3 km island, 100 m pool, Kandiland kids' club (6 months–12 years); best-value family pick, 69/100
+- OBLU SELECT Lobigili (North Malé) — adults-only all-inclusive, 68 villas, Only BLU underwater restaurant, 15-min speedboat; 64/100
+- "New" now means the latest batch only: the home "Just added" module, New badges, the 🆕 filter and the compare chips show these 10; the Batch 9 resorts keep their "first scored" date and are listed as "Added earlier" on the methodology page
+- 12 curated head-to-heads for the new resorts (e.g. Kanuhura vs Le Méridien, Huvafen Fushi vs Jumeirah Olhahali, OBLU SELECT vs Hurawalhi, Kandima vs Siyam World), each with a new "Why travellers compare these two" panel built from verified facts
+- New "🔍 What we could not fully confirm" box on every new resort page: conflicting villa counts, unpublished kids' club ages, press-only house-reef claims — shown openly instead of guessed
+- Methodology: new Corrections policy (official source wins, conflicts shown, silence is not a yes, every fix logged) linked from those boxes
+- Lhaviyani atoll page now has verified marine life: Kuredu Express drift dive, The Shipyard wrecks and the turtle house reefs (PADI, Visit Maldives sources)
+- vs pages are never dropped: vs_published.json keeps every match-up URL we have published (37 pages would otherwise have 404'd after re-ranking); the build adds new pairs to it
+- Resort pages: earlier additions show "first scored <month>" in the facts line, not just the newest batch
+Other page types:
+- Mobile: no more sideways scrolling at 390 px on resort, best-for and atoll pages (screen-reader-only table text is now anchored inside the page)
+- Resort and best-for pages: the mobile sticky price bar truncates the subtitle cleanly instead of running it under the "Add dates" chip
+- Compare: the phone price bar truncates names cleanly and shows each resort's radar colour dot
+- Best-for pages: the trust pills (updated, how many qualify, 0 paid placements, how rankings work) are a compact wrapped row on phones instead of a tall stack (class clash fixed)
+- Atoll pages: the "at a glance" fact grid is a balanced 3-column layout on desktop
+- Home: two new ranking filters — "🌊 Undersea dining/spa" and "🆕 New reviews"
+- Compare: three new quick-start presets — top 3 undersea dining, top 3 new reviews, adults-only islands
+- New guide: "Underwater Maldives" (1,387 words) — every undersea restaurant we score in one table (transfer, adults-only, score), the underwater spa room, glass-floor spas and villas, the Coralarium, booking tips, how to choose, FAQ schema and key takeaways; generated from verified resort data so it updates itself; linked from the food guide
+- Resort pages: a 🌊 "Undersea dining" / "Underwater spa room" badge links to the new guide
+- When-to-go: every month with 8+ rain days gets a "☔ Rainy-day plan" — undersea restaurants, glass-floor and underwater spas, and the top gym scores
+- Home FAQ: "Which Maldives resorts have an underwater restaurant?" (in FAQ schema)
+- Blog index: the newest guide gets a "New" badge
+- Search (home ranking box and site search): "underwater", "undersea" or "glass" now finds every resort with an undersea restaurant or underwater spa room, including Huvafen Fushi and Kudadoo, whose names and tags never mentioned it
