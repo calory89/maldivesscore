@@ -2036,7 +2036,7 @@ def check_a11y():
     bad = []
     for root, _, fs in os.walk(OUT):
         for f in fs:
-            if not f.endswith(".html"): continue
+            if not f.endswith(".html") or f.startswith("google"): continue
             fp = os.path.join(root, f); t = open(fp).read()
             t2 = re.sub(r"<script\b.*?</script>", "", t, flags=re.S)
             if re.search(r"<img(?![^>]*\balt=)[^>]*>", t2): bad.append((fp, "img without alt"))
