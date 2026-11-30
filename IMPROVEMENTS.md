@@ -492,3 +492,39 @@ Other page types:
 - Home FAQ: "Which Maldives resorts have an underwater restaurant?" (in FAQ schema)
 - Blog index: the newest guide gets a "New" badge
 - Search (home ranking box and site search): "underwater", "undersea" or "glass" now finds every resort with an undersea restaurant or underwater spa room, including Huvafen Fushi and Kudadoo, whose names and tags never mentioned it
+
+## Batch 16 — 2026-11-30
+Theme: guides — diving, snorkelling, surf, local islands. Audit (headless Chrome, one page of every type at 1366 and 390 px; no JS errors, no sideways scroll): the house-reef guide was only 878 words (below the 1,200-word pillar bar); there was no diving, surf or local-island guide at all; the surf and diving rankings listed resorts but not a single named break or dive site; Laamu and Thaa atoll pages said "named dive sites not yet verified" and had no surf detail; month pages and the planner had no water-sports view; atoll pages repeated the "best time to visit" FAQ twice; compare and vs pages said nothing about surf or marine life. Facts checked against resort surf pages (Four Seasons, Six Senses, COMO, Anantara), Visit Maldives, Dreaming of Maldives surf lists, PADI, the Manta Trust/CMS Hanifaru factsheet, DAN and KPMG; sources are listed under every table that uses them.
+Theme (the new "ocean series"):
+- New guide: Scuba diving in the Maldives (≈1,700 words with FAQ) — kandu/thila/giri/faru explained, 18 named dive sites by atoll in one table, which atoll for which diver, monsoon timing, DAN flying-after-diving rule (12 h / 18 h, counted to the seaplane), house reef vs boat dives, the top 10 dive bases, liveaboard vs resort, questions to ask a dive centre; FAQ schema + key takeaways
+- New guide: Surfing in the Maldives (≈1,450 words) — season (Mar/Apr–Oct, peak Jun–Sep), the three surf regions, 21 named breaks with direction, level and access, who can surf where (Pasta Point and Kandooma Right are guest-only, Sultans is open), the five surf resorts we score with their programmes, resort vs charter vs local island, reef-safety tips
+- New guide: Maldives local islands and guesthouses (≈1,250 words) — 2009 Tourism Act change, alcohol and dress rules, bikini beaches, island-by-island table (Maafushi, Thulusdhoo, Dhigurah, Ukulhas, Dharavandhoo, Gulhi/Dhiffushi, Fuvahmulah), green tax US$6 vs US$12, getting around, guesthouse checklist, a 7-night local-island + resort plan
+- New guide: Manta rays and whale sharks (≈1,200 words) — Hanifaru Bay (MPA since 8 June 2009, snorkel-only, guided, capped, fee to the Baa Atoll Conservation Fund), South Ari year-round whale sharks and the MWSRP code of conduct, the closest resorts table, in-water behaviour, photography tips
+- Snorkelling guide rewritten and expanded (878 → ≈1,350 words): top-12 house reefs table with each resort's own reef description (or "not confirmed"), what makes a great reef, safety, etiquette, picks for families / no-seaplane / all-inclusive, what you might see, pre-booking checklist, FAQ schema
+- Ocean series navigation (six numbered guides, current one highlighted, "Part n of 6 · Next" link) on every ocean guide, the blog index, the home page, the atolls index, the best-for index and the 404 page
+- Best for surf: new "Every surf programme, side by side" table plus all named breaks with access rules and sources; the page now links to the surf guide as its pillar
+- Best for diving: named dive sites in the atolls of the top 10, the flying-after-diving rule, sources; pillar link to the diving guide and "read next" to mantas & whale sharks
+- Best for snorkelling: "Before you book a snorkelling trip" checklist with links to the snorkelling and manta guides
+- Resort pages: new "🌊 Beyond the house reef" block in the reef panel — named dive sites in the atoll, manta/whale-shark notes, and the resort's surf programme (or an honest "no surf programme confirmed" where breaks exist nearby)
+- Atoll pages: "🏄 Surf in this atoll" table (North Malé, South Malé, Laamu, Thaa) — Laamu and Thaa finally get verified named spots
+- Atoll pages: "🤿 Named dive sites" table for every atoll with verified sites
+- Month pages: "🌊 In the water in <month>" panel — 1–5 ratings for diving, snorkelling, surf, mantas and whale sharks, month-specific note and surf or reef picks
+- When-to-go: new "water calendar" — 5 activities × 12 months heat-map table (screen-reader text for every cell)
+- Search: every dive site and surf break is now searchable (e.g. "Hanifaru", "Pasta Point") with 🤿/🏄 icons; resorts are findable by the breaks they surf; atolls by their sites and breaks
+Other page types:
+- Home: new "🐋 Mantas & whale sharks" instant filter chip (Baa, South Ari and manta/whale-shark resorts)
+- Home: "Into the water" section with the ocean series
+- Home FAQ (+ schema): surf season, mantas & whale sharks, local island vs resort
+- Resort pages: new FAQ entries (in schema) — "Can you surf at …?" for surf resorts, "Can you see manta rays from …?" for Baa and "Can you swim with whale sharks from …?" for South Ari
+- Compare: two new rows — surf programme (winner highlighted) and big marine life nearby
+- vs pages: three new rows — surf programme, big marine life nearby, named dive sites in the atoll
+- When-to-go month finder: new 🤿 Diving and 🐋 Mantas buttons; surf ranking now uses the graded surf calendar instead of an on/off month list
+- Atoll pages: duplicate "When is the best time to visit" FAQ removed (it appeared twice in the page and schema); new surf and dive-site FAQs
+- Atoll pages: "🏘️ Local-island base" box for South Malé, North Malé, South Ari, North Ari and Baa, linking to the local islands guide
+- Atolls index: new "The water, atoll by atoll" table — dive sites, surf breaks, mantas, whale sharks and best house reef per atoll
+- Best-for index: "Planning around the water?" panel with the snorkelling, diving and surf rankings and the ocean series
+- Blog index: "🌊 The ocean series" section; new categories (Diving, Surf, Local islands, Marine life) appear in the instant filter
+- Methodology: new "How we source dive, snorkel and surf facts" section (named sources only, seasons are rules of thumb, rules can change, gaps shown)
+- Best time to visit guide: new "In the water" section linking the water calendar and ocean guides; budget pillar and underwater guide now link to the local-islands, diving and manta guides
+- 404 page: ocean series added to the recovery links
+- Mobile: month water panel uses a compact 2-column grid; single-atoll tables drop the redundant atoll column; water calendar fits 12 months

@@ -620,3 +620,21 @@ footer a{min-height:28px;line-height:28px}.fmonths a{display:inline-block;min-wi
 .tstrip{display:flex;flex-wrap:wrap;gap:8px;font-size:13.5px;color:var(--muted);margin:22px 0 18px}
 .tstrip span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 11px}
 @media(min-width:1000px){.afacts{grid-template-columns:repeat(3,1fr)}}
+/* Batch 16: the ocean series */
+.ocean{margin:34px 0;background:linear-gradient(135deg,#eaf8fb,#f3fbf9);border:1px solid #cdeee9;border-radius:var(--r);padding:20px 20px 16px}
+.ocean>b{font-size:18px}
+.ocs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.oc{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px;text-decoration:none;color:var(--ink);min-height:44px;transition:transform .15s,box-shadow .15s}
+.oc:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.oc .ocn{display:none}.oc .oce{grid-row:1/3;font-size:24px}.oc b{font-size:14px;line-height:1.2}.oc small{color:var(--muted);font-size:12px}
+.oc.on{border-color:var(--lagoon);box-shadow:0 0 0 2px var(--lagoon) inset}
+.ocnext{margin:12px 0 0;font-size:15px}.ocnext a{font-weight:700}
+.ocwater{margin:14px 0;background:#f3fbf9;border-radius:14px;padding:14px 16px}.ocwater h3{margin:0 0 6px;font-size:16px}
+.ocrule{margin:14px 0;border-left:4px solid var(--coral,#ff6b5a);background:#fff6f4;border-radius:10px;padding:10px 14px;font-size:15px}
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.wgrid>div{background:#f6f9f9;border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:4px}.wgrid span{font-weight:600;font-size:14px}
+.wcal td{text-align:center;white-space:nowrap}.wcal td i{font-style:normal;letter-spacing:-1px;color:var(--lagoon-t)}
+.wcal td.w5{background:#d9f5ef}.wcal td.w4{background:#ebfaf6}.wcal td.w2,.wcal td.w1{color:#9aa9b1}.wcal td.w2 i,.wcal td.w1 i{color:#9aa9b1}
+.wcal th a{color:inherit}
+@media (max-width:600px){.ocs{grid-template-columns:1fr 1fr}.oc{padding:9px 10px}.oc .oce{font-size:20px}.wgrid{grid-template-columns:1fr 1fr;gap:8px}.wgrid>div{padding:8px 10px}}
+@media print{.ocean{display:none!important}}
+.wcal th,.wcal td{padding:10px 6px!important;font-size:12px}.wcal td i{font-size:11px}

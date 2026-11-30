@@ -34,6 +34,7 @@ if(grid){
     surf:c=>c.dataset.tags.includes('surf'),
     lux:c=>+c.dataset.tier===5,
     under:c=>c.dataset.under==='1',
+    wild:c=>c.dataset.wild==='1',
     new:c=>c.dataset.new==='1',
     saved:c=>favs.includes(c.dataset.slug)
   };
@@ -111,7 +112,7 @@ if(sq&&sl){let IDX=null,items=[],act=-1;
   const mark=()=>{$$('li',sl).forEach((li,i)=>li.setAttribute('aria-selected',i===act));if(act>=0)sq.setAttribute('aria-activedescendant','sg'+act)};
   async function show(){const q=sq.value.toLowerCase().trim();if(q.length<2){close();return}await load();const ws=q.split(/\s+/);
     items=IDX.map(x=>{const t=x.t.toLowerCase();let sc=ws.every(w=>x.s.includes(w)||t.includes(w))?1:0;if(sc&&t.startsWith(q))sc+=3;else if(sc&&t.includes(q))sc+=2;if(sc&&x.k==='Resort')sc+=.5;return[sc,x]}).filter(a=>a[0]).sort((a,b)=>b[0]-a[0]).slice(0,7).map(a=>a[1]);
-    sl.innerHTML=items.length?items.map((x,i)=>`<li id="sg${i}" role="option" aria-selected="false"><a href="${x.u}" tabindex="-1">${x.p?`<img src="${x.p}" alt="" width="44" height="34" referrerpolicy="no-referrer" loading="lazy">`:`<i>${{Atoll:'📍',Ranking:'🏆',Guide:'📖',Planner:'🗓️',Tool:'⚖️'}[x.k]||'•'}</i>`}<span><b>${esc(x.t)}</b><small>${x.k} · ${esc(x.m)}</small></span></a></li>`).join('')+`<li class="all" role="option" id="sg${items.length}" aria-selected="false"><a href="#resorts" tabindex="-1">See all ranking matches for “${esc(sq.value)}” →</a></li>`:`<li class="none">No match — try an atoll, “surf” or “overwater”.</li>`;
+    sl.innerHTML=items.length?items.map((x,i)=>`<li id="sg${i}" role="option" aria-selected="false"><a href="${x.u}" tabindex="-1">${x.p?`<img src="${x.p}" alt="" width="44" height="34" referrerpolicy="no-referrer" loading="lazy">`:`<i>${{Atoll:'📍',Ranking:'🏆',Guide:'📖',Planner:'🗓️',Tool:'⚖️','Dive site':'🤿','Surf break':'🏄'}[x.k]||'•'}</i>`}<span><b>${esc(x.t)}</b><small>${x.k} · ${esc(x.m)}</small></span></a></li>`).join('')+`<li class="all" role="option" id="sg${items.length}" aria-selected="false"><a href="#resorts" tabindex="-1">See all ranking matches for “${esc(sq.value)}” →</a></li>`:`<li class="none">No match — try an atoll, “surf” or “overwater”.</li>`;
     sl.hidden=false;sq.setAttribute('aria-expanded','true');act=-1;
     $$('li a',sl).forEach(a=>a.addEventListener('mousedown',e=>{if(a.getAttribute('href')==='#resorts'){e.preventDefault();close();$('#resorts').scrollIntoView({behavior:'smooth'})}}))}
   sq.addEventListener('input',show);
