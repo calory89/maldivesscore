@@ -144,7 +144,7 @@ def build_all(B):
                 + ('<table class="cmptable"><thead><tr><th scope="col">#</th><th scope="col">Villa category</th><th scope="col">Setting</th></tr></thead><tbody>' + "".join(f'<tr><td>{i+1}</td><th scope="row">{E(v)}</th><td>{"Overwater / lagoon" if v in wv else "Beach or island"}</td></tr>' for i, v in enumerate(vs)) + '</tbody></table>' if vs else "")
                 + f'<p class="muted">Villas score: <b>{r["s"]["villas"]}/10</b> (size, privacy, pools and design).</p></div>' + FP.villas(r)
                 + f'<div class="panel"><h2>Overwater or beach?</h2><p>{n} has <b>{len(wv)}</b> overwater or lagoon categor{"y" if len(wv)==1 else "ies"} and <b>{len(vs)-len(wv)}</b> on the beach or island.'
-                + (" Overwater villas give you the lagoon from your deck; beach villas usually give more space and easy shade." if vs else "") + f' Read <a href="/blog/maldives-villa-types-explained/">villa types explained</a> and <a href="/best/overwater/">the best overwater villas</a>.</p></div>'
+                + (" Overwater villas give you the lagoon from your deck; beach villas usually give more space and easy shade." if vs else "") + f' Read <a href="/blog/maldives-villa-types-explained/">villa types explained</a>, the <a href="/blog/maldives-overwater-villa-guide/">overwater villa guide</a> and <a href="/best/overwater/">the best overwater villas</a>.</p></div>'
                 + f'<div class="panel"><h2>How it compares on villas</h2>{B.rank_table(sorted([r] + [x for x, _ in nb[:4]], key=lambda x: -x["s"]["villas"]), "villas", where="sub-villas-table")}</div>')
         faq = [(f"How many villa types does {r['name']} have?", f"{len(vs)} categories on the official list." if vs else "We could not confirm it yet."),
                (f"Does {r['name']} have overwater villas?", f"Yes — {', '.join(wv)}." if wv else "Not on the official list we checked.")]
@@ -178,7 +178,7 @@ def build_all(B):
         body = (f'<div class="panel"><h2>Families at {n}</h2><p><b>Kids&#39; club:</b> {E(kc) if kc else ("Adults-only resort." if r["adults"] else "Not confirmed from official sources.")}</p><p><b>Family score:</b> {r["s"]["family"]}/10. <b>Best for:</b> {E(r["best"])}. <b>Skip if:</b> {E(r["notfor"])}.</p></div>' + FP.kids(r)
                 + (f'<div class="panel"><h2>Child policies & beds</h2>{ul(pol["beds"])}<p class="muted">Minimum check-in age: {pol["age"] or "not stated"}. From the Booking.com listing — prices for extra beds vary by villa and season.</p></div>' if pol["beds"] else "")
                 + (f'<div class="panel"><h2>Kids&#39; facilities listed</h2><div class="vtags">{"".join(f"<span>{E(x)}</span>" for x in kidf)}</div></div>' if kidf else "")
-                + f'<div class="panel"><h2>Family score compared</h2>{B.rank_table(sorted([r] + [x for x, _ in nb[:4]], key=lambda x: -x["s"]["family"]), "family", where="sub-kids-table")}<p><a href="/best/families/">Best family resorts</a> · <a href="/blog/maldives-with-kids/">Maldives with kids guide</a></p></div>')
+                + f'<div class="panel"><h2>Family score compared</h2>{B.rank_table(sorted([r] + [x for x, _ in nb[:4]], key=lambda x: -x["s"]["family"]), "family", where="sub-kids-table")}<p><a href="/best/families/">Best family resorts</a> · <a href="/blog/maldives-with-a-baby-or-toddler/">With a baby or toddler</a> · <a href="/blog/maldives-with-kids/">Maldives with kids guide</a></p></div>')
         faq = [(f"Is {r['name']} good for families?", f"Family score {r['s']['family']}/10. " + (E(kc) if kc else "")), (f"Is {r['name']} adults-only?", "Yes." if r["adults"] else "No, children are welcome.")]
         urls.append(shell(r, "kids", f"{r['name']} with Kids: Kids' Club, Beds & Family Score ({B.YEAR})", f"Kids' club, child bed policies, family facilities and our family score for {r['name']}.", f"{n} with kids", body, faq))
 
@@ -197,7 +197,7 @@ def build_all(B):
                 + (f'<dt>Straight-line distance</dt><dd>{dist:.0f} km from Velana International Airport</dd>' if dist else "")
                 + f'<dt>Late arrivals</dt><dd>{"Usually fine" if ok else "Plan ahead"}</dd></dl><p>{E(B.transfer_txt(r))}</p><p>{E(why)}</p>'
                 + (ul(r["extra"]) if r.get("extra") else "") + '</div>' + FP.transfer(r)
-                + f'<div class="panel"><h2>Seaplane or speedboat?</h2><p>Read our <a href="/blog/seaplane-vs-speedboat/">seaplane vs speedboat guide</a> and the <a href="/best/no-seaplane/">best resorts with no seaplane</a>.</p></div>')
+                + f'<div class="panel"><h2>Seaplane or speedboat?</h2><p>Read our <a href="/blog/seaplane-vs-speedboat/">seaplane vs speedboat guide</a>, the <a href="/blog/maldives-seaplane-guide/">seaplane rules (luggage, daylight, check-in)</a>, the <a href="/blog/maldives-packing-list/">packing list</a> and the <a href="/best/no-seaplane/">best resorts with no seaplane</a>.</p></div>')
         faq = [(f"How long is the transfer to {r['name']}?", f"About {r['mins']} minutes by {r['transfer'].lower()}."), (f"Can I arrive at night at {r['name']}?", E(why))]
         urls.append(shell(r, "getting-there", f"How to Get to {r['name']}: Transfer Time & Tips", f"Transfer type, time and distance from Malé airport to {r['name']}, plus late-arrival rules.", f"Getting to {n}", body, faq))
 

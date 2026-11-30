@@ -323,3 +323,7 @@ POSTS.extend(_OC.POSTS)
 # Batch 21 — taxes & fees, visa & entry, alcohol rules (ROADMAP 32–34)
 import guides21 as _G21
 POSTS.extend(_G21.POSTS)
+
+# Batch 22 — seaplane, overwater villas, baby/toddler, packing list, trip cost (ROADMAP 31, 35, 39, 48, 51)
+import guides22 as _G22
+POSTS.extend(_G22.POSTS)

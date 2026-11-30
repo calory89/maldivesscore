@@ -1,0 +1,91 @@
+{
+  "seaplane": {
+    "tma": {
+      "baggage": "Standard allowance is 25 kg per person in total: 20 kg checked luggage plus 5 kg hand luggage.",
+      "max_single_bag": "No single bag may weigh more than 32 kg.",
+      "excess_baggage": "Weight above the allowance is charged per kilogram (rate set by TMA, payable on top of the allowance).",
+      "daylight_only": "TMA seaplanes fly only between sunrise and sunset.",
+      "arrival_cutoff": "TMA asks guests who want a same-day seaplane transfer to land in the Maldives by 15:30 local time.",
+      "departure_rule": "On the way home, TMA handles guests whose international flight leaves after 9 AM.",
+      "check_in": "After clearing immigration at Velana, guests check in at the TMA counter in the airport (or at their resort's counter in the Arrival Area if booked through the resort, or with their tour operator's representative). Hold bags travel separately to the Noovilu Seaplane Terminal, and guests are taken there by bus or resort vehicle.",
+      "lounge": "The Neeri Lounge, run by the airport company MACL, is open to all guests, with amenities available for purchase; access to other lounges depends on the booking.",
+      "fleet": "TMA flies de Havilland Twin Otters (Canadian-built, unpressurised, twin-engine turbine) and states a fleet of 68, which it describes as the largest seaplane operation in the world.",
+      "infants": "Infants under two fly free but do not get their own seat and have no extra baggage allowance.",
+      "smart_bags": "Bags with built-in batteries are accepted only if the battery can be fully removed before travel.",
+      "weather_and_delays": "TMA's Conditions of Carriage treat storms and similar events outside its control as force majeure; the captain or operations supervisor may delay, divert or postpone a flight for safety. Liability is limited to refunding the fare, and TMA says it will try to provide a substitute aircraft or other transport.",
+      "be_on_time": "Passengers must be at the departure point 45 minutes before departure (Conditions of Carriage).",
+      "src": [
+        "https://www.transmaldivian.com/faq/",
+        "https://www.transmaldivian.com/check-in/",
+        "https://www.transmaldivian.com/twin-otter/",
+        "https://www.transmaldivian.com/about-tma/",
+        "https://www.transmaldivian.com/blog/conditions-of-carriage/",
+        "https://www.transmaldivian.com/wp-content/uploads/2024/02/Conditions-of-Carriage.pdf"
+      ]
+    },
+    "manta": {
+      "baggage_seaplane": "Seaplane allowance is 20 kg checked baggage plus 5 kg cabin baggage.",
+      "baggage_atr": "On Manta's ATR (domestic airport) flights: Comfort Class 22 kg checked + 5 kg cabin; Sapphire Class 30 kg checked + 5 kg cabin.",
+      "cabin_bag_seaplane": "On seaplane (Twin Otter) flights the unchecked allowance is one bag up to 33 x 20 x 28 cm and 5 kg, plus a laptop bag and a handbag.",
+      "excess_baggage": "Extra baggage can be bought as add-ons in 5 kg steps (online, via the hotel or Manta sales agents), only from 48 hours before departure. Beyond that, carrying excess baggage is at Manta's discretion and is not guaranteed to travel on the same flight.",
+      "fleet": "Manta's seaplanes are DHC-6 Twin Otters.",
+      "lounge": "Manta's Sapphire and Comfort lounges are located at the Noovilu Seaplane Terminal and include children's play areas and mothers' rooms.",
+      "check_in": "Check-in opens 2 hours before departure and closes 30 minutes before; Manta advises arriving at least 1 hour early.",
+      "children": "Unaccompanied children under 5 are not carried; children aged 5 to under 15 may fly alone only under specific conditions.",
+      "pregnancy": "Past 29 weeks a doctor's or midwife's certificate plus a MEDIF form is required; travel is usually not allowed after 36 weeks (single) or 32 weeks (multiple pregnancy).",
+      "delays": "If a flight is delayed or cancelled for reasons beyond its control, Manta will try to rebook on another domestic flight at no extra cost, or refund if that is not possible.",
+      "src": [
+        "https://mantaair.mv/baggage-allowance",
+        "https://mantaair.mv/conditions-carriage",
+        "https://mantaair.mv/Manta_Seaplane",
+        "https://mantaair.mv/lounge-services",
+        "https://mantaair.mv/travel-manta/check-in",
+        "https://mantaair.mv/faq",
+        "https://mantaair.mv/travel-manta"
+      ]
+    },
+    "not_verified": [
+      "Manta Air daylight-only / sunset cut-off (not stated on pages fetched)",
+      "Passenger body-weight rule for either operator (not stated)",
+      "Soft-bag requirement for either operator (not stated)",
+      "Manta Air check-in counter location at Velana (not stated)"
+    ]
+  },
+  "power": {
+    "voltage": "230 V",
+    "frequency": "50 Hz",
+    "plug_types": ["A", "C", "D", "G", "J", "K", "L"],
+    "note": "IEC World Plugs and Velana airport (MACL) both give 230 V / 50 Hz; visitmaldives.com's travel-information page says 240 V. Use IEC (authoritative) and advise a universal adapter since several plug types are in use (UK-style type G is listed among them).",
+    "src": [
+      "http://pubweb2.iec.ch/worldplugs/typeG.htm",
+      "https://velana.macl.aero/maldives",
+      "https://visitmaldives.com/index.php/en/maldives/travel-information"
+    ]
+  },
+  "currency": {
+    "local_currency": "The local currency is the Maldivian Rufiyaa (MVR).",
+    "usd": "The official tourism board says US dollars and euros are accepted in most places and cards can be used.",
+    "cards": "All major credit cards are accepted; card machines and ATMs exist on most islands and resorts, but carrying some cash is advised on local islands.",
+    "not_verified": "Maldives Monetary Authority Foreign Currency Act FAQ could not be fetched (robots-blocked), so no MMA rule on resort pricing/payment currency is included.",
+    "src": [
+      "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+      "https://visitmaldives.com/index.php/en/maldives/travel-information",
+      "https://velana.macl.aero/maldives"
+    ]
+  },
+  "sunscreen": {
+    "rule": "No legal ban or regulation on sunscreen ingredients was found on official sources.",
+    "advice": "The official tourism board recommends reef-safe sunscreen based on mineral filters such as zinc oxide and titanium dioxide, because some chemical sunscreens can harm coral reefs.",
+    "src": [
+      "https://visitmaldives.com/en/experience/8-easy-ways-to-make-your-vacation-in-the-maldives-greener"
+    ]
+  },
+  "drones": {
+    "approval": "Drone flights are approved case by case. Depending on the area, the operator may first need a permit from the Maldives National Defence Force (MNDF), then must apply to the Civil Aviation Authority with a copy of that permit.",
+    "other_permissions": "The operator is also responsible for getting permission from other relevant parties, such as the resort, the island or city council, or Maldives Airports Company Limited.",
+    "altitude": "Flights must stay below 400 feet.",
+    "src": [
+      "https://www.caa.gov.mv/operations/flying-remotely-piloted-aircraft-(drones)-in-the-maldives"
+    ]
+  }
+}

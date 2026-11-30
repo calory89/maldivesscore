@@ -4693,5 +4693,2738 @@
    "island": "Kanuhura, Lhaviyani Atoll; three private islands including two deserted islands for castaway experiences",
    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/"
   }
+ },
+ "emerald-maldives": {
+  "villas": [
+   {
+    "name": "Beach Villa",
+    "size_m2": 176,
+    "size_note": "Total area 176 sqm as stated; bedroom 40 sqm per page description",
+    "private_pool": false,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Entry beach villa with a garden just outside the bathroom and both covered and open patios.",
+    "src": "https://www.emerald-maldives.com/villas/b"
+   },
+   {
+    "name": "Jacuzzi Beach Villa",
+    "size_m2": 176,
+    "size_note": "Total area 176 sqm as stated; bedroom 40 sqm",
+    "private_pool": false,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa whose private garden beside the bathroom holds a 2x2 m jacuzzi, plus covered and open patios.",
+    "src": "https://www.emerald-maldives.com/villas/b-jac",
+    "pool_note": "no pool; private jacuzzi 2x2 m"
+   },
+   {
+    "name": "Marina Garden Villa with Pool",
+    "size_m2": 187,
+    "size_note": "Total area 187 sqm as stated",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Pool villa facing the resort's private marina and seaplane arrival point, with a garden and covered and open patios.",
+    "src": "https://www.emerald-maldives.com/villas/b-pool-marina",
+    "pool_note": "private pool 5x3 m",
+    "setting_note": "faces the marina and seaplane arrival point rather than open beach"
+   },
+   {
+    "name": "Beach Villa with Pool",
+    "size_m2": 187,
+    "size_note": "Total area 187 sqm as stated; bedroom 40 sqm per page description",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa with a 5x3 m pool set in the private garden off the bathroom and covered and open patios.",
+    "src": "https://www.emerald-maldives.com/villas/b-pool",
+    "pool_note": "private pool 5x3 m"
+   },
+   {
+    "name": "Superior Beach Villa with Pool",
+    "size_m2": 280,
+    "size_note": "Total area 280 sqm as stated; 40 sqm bedroom and 30 sqm lounge per page description",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Larger beachfront villa adding a separate lounge and an 8x3 m pool, pitched at guests wanting more privacy.",
+    "src": "https://www.emerald-maldives.com/villas/b-sup",
+    "pool_note": "private pool 8x3 m"
+   },
+   {
+    "name": "Two Bedroom Family Beach Villa with Pool",
+    "size_m2": 280,
+    "size_note": "Total area 280 sqm as stated; master bedroom 40 sqm",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Family beach villa pairing a master bedroom with a separate kids' bedroom and bathroom, plus an 8x3 m pool.",
+    "src": "https://www.emerald-maldives.com/villas/b-fam",
+    "pool_note": "private pool 8x3 m"
+   },
+   {
+    "name": "Three Bedroom Royal Beach Villa with Pool",
+    "size_m2": 900,
+    "size_note": "Total area 900 sqm as stated",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Two-storey beach villa with two ground-floor bedrooms, an upstairs guest suite with massage area, a lounge with bar and kitchen, and a pool with gazebo.",
+    "src": "https://www.emerald-maldives.com/villas/b-royal",
+    "pool_note": "private pool 8x3 m with gazebo"
+   },
+   {
+    "name": "Water Villa",
+    "size_m2": 176,
+    "size_note": "Total area 176 sqm as stated; 49 sqm sea-facing patio per page description",
+    "private_pool": false,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Villa on the pier with a bedroom, bathroom and walk-in closet and a patio over the turquoise water.",
+    "src": "https://www.emerald-maldives.com/villas/water-villa"
+   },
+   {
+    "name": "Jacuzzi Water Villa",
+    "size_m2": 176,
+    "size_note": "Total area 176 sqm as stated; 49 sqm patio",
+    "private_pool": false,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Water villa with a 2x2 m jacuzzi in the bedroom and a sea-facing patio.",
+    "src": "https://www.emerald-maldives.com/villas/w-jac",
+    "pool_note": "no pool; in-room jacuzzi 2x2 m"
+   },
+   {
+    "name": "Water Villa with Pool",
+    "size_m2": 187,
+    "size_note": "Total area 187 sqm as stated; 49 sqm patio per page description",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with a 5x3 m private pool, walk-in closet and a patio looking over the sea.",
+    "src": "https://www.emerald-maldives.com/villas/w-pool",
+    "pool_note": "private pool 5x3 m"
+   },
+   {
+    "name": "Superior Water Villa with Pool",
+    "size_m2": 310,
+    "size_note": "Total area 310 sqm as stated; 122 sqm patio per page description",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Larger water villa with a separate lounge, a big sea-facing patio and an 8x3 m pool.",
+    "src": "https://www.emerald-maldives.com/villas/w-sup",
+    "pool_note": "private pool 8x3 m"
+   },
+   {
+    "name": "Two Bedroom Presidential Ocean Villa with Pool",
+    "size_m2": 640,
+    "size_note": "Total area 640 sqm as stated; page description cites a 250 sqm patio",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Top overwater villa at the end of the pier, with two en-suite bedrooms, a lounge with bar and kitchen, a reef-facing patio and a 10x4 m pool.",
+    "src": "https://www.emerald-maldives.com/villas/w-pres",
+    "pool_note": "private pool 10x4 m",
+    "setting_note": "at the end of the pier"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Aqua Restaurant",
+    "cuisine": "International buffet (listed as Mediterranean on the all-inclusive page)",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "setting": "a few steps from the sea",
+    "description": "Main buffet restaurant in a colourful dining room, serving all three meals.",
+    "src": "https://www.emerald-maldives.com/all-inclusive",
+    "src_2": "https://www.emerald-maldives.com/blog-posts/sweet-or-savory"
+   },
+   {
+    "name": "Beach Club Grill",
+    "cuisine": "Grill: seafood, fish, meat, plus pizza and pasta station",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "setting": "on the main beach facing the lagoon",
+    "description": "Barefoot beach restaurant cooking seafood and meat on a stone grill, with a pizza and pasta station.",
+    "src": "https://www.emerald-maldives.com/blog-posts/the-beach-club-grill-restaurant"
+   },
+   {
+    "name": "Amazònico",
+    "cuisine": "Latin American (Central and South American)",
+    "meals": [
+     "dinner"
+    ],
+    "setting": "not stated",
+    "description": "Dinner-only restaurant built around Central and South American flavours in an immersive setting.",
+    "src": "https://www.emerald-maldives.com/all-inclusive",
+    "src_2": "https://www.emerald-maldives.com/blog-posts/sweet-or-savory"
+   },
+   {
+    "name": "Le Asiatique",
+    "cuisine": "Asian, including sushi, Japanese dishes and teppanyaki",
+    "meals": [
+     "dinner"
+    ],
+    "setting": "indoor room with a central teppanyaki grill; black bamboo and eco materials",
+    "description": "Dinner-only Asian restaurant where teppanyaki cooked in front of guests is the centrepiece, alongside sushi and noodle dishes.",
+    "src": "https://www.emerald-maldives.com/blog-posts/asian-cuisine-at-the-maldives",
+    "src_2": "https://www.emerald-maldives.com/all-inclusive"
+   },
+   {
+    "name": "Sunset Pool Café",
+    "cuisine": "not stated",
+    "setting": "not stated",
+    "description": "Listed as one of the all-inclusive outlets; no further details given.",
+    "src": "https://www.emerald-maldives.com/all-inclusive"
+   },
+   {
+    "name": "Sunrise Café",
+    "cuisine": "not stated",
+    "setting": "not stated",
+    "description": "Listed as one of the all-inclusive outlets; no further details given.",
+    "src": "https://www.emerald-maldives.com/all-inclusive"
+   },
+   {
+    "name": "Beach Pool Bar",
+    "cuisine": "Drinks and smoothies",
+    "setting": "beach pool",
+    "description": "Pool bar mentioned for fresh smoothies; other details not stated.",
+    "src": "https://www.emerald-maldives.com/blog-posts/the-beach-club-grill-restaurant"
+   }
+  ],
+  "dress_code": {
+   "note": "not stated on the official pages read",
+   "src": "https://www.emerald-maldives.com/all-inclusive"
+  },
+  "meal_plans": {
+   "offered": [
+    "Deluxe All-Inclusive"
+   ],
+   "notes": "The resort is sold on a Deluxe All-Inclusive basis applied 'in all outlets'. Exact inclusions (drinks list, minibar, excursions, à la carte limits) are in a linked brochure that could not be read; other plan tiers not stated on the official page read.",
+   "src": "https://www.emerald-maldives.com/all-inclusive"
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "domestic flight + speedboat"
+   ],
+   "duration_min": 40,
+   "duration_note": "40 minutes by seaplane from Malé; or a 30-minute domestic flight to Ifuru Domestic Airport plus a speedboat (stated inconsistently on the page as 15 or 30 minutes)",
+   "notes": "Same-day seaplane transfers need international arrivals landing in Malé on or before 15:30 and departures leaving on or after 09:00 (Malé time). The domestic route is pitched as convenient for evening international departures. Luggage limits and lounge not stated.",
+   "src": "https://www.emerald-maldives.com/get-here"
+  },
+  "house_reef": {
+   "description": "not stated on the official pages read; resort describes 1.5 km of white sand beach around the island",
+   "src": "https://www.emerald-maldives.com/oasis"
+  },
+  "dive_centre": {
+   "operator": "Emerald Maldives Resort & Spa Diving Center (no separate operator named)",
+   "affiliation": "PADI (certified PADI professionals; PADI licence courses)",
+   "courses": [
+    "PADI certification courses (individual courses not listed)"
+   ],
+   "sites": [],
+   "src": "https://www.emerald-maldives.com/experiences/diving"
+  },
+  "kids_club": {
+   "name": "Dolphin Kids Club",
+   "ages": "3-12 (page body; page meta description says 4-12)",
+   "hours": "not stated",
+   "teen_club": "not stated",
+   "babysitting": "not stated",
+   "features": [
+    "1,500 sqm complex",
+    "large outdoor playground",
+    "kids' restaurant and pool",
+    "indoor and outdoor activities with trained staff"
+   ],
+   "src": "https://www.emerald-maldives.com/experiences/dolphin-club"
+  },
+  "spa_gym": {
+   "spa_name": "The Emerald Spa",
+   "facilities": [
+    "10 air-conditioned treatment bungalows",
+    "Indonesian-style pool",
+    "relaxation area with jacuzzi, sauna and Turkish bath",
+    "Balinese and Thai treatments in a Balinese-style setting"
+   ],
+   "gym": true,
+   "gym_note": "Technogym-equipped gym with personal training; two tennis courts (one convertible to football) and two padel courts",
+   "gym_src": "https://www.emerald-maldives.com/experiences/gym-sports",
+   "yoga": "not stated",
+   "src": "https://www.emerald-maldives.com/experiences/emerald-spa"
+  },
+  "sustainability": [
+   {
+    "programme": "Published Green Globe Policy document (certification status not stated on the page)",
+    "src": "https://www.emerald-maldives.com/oasis"
+   },
+   {
+    "programme": "Built with bamboo, natural stone and Langhi Langhi leaves, with a stated focus on energy efficiency and environmental preservation",
+    "src": "https://www.emerald-maldives.com/oasis"
+   },
+   {
+    "programme": "Published Sustainability Management Plan (PDF linked from site navigation; contents not read)",
+    "src": "https://www.emerald-maldives.com/blog-posts/sweet-or-savory"
+   }
+  ],
+  "totals": {
+   "villas": 120,
+   "villa_categories": 12,
+   "island": "Fasmendhoo, Raa Atoll; private 20-hectare island with 1.5 km of white sand beach; 60 villas on the island and 60 over the sea",
+   "note": "Per-category villa counts and maximum occupancy not stated on the official pages read. Member of The Leading Hotels of the World; operated by Emerald Collection.",
+   "src": "https://www.emerald-maldives.com/oasis"
+  }
+ },
+ "conrad-maldives-rangali": {
+  "villas": [
+   {
+    "name": "Beach Villa",
+    "size_m2": 150,
+    "size_note": "150 sqm as stated (interior/total not specified)",
+    "private_pool": false,
+    "max_occupancy": "4",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Garden-set beach villa with an open-air bathroom and garden shower, a terrace with sunbeds, a swing pavilion and steps onto the sand.",
+    "src": "https://www.conradmaldives.com/villa/beach-villa/",
+    "occupancy_note": "one king bed; indoor lounge converts to a bed"
+   },
+   {
+    "name": "Family Beach Villa",
+    "size_m2": 300,
+    "size_note": "300 sqm as stated (interior/total not specified)",
+    "private_pool": false,
+    "max_occupancy": "6",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two Beach Villas joined by a connecting door, giving families two bedrooms, outdoor showers, a swing and day beds right on the beach.",
+    "src": "https://www.conradmaldives.com/villa/family-beach-villa/",
+    "occupancy_note": "two king beds plus two sofa beds"
+   },
+   {
+    "name": "Deluxe Beach Villa with Pool",
+    "size_m2": 300,
+    "size_note": "300 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "3 adults",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront one-bedroom villa with a private infinity pool, a pavilion day bed, an open-air rain shower and a walk-in closet.",
+    "src": "https://www.conradmaldives.com/villa/deluxe-beach-villa-with-pool/",
+    "pool_note": "private infinity pool"
+   },
+   {
+    "name": "2 Bedroom Deluxe Beach Villa with Pool",
+    "size_m2": 300,
+    "size_note": "300 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "4",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beach villa (king plus a detached twin room) with a private pool, outdoor rain showers, living room and sunbed terrace.",
+    "src": "https://www.conradmaldives.com/villa/2-bedroom-deluxe-beach-villa-with-pool/"
+   },
+   {
+    "name": "3 Bedroom Beach Suite with Pool",
+    "size_m2": 668,
+    "size_note": "668 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "6",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Largest beach option: a walled compound with two king master bedrooms, a separate twin-bed villa, two lap pools, kitchenette, sala and games area.",
+    "src": "https://www.conradmaldives.com/villa/3-bedroom-beach-suite-with-pool/",
+    "pool_note": "two private pools (described as multiple lap pools)",
+    "occupancy_note": "villa page says 6 guests; the villas overview lists 6 adults & 2 children"
+   },
+   {
+    "name": "Sunrise Water Villa",
+    "size_m2": 86,
+    "size_note": "86 sqm as stated (interior/total not specified)",
+    "private_pool": false,
+    "max_occupancy": "2 adults",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Entry overwater villa facing sunrise, with an outdoor whirlpool on the deck, a glass floor panel, an ocean-view tub and steps into the lagoon.",
+    "src": "https://www.conradmaldives.com/villa/sunrise-water-villa/",
+    "pool_note": "outdoor whirlpool, no pool",
+    "occupancy_note": "ages 16 and above"
+   },
+   {
+    "name": "Sunset Water Villa with Pool",
+    "size_m2": 86,
+    "size_note": "86 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "2 adults",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing overwater villa with a private infinity pool, sunbeds, an ocean-view bathtub and direct lagoon access.",
+    "src": "https://www.conradmaldives.com/villa/sunset-water-villa-with-pool/",
+    "occupancy_note": "ages 16 and above"
+   },
+   {
+    "name": "Deluxe Water Villa with Pool",
+    "size_m2": 115,
+    "size_note": "115 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "3 adults",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing overwater villa with a private infinity pool, sundeck, indoor-outdoor living and an ocean-view tub.",
+    "src": "https://www.conradmaldives.com/villa/deluxe-water-villa-with-pool/",
+    "occupancy_note": "ages 16 and above"
+   },
+   {
+    "name": "Grand Water Villa",
+    "size_m2": 150,
+    "size_note": "150 sqm as stated (interior/total not specified)",
+    "private_pool": false,
+    "max_occupancy": "3",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Larger sunrise-facing overwater villa with a separate lounge, an outdoor Jacuzzi on the deck and steps down to the lagoon.",
+    "src": "https://www.conradmaldives.com/villa/grand-water-villa/",
+    "pool_note": "outdoor Jacuzzi, no pool",
+    "occupancy_note": "parents with children under 12 sign a disclaimer on arrival"
+   },
+   {
+    "name": "Grand Water Villa with Pool",
+    "size_m2": 150,
+    "size_note": "150 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "3",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing overwater villa with a private infinity pool, wide sundeck, separate living room and steps into the ocean.",
+    "src": "https://www.conradmaldives.com/villa/grand-water-villa-with-pool/",
+    "pool_note": "private infinity pool",
+    "occupancy_note": "parents with children under 12 sign a disclaimer on arrival"
+   },
+   {
+    "name": "Premier Water Villa with Pool",
+    "size_m2": 152,
+    "size_note": "152 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "3 adults",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing overwater villa with a private pool, living and dining area, outdoor dining, walk-in closet and an ocean-view sunken tub.",
+    "src": "https://www.conradmaldives.com/villa/premier-water-villa-with-pool/",
+    "occupancy_note": "ages 16 and above"
+   },
+   {
+    "name": "2 Bedroom Grand Water Villa",
+    "size_m2": 150,
+    "size_note": "150 sqm as stated (interior/total not specified)",
+    "private_pool": false,
+    "max_occupancy": "4",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Sunrise-facing two-bedroom overwater villa (king plus twin) with an outdoor Jacuzzi, living area and lagoon access.",
+    "src": "https://www.conradmaldives.com/villa/2-bedroom-grand-water-villa/",
+    "pool_note": "outdoor Jacuzzi, no pool",
+    "occupancy_note": "parents with children under 12 sign a disclaimer on arrival"
+   },
+   {
+    "name": "2 Bedroom Grand Water Villa with Pool",
+    "size_m2": 150,
+    "size_note": "150 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "4",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Sunset-facing two-bedroom overwater villa with a private infinity pool, large lounge, outdoor dining and bathtubs with sea views.",
+    "src": "https://www.conradmaldives.com/villa/2-bedroom-grand-water-villa-with-pool/",
+    "pool_note": "private infinity pool",
+    "occupancy_note": "parents with children under 12 sign a disclaimer on arrival"
+   },
+   {
+    "name": "2 Bedroom Rangali Ocean Pavilion with Pool",
+    "size_m2": 451,
+    "size_note": "451 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "6 adults",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Big overwater pavilion with an infinity pool, outdoor Jacuzzi, kitchenette, living and dining area, glass panels and access to a private sandbank.",
+    "src": "https://www.conradmaldives.com/villa/2-bedroom-rangali-ocean-pavilion-with-pool/",
+    "occupancy_note": "parents with children under 12 sign a disclaimer on arrival; Hilton notes it is the exception that can house a family on the adults' island"
+   },
+   {
+    "name": "The Muraka",
+    "size_m2": 550,
+    "size_note": "550 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "8",
+    "bedrooms": 3,
+    "setting": "overwater and underwater",
+    "description": "Two-level residence with an underwater master bedroom beneath a 180-degree acrylic dome, two bedrooms above water, an infinity pool, kitchen, gym, private jetty and butler.",
+    "src": "https://www.conradmaldives.com/villa/the-muraka/",
+    "pool_note": "private infinity pool",
+    "setting_note": "Under renovation; the site says it will be available again from 15 December 2026. The Our Story page says the master bedroom sits more than 16 feet below sea level.",
+    "occupancy_note": "two king beds plus twin beds"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Ithaa Undersea Restaurant",
+    "cuisine": "Tasting menus (contemporary, Maldivian lobster, Wagyu)",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast 8:00-9:30; visiting hour (champagne and canapes) 11:00-12:00; lunch 12:30; dinner 18:30",
+    "setting": "all-glass room five metres below the sea, 14 seats per service",
+    "description": "Glass-walled undersea dining room, opened 2005, serving set menus and a mid-morning champagne visit while reef life swims past.",
+    "src": "https://www.conradmaldives.com/dining/ithaa-undersea-restaurant/",
+    "access_note": "dinner at Ithaa is adults only (per the Ultimate Rangali Experience offer page)",
+    "access_src": "https://www.conradmaldives.com/offers/ultimate-rangali-experience/"
+   },
+   {
+    "name": "Koko",
+    "cuisine": "Japanese (teppan grill)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:00",
+    "setting": "open-air long teppan bar facing the ocean",
+    "description": "Teppan counter where chefs cook in front of guests, with tuna carved and wasabi grated on site and a sake list.",
+    "src": "https://www.conradmaldives.com/dining/koko/",
+    "access_note": "guests 12 years and above (per the Ultimate Rangali Experience offer page)",
+    "access_src": "https://www.conradmaldives.com/offers/ultimate-rangali-experience/"
+   },
+   {
+    "name": "Ufaa",
+    "cuisine": "Chinese",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch 12:00-15:00; dinner 19:00-22:00",
+    "setting": "teahouse-style venue on the Rangali Finolhu shore, with beach and treehouse dinners",
+    "description": "Chinese restaurant created with chef Jereme Leung, known for dim sum, hand-pulled noodles, Peking duck and a beach hot pot.",
+    "src": "https://www.conradmaldives.com/dining/ufaa/"
+   },
+   {
+    "name": "Sunset Grill",
+    "cuisine": "Seafood and steak",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:00",
+    "setting": "overwater pavilion with six balconies",
+    "description": "Overwater grill for local seafood and Australian and New Zealand beef, some dry-aged in-house, timed for sunset.",
+    "src": "https://www.conradmaldives.com/dining/sunset-grill/"
+   },
+   {
+    "name": "Vilu Restaurant & Bar",
+    "cuisine": "Italian, seafood",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "breakfast 7:00-10:30; dinner 19:00-22:00; signature hour 21:00-22:00",
+    "setting": "reached through a palm grove, several zones overlooking a bay",
+    "description": "Italian-leaning restaurant and cocktail bar doing a Mediterranean-Western breakfast and sharing plates at night.",
+    "src": "https://www.conradmaldives.com/dining/vilu-restaurant-bar/"
+   },
+   {
+    "name": "Mandhoo Restaurant",
+    "cuisine": "Healthy, nature-inspired",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch 12:00-15:00; dinner 19:00-22:00",
+    "setting": "over the water at The Spa Retreat",
+    "description": "Overwater spa restaurant focused on balanced, produce-driven dishes, with vegetarian and kids' menus.",
+    "src": "https://www.conradmaldives.com/dining/mandhoo-restaurant/"
+   },
+   {
+    "name": "Wine Cellar",
+    "cuisine": "Degustation with wine pairing",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:00",
+    "setting": "underground vault two metres below the sand",
+    "description": "Subterranean cellar holding about 18,000 bottles where a six-course menu is paired with wines, including a blind tasting.",
+    "src": "https://www.conradmaldives.com/dining/wine-cellar/",
+    "access_note": "adults only (per the Ultimate Rangali Experience offer page)",
+    "access_src": "https://www.conradmaldives.com/offers/ultimate-rangali-experience/"
+   },
+   {
+    "name": "Atoll Market",
+    "cuisine": "International (buffet and live stations)",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "breakfast 7:00-10:30; dinner 19:00-22:00",
+    "setting": "open-air with lagoon breezes",
+    "description": "Main buffet restaurant with live cooking stations for breakfast and themed dinners.",
+    "src": "https://www.conradmaldives.com/dining/atoll-market/"
+   },
+   {
+    "name": "Rangali Bar",
+    "cuisine": "International comfort food, cocktails",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch 12:00-18:00; dinner 18:00-22:00; golden hour 17:00-18:00",
+    "setting": "by the main pool with lagoon views, sand-textured floors",
+    "description": "Pool bar where drinks and snacks are ordered by QR scan, with a live band and DJ in the evenings.",
+    "src": "https://www.conradmaldives.com/dining/rangali-bar/"
+   },
+   {
+    "name": "Cheese & Wine Bar",
+    "cuisine": "Cheese, tapas and fondue with wine",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:00",
+    "setting": "barefoot room on black volcanic sand",
+    "description": "Small room dedicated to artisan cheese, fondue and tapas matched with wines.",
+    "src": "https://www.conradmaldives.com/dining/cheese-wine-bar/"
+   },
+   {
+    "name": "Rantheli Beach Club",
+    "cuisine": "Japanese-inspired bites, robata, sushi and drinks",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "bar 10:00-19:00; lunch 12:00-15:30; golden hour 18:00-19:00",
+    "setting": "adults-only beach club with daybeds",
+    "description": "Quiet adults-only beach club serving robata skewers, sushi and botanical cocktails.",
+    "src": "https://www.conradmaldives.com/dining/ranthelibeachclub/"
+   },
+   {
+    "name": "Aaraha Champagne Bar",
+    "cuisine": "Champagne and canapes",
+    "meals": [],
+    "hours": "17:30-19:30",
+    "setting": "above the ocean, facing sunset",
+    "description": "Sunset champagne bar pouring prestige cuvees by the glass via Coravin, with caviar, lobster and oyster canapes.",
+    "src": "https://www.conradmaldives.com/dining/aaraha-champagne-bar/"
+   },
+   {
+    "name": "In-Villa Dining",
+    "cuisine": "All-day and night menus",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "24/7",
+    "setting": "in the villa",
+    "description": "Round-the-clock room service menu delivered to the villa.",
+    "src": "https://www.conradmaldives.com/dining/in-villa-dining/"
+   },
+   {
+    "name": "Destination Dining",
+    "cuisine": "Private set-ups",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "on request",
+    "setting": "beach and private locations",
+    "description": "Private dinners and beach events arranged on request.",
+    "src": "https://www.conradmaldives.com/dining/destination-dining/"
+   }
+  ],
+  "dress_code": {
+   "note": "Every dining venue page lists the dress code as Smart Casual (Rantheli Beach Club and In-Villa Dining included). No resort-wide dress-code policy page found.",
+   "src": "https://www.conradmaldives.com/dining/atoll-market/"
+  },
+  "meal_plans": {
+   "offered": [
+    "Half board (via offers such as Maldivian Getaway and Island Family Retreat)",
+    "Full Board Plus Beverages (via the Ultimate Rangali Experience offer)"
+   ],
+   "notes": "No dedicated meal-plan page found; plans appear as offer inclusions. Ultimate Rangali Experience: buffet breakfast at Atoll Market or semi-a-la-carte at Vilu, two-course lunch at set venues, three-course dinner at set venues, plus a dinner credit for Ithaa, Koko, Wine Cellar or beach BBQs; minimum 3 nights. The offer pages state Ithaa dinner and the Wine Cellar are adults only and Koko is 12+. Island Family Retreat: half-board at up to 7 restaurants, children 11 and under stay and dine free, kids' and teens' club access. Offers are time-limited.",
+   "src": "https://www.conradmaldives.com/offers/ultimate-rangali-experience/",
+   "additional_src": [
+    "https://www.conradmaldives.com/offers/maldivian-getaway/",
+    "https://www.conradmaldives.com/offers/island-family-retreat/"
+   ]
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "domestic flight + speedboat",
+    "speedboat"
+   ],
+   "duration_min": 30,
+   "duration_note": "30-minute scenic seaplane flight with Trans Maldivian Airways; the domestic flight + speedboat option has no stated duration; a speedboat all the way from Male takes approximately 4-5 hours",
+   "notes": "Seaplanes run daily 06:00-15:30 (conradmaldives.com); Hilton's location page says arrivals between 6am and 4pm go by seaplane and must be booked at least 3 days ahead. Transfers are not included in room rates and are mandatory. Resort-run Conrad Lounge at Velana airport open 07:00-17:00, free for arrivals. Luggage allowance not stated on the official pages read.",
+   "src": "https://www.conradmaldives.com/getting-here/",
+   "additional_src": "https://www.hilton.com/en/hotels/mlehici-conrad-maldives-rangali-island/hotel-location/"
+  },
+  "house_reef": {
+   "description": "The resort offers guided snorkelling on its house reef just off the beach, mentioning eels, lionfish, reef sharks, octopus and stonefish, plus night snorkelling. Discover Scuba dives also go to the house reef. Reef size and entry points are not stated.",
+   "src": "https://www.conradmaldives.com/dive-centre/"
+  },
+  "dive_centre": {
+   "operator": "OCEAN Dive Center (resort-run; no third-party operator named)",
+   "affiliation": "Certified PADI Eco Center",
+   "affiliation_src": "https://www.conradmaldives.com/travel-with-purpose/",
+   "courses": [
+    "Bubblemaker (ages 8-9)",
+    "Discover Scuba Diving (house reef)",
+    "PADI Scuba Diver",
+    "PADI Open Water Diver (to 18 m)",
+    "PADI Adventure Diver",
+    "PADI Advanced Open Water Diver"
+   ],
+   "courses_src": "https://www.conradmaldives.com/explore/",
+   "sites": [],
+   "sites_note": "No named dive sites listed. Excursions include whale shark snorkelling (South Ari Atoll, presentation by marine biologists), manta snorkelling about an hour away by boat, and a turtle safari to Turtle Reef.",
+   "src": "https://www.conradmaldives.com/dive-centre/"
+  },
+  "kids_club": {
+   "name": "Majaa Explorers Hub",
+   "ages": "3-11",
+   "hours": "not stated",
+   "free_note": "Not stated on the kids page; the Island Family Retreat offer includes free kids' and teens' club access",
+   "teen_club": "Furaavaru Teens' Club, ages 12-16, on Rangali Finolhu",
+   "babysitting": "personalised babysitting service (charge not stated)",
+   "features": [
+    "outdoor splash park",
+    "Roarsome treasure-hunt trail on Rangali Finolhu",
+    "ocean discovery, island sports, arts and crafts, junior chef workshops",
+    "children under three welcome with a parent or guardian",
+    "separate kids' and teens' activity calendars"
+   ],
+   "note": "Twin-island layout: per Hilton, children of all ages stay on the family island (Rangali Finolhu); on Rangali Island, water villas do not take children under 16 (except the 2 Bedroom Rangali Ocean Pavilion).",
+   "note_src": "https://www.hilton.com/en/hotels/mlehici-conrad-maldives-rangali-island/resort/",
+   "src": "https://www.conradmaldives.com/kids-club/"
+  },
+  "spa_gym": {
+   "spa_name": "The Spa Retreat (overwater; the site also calls it The Spa)",
+   "facilities": [
+    "overwater spa above the lagoon with glass-floored treatment rooms (opened 2004)",
+    "private steam and hydrotherapy",
+    "beauty salon",
+    "open-air deck used for twilight rituals",
+    "Mandhoo Spa Restaurant"
+   ],
+   "gym": true,
+   "gym_note": "two 24-hour fitness centres, one on Rangali Finolhu and one on Rangali Island, with ocean views",
+   "yoga": "outdoor beach yoga, aerial yoga, private sunrise or sunset yoga",
+   "note": "Number of treatment rooms not stated on the official pages read. Glass floors per the Our Story page.",
+   "src": "https://www.conradmaldives.com/wellness/",
+   "additional_src": [
+    "https://www.conradmaldives.com/wellness/fitness-and-yoga/",
+    "https://www.conradmaldives.com/wellness/tailored-holistic-treatments/",
+    "https://www.conradmaldives.com/our-story/"
+   ]
+  },
+  "sustainability": [
+   {
+    "programme": "Partnership with Parley for the Oceans to eliminate single-use plastics (resort states 80% of plastic eliminated)",
+    "src": "https://www.conradmaldives.com/travel-with-purpose/"
+   },
+   {
+    "programme": "Coral regeneration with resident marine biologists; guests can plant their own coral frame (Adopt a Coral)",
+    "src": "https://www.conradmaldives.com/travel-with-purpose/"
+   },
+   {
+    "programme": "Certified PADI Eco Center dive centre focused on marine education",
+    "src": "https://www.conradmaldives.com/travel-with-purpose/"
+   },
+   {
+    "programme": "Hydroponic Garden Project: gardens on nearby local islands since 2022, backed by Hilton Action Grants; resort's own hydroponic garden supplying kitchens since 2014",
+    "src": "https://www.conradmaldives.com/travel-with-purpose/"
+   },
+   {
+    "programme": "Bamboo amenities and wooden key cards replacing plastic; banana plantation expansion",
+    "src": "https://www.conradmaldives.com/travel-with-purpose/"
+   },
+   {
+    "programme": "Community work: weekly Maldivian theme night cooked by women from nearby islands; volunteer maintenance at ADh Atoll Hospital Mahibadhoo",
+    "src": "https://www.conradmaldives.com/travel-with-purpose/"
+   }
+  ],
+  "totals": {
+   "villa_categories": 15,
+   "island": "Two islands in South Ari Atoll, Rangali Finolhu (family and social island) and Rangali Island (quieter adults' side), linked by a 500-metre footbridge; opened 1992, rebranded Conrad in 2007, relaunched in 2022 after renovation",
+   "note": "Total villa count and per-category counts not stated on the official pages read. Hilton says the resort has 12 restaurants and lounges.",
+   "src": "https://www.conradmaldives.com/our-story/",
+   "additional_src": [
+    "https://www.conradmaldives.com/villas/",
+    "https://www.hilton.com/en/hotels/mlehici-conrad-maldives-rangali-island/resort/"
+   ]
+  }
+ },
+ "patina-maldives": {
+  "villas": [
+   {
+    "name": "Fari Studio",
+    "size_m2": 60,
+    "size_note": "60 sqm as stated (interior/total not specified)",
+    "private_pool": false,
+    "max_occupancy": "2 adults + 1 child, or 3 adults with extra bed",
+    "bedrooms": 0,
+    "setting": "island (near Fari Marina Village)",
+    "description": "Studio with a private balcony and oversized tub on the edge of the marina village, using the shared Fari Beach Club pool.",
+    "src": "https://patinahotels.com/maldives-fari-islands/accommodation/fari-studios",
+    "pool_note": "no private pool; complimentary Fari Beach Club access",
+    "occupancy_note": "studio with one king bed"
+   },
+   {
+    "name": "One Bedroom Beach Pool Villa",
+    "size_m2": 240,
+    "size_note": "240 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 2 children, or 3 adults + 1 child",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Flat-roofed beach villa opening onto a walled garden and pool, with outdoor tub and shower and glass on three sides.",
+    "src": "https://patinahotels.com/maldives-fari-islands/accommodation/one-bedroom-beach-pool-villa",
+    "pool_note": "6.2-metre private pool in the garden",
+    "occupancy_note": "villa page states 2+2 or 3+1 (children under 12); the official rooms-comparison page states up to 2 adults + 1 child"
+   },
+   {
+    "name": "One Bedroom Sunset Beach Pool Villa",
+    "size_m2": 240,
+    "size_note": "240 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 1 child",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "West-facing version of the beach villa, with garden pool and sunset views over the sand.",
+    "src": "https://patinahotels.com/maldives-fari-islands/accommodation/one-bedroom-sunset-beach-pool-villa",
+    "pool_note": "6.2-metre private pool",
+    "setting_note": "sunset side"
+   },
+   {
+    "name": "One Bedroom Water Pool Villa",
+    "size_m2": 170,
+    "size_note": "170 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 2 children, or 3 adults + 1 child",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa above the lagoon with a deck pool, outdoor bathtub and wide Indian Ocean views.",
+    "src": "https://patinahotels.com/maldives-fari-islands/accommodation/one-bedroom-water-pool-villa",
+    "pool_note": "6.2-metre private pool",
+    "occupancy_note": "villa page states 2+2 or 3+1 (children under 12); the official rooms-comparison page states up to 2 adults + 1 child"
+   },
+   {
+    "name": "One Bedroom Sunset Water Pool Villa",
+    "size_m2": 170,
+    "size_note": "170 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 1 child",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing overwater villa with a private pool and deck for watching the evening sky and marine life.",
+    "src": "https://patinahotels.com/maldives-fari-islands/accommodation/one-bedroom-sunset-water-pool-villa",
+    "pool_note": "6.2-metre private pool",
+    "setting_note": "sunset side"
+   },
+   {
+    "name": "Two Bedroom Beach Pool Villa",
+    "size_m2": 600,
+    "size_note": "600 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "4 adults + 2 children",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beachfront villa with a kitchenette, private garden and a larger pool, suited to families.",
+    "src": "https://patinahotels.com/maldives-fari-islands/accommodation/two-bedroom-beach-pool-villa",
+    "pool_note": "9.6-metre private pool"
+   },
+   {
+    "name": "Two Bedroom Sunset Beach Pool Villa",
+    "size_m2": 600,
+    "size_note": "600 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "4 adults + 2 children",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Sunset-side two-bedroom beach villa with kitchenette, garden pool and outdoor tub for two.",
+    "src": "https://patinahotels.com/maldives-fari-islands/accommodation/two-bedroom-sunset-beach-pool-villa",
+    "pool_note": "9.6-metre private pool",
+    "setting_note": "sunset side"
+   },
+   {
+    "name": "Two Bedroom Water Pool Villa",
+    "size_m2": 405,
+    "size_note": "405 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "4 adults + 2 children",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom overwater villa with separate bedrooms, a private pool and in-villa breakfast.",
+    "src": "https://patinahotels.com/maldives-fari-islands/accommodation/two-bedroom-water-pool-villa",
+    "pool_note": "private pool; size not stated"
+   },
+   {
+    "name": "Two Bedroom Sunset Water Pool Villa",
+    "size_m2": 405,
+    "size_note": "405 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "4 adults + 2 children",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Sunset-facing two-bedroom overwater villa with a private pool and outdoor bathtub for two.",
+    "src": "https://patinahotels.com/maldives/accommodation/two-bedroom-sunset-water-pool-villa",
+    "pool_note": "private pool; size not stated",
+    "setting_note": "sunset side"
+   },
+   {
+    "name": "The Beach House",
+    "size_m2": 1800,
+    "size_note": "1,800 sqm across two storeys as stated",
+    "private_pool": true,
+    "max_occupancy": "6 adults + 3 children",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Two-level, west-facing three-bedroom residence by Marcio Kogan on a private beach, with staff room and upper-deck lounge.",
+    "src": "https://patinahotels.com/maldives-fari-islands/accommodation/the-beachhouse",
+    "pool_note": "21-metre pool in a private garden"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Portico",
+    "cuisine": "International buffet at breakfast; Indian Ocean-inspired and Maldivian dishes later",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast 7:00-10:30; lunch and dinner 12:00-22:30",
+    "setting": "among tropical greenery with generous outdoor seating",
+    "description": "The island's all-day social hub, with a breakfast buffet and a book and music library.",
+    "src": "https://patinahotels.com/maldives/drink-and-dine/portico"
+   },
+   {
+    "name": "Wok Society",
+    "cuisine": "Chinese and dim sum",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:30",
+    "setting": "seaside, communal tables",
+    "description": "Evening venue for dumplings, broths and wok-fired regional Chinese dishes served to share.",
+    "src": "https://patinahotels.com/maldives/drink-and-dine/wok-society"
+   },
+   {
+    "name": "Fari Beach Club",
+    "cuisine": "International, seafood and crudo bar",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch 12:00-17:00, dinner 19:00-22:30, bar 12:30-midnight",
+    "setting": "beachside with wooden cabanas",
+    "description": "Lively beach club shared across the Fari Islands, with cocktails, a crudo bar and live music.",
+    "src": "https://patinahotels.com/maldives/drink-and-dine/fari-beach-club"
+   },
+   {
+    "name": "Helios",
+    "cuisine": "Greek, Turkish and Mediterranean",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:00-22:30",
+    "setting": "west-facing beachfront",
+    "description": "Sunset-facing Aegean restaurant serving mezze and grilled seafood.",
+    "src": "https://patinahotels.com/maldives/drink-and-dine/helios"
+   },
+   {
+    "name": "Brasa",
+    "cuisine": "Patagonian open-fire steakhouse",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dates vary; enquire on island",
+    "setting": "beachside with an outdoor bar facing the grill",
+    "description": "Asado-style grill for meats and seafood with Latin American flavours.",
+    "src": "https://patinahotels.com/maldives/drink-and-dine/brasa"
+   },
+   {
+    "name": "KANDU",
+    "cuisine": "Contemporary Maldivian tasting menu",
+    "hours": "dates vary; enquire on island",
+    "setting": "intimate chef's counter",
+    "description": "Seasonal tasting experience reinterpreting local flavours, served at a counter.",
+    "src": "https://patinahotels.com/maldives/drink-and-dine/kandu"
+   },
+   {
+    "name": "Farine",
+    "cuisine": "Italian semi-buffet",
+    "hours": "dates vary; enquire on island",
+    "setting": "contemporary trattoria with a communal table",
+    "description": "Italian evenings of breads and antipasti, pasta from an open kitchen and house desserts.",
+    "src": "https://patinahotels.com/maldives/drink-and-dine/farine"
+   },
+   {
+    "name": "Arabesque",
+    "cuisine": "Lebanese and North Indian",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch 12:00-15:00, dinner 18:30-22:00",
+    "setting": "Bedouin-style tent with lanterns",
+    "description": "Tented restaurant for Levantine and North Indian dishes.",
+    "src": "https://patinahotels.com/maldives/drink-and-dine/arabesque"
+   },
+   {
+    "name": "Veli Bar",
+    "cuisine": "Cocktails, salads, skewers and burgers",
+    "hours": "11:00-19:00",
+    "setting": "poolside beach bar",
+    "description": "Daytime pool bar for light bites and riffs on classic cocktails.",
+    "src": "https://patinahotels.com/maldives/drink-and-dine/veli-bar"
+   },
+   {
+    "name": "Go Go Burger",
+    "cuisine": "Burgers, fries and smoothies",
+    "hours": "12:00-17:00",
+    "setting": "beachside food truck at Fari Marina Village",
+    "description": "Food truck for casual burgers by the marina.",
+    "src": "https://patinahotels.com/maldives/drink-and-dine/fari-marina-village-dining-depot"
+   },
+   {
+    "name": "Tum Tum",
+    "cuisine": "Asian street food",
+    "hours": "12:00-17:00",
+    "setting": "beachside food truck at Fari Marina Village",
+    "description": "Street-food truck in the marina village.",
+    "src": "https://patinahotels.com/maldives/drink-and-dine/fari-marina-village-dining-depot"
+   },
+   {
+    "name": "Tuk Tuk Gelato",
+    "cuisine": "Gelato and sorbet",
+    "hours": "12:00-17:00",
+    "setting": "beachside food truck at Fari Marina Village",
+    "description": "Ice-cream truck; one daily ice cream is included in the stay.",
+    "src": "https://patinahotels.com/maldives/drink-and-dine/fari-marina-village-dining-depot"
+   }
+  ],
+  "dress_code": {
+   "note": "Resort casual in all restaurants; swimwear not permitted (FAQ says discouraged). Brasa and KANDU state smart casual.",
+   "src": "https://patinahotels.com/maldives/faq"
+  },
+  "meal_plans": {
+   "offered": [
+    "Dinner Meal Plan",
+    "Lunch & Dinner Meal Plan",
+    "Taste Journey",
+    "Lunch and Taste Journey"
+   ],
+   "notes": "Plans cover food only; drinks are charged as consumed. Dinner plans cover Portico or Wok Society plus a daily dine-around credit at other venues (Farine, Brasa, KANDU, Fari Beach Club, Helios); credits not valid at Arabesque, Tum Tum, in-villa or destination dining. Children under 12 eat free from the kids' menu everywhere except in-villa dining. FAQ names Full Board as the highest plan. Two-bedroom villas include in-villa breakfast. No all-inclusive drinks plan found.",
+   "src": "https://patinahotels.com/maldives/faq"
+  },
+  "transfer": {
+   "types": [
+    "speedboat",
+    "seaplane"
+   ],
+   "duration_min": 45,
+   "duration_note": "about 45 minutes by speedboat from Velana International Airport; seaplane about 10-15 minutes",
+   "notes": "Transfers arranged by the resort only. Shared boats carry up to 16 people, with a possible 30-60 minute wait; private boats cost extra. Shared luggage allowance 20 kg checked + 5 kg hand per person, not strictly enforced. Shared seaplane can mean a 2-3 hour wait. Seaplane daylight rules not stated. Airport counter D9. Two-bedroom villas include speedboat transfers for stays of four nights or more.",
+   "src": "https://patinahotels.com/maldives/faq"
+  },
+  "house_reef": {
+   "description": "A house reef on the island's north-west side with varied marine life and corals, reached in about 10-15 minutes by paddling; snorkel gear is complimentary for the stay.",
+   "src": "https://patinahotels.com/maldives/faq"
+  },
+  "dive_centre": {
+   "operator": "Dive Butler International (Dive & Watersports Center)",
+   "affiliation": "PADI certifications offered (e-brochure); free PADI lessons and certificates for children mentioned",
+   "affiliation_src": "https://patinahotels.com/content/dam/patina/files/maldives/patina-maldives-fari-islands-e-brochure-2025.pdf",
+   "courses": [
+    "PADI certifications (levels not listed)",
+    "Teens Discovery Dive (pool lesson)"
+   ],
+   "sites": [],
+   "note": "Dive sites not named on official pages read; FAQ says the island is among well-known North Malé dive sites. Dive bookings made on arrival.",
+   "src": "https://patinahotels.com/maldives/faq"
+  },
+  "kids_club": {
+   "name": "Footprints Kids Club",
+   "ages": "4-11 (under 4s with a guardian or babysitter)",
+   "hours": "daily 10:00-18:00",
+   "free": true,
+   "teen_club": "Teen activity programme (sports, sailing, windsurf, discovery dive, coral and ghost-net workshops); no dedicated teen club",
+   "babysitting": "Available at Footprints or in-villa, booked at least 24 hours ahead; one sitter per child under 2",
+   "features": [
+    "Build Your Own Coral Reef",
+    "Fab Lab",
+    "art and craft with recycling workshops",
+    "Master Chef cooking classes",
+    "Amazing Race",
+    "sports from beach football to surfing",
+    "weekly marine workshops"
+   ],
+   "src": "https://patinahotels.com/maldives/footprints-kids-club",
+   "free_src": "https://patinahotels.com/maldives/faq"
+  },
+  "spa_gym": {
+   "spa_name": "FLOW",
+   "facilities": [
+    "1,500 sqm spa",
+    "Watsu treatments",
+    "meditation spaces",
+    "salon",
+    "personal coaching",
+    "hammam suite and floatation rooms (e-brochure)",
+    "PURE beach-shack relaxation zone (e-brochure)"
+   ],
+   "gym": true,
+   "gym_note": "24/7 gym at FLOW; tennis and padel court with LUX Tennis; personal trainers",
+   "yoga": "Practice offered at spaces across the island (no schedule stated)",
+   "spa_hours": "10:00-20:00",
+   "src": "https://patinahotels.com/maldives-fari-islands/wellbeing",
+   "gym_src": "https://patinahotels.com/maldives/wellbeing/fitness-and-sports"
+  },
+  "sustainability": [
+   {
+    "programme": "Solar with Swimsol: 1,937 kWp added (1 MWp ground, 937 kWp rooftop) plus 2 MWh batteries, raising solar to about 50% of energy need (announced April 2024)",
+    "src": "https://patinahotels.com/content/dam/patina/maldives/press/press-releases/solar-eclipses-diesel-at-patina-maldives.pdf"
+   },
+   {
+    "programme": "EarthCheck Silver certification",
+    "src": "https://patinahotels.com/maldives/sustainability"
+   },
+   {
+    "programme": "Coral restoration: ceramic coral plates and coral frames with 4,000+ fragments",
+    "src": "https://patinahotels.com/maldives/sustainability"
+   },
+   {
+    "programme": "Ghost-net recovery and beach clean-ups (125 kg of ghost nets, 500 kg of waste stated)",
+    "src": "https://patinahotels.com/maldives/sustainability"
+   },
+   {
+    "programme": "Zero-waste kitchens, homegrown produce and no single-use plastics",
+    "src": "https://patinahotels.com/maldives/sustainability"
+   },
+   {
+    "programme": "Support for the Olive Ridley Project sea-turtle rescue",
+    "src": "https://patinahotels.com/content/dam/patina/files/maldives/patina-maldives-fari-islands-e-brochure-2025.pdf"
+   },
+   {
+    "programme": "1% of gross operating profit to Fari Islands Collective initiatives for Maldivian women and children",
+    "src": "https://patinahotels.com/content/dam/patina/files/maldives/patina-maldives-fari-islands-e-brochure-2025.pdf"
+   },
+   {
+    "programme": "Mass engineered timber construction and prefabricated villas to cut emissions",
+    "src": "https://patinahotels.com/maldives/sustainability"
+   }
+  ],
+  "totals": {
+   "villas": 110,
+   "villa_categories": 10,
+   "island": "Fari Islands, North Malé Atoll: a four-island archipelago shared with Ritz-Carlton Fari Islands; Patina's island holds Fari Marina Village and is described as 42 hectares; opened May 2021; architecture by Marcio Kogan (Studio MK27)",
+   "note": "90 one- to three-bedroom Beach and Water Pool Villas plus 20 Fari Studios. Per-category counts not stated. Island area from https://patinahotels.com/ourfootprint-maldives.",
+   "src": "https://patinahotels.com/content/dam/patina/maldives/press/press-releases/solar-eclipses-diesel-at-patina-maldives.pdf"
+  }
+ },
+ "vakkaru-maldives": {
+  "villas": [
+   {
+    "name": "Beach Villa with Plunge Pool",
+    "size_m2": 115,
+    "size_note": "115 sqm as stated in the 2025 fact sheet (total; terrace 25 sqm, private beach area 120 sqm)",
+    "private_pool": true,
+    "max_occupancy": "2 adults or 2 adults + 1 child",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Entry beach villa set among greenery with a small plunge pool, terrace and direct access to the sand.",
+    "src": "https://www.vakkarumaldives.com/pdfs/vakkaru-maldives-fact-sheet-2025.pdf",
+    "pool_note": "12 sqm plunge pool",
+    "count": 10
+   },
+   {
+    "name": "Overwater Villa",
+    "size_m2": 140,
+    "size_note": "140 sqm as stated in the 2025 fact sheet (sundeck 40 sqm)",
+    "private_pool": false,
+    "max_occupancy": "2 adults or 2 adults + 1 child",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Lagoon-view villa on stilts with a private sundeck and steps down into the water; the most numerous category.",
+    "src": "https://www.vakkarumaldives.com/pdfs/vakkaru-maldives-fact-sheet-2025.pdf",
+    "occupancy_note": "the accommodation overview page lists 2 adults",
+    "count": 43
+   },
+   {
+    "name": "Overwater Villa with Pool",
+    "size_m2": 165,
+    "size_note": "165 sqm as stated (sundeck 49 sqm)",
+    "private_pool": true,
+    "max_occupancy": "2 adults",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with a private pool on a large sundeck, floor-to-ceiling glass and a bathtub facing the lagoon.",
+    "src": "https://www.vakkarumaldives.com/accommodation/villa/overwater-villa-with-pool.html",
+    "pool_note": "23 sqm private pool per villa page (the 2025 fact sheet lists 'Over Water Pool Villa' at 165 sqm with a 35 sqm pool, 10 units)"
+   },
+   {
+    "name": "Overwater Deluxe Pool Villa",
+    "size_m2": 200,
+    "size_note": "200 sqm as stated on the villa page",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 1 child",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Bigger overwater villa with an infinity pool, a separate reading room, walk-in wardrobe, freestanding tub and outdoor shower.",
+    "src": "https://www.vakkarumaldives.com/accommodation/villa/overwater-deluxe-pool-villa.html",
+    "pool_note": "24 sqm infinity pool",
+    "occupancy_note": "category not listed separately in the 2025 fact sheet; unit count not stated"
+   },
+   {
+    "name": "Beach Pool Villa",
+    "size_m2": 250,
+    "size_note": "250 sqm as stated in the 2025 fact sheet (terrace 35 sqm, private beach 196 sqm)",
+    "private_pool": true,
+    "max_occupancy": "2 adults, 2 adults + 2 children, or 3 adults",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Roomier beach villa with garden terrace, a larger pool and a lounge that can double as children's sleeping space.",
+    "src": "https://www.vakkarumaldives.com/pdfs/vakkaru-maldives-fact-sheet-2025.pdf",
+    "pool_note": "34 sqm pool",
+    "count": 19
+   },
+   {
+    "name": "One Bedroom Beach Pool Residence",
+    "size_m2": 285,
+    "size_note": "285 sqm as stated in the 2025 fact sheet (terrace 42 sqm, private beach 224 sqm)",
+    "private_pool": true,
+    "max_occupancy": "2 adults, 2 adults + 2 children, or 3 adults + 1 child",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach residence with a separate bedroom and living area, a 36 sqm pool and a wide stretch of private beach.",
+    "src": "https://www.vakkarumaldives.com/pdfs/vakkaru-maldives-fact-sheet-2025.pdf",
+    "pool_note": "36 sqm pool",
+    "count": 5
+   },
+   {
+    "name": "One Bedroom Deluxe Beach Pool Residence",
+    "size_m2": 240,
+    "size_note": "240 sqm as stated in the 2025 fact sheet (terrace 34 sqm, private beach 196 sqm)",
+    "private_pool": true,
+    "max_occupancy": "2 adults, 2 adults + 2 children, or 3 adults + 1 child",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "One-bedroom beach residence with its own pool and terrace, smaller in footprint than the standard residence per the fact sheet.",
+    "src": "https://www.vakkarumaldives.com/pdfs/vakkaru-maldives-fact-sheet-2025.pdf",
+    "pool_note": "37 sqm pool",
+    "count": 5
+   },
+   {
+    "name": "One Bedroom Overwater Pool Residence (Sunset View)",
+    "size_m2": 310,
+    "size_note": "310 sqm as stated in the 2025 fact sheet (sundeck 77 sqm)",
+    "private_pool": true,
+    "max_occupancy": "2 adults, 2 adults + 2 children, or 3 adults + 1 child",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing overwater residence with separate living space and the largest pool among the one-bedroom units.",
+    "src": "https://www.vakkarumaldives.com/pdfs/vakkaru-maldives-fact-sheet-2025.pdf",
+    "pool_note": "62 sqm pool",
+    "count": 5
+   },
+   {
+    "name": "Two Bedroom Beach Pool Residence",
+    "size_m2": 500,
+    "size_note": "500 sqm as stated in the 2025 fact sheet (terrace 53 sqm, private beach 225 sqm)",
+    "private_pool": true,
+    "max_occupancy": "4 adults or 4 adults + 2 children",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beachfront residence for families or two couples, with a shared pool deck and beach frontage.",
+    "src": "https://www.vakkarumaldives.com/pdfs/vakkaru-maldives-fact-sheet-2025.pdf",
+    "pool_note": "38 sqm pool",
+    "count": 12
+   },
+   {
+    "name": "Three Bedroom Beach Pool Residence",
+    "size_m2": 700,
+    "size_note": "700 sqm as stated in the 2025 fact sheet (terrace 135 sqm)",
+    "private_pool": true,
+    "max_occupancy": "6 adults or 6 adults + 3 children",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Single three-bedroom beach residence built for larger groups, with a 55 sqm pool and big terrace.",
+    "src": "https://www.vakkarumaldives.com/pdfs/vakkaru-maldives-fact-sheet-2025.pdf",
+    "pool_note": "55 sqm pool",
+    "count": 1
+   },
+   {
+    "name": "Four Bedroom Beach Pool Residence",
+    "size_m2": 900,
+    "size_note": "900 sqm as stated in the 2025 fact sheet (terrace 160 sqm)",
+    "private_pool": true,
+    "max_occupancy": "8 adults or 8 adults + 4 children",
+    "bedrooms": 4,
+    "setting": "beach",
+    "description": "The largest beach residence, a one-off four-bedroom compound with a main pool plus two plunge pools.",
+    "src": "https://www.vakkarumaldives.com/pdfs/vakkaru-maldives-fact-sheet-2025.pdf",
+    "pool_note": "68 sqm of pool including 2 plunge pools",
+    "count": 1
+   },
+   {
+    "name": "The Vakkaru Overwater Residence",
+    "size_m2": 950,
+    "size_note": "950 sqm as stated in the 2025 fact sheet (sundeck 300 sqm)",
+    "private_pool": true,
+    "max_occupancy": "8 adults or 8 adults + 4 children",
+    "setting": "overwater",
+    "description": "The resort's flagship overwater residence with a 300 sqm sundeck and 60 sqm pool, sleeping up to eight adults.",
+    "src": "https://www.vakkarumaldives.com/pdfs/vakkaru-maldives-fact-sheet-2025.pdf",
+    "pool_note": "60 sqm pool",
+    "occupancy_note": "bedroom count not stated in the fact sheet",
+    "count": 1
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Amaany",
+    "cuisine": "International buffet",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "breakfast 7:00-10:30; dinner 18:30-22:00 on selected evenings",
+    "setting": "beachfront beside the lagoon, tables on the sand",
+    "description": "Main buffet restaurant with live cooking stations at breakfast and themed buffet dinners on some nights.",
+    "src": "https://www.vakkarumaldives.com/dining/amaany.html"
+   },
+   {
+    "name": "Isoletta",
+    "cuisine": "Italian",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch 12:30-16:00; pool snacks 16:00-18:00; dinner 18:30-22:00",
+    "setting": "beside the main pool, piazza-style",
+    "description": "Poolside Italian with an open kitchen turning out fresh pasta and seafood from lunch to dinner.",
+    "src": "https://www.vakkarumaldives.com/dining/isoletta.html"
+   },
+   {
+    "name": "Onu",
+    "cuisine": "Southeast Asian (Thai, Vietnamese, Indonesian, Malaysian)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 18:30-22:00",
+    "setting": "bamboo pavilion in a tropical plantation, indoor and garden seating",
+    "description": "Dinner-only Asian restaurant built around a theatrical open kitchen and produce from the organic farm.",
+    "src": "https://www.vakkarumaldives.com/dining/onu.html"
+   },
+   {
+    "name": "Vakku",
+    "cuisine": "Grilled meat and seafood",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 18:30-22:00",
+    "setting": "open-air, beachside with sunset views",
+    "description": "Signature beach grill cooking premium cuts and fresh seafood over the flame.",
+    "src": "https://www.vakkarumaldives.com/dining/vakku.html"
+   },
+   {
+    "name": "Anguru Teppanyaki",
+    "cuisine": "Japanese teppanyaki",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch 12:30-15:00; dinner 18:30-22:00; advance reservation required",
+    "setting": "semi-open pavilion with ten seats around the grill",
+    "description": "Ten-seat teppan counter serving set menus cooked in front of guests.",
+    "src": "https://www.vakkarumaldives.com/dining/anguru-teppanyaki.html"
+   },
+   {
+    "name": "Vakkaru Reserve",
+    "cuisine": "Wine bar and private dining",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "by reservation only, at least 6 hours in advance",
+    "setting": "wine cellar with communal table, bar and terrace",
+    "description": "Wine cellar hosting sommelier-led tastings, pairings and private degustation dinners.",
+    "src": "https://www.vakkarumaldives.com/dining/vakkaru-reserve.html",
+    "note": "the 2025 fact sheet states over 680 labels"
+   },
+   {
+    "name": "Lagoon Bar",
+    "cuisine": "Sushi, sashimi and Asian-influenced tapas; cocktails",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "drinks 12:00-23:00; lunch 12:30-15:00; dinner 18:30-22:00",
+    "setting": "overwater above the lagoon",
+    "description": "Overwater bar with hammocks and daybeds, serving sushi plates and sunset cocktails, with occasional live music.",
+    "src": "https://www.vakkarumaldives.com/dining/lagoon-bar.html"
+   },
+   {
+    "name": "Cabana",
+    "cuisine": "Light bites and cocktails",
+    "hours": "drinks 9:00-23:00; snacks 16:00-18:00; poolside service 9:00-18:00",
+    "setting": "thatched open-air lounge by the main pool",
+    "description": "Pool bar for daytime drinks, afternoon snacks and pre-dinner aperitifs.",
+    "src": "https://www.vakkarumaldives.com/dining/cabana.html"
+   }
+  ],
+  "dress_code": {
+   "note": "Every restaurant and bar page lists the dress code as Resort Casual.",
+   "src": "https://www.vakkarumaldives.com/dining/vakku.html"
+  },
+  "meal_plans": {
+   "offered": [],
+   "notes": "No board plans (B&B, half board, full board, all-inclusive) are named on the official pages read. Booking direct is advertised as including daily breakfast and complimentary dine-around options (terms apply). Destination dining (private beach dinners, sandbank picnics, Organic Farm dining) is by reservation.",
+   "src": "https://www.vakkarumaldives.com/bookings-and-cancellations.html"
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "domestic flight + speedboat"
+   ],
+   "duration_min": 30,
+   "duration_note": "about 30 minutes by shared seaplane (up to 15 passengers); or a 20-minute domestic flight to Dharavandhoo Airport followed by a 30-minute speedboat ride",
+   "notes": "Seaplanes fly in daylight only: arriving international flights should land between 06:00 and 15:30 and departing flights leave after 09:00 for same-day connections; guests arriving after 15:30 must use the domestic transfer. Luggage allowance 20 kg checked + 5 kg hand per guest, excess charged per kg. Infants under 2 fly free on an adult's lap; 12+ counted as adults. Flight details required in advance (72 hours per transfers page, 96 hours per bookings page). Private lounge at Malé airport.",
+   "src": "https://www.vakkarumaldives.com/bookings-and-cancellations.html",
+   "duration_src": "https://www.vakkarumaldives.com/about/transfers.html"
+  },
+  "house_reef": {
+   "description": "House reef noted for its marine biodiversity; the resort map marks a House Reef, a Blue Hole and a strong-current zone, and the dive centre runs guided house reef dives and blue-hole house reef snorkelling.",
+   "src": "https://www.vakkarumaldives.com/pdfs/vakkaru-maldives-fact-sheet-2025.pdf"
+  },
+  "dive_centre": {
+   "operator": "Splash Dive & Watersports (the resort's own centre), open 8:00-18:00",
+   "affiliation": "PADI courses taught by PADI-affiliated instructors",
+   "courses": [
+    "Discovery dives",
+    "PADI Open Water Diver (10+)",
+    "PADI Advanced Open Water (12+)",
+    "PADI specialties: deep, night, drift, peak performance buoyancy, enriched air",
+    "Emergency First Response",
+    "Guided house reef and night dives"
+   ],
+   "sites": [
+    "House Reef",
+    "Blue Hole (on resort map)",
+    "Hanifaru Bay manta snorkelling trips"
+   ],
+   "note": "No other named dive sites appear on the official pages read.",
+   "src": "https://www.vakkarumaldives.com/things-to-do-in-maldives/diving-courses.html",
+   "sites_src": "https://vakkarumaldives.com/experiences/splash"
+  },
+  "kids_club": {
+   "name": "Parrotfish Club",
+   "ages": "3-12",
+   "hours": "8:30-18:00",
+   "free_note": "fees not stated on the official pages read",
+   "teen_club": "Coconut Club for teens and adults, open 24/7 and unsupervised (billiards, table tennis, foosball, board games, reading lounge)",
+   "babysitting": "not stated",
+   "features": [
+    "supervised",
+    "indoor play area",
+    "kids' pool",
+    "outdoor playground",
+    "daily themed activities"
+   ],
+   "src": "https://www.vakkarumaldives.com/pdfs/vakkaru-maldives-fact-sheet-2025.pdf"
+  },
+  "spa_gym": {
+   "spa_name": "Merana Spa",
+   "facilities": [
+    "12 treatment rooms in overwater pavilions",
+    "outdoor warm whirlpool and plunge pool",
+    "sauna and steam room",
+    "Ayurvedic treatments by Siddhalepa",
+    "salon"
+   ],
+   "gym": true,
+   "gym_note": "overwater fitness centre, open 24/7 and unsupervised",
+   "yoga": "Yoga Pavilion with group classes Saturday to Thursday and private classes by reservation",
+   "note": "Spa open 10:00-21:00 (brochure). Overwater pavilions and salon services per the FAQ page.",
+   "src": "https://www.vakkarumaldives.com/pdf/vakkaru-maldives-resort-brochure-2024.pdf",
+   "facilities_src": "https://www.vakkarumaldives.com/faq.html"
+  },
+  "sustainability": [
+   {
+    "programme": "On-island reverse-osmosis plant producing still and sparkling water bottled in reusable glass",
+    "src": "https://www.vakkarumaldives.com/sustainability.html"
+   },
+   {
+    "programme": "Organic Farm supplying kitchens and bars, using compost and recycled-water irrigation",
+    "src": "https://www.vakkarumaldives.com/sustainability.html"
+   },
+   {
+    "programme": "Coral planting on lagoon frames to restore the reef",
+    "src": "https://www.vakkarumaldives.com/sustainability.html"
+   },
+   {
+    "programme": "Regular reef clean-ups by guests and staff (Ocean Stewardship)",
+    "src": "https://www.vakkarumaldives.com/sustainability.html"
+   }
+  ],
+  "totals": {
+   "villas": 111,
+   "villa_categories": 12,
+   "island": "Vakkaru, Baa Atoll (UNESCO Biosphere Reserve); island 250 m wide by 750 m long with 1.6 km of beach, about 125 km (68 NM) from Malé; over 2,300 coconut palms",
+   "note": "The fact sheet states 111 villas and residences but its per-category quantities sum to 112. The website now lists 5 villa types (adding Overwater Deluxe Pool Villa) plus 7 residences, so per-category counts may have changed since the fact sheet.",
+   "src": "https://www.vakkarumaldives.com/pdfs/vakkaru-maldives-fact-sheet-2025.pdf"
+  }
+ },
+ "four-seasons-kuda-huraa": {
+  "villas": [
+   {
+    "name": "Garden Pavilion with Pool",
+    "size_m2": 46,
+    "size_note": "46 sqm interior plus 65 sqm exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "3 adults, or 2 adults + 1 child under 12",
+    "bedrooms": 1,
+    "setting": "garden",
+    "description": "Entry-level pavilion set among the island's gardens, with its own pool and a king or twin beds.",
+    "src": "https://www.fourseasons.com/maldiveskh/accommodations/"
+   },
+   {
+    "name": "Deluxe Beach Pavilion with Pool",
+    "size_m2": 46,
+    "size_note": "46 sqm interior plus 65 sqm exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "3 guests (up to 2 children)",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Compact beachside pavilion with a private pool and a choice of king or twin beds.",
+    "src": "https://www.fourseasons.com/maldiveskh/accommodations/villas/deluxe_beach_pavilion_with_pool/"
+   },
+   {
+    "name": "Two-Bedroom Beach Pavilion with Pool",
+    "size_m2": 87,
+    "size_note": "87 sqm interior plus 93 sqm exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "4 guests (up to 3 children)",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom version of the beach pavilion with a private pool, aimed at small families or friends.",
+    "src": "https://www.fourseasons.com/maldiveskh/accommodations/"
+   },
+   {
+    "name": "Sunrise Beach Villa with Pool",
+    "size_m2": 70,
+    "size_note": "70 sqm interior plus 285 sqm exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "3 adults, or 2 adults + 2 children under 12",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "East-facing beach villa from the 2025 regeneration, with a 36 sqm pool, garden shower and a pergola swing.",
+    "src": "https://www.fourseasons.com/maldiveskh/accommodations/",
+    "pool_note": "36 sqm pool (replacing the former dip pool), per July 2025 press release https://press.fourseasons.com/maldiveskh/hotel-news/2025/beach-villa-evolution/",
+    "setting_note": "sunrise side"
+   },
+   {
+    "name": "Sunset Beach Villa with Pool",
+    "size_m2": 70,
+    "size_note": "70 sqm interior plus 285 sqm exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "3 adults, or 2 adults + 2 children under 12",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "West-facing twin of the new beach villas, with a large pool, outdoor shower garden and evening sun.",
+    "src": "https://www.fourseasons.com/maldiveskh/accommodations/villas/sunset-beach-villa-with-pool/",
+    "pool_note": "36 sqm pool per July 2025 press release https://press.fourseasons.com/maldiveskh/hotel-news/2025/beach-villa-evolution/",
+    "setting_note": "sunset side"
+   },
+   {
+    "name": "Sunrise Family Beach Villa with Pool",
+    "size_m2": 90,
+    "size_note": "90 sqm interior plus 285 sqm exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "3 adults + 1 child, or 2 adults + 3 children",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Larger family-oriented beach villa with a king bed plus sofabed or crib and a private pool.",
+    "src": "https://www.fourseasons.com/maldiveskh/accommodations/villas/sunrise_family_beach_villa_with_pool/",
+    "setting_note": "sunrise side"
+   },
+   {
+    "name": "Sunset Family Beach Villa with Pool",
+    "size_m2": 90,
+    "size_note": "90 sqm interior plus 285 sqm exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "3 adults + 1 child, or 2 adults + 2 children",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Family beach villa on the sunset side with extra sleeping space and its own pool.",
+    "src": "https://www.fourseasons.com/maldiveskh/accommodations/villas/sunset-family-beach-villa-with-pool/",
+    "setting_note": "sunset side"
+   },
+   {
+    "name": "Sunrise Water Villa with Pool",
+    "size_m2": 70,
+    "size_note": "70 sqm interior plus 66 sqm exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 2 children, or 3 adults + 1 child",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa facing sunrise with a pool on the deck, king or twin beds and a daybed.",
+    "src": "https://www.fourseasons.com/maldiveskh/accommodations/villas/sunrise_water_villa_with_pool/",
+    "occupancy_note": "daybed provides extra sleeping space"
+   },
+   {
+    "name": "Sunset Water Villa with Pool",
+    "size_m2": 70,
+    "size_note": "70 sqm interior plus 66 sqm exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "2 adults + 2 children, or 3 adults + 1 child",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing overwater villa with deck pool; the twin-bed layout must be requested by phone.",
+    "src": "https://www.fourseasons.com/maldiveskh/accommodations/villas/sunset_water_villa_with_pool/"
+   },
+   {
+    "name": "Sunrise Family Water Villa with Pool",
+    "size_m2": 91,
+    "size_note": "91 sqm interior plus 55 sqm exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "3 adults + 1 child, or 2 adults + 2 children",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Roomier overwater villa for families, with a king bed, daybed and private pool.",
+    "src": "https://www.fourseasons.com/maldiveskh/accommodations/"
+   },
+   {
+    "name": "Sunrise Two-Bedroom Water Suite",
+    "size_m2": 165,
+    "size_note": "165 sqm interior plus 242 sqm exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "4 adults, or 4 adults + 2 children (12 and under)",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom suite on stilts with a large infinity pool and sun platform, hammocks and lagoon access.",
+    "src": "https://www.fourseasons.com/maldiveskh/accommodations/specialty_suites/sunrise_two_bedroom_water_suite/",
+    "pool_note": "large infinity pool with sun platform"
+   },
+   {
+    "name": "Sunset Two-Bedroom Water Suite",
+    "size_m2": 165,
+    "size_note": "165 sqm interior plus 260.91 sqm exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "4 adults, or 4 adults + 2 children (12 and under)",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Sunset-facing two-bedroom water suite with an extended deck, infinity pool and direct lagoon snorkelling.",
+    "src": "https://www.fourseasons.com/maldiveskh/accommodations/specialty_suites/sunset_two_bedroom_water_suite/",
+    "pool_note": "infinity pool with sun platform"
+   },
+   {
+    "name": "Family Two-Bedroom Water Suite",
+    "size_m2": 165,
+    "size_note": "165 sqm interior plus 206.36 sqm exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "4 adults, or 4 adults + 2 children (12 and under)",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Family-configured two-bedroom overwater suite with sofabeds or cribs and a 10-metre infinity pool.",
+    "src": "https://www.fourseasons.com/maldiveskh/accommodations/specialty_suites/family-two-bedroom-water-suite/",
+    "pool_note": "10-metre infinity pool"
+   },
+   {
+    "name": "Sunrise Three-Bedroom Water Suite",
+    "size_m2": 240,
+    "size_note": "240 sqm interior plus 278 sqm exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "6 adults, or 6 adults + 2 children (12 and under)",
+    "bedrooms": 3,
+    "setting": "overwater",
+    "description": "Three-bedroom overwater suite with a separate oceanside living and dining pavilion and a pool reached from bedroom and deck.",
+    "src": "https://www.fourseasons.com/maldiveskh/accommodations/specialty_suites/sunrise_three_bedroom_water_suite/"
+   },
+   {
+    "name": "Sunset Three-Bedroom Water Suite",
+    "size_m2": 240,
+    "size_note": "240 sqm interior plus 278 sqm exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "6 adults, or 6 adults + 2 children",
+    "bedrooms": 3,
+    "setting": "overwater",
+    "description": "Sunset-side three-bedroom water suite with sundecks, hammocks, daybeds and a pool off the bedroom.",
+    "src": "https://www.fourseasons.com/maldiveskh/accommodations/specialty_suites/sunset_three_bedroom_water_suite/"
+   },
+   {
+    "name": "Three-Bedroom Kuda Estate",
+    "size_m2": 467,
+    "size_note": "467 sqm interior plus 562 sqm exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "9 adults, or 6 adults + 3 children",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "The resort's largest residence, on its own stretch of beach with a curving pool and a personal attendant.",
+    "src": "https://www.fourseasons.com/maldiveskh/accommodations/specialty_suites/three-bedroom-kuda-estate/",
+    "pool_note": "139 sqm pool curving around the estate"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Café Huraa",
+    "cuisine": "Modern pan-Asian",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast 7:00-10:30, dinner 19:00-22:30 (lunch hours not stated)",
+    "setting": "overlooking the infinity pool and ocean",
+    "description": "Main all-day venue, home to the breakfast buffet, turning to pan-Asian plates such as sushi in the evening.",
+    "src": "https://www.fourseasons.com/maldiveskh/dining/restaurants/cafe_huraa/"
+   },
+   {
+    "name": "Reef Club",
+    "cuisine": "Italian",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch 12:00-18:00, dinner 19:00-22:30",
+    "setting": "beachfront at the island's southern tip beside the Serenity Pool",
+    "description": "Beachside Italian with handmade pasta, wood-fired pizza and seafood, on a deck or in a trattoria-style room.",
+    "src": "https://www.fourseasons.com/maldiveskh/dining/restaurants/reef_club/"
+   },
+   {
+    "name": "Baraabaru",
+    "cuisine": "Indian",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:30",
+    "setting": "lagoon-top pavilion inspired by Kerala architecture with an overwater deck",
+    "description": "Indian dinners of curries and tandoor dishes, with live sitar music on some evenings.",
+    "src": "https://www.fourseasons.com/maldiveskh/dining/restaurants/baraabaru/"
+   },
+   {
+    "name": "Kandu Grill",
+    "cuisine": "Grilled seafood and steak",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-22:30",
+    "setting": "oceanfront",
+    "description": "Open-air grill for fish and meat by the ocean, with a Maldivian barbecue night on Fridays.",
+    "src": "https://www.fourseasons.com/maldiveskh/dining/restaurants/kandu_grill/"
+   },
+   {
+    "name": "Sunset Lounge",
+    "cuisine": "Cocktails and small plates",
+    "hours": "11:00-midnight",
+    "setting": "sundeck overlooking the ocean at sunset",
+    "description": "Bar for sundowner cocktails and mezze-style snacks.",
+    "src": "https://www.fourseasons.com/maldiveskh/dining/lounges/sunset_lounge/"
+   },
+   {
+    "name": "Poolside Bar",
+    "cuisine": "Salads and sandwiches",
+    "hours": "all day",
+    "setting": "by the main pool",
+    "description": "Casual pool bar serving light meals through the day.",
+    "src": "https://www.fourseasons.com/maldiveskh/dining/"
+   },
+   {
+    "name": "In-Villa Dining",
+    "cuisine": "Western and Asian",
+    "hours": "24 hours",
+    "setting": "in villa",
+    "description": "Round-the-clock room service menus delivered to the villa.",
+    "src": "https://www.fourseasons.com/maldiveskh/dining/"
+   }
+  ],
+  "dress_code": {
+   "note": "Not stated on the official pages read (dining overview and individual restaurant pages).",
+   "src": "https://www.fourseasons.com/maldiveskh/dining/"
+  },
+  "meal_plans": {
+   "offered": [
+    "Bed & Breakfast"
+   ],
+   "notes": "A Bed & Breakfast package includes buffet breakfast at Café Huraa (two guests per bedroom, four in a family villa, all guests in suites), stated as available for stays through 20 December 2026. No half-board, full-board or all-inclusive plan found on the official pages read.",
+   "src": "https://press.fourseasons.com/maldiveskh/hotel-news/2025/beach-villa-evolution/"
+  },
+  "transfer": {
+   "types": [
+    "speedboat"
+   ],
+   "duration_min": 25,
+   "duration_note": "about 25 minutes by speedboat from Malé (Velana) International Airport, 20 km away",
+   "notes": "Airport transfers are by speedboat only and run 24 hours a day, so there are no seaplane daylight or luggage limits. Seaplane is used only for transfers to sister resort Landaa Giraavaru, with at least 72 hours' notice. Four Seasons staff meet guests on arrival.",
+   "src": "https://www.fourseasons.com/maldiveskh/getting-here/"
+  },
+  "house_reef": {
+   "description": "The dive menu offers house reef dives for certified divers, and Discover Scuba is done on the Kuda Huraa reef reached by a short whaler ride. The resort pages describe reef formations around the island but give no further house-reef detail (no beach-access snorkel description found).",
+   "src": "https://www.fourseasons.com/maldiveskh/services-and-amenities/menus/diving/"
+  },
+  "dive_centre": {
+   "operator": "Resort's own Dive Centre (no separate operator named)",
+   "affiliation": "PADI Five-Star IDC Centre",
+   "affiliation_src": "https://www.fourseasons.com/maldiveskh/services-and-amenities/",
+   "courses": [
+    "PADI Discover Scuba Diving (age 12+)",
+    "PADI Seal Team",
+    "PADI Scuba Diver",
+    "PADI Open Water",
+    "PADI Adventure Diver",
+    "PADI Advanced Open Water",
+    "PADI Rescue Diver",
+    "Dive Master",
+    "PADI Enriched Air Diver",
+    "Specialties incl. Night, Deep, Digital Underwater Photographer, DPV",
+    "Free-diving courses (Basic, Free-Diver, Advanced)"
+   ],
+   "sites": [
+    "House reef",
+    "Kuda Huraa lagoon",
+    "Vaavu Atoll (full-day shark trip)"
+   ],
+   "notes": "Three guided dives daily for certified divers; Nitrox available; sites 10-45 minutes by boat.",
+   "src": "https://www.fourseasons.com/maldiveskh/services-and-amenities/menus/diving/"
+  },
+  "kids_club": {
+   "name": "Kuda Koamas Kids' Club",
+   "ages": "4-12",
+   "hours": "daily 9:00-18:00",
+   "teen_club": "Not stated; the spa lists programmes for ages 12-17",
+   "babysitting": "Available for ages 1+, up to two children per sitter, hourly with a two-hour minimum; seven days' notice for guaranteed service",
+   "features": [
+    "beach games and sandcastle building",
+    "crafts",
+    "cooking and mocktail classes",
+    "Maldivian culture sessions",
+    "turtle monitoring and coral-reef building with Marine Savers",
+    "indoor games and stories"
+   ],
+   "note": "Whether the club is complimentary is not stated.",
+   "src": "https://www.fourseasons.com/maldiveskh/services-and-amenities/family/"
+  },
+  "spa_gym": {
+   "spa_name": "ŪRJĀ Naturopathy Island",
+   "facilities": [
+    "spa on its own island, a two-minute boat ride away",
+    "seven treatment pavilions with glass floor panels under the massage beds",
+    "complimentary 45-minute naturopathy consultation",
+    "private open-air Night Spa ritual (one booking per night)",
+    "salon",
+    "visiting practitioners"
+   ],
+   "gym": true,
+   "gym_note": "150 sqm fitness centre overlooking the infinity pool (press fact sheet); free weights and cardio machines",
+   "yoga": "Daily group yoga plus private sessions; also yoga therapy, SUP yoga, lagoonside and AntiGravity yoga",
+   "spa_src": "https://www.fourseasons.com/maldiveskh/spa/",
+   "src": "https://press.fourseasons.com/maldiveskh/hotel-facts/"
+  },
+  "sustainability": [
+   {
+    "programme": "Reefscapers coral restoration, with thousands of coral frames placed around Kuda Huraa",
+    "src": "https://www.fourseasons.com/maldiveskh/services-and-amenities/sustainability/"
+   },
+   {
+    "programme": "Government-licensed turtle hatchling pools and sea-turtle rehabilitation with sister resort Landaa Giraavaru",
+    "src": "https://www.fourseasons.com/maldiveskh/services-and-amenities/sustainability/"
+   },
+   {
+    "programme": "Marine Discovery Centre with outreach to local schools",
+    "src": "https://www.fourseasons.com/maldiveskh/services-and-amenities/sustainability/"
+   },
+   {
+    "programme": "Parley for the Oceans plastic collection and recycling since 2016",
+    "src": "https://www.fourseasons.com/maldiveskh/services-and-amenities/sustainability/"
+   },
+   {
+    "programme": "Periodic beach clean-ups",
+    "src": "https://www.fourseasons.com/maldiveskh/services-and-amenities/sustainability/"
+   }
+  ],
+  "totals": {
+   "villas": 96,
+   "villa_categories": 16,
+   "island": "Kuda Huraa, North Malé Atoll, about 20 km from Velana International Airport; opened 1998, reopened 2006; spa on a separate island",
+   "note": "96 rooms per press fact sheet; per-category counts and island size not stated. Category count from the accommodations page (10 villas + 6 specialty suites).",
+   "src": "https://press.fourseasons.com/maldiveskh/hotel-facts/"
+  }
+ },
+ "st-regis-vommuli": {
+  "villas": [
+   {
+    "name": "Garden Villa With Pool",
+    "size_m2": 150,
+    "size_note": "150 sqm (1,614 sq ft) as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "island (jungle garden)",
+    "description": "Secluded villa tucked into the island's jungle canopy, with a king bed and its own pool framed by tropical planting.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/rooms",
+    "occupancy_note": "per-category maximum occupancy not stated on the rooms page"
+   },
+   {
+    "name": "Beach Villa With Pool",
+    "size_m2": 182,
+    "size_note": "182 sqm (1,958 sq ft) as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "setting": "beach",
+    "description": "Beachfront villa whose terrace steps straight onto the sand, with a palm-ringed private pool facing the Indian Ocean.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/rooms",
+    "occupancy_note": "per-category maximum occupancy not stated",
+    "bedrooms_note": "bedroom count not stated on the official rooms page"
+   },
+   {
+    "name": "Overwater Villa",
+    "size_m2": 182,
+    "size_note": "182 sqm (1,958 sq ft) as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "setting": "overwater",
+    "description": "Manta-ray-inspired villa raised above the lagoon with a large terrace and private pool looking out to the ocean.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/rooms",
+    "occupancy_note": "per-category maximum occupancy not stated",
+    "bedrooms_note": "bedroom count not stated on the official rooms page"
+   },
+   {
+    "name": "Overwater St. Regis Suite",
+    "size_m2": 282,
+    "size_note": "282 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "setting": "overwater",
+    "description": "Larger overwater suite adding a separate living and dining room and a private outdoor cabana.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/rooms",
+    "pool_note": "private pool shown in the page's image caption",
+    "occupancy_note": "per-category maximum occupancy not stated",
+    "bedrooms_note": "bedroom count not stated on the official rooms page"
+   },
+   {
+    "name": "Two-Bedroom Ocean Villa",
+    "size_m2": 380,
+    "size_note": "380 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 2,
+    "setting": "beach/overwater (coastal)",
+    "description": "Family-sized villa with a king bedroom plus a second room with two queens, a big living area and private terrace and pool.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/rooms",
+    "setting_note": "described as sitting on a private beach or over the water; the resort-design page describes 12 coastal family villas inspired by the dhoni",
+    "occupancy_note": "per-category maximum occupancy not stated"
+   },
+   {
+    "name": "Two-Bedroom Sunset Villa",
+    "size_note": "size not stated on the official rooms page",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom villa (one king, one with two queens) whose private terrace is oriented to the sunset.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/rooms",
+    "pool_note": "private pool shown in the page's image caption",
+    "occupancy_note": "per-category maximum occupancy not stated"
+   },
+   {
+    "name": "Knickerbocker Villa",
+    "size_m2": 531,
+    "size_note": "531 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Walled two-bedroom beachfront villa on Vommuli Beach with a show kitchen, six-seat dining area and round-the-clock butler.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/rooms/signature-villas",
+    "pool_note": "67 sqm private pool with daybed and loungers",
+    "occupancy_note": "dining area seats six; maximum occupancy not stated"
+   },
+   {
+    "name": "Cesar Balsa Villa",
+    "size_m2": 531,
+    "size_note": "531 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beachfront signature villa a few steps from the ocean, with show kitchen, glass-walled rain shower and 24-hour butler.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/rooms/signature-villas",
+    "pool_note": "67 sqm private terrace pool",
+    "occupancy_note": "dining area seats six; maximum occupancy not stated"
+   },
+   {
+    "name": "Caroline Astor Estate",
+    "size_m2": 620,
+    "size_note": "620 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Three-bedroom beachfront estate with a dining room and show kitchen, a broad private terrace and quarters for travelling staff.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/rooms/signature-villas",
+    "pool_note": "67 sqm private pool"
+   },
+   {
+    "name": "John Jacob Astor Estate",
+    "size_m2": 1725,
+    "size_note": "1,725 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 3,
+    "setting": "overwater",
+    "description": "Two-level, three-bedroom overwater estate with 360-degree ocean views, its own cinema, gym, spa room, sandy terrace and staff rooms.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/rooms/signature-villas",
+    "pool_note": "92 sqm infinity pool plus two plunge pools"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "ALBA",
+    "cuisine": "Mediterranean with Middle Eastern touches",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast 7:00-10:30, lunch 12:00-16:00, dinner 19:00-22:30 daily",
+    "setting": "high-ceilinged dining room overlooking the sea",
+    "description": "The resort's all-day signature restaurant, serving breakfast, healthy lunches and Mediterranean dinners with sea views.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/dining/"
+   },
+   {
+    "name": "T•Pan",
+    "cuisine": "Modern Japanese kaiseki",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch Mon/Wed/Fri 12:30-14:30; dinner 19:00-23:00 Sun-Fri; closed Saturday",
+    "setting": "small venue at the beach's edge with limited seats",
+    "description": "Intimate Japanese restaurant serving seasonal multi-course kaiseki menus matched with Dassai sake.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/dining/"
+   },
+   {
+    "name": "Orientale",
+    "cuisine": "Pan-Asian (sushi, sashimi, dumplings, wok dishes)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 19:00-22:30 Mon-Sat; closed Sunday",
+    "setting": "open-air beachfront with ocean views",
+    "description": "Beachfront Far Eastern restaurant with origami-inspired design, covering sushi to wok-fried dishes.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/dining/"
+   },
+   {
+    "name": "Cargo",
+    "cuisine": "Indian Ocean cuisines",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 19:00-22:30; closed Tuesday and Saturday",
+    "setting": "inland, in gardens, lantern-lit at night",
+    "description": "Garden restaurant drawing on the many cuisines of the Indian Ocean rim.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/dining/"
+   },
+   {
+    "name": "Crust & Craft",
+    "cuisine": "Pizza",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "12:00-17:00 daily",
+    "setting": "casual, beachside",
+    "description": "Relaxed, family-friendly beach spot for handmade pizzas through the afternoon.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/dining/"
+   },
+   {
+    "name": "Decanter",
+    "cuisine": "International",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 19:30-22:30 Mon-Sat; closed Sunday",
+    "setting": "underground wine cellar",
+    "description": "Cellar venue for private five-course dinners paired with wines.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/dining/"
+   },
+   {
+    "name": "The Whale Bar",
+    "cuisine": "Latin-inspired tapas and cocktails",
+    "hours": "17:00-24:00 daily",
+    "setting": "overwater, shaped after a whale shark",
+    "description": "Sunset bar above the lagoon with DJ sets and a nightly Champagne sabering ritual.",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/dining/"
+   }
+  ],
+  "dress_code": {
+   "note": "Venues are smart casual (Crust & Craft casual); overall guidance is resort casual, with tank tops, swimwear, cover-ups and gym wear discouraged in restaurants.",
+   "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/dining/"
+  },
+  "meal_plans": {
+   "offered": [
+    "Full board (sold as a package offer)",
+    "Half board (sold as a package with transfers)"
+   ],
+   "notes": "No standard board-plan list is published; the overview page advertises a full-board package (with one complimentary activity) and a half-board transfer package. Breakfast at ALBA is charged when not included. No all-inclusive plan is mentioned. In-villa dining and private dining (beach barbecue, sandbank picnic, floating breakfast) arranged via the butler.",
+   "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/overview/"
+  },
+  "transfer": {
+   "types": [
+    "seaplane"
+   ],
+   "duration_min": 45,
+   "duration_note": "shared seaplane approximately 45 minutes from Velana International Airport (the resort-design page says about 40 minutes)",
+   "notes": "Resort transfers are mandatory. International flights landing after 15:30 require an overnight stay in Malé (seaplane is daylight-dependent). Luggage allowance not stated on the official pages read.",
+   "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/overview/"
+  },
+  "house_reef": {
+   "description": "Private house reef for snorkelling with corals and reef life; the island is ringed by coral reef and the south coast sits close to it. Water 27-29°C with good visibility year-round per the dive centre page.",
+   "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/experiences/vommuli-dive-and-watersports-center/"
+  },
+  "dive_centre": {
+   "operator": "Vommuli Dive & Water Sports Centre (resort-run)",
+   "affiliation": "PADI-recognised; ScubaPro equipment",
+   "courses": [
+    "Scuba and nitrox lessons and certification (lessons from age 8, certification from 10)",
+    "Bubblemaker (ages 8-9)",
+    "Night Diver",
+    "Digital Underwater Photographer",
+    "Private diving"
+   ],
+   "sites": [
+    "House reef",
+    "Over 40 dive sites around Dhaalu Atoll (not individually named)"
+   ],
+   "sites_src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/overview/",
+   "note": "No individual dive sites are named on the official pages read. Free non-motorised watersports (SUP, canoe, windsurf) for guests not needing instruction.",
+   "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/experiences/vommuli-dive-and-watersports-center/"
+  },
+  "kids_club": {
+   "name": "Children's Club (Vommuli House)",
+   "ages": "4-12",
+   "hours": "not stated",
+   "free": true,
+   "free_note": "listed as complimentary in the overview amenities list",
+   "free_src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/overview/",
+   "teen_club": "Socialite lounge next to Vommuli House, for guests 16 and over (table tennis, foosball, pool table, air hockey, video and board games)",
+   "babysitting": "Babysitters available on request through the recreation team; book in advance (fee not stated)",
+   "features": [
+    "supervised by professional childcare attendants",
+    "kids' yoga and meditation",
+    "painting, origami and crafts",
+    "puzzles, video and board games",
+    "beach toys for each child on arrival",
+    "infinity pool open to children of all ages",
+    "private family dhoni expedition"
+   ],
+   "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/experiences/family-activities/"
+  },
+  "spa_gym": {
+   "spa_name": "Iridium Spa",
+   "facilities": [
+    "overwater spa of about 1,850 sqm",
+    "six treatment suites, two of them Ayurvedic with private steam rooms",
+    "Blue Hole hydrotherapy pool with whirlpool jets",
+    "steam rooms, saunas and cold-drench showers",
+    "glass-floored Iridium Room",
+    "Biologique Recherche products",
+    "acupuncture",
+    "separate salon in Vommuli House"
+   ],
+   "gym": true,
+   "gym_note": "complimentary Fitness Center with TechnoGym equipment and changing rooms; personal training at a fee",
+   "gym_src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/experiences/",
+   "yoga": "Yogasala open-air pavilion (up to eight guests) with yoga and anti-gravity yoga; Yoga Flow Series and multi-day wellness packages",
+   "note": "Spa and gym opening hours not stated.",
+   "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/iridium-spa/"
+  },
+  "sustainability": [
+   {
+    "programme": "Green Globe certified",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/overview/"
+   },
+   {
+    "programme": "Coral propagation and reef protection partnership with Reefscapers since 2023",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/overview/"
+   },
+   {
+    "programme": "Sustainable design by WOW Architects that kept many existing trees; Vommuli House doubles as a nature discovery centre with eco-activities",
+    "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/resort-design/"
+   }
+  ],
+  "totals": {
+   "villas": 77,
+   "villa_categories": 10,
+   "island": "Vommuli Island, Dhaalu Atoll; 33 land villas and 44 overwater villas; designed by WOW Architects in four zones (lagoon, beach, jungle, coastal); island area not stated",
+   "note": "Per-category villa counts and maximum occupancies are not stated; villa_categories counts the 6 categories on the rooms page plus 4 signature villas/estates.",
+   "src": "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/overview/"
+  }
+ },
+ "ritz-carlton-maldives-fari-islands": {
+  "villas": [
+   {
+    "name": "One-Bedroom Ocean Pool Villa",
+    "size_note": "size not stated on the official pages read",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "One-bedroom villa with ocean views, a private infinity pool, a sundeck and 24-hour Aris Meeha butler service.",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/rooms/",
+    "pool_note": "private infinity pool (stated for all villas)",
+    "setting_note": "The villas page lists it by name and says one- and two-bedroom overwater villas exist; overwater placement is not stated for this category specifically."
+   },
+   {
+    "name": "Lagoon Pool Villa",
+    "size_note": "size not stated on the official pages read",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "setting": "lagoon (exact setting not stated)",
+    "description": "Villa named only in image captions; like all villas it comes with an infinity pool, sundeck and butler.",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/rooms/",
+    "pool_note": "private infinity pool (stated for all villas)",
+    "setting_note": "The villas page offers a choice of ocean or lagoon views; no other details for this category."
+   },
+   {
+    "name": "Two-Bedroom Overwater Pool Villa",
+    "size_m2": 350,
+    "size_note": "350 sqm / 3,770 sq ft as stated on Marriott's luxury suites page (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "6",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Overwater Signature Villa with two master bedrooms and two bathrooms, a big living room, a private deck and a 12-metre infinity pool.",
+    "src": "https://www.marriott.com/luxury/explore-luxury-suites/ritz-carlton-maldives",
+    "pool_note": "12-metre infinity pool",
+    "also_src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/rooms/signature-villas/"
+   },
+   {
+    "name": "Two-Bedroom Beach Pool Villa",
+    "size_m2": 400,
+    "size_note": "400 sqm / 4,310 sq ft as stated on Marriott's luxury suites page (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "6",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Beach-cove Signature Villa with two master bedrooms and two bathrooms, a generous living area, its own beachfront and a 10-metre infinity pool.",
+    "src": "https://www.marriott.com/luxury/explore-luxury-suites/ritz-carlton-maldives",
+    "pool_note": "10-metre infinity pool with horizon views",
+    "also_src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/rooms/signature-villas/"
+   },
+   {
+    "name": "The Ritz-Carlton Estate",
+    "size_m2": 1500,
+    "size_note": "1,500 sqm / 16,150 sq ft as stated on Marriott's luxury suites page; the Signature Villas page says over 16,000 sq ft of private grounds",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 4,
+    "setting": "beach",
+    "description": "Private beach-cove compound with four bedrooms across separate pavilions, living and dining rooms, a full kitchen, an infinity pool on a big sundeck, a bicycle per guest and its own buggy.",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/rooms/signature-villas/",
+    "pool_note": "infinity pool; the villas page says two private pools",
+    "occupancy_note": "Occupancy not stated; the dining table seats up to eight. Beds: oversized kings in two bedrooms, an adjacent twin room off the master, and two queens in a separate bedroom.",
+    "setting_note": "Official pages disagree on structure: 'three villas with four bedrooms' (Signature Villas page), 'three pavilions with up to four bedrooms' (Marriott luxury page), 'four extravagant villas' (villas page).",
+    "also_src": [
+     "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/rooms/",
+     "https://www.marriott.com/luxury/explore-luxury-suites/ritz-carlton-maldives"
+    ]
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "La Locanda",
+    "cuisine": "Italian (Southern Italian)",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daily 7:00-11:00, 13:00-15:00, 18:30-22:00",
+    "setting": "overwater or alfresco",
+    "description": "All-day Italian venue with artisan coffee and an international breakfast, then homemade pasta and Italian dishes with wine.",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/dining/",
+    "dress_code": "Smart Casual"
+   },
+   {
+    "name": "Summer Pavilion",
+    "cuisine": "Cantonese",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:30-22:00; closed Tuesday",
+    "setting": "lantern-inspired dining room",
+    "description": "Modern Cantonese restaurant known for wok-fried Maldivian lobster and Peking duck, with Chinese teas and a tasting menu.",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/dining/",
+    "dress_code": "Smart Casual"
+   },
+   {
+    "name": "IWAU",
+    "cuisine": "Japanese (chef's tables)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "two seatings daily: 18:30-20:00 and 20:30-22:00",
+    "setting": "two interactive Chef's Tables",
+    "description": "Theatrical Japanese counter dining around two chef's tables, with local seafood, premium meats, sake and rare whiskies.",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/dining/",
+    "dress_code": "Smart Casual"
+   },
+   {
+    "name": "EAU Bar",
+    "cuisine": "Japanese-inspired, cocktails",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daily 12:00-16:30, 19:00-22:30",
+    "setting": "around the resort's round infinity pool",
+    "description": "Pool bar with light bites and Japanese-style lunches by day, then more refined dishes, signature cocktails and DJ sets at night.",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/dining/",
+    "dress_code": "Smart Casual"
+   },
+   {
+    "name": "Beach Shack",
+    "cuisine": "Mediterranean",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daily 12:00-16:30, 19:30-22:00",
+    "setting": "on the beach",
+    "description": "Barefoot, family-friendly beach restaurant serving bright Mediterranean food with themed evenings.",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/dining/",
+    "dress_code": "Casual"
+   },
+   {
+    "name": "Arabesque",
+    "cuisine": "Levantine and North Indian",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daily 12:00-15:00, 18:30-22:00",
+    "setting": "Bedouin tent-style venue at Fari Marina Village",
+    "description": "Lebanese-styled tent restaurant serving mezze, kebabs and North Indian dishes.",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/dining/",
+    "dress_code": "Smart Casual",
+    "setting_src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/experiences/"
+   },
+   {
+    "name": "Tum Tum",
+    "cuisine": "Asian street food",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "daily 12:00-17:00",
+    "setting": "open-air food trailer at Fari Marina Village, next to other food trucks",
+    "description": "Casual open-air spot for bao, noodles and other Asian street food.",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/dining/",
+    "dress_code": "Casual"
+   },
+   {
+    "name": "In-villa dining",
+    "cuisine": "Room service",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "24-hour room service (per the hotel FAQ)",
+    "setting": "in the villa",
+    "description": "Room service is available around the clock.",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/dining/",
+    "src_note": "24-hour room service stated on the overview page FAQ",
+    "hours_src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/"
+   },
+   {
+    "name": "Dining by Design",
+    "cuisine": "Private dining (menus from La Locanda, IWAU barbecue, Indian, BBQ and Maldivian)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "on request",
+    "setting": "Mystique Garden under a 30-metre banyan tree, Grand Sunset Beach, Beach Cove or a private sandbank",
+    "description": "Private dinners at four outdoor settings, optionally with a cinema under the stars.",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/dining/"
+   }
+  ],
+  "dress_code": {
+   "note": "Smart Casual at La Locanda, Summer Pavilion, IWAU, EAU Bar and Arabesque; Casual at Beach Shack and Tum Tum. No resort-wide dress-code policy found.",
+   "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/dining/"
+  },
+  "transfer": {
+   "types": [
+    "speedboat"
+   ],
+   "duration_note": "Journey time not stated on the official pages read; Velana International Airport (MLE) is about 45 km from the resort",
+   "notes": "On-demand return speedboat transfers run 24 hours. Only speedboat transfers are mentioned on the official pages read. Luggage rules not stated.",
+   "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/"
+  },
+  "house_reef": {
+   "description": "The resort was built on a sandbank that rings a coral reef, with outcrops where lobster, fish, rays and sea turtles shelter. The overview describes it as encircled by reef, dive sites and sandbanks. Guided 'Cities Under the Sea' snorkel trips with a naturalist or marine biologist go out by dhoni. Reef entry points are not stated.",
+   "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/sustainability/",
+   "additional_src": [
+    "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/",
+    "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/experiences/"
+   ]
+  },
+  "dive_centre": {
+   "operator": "The resort's Dive Center (operator not named); hub for diving, watersports, excursions, private charters, dolphin cruises and a marine biology programme, with a resident marine biologist approving activities",
+   "affiliation": "not stated",
+   "courses": [],
+   "courses_note": "Diving courses not listed on the official pages read",
+   "sites": [],
+   "sites_note": "No named dive sites; local attractions listed are a sandbank and a surfing spot",
+   "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/experiences/"
+  },
+  "kids_club": {
+   "name": "Ritz Kids",
+   "ages": "4-12",
+   "hours": "not stated for the club; Ritz Kids Pool open 9:00-21:00",
+   "free_note": "Not stated whether the club is free; babysitting costs extra",
+   "teen_club": "not stated",
+   "babysitting": "available on request at a charge",
+   "features": [
+    "indoor-outdoor club building with playgrounds and napping pods",
+    "video games and movie area",
+    "own pool with slides and jets",
+    "daily programme built on four pillars: land, water, environmental responsibility and culture (sports, arts and crafts, cooking classes)",
+    "tennis games for ages 3-11"
+   ],
+   "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/experiences/",
+   "additional_src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/spa/"
+  },
+  "spa_gym": {
+   "spa_name": "The Ritz-Carlton Spa",
+   "facilities": [
+    "ring-shaped overwater spa open to the lagoon",
+    "nine treatment rooms including a spa suite with relaxation lounge",
+    "salon",
+    "boutique",
+    "steam room",
+    "Bamford organic products",
+    "open daily 9:00-21:00, appointment required"
+   ],
+   "gym": true,
+   "gym_note": "24-hour fitness centre with cardio and strength equipment, free weights, personal training, classes (HIIT, Fit Boxing, stretching), locker rooms, sauna and steam rooms",
+   "yoga": "yoga studio at the fitness centre; sunrise, aerial and other yoga listed among activities",
+   "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/spa/",
+   "additional_src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/experiences/"
+  },
+  "sustainability": [
+   {
+    "programme": "PEFC Project Certification for cross-laminated timber from sustainably managed European forests; developers achieved EDGE certification, leading to the Maldives' first green loan",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/sustainability/"
+   },
+   {
+    "programme": "Solar power, LED lighting and cross-ventilated air conditioning",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/sustainability/"
+   },
+   {
+    "programme": "Still and sparkling water made on site with Nordaq filtration, reusable bottles, greywater reused for landscaping",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/sustainability/"
+   },
+   {
+    "programme": "Olive Ridley Project partnership (turtle photo ID, ghost-gear data)",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/sustainability/"
+   },
+   {
+    "programme": "Drone conservation project spotting turtles caught in ghost nets; four turtles rescued since 2021",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/sustainability/"
+   },
+   {
+    "programme": "Visiting Hero programme and Naturalist Program; coral regeneration",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/sustainability/"
+   },
+   {
+    "programme": "Food scraps composted on site, cage-free eggs and crate-free pork, plant-based options",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/sustainability/"
+   },
+   {
+    "programme": "Bamford amenities refilled in reusable containers; bamboo and stainless-steel straws",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/"
+   },
+   {
+    "programme": "Green Globe certification (listed under the overview page's sustainability information)",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/"
+   },
+   {
+    "programme": "Community Footprints: school programmes on marine pollution and coral, beach clean-ups",
+    "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/sustainability/"
+   }
+  ],
+  "totals": {
+   "villa_categories": 5,
+   "island": "Private island in the Fari Islands, North Male Atoll, built on an existing sandbank around a coral reef and designed by the late architect Kerry Hill; part of the Fari Islands archipelago with Fari Marina Village nearby; about 45 km from Velana airport; 7 restaurants and bars",
+   "note": "Total villa count, per-category counts and one-bedroom villa sizes are not stated on the official pages read. Category count covers the five names found on official pages; the villas page may not list every category.",
+   "src": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/",
+   "additional_src": [
+    "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/rooms/",
+    "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/rooms/signature-villas/",
+    "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/sustainability/"
+   ]
+  }
+ },
+ "the-nautilus": {
+  "villas": [
+   {
+    "name": "Ocean House",
+    "size_m2": 282,
+    "size_note": "282 sqm as stated (interior/total not specified); 8 Ocean Houses",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "One-bedroom lagoon house with a separate living room, a sundeck with infinity pool and steps into the water, and a freestanding tub.",
+    "src": "https://www.thenautilusmaldives.com/houses/ocean-house",
+    "pool_note": "private infinity pool (dimensions not stated)",
+    "occupancy_note": "maximum occupancy not stated; two children under 12 stay and eat free when dining with parents"
+   },
+   {
+    "name": "Beach House",
+    "size_m2": 309,
+    "size_note": "309 sqm as stated (interior/total not specified); 9 Beach Houses",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront house a few steps from the sea with an oval bedroom, separate living room, pool deck with a Maldivian swing and an outdoor garden shower.",
+    "src": "https://www.thenautilusmaldives.com/houses/beach-house",
+    "pool_note": "private pool (dimensions not stated)"
+   },
+   {
+    "name": "Ocean Residence",
+    "size_m2": 453,
+    "size_note": "453 sqm as stated (interior/total not specified); 2 Ocean Residences",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Stilted lagoon residence adding a dining room, powder room and wet bar to the bedroom and living room, with a heated infinity pool on the sundeck.",
+    "src": "https://www.thenautilusmaldives.com/houses/ocean-residence",
+    "pool_note": "temperature-controlled private infinity pool",
+    "occupancy_note": "page describes one separate bedroom; total bedroom count and maximum occupancy not stated"
+   },
+   {
+    "name": "Beach Residence",
+    "size_m2": 415,
+    "size_note": "415 sqm as stated (interior/total not specified); 3 Beach Residences",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Two-storey beach residence with living and dining rooms opening onto the pool deck and a king bedroom with bathroom upstairs.",
+    "src": "https://www.thenautilusmaldives.com/houses/beach-residence",
+    "pool_note": "temperature-controlled private infinity pool",
+    "occupancy_note": "page describes one upstairs king bedroom; bedroom count and maximum occupancy not stated"
+   },
+   {
+    "name": "Two-Bedroom Beach Residence",
+    "size_m2": 610,
+    "size_note": "610 sqm as stated (interior/total not specified); 2 residences of this type",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beachfront residence with one bedroom beside the ground-floor living spaces, a master bedroom upstairs and a heated infinity pool.",
+    "src": "https://www.thenautilusmaldives.com/houses/two-bedroom-beach-residence",
+    "pool_note": "temperature-controlled private infinity pool"
+   },
+   {
+    "name": "The Nautilus Retreat",
+    "size_m2": 542,
+    "size_note": "542 sqm as stated (interior/total not specified); 1 Retreat",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Single two-bedroom overwater villa on stilts with sea-view en-suite bedrooms, a wide curved sundeck and a heated infinity pool facing sunset.",
+    "src": "https://www.thenautilusmaldives.com/houses/the-nautilus-retreat",
+    "pool_note": "temperature-controlled private infinity pool"
+   },
+   {
+    "name": "The Nautilus Mansion",
+    "size_m2": 922,
+    "size_note": "922 sqm as stated (interior/total not specified); 1 Mansion",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "The island's largest home: a three-bedroom duplex on the beach with a separate lounge and a heated infinity pool.",
+    "src": "https://www.thenautilusmaldives.com/houses/the-nautilus-mansion",
+    "pool_note": "temperature-controlled infinity pool"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Zeytoun",
+    "cuisine": "European and Mediterranean fine dining",
+    "meals": [],
+    "hours": "no fixed opening or closing times (resort-wide 'unscripted' dining); meals served not stated",
+    "setting": "over the lagoon with sunset views; upper-deck lounge for pre-dinner drinks",
+    "description": "Signature restaurant blending European and Mediterranean technique with lesser-known spices and Maldivian produce.",
+    "src": "https://www.thenautilusmaldives.com/dining/zeytoun-restaurant"
+   },
+   {
+    "name": "Ocaso",
+    "cuisine": "Japanese, Mexican and Peruvian (grill and teppanyaki)",
+    "meals": [
+     "dinner"
+    ],
+    "setting": "open-air grill on the beach",
+    "description": "Nightly beachside grill with smoky dishes ranging from Latin America to North Asia, plus a wine cellar of more than 200 labels, mostly French.",
+    "src": "https://www.thenautilusmaldives.com/dining/ocaso"
+   },
+   {
+    "name": "Thyme",
+    "cuisine": "Global gourmet",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "setting": "beachfront, beach-house feel",
+    "description": "Relaxed all-day beachfront restaurant that tailors breakfast, lunch and dinner to each guest's preferences.",
+    "src": "https://www.thenautilusmaldives.com/dining/thyme-all-day-dining"
+   },
+   {
+    "name": "Naiboli",
+    "cuisine": "Tapas plates, canapés and cocktails",
+    "meals": [],
+    "hours": "all day; complimentary canapés through the day and sundowners at sunset; daily live music (times not stated)",
+    "setting": "poolside lounge with loungers and cabanas",
+    "description": "Living-room-style pool bar serving tapas and cocktails, with free canapés during the day and complimentary sunset drinks.",
+    "src": "https://www.thenautilusmaldives.com/dining/naiboli"
+   },
+   {
+    "name": "Ananda Gourmet Ayurveda Cuisine",
+    "cuisine": "Ayurvedic healthy cuisine",
+    "meals": [],
+    "setting": "not stated (presented as a curated menu rather than a separate venue)",
+    "description": "Curated Ayurvedic menu tailored to each dosha, built on seasonal local produce and the six tastes.",
+    "src": "https://www.thenautilusmaldives.com/dining/ananda-gourmet-ayurveda-cuisine"
+   }
+  ],
+  "dress_code": {
+   "note": "No dress code ('Come as you are'); barefoot is fine but guests should dress respectfully as the Maldives is a Muslim country; topless and nude sunbathing strictly prohibited.",
+   "src": "https://www.thenautilusmaldives.com/faq"
+  },
+  "meal_plans": {
+   "offered": [],
+   "notes": "No named meal plans (half board/full board/all-inclusive) are described on the official pages read. Dining is 'unscripted' with no fixed restaurant hours. Direct bookings include daily breakfast 'anywhere, anytime', complimentary stay and meals for two children under 12 (kids' menu), daily sundowner cocktails and deli-style snacks at the pool bar, complimentary non-motorised water sports and snorkelling equipment.",
+   "src": "https://www.thenautilusmaldives.com/faq"
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "domestic flight + speedboat",
+    "yacht"
+   ],
+   "duration_min": 30,
+   "duration_note": "about 30 minutes by the resort's own 8-seat seaplane (the FAQ also says 35 minutes); scheduled 14-seat Manta Air seaplane may stop at other resorts; alternative 20-minute domestic flight to Dharavandhoo plus 20-minute speedboat; private yacht about 2 hours 30 minutes, weather permitting",
+   "notes": "126 km (78 miles) from Velana International Airport. Seaplanes fly sunrise to sunset only: to arrive the same day, land at Velana by 15:30; departing seaplanes can be arranged for international flights leaving between 06:00 and 16:00. Late arrivals can take the yacht. CIP welcome at the airport and The Nautilus Lounge in the seaplane terminal. Luggage limits not stated.",
+   "src": "https://www.thenautilusmaldives.com/faq",
+   "src_2": "https://www.thenautilusmaldives.com/journey-to-the-nautilus"
+  },
+  "house_reef": {
+   "description": "House reef sits at the edge of the lagoon and is reached for snorkelling; snorkel gear complimentary. Hanifaru Bay (manta rays and whale sharks) is promoted as a nearby highlight, best May to October per the FAQ. No further reef detail stated.",
+   "src": "https://www.thenautilusmaldives.com/underwater"
+  },
+  "dive_centre": {
+   "operator": "The Nautilus Dive Centre (named in the PADI directory; the resort's own pages do not name the dive operator). Watersports by AquaNautica.",
+   "courses": [
+    "Scuba diving, tec diving and freediving (per PADI listing; individual courses not listed)"
+   ],
+   "sites": [
+    "Hanifaru Bay"
+   ],
+   "src": "https://www.thenautilusmaldives.com/underwater"
+  },
+  "kids_club": {
+   "name": "Young Wonderers",
+   "ages": "not stated (booking form treats children as 0-12)",
+   "hours": "not stated",
+   "teen_club": "no named teen club; page mentions educational activities for teens and a 'Young Adults' offer aimed at Gen-Z guests",
+   "babysitting": "not stated",
+   "features": [
+    "hub at the centre of the island with an education programme",
+    "storytelling, nature play, creative discovery and ecoBirdy workshops",
+    "ecoBirdy furniture made from recycled plastic toys",
+    "infant cot, high chair and sand toys on request (FAQ)"
+   ],
+   "src": "https://www.thenautilusmaldives.com/families"
+  },
+  "spa_gym": {
+   "spa_name": "Solasta Spa",
+   "facilities": [
+    "three glass-bottomed overwater treatment pavilions",
+    "two overwater relaxation lounges",
+    "sauna, steam bath and open-air bath",
+    "overwater yoga pavilion",
+    "in-villa treatments",
+    "products by Omorovicza; signature treatment co-created with Maison Caulières"
+   ],
+   "gym": true,
+   "gym_note": "Fit Sphere gym, fully equipped, 24-hour access; guided 45-60 minute fitness classes; beach padel court; The Arena multi-sport court (futsal, badminton, volleyball)",
+   "gym_src": "https://www.thenautilusmaldives.com/facilities",
+   "yoga": "complimentary daily sunrise yoga; Freedom Yoga morning and evening; Hatha, Vinyasa, Yin, aerial and others",
+   "src": "https://www.thenautilusmaldives.com/spa-wellness"
+  },
+  "sustainability": [
+   {
+    "programme": "Green Globe certification",
+    "src": "https://www.thenautilusmaldives.com/sustainability"
+   },
+   {
+    "programme": "Solar array of 704 panels installed July 2024, generating about 430,000 kWh a year",
+    "src": "https://www.thenautilusmaldives.com/sustainability"
+   },
+   {
+    "programme": "Living green wall of over 20,000 dhun'gethi bushes spanning 330 metres",
+    "src": "https://www.thenautilusmaldives.com/sustainability"
+   },
+   {
+    "programme": "Adopt-a-coral-frame programme with coral nursery and marine biologist updates",
+    "src": "https://www.thenautilusmaldives.com/sustainability"
+   },
+   {
+    "programme": "Elimination of single-use plastics and LED lighting",
+    "src": "https://www.thenautilusmaldives.com/sustainability"
+   },
+   {
+    "programme": "Local staff development into senior roles and partnerships with neighbouring islands and local farming",
+    "src": "https://www.thenautilusmaldives.com/sustainability"
+   }
+  ],
+  "totals": {
+   "villas": 26,
+   "villa_categories": 7,
+   "island": "Thiladhoo Island, Baa Atoll (UNESCO Biosphere Reserve); island size not stated",
+   "note": "Per-category counts from each house page: Ocean House 8, Beach House 9, Ocean Residence 2, Beach Residence 3, Two-Bedroom Beach Residence 2, The Nautilus Retreat 1, The Nautilus Mansion 1 (total 26). Every house has a private pool and butler. Maximum occupancy per category not stated.",
+   "src": "https://www.thenautilusmaldives.com/about"
+  }
  }
 }

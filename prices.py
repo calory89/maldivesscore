@@ -65,7 +65,7 @@ def compare(rs, aff_unused=None):
                    + f'<td data-l="Score">{r["score"]}</td></tr>' for r, p in rows)
     return ('<div class="tscroll"><table class="cmptable stack"><thead><tr><th scope="col">Resort</th>'
             + "".join(f'<th scope="col">{lab.split(" (")[0]}</th>' for _, lab in SEASONS)
-            + f'<th scope="col">Score</th></tr></thead><tbody>{body}</tbody></table></div><p class="muted fsrc">From-price per night on Booking.com for 2 adults, 3 nights: {stay("peak")}, {stay("shoulder")}, {stay("low")}. Captured {CAPTURED}; rates change daily.</p>')
+            + f'<th scope="col">Score</th></tr></thead><tbody>{body}</tbody></table></div><p class="muted fsrc">From-price per night on Booking.com for 2 adults, 3 nights: {stay("peak")}, {stay("shoulder")}, {stay("low")}. Captured {CAPTURED}; rates change daily. Taxes, meals and transfers: <a href="/blog/maldives-trip-cost/">what a Maldives trip costs</a>.</p>')
 
 
 def kb(r):

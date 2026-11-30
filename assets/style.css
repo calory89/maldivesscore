@@ -117,7 +117,7 @@ section{padding:72px 0}
 .bigscore{display:flex;align-items:center;gap:18px}
 .bigscore .ring{position:relative;top:0;right:0;width:110px;height:110px}.bigscore .ring .val{font-size:34px;color:var(--navy)}
 .bars.big{grid-template-columns:1fr;font-size:14px;gap:10px}.bars.big i{height:8px}
-.kv{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;font-size:15px}.kv dt{color:var(--muted)}.kv dd{margin:0;font-weight:600}
+.kv{display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:10px 18px;font-size:15px}.kv dt{color:var(--muted)}.kv dd{margin:0;font-weight:600;overflow-wrap:anywhere}.kv dt{overflow-wrap:anywhere}
 .sticky{position:sticky;top:84px}
 .faq details{border-top:1px solid var(--line);padding:14px 0}.faq summary{cursor:pointer;font-weight:600}
 /* article */
