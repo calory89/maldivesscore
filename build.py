@@ -150,12 +150,30 @@ def best_months(r): return BEST_MONTHS.get(r["atoll"], "Dec–Apr dry season; la
 
 FONTS = "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap"
 SPEC = json.dumps({"prerender": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/compare/*"}}, {"not": {"href_matches": "/shortlist/*"}}, {"not": {"selector_matches": "[rel~=nofollow]"}}]}, "eagerness": "moderate"}]})
+# 30-nov: measurement on every page (Carlos's rule: GA4 + Clarity on all his sites). Same setup as his other sites:
+# GA4 "Otras webs" property G-H5TGZJ1KNG (split by hostname) + shared Clarity project wqn50nb6kp tagged site=maldivesscore.
+# Consent: analytics denied by default in EEA/UK/CH, granted elsewhere; ads always denied.
+GA4 = "G-H5TGZJ1KNG"; CLARITY = "wqn50nb6kp"
+GSC_META = "F_0FVPD5phBLG9qR4EIfPodZHx3POddOCm2kXUwkrmc"   # Google Search Console (Carlos's Google account), URL-prefix property https://maldivesscore.pages.dev/ — do not remove
+GSC_FILE = "google96c3e59d29b71a66.html"
+BING_META = ""  # Bing Webmaster verification token (msvalidate.01)
+INDEXNOW_KEY = "7f3c9a1e5b2d4c8f9a6e0b1d2c3f4a5e"
+ANALYTICS = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA4}"></script>'
+    "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+    "gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});"
+    "gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});"
+    f"gtag('js',new Date());gtag('config','{GA4}',{{site:'maldivesscore'}});"
+    "document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*=\"kqzyfj.com\"]');if(!a)return;var s=(a.href.match(/sid=([^&]+)/)||[])[1]||'';gtag('event','booking_click',{placement:s});window.clarity&&clarity('event','booking_click');},true);</script>"
+    f'<script>(function(c,l,a,r,i,t,y){{c[a]=c[a]||function(){{(c[a].q=c[a].q||[]).push(arguments)}};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);}})(window,document,"clarity","script","{CLARITY}");clarity("set","site","maldivesscore");</script>')
+def verif():
+    return (f'<meta name="google-site-verification" content="{GSC_META}">' if GSC_META else "") + (f'<meta name="msvalidate.01" content="{BING_META}">' if BING_META else "")
 def head(title, desc, path, extra="", og=None):
     ogi = og or f"{SITE}/assets/og.png"
     ogwh = '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">' if not og else '<meta property="og:image:width" content="500"><meta property="og:image:height" content="334"><meta property="og:image:alt" content="Photo via Booking.com">'
     return f'''<!doctype html><html lang="en" data-idx="{IDXH}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{SITE}{path}">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{SITE}{path}"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="{ogi}">{ogwh}<meta name="twitter:image" content="{ogi}"><meta property="og:site_name" content="MaldivesScore"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/assets/icon-180.png"><link rel="alternate" type="application/rss+xml" title="MaldivesScore guides" href="/blog/feed.xml">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">{verif()}{ANALYTICS}
 <meta name="theme-color" content="#062a3d"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23062a3d'/><circle cx='50' cy='50' r='34' fill='none' stroke='%2317c3b2' stroke-width='10' stroke-dasharray='170 214' transform='rotate(-90 50 50)'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="{FONTS}"><link href="{FONTS}" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="{FONTS}" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v={V}">{PRECONNECT}{extra}<script type="speculationrules">{SPEC}</script></head><body><a class="skip" href="#main">Skip to content</a>
@@ -1989,7 +2007,13 @@ def build():
     open(f"{OUT}/blog/feed.xml", "w").write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>MaldivesScore guides</title><link>{SITE}/blog/</link><description>Practical, honest Maldives planning guides.</description><language>en</language>{items}</channel></rss>')
     open(f"{OUT}/updates/feed.xml", "w").write(updates_feed())  # Batch 18
     open(f"{OUT}/manifest.webmanifest", "w").write(json.dumps({"name":"MaldivesScore","short_name":"MaldivesScore","start_url":"/","display":"standalone","background_color":"#f7f2ea","theme_color":"#062a3d","icons":[{"src":"/assets/icon-180.png","sizes":"180x180","type":"image/png"},{"src":"/assets/icon-512.png","sizes":"512x512","type":"image/png"}]}))
-    open(f"{OUT}/robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
+    bots = ["Googlebot", "Googlebot-Image", "Bingbot", "DuckDuckBot", "YandexBot", "Applebot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot", "Claude-SearchBot", "Google-Extended", "CCBot"]
+    open(f"{OUT}/robots.txt", "w").write("".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\nDisallow: /search/?\n\nSitemap: {SITE}/sitemap.xml\n")
+    open(f"{OUT}/{INDEXNOW_KEY}.txt", "w").write(INDEXNOW_KEY)
+    open(f"{OUT}/{GSC_FILE}", "w").write(f"google-site-verification: {GSC_FILE}")
+    open(f"{OUT}/indexnow-urls.txt", "w").write("\n".join(SITE + u for u in urls))
+    top = sorted(RESORTS, key=lambda r: r["rank"])
+    open(f"{OUT}/llms.txt", "w").write(f"# MaldivesScore\n\n> Independent, data-driven ranking of {len(RESORTS)} Maldives resorts. Every resort is scored out of 100 on villas, house reef, dining, gym & wellness, service, value and families, with 13 detail pages per resort (villas, restaurants, spa & gym, kids, reef & diving, getting there, best time, photos, facilities & policies, reviews, location, alternatives, FAQ).\n\n## Key pages\n- [All resorts ranked]({SITE}/#resorts)\n- [Best resorts by trip type]({SITE}/best/)\n- [Atolls]({SITE}/atolls/)\n- [When to go, month by month]({SITE}/when-to-go/)\n- [Guides]({SITE}/blog/)\n- [How we score]({SITE}/methodology/)\n\n## Resorts\n" + "".join(f"- [{r['name']}]({SITE}/resorts/{r['slug']}/): {r['score']}/100, #{r['rank']}, {r['atoll']} Atoll — {r['why']}\n" for r in top))
     open(f"{OUT}/_headers", "w").write("/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/photos.json\n  ! Cache-Control\n  Cache-Control: public, max-age=86400\n/manifest.webmanifest\n  Cache-Control: public, max-age=86400\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()\n")
     print("pages:", len(urls) + 1)
     check_links()
