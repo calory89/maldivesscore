@@ -73,6 +73,10 @@ export async function onRequestPost({ request, env }) {
   }
   const ctxQ = hist.filter(m => m.role === "user").map(m => m.content).concat(q).join(" ");
   const ret = retrieve(KB, ctxQ, q);
+  // The page the user is on: "it" / "this resort" means that resort.
+  const pm = String(body.page || "").match(/^\/resorts\/([a-z0-9-]+)\//);
+  const here = pm && KB.resorts.find(r => r.slug === pm[1]);
+  if (here) ret.resorts = [here, ...ret.resorts.filter(r => r !== here)];
   if (!env.AI) return json({ answer: null, picks: ret.resorts.slice(0, 3).map(r => r.slug), src: "local" });
 
   const context = [
@@ -87,7 +91,8 @@ export async function onRequestPost({ request, env }) {
     ret.guides.slice(0, 5).map(g => `${g.n} (${g.u}): ${g.d}${g.t && g.t.length ? " Key points: " + g.t.join(" ") : ""}${g.top ? " Top 5: " + g.top.join(", ") : ""}`).join("\n"),
   ].join("\n");
 
-  const messages = [{ role: "system", content: SYSTEM + "\n\nCONTEXT (MaldivesScore data, " + KBV + "):\n" + context }, ...hist, { role: "user", content: q + "\n\n[Answer only with facts from the CONTEXT. No star ratings. Do not describe what a plan includes unless the CONTEXT says it. Link every resort you name, e.g. [Name](/resorts/slug/). Max 170 words.]" }];
+  const where = here ? `\n\nThe user is reading the page of ${here.n} (${here.u}). If they say "it", "this resort" or "here", they mean ${here.n}.` : "";
+  const messages = [{ role: "system", content: SYSTEM + where + "\n\nCONTEXT (MaldivesScore data, " + KBV + "):\n" + context }, ...hist, { role: "user", content: q + "\n\n[Answer only with facts from the CONTEXT. No star ratings. Do not describe what a plan includes unless the CONTEXT says it. Link every resort you name, e.g. [Name](/resorts/slug/). Max 170 words.]" }];
   let answer = null, model = null;
   for (const m of MODELS) {
     try {

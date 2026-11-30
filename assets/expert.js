@@ -34,8 +34,11 @@ function cards(slugs) {
 
 // Answer without AI: built only from kb.json (used when the AI is unavailable).
 function local(q) {
+  const here = (location.pathname.match(/^\/resorts\/([a-z0-9-]+)\//) || [])[1];
   const ret = retrieve(KB, H.filter(m => m.role === "user").map(m => m.content).concat(q).join(" "), q);
   const es = /[ñ¿¡]|\b(mejor|quiero|para|niños|ninos|cuando|donde|qué|que)\b/i.test(q);
+  const hr = here && KB.resorts.find(r => r.slug === here);
+  if (hr && !/\b(alternative|instead|similar|other|otro|alternativa)/i.test(q)) ret.resorts = [hr, ...ret.resorts.filter(r => r !== hr)];
   const top = ret.resorts.slice(0, 3);
   let t = (es ? "Esto es lo que encuentro en nuestros datos:\n" : "Here is what our data says:\n") +
     top.map(r => `- [${r.n}](${r.u}) — ${r.sc}/100, ${r.at} Atoll, ${r.tr} ${r.m} min. ${r.why}`).join("\n");
@@ -57,7 +60,7 @@ function mount(root) {
     ev("expert_ask", { len: q.length });
     let res = null;
     try {
-      const [r] = await Promise.all([fetch("/api/ask", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ q, h: H }) }), kb()]);
+      const [r] = await Promise.all([fetch("/api/ask", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ q, h: H, page: location.pathname }) }), kb()]);
       res = await r.json();
       if (r.status === 429) res = { answer: res.error, picks: [] };
     } catch (e) { res = null; }
