@@ -18,8 +18,12 @@ def aff(r, where="card"):
 def photo(r, i=0):
     b = BK.get(r["slug"]); p = b and b["photos"]
     return p[i] if p and len(p) > i else None
+TVP = json.load(open("trivago.json")) if os.path.exists("trivago.json") else {}  # 30-nov: licensed fallback photo for resorts not on Booking.com
 def img(r, i=0, cls="ph", eager=False):
     p = photo(r, i)
+    if not p and i == 0 and r["slug"] in TVP:
+        lz = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
+        return f'<img class="{cls}" src="{TVP[r["slug"]]["photo"]}" alt="{E(r["name"])}, Maldives — photo via trivago" width="400" height="267" {lz} decoding="async" referrerpolicy="no-referrer">'
     lz = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
     return f'<img class="{cls}" src="{p}" alt="{E(r["name"])}, Maldives — photo via Booking.com" width="500" height="334" {lz} decoding="async" referrerpolicy="no-referrer">' if p else ""
 SMALL = 20  # fewer Booking.com reviews than this = flagged as a small sample
@@ -637,6 +641,10 @@ def best_index():
 
 def gallery(r):
     b = BK.get(r["slug"])
+    if not b and r["slug"] in TVP:
+        t = TVP[r["slug"]]
+        return (f'<div class="panel gal-wrap" style="padding:0;overflow:hidden"><img src="{t["photo"]}" alt="{E(r["name"])}, Maldives — photo via trivago" width="400" height="267" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer" style="width:100%;height:360px;object-fit:cover;display:block">'
+                f'<span class="credit">Photo: trivago</span><a class="bkscore" href="{aff(r, "score")}" rel="nofollow sponsored noopener" target="_blank"><b>{t["score"]:.1f}</b><span>trivago guest rating<br>{t["reviews"]:,} reviews</span></a></div>')
     if not b:
         return (f'<div class="panel gal-wrap nobk" style="padding:0;overflow:hidden"><div style="height:280px">{art(r["slug"], True, 280)}</div>'
                 f'<div class="nobkn"><b>Illustration, not a photo.</b> {E(r["name"])} is not listed on Booking.com, so we have no licensed photos to show — we never borrow photos from elsewhere. '
@@ -1938,7 +1946,13 @@ def build():
     open(f"{OUT}/assets/search.{IDXH}.json", "w").write(sidx)  # Batch 17: content-hashed copy, safe under the 1-year immutable cache
     open(f"{OUT}/assets/photos.json", "w").write(json.dumps({r["slug"]: dict(n=r["name"], p=BK[r["slug"]]["photos"], a=aff(r, "card-lightbox"), s=r["score"], g=bkd(r)["score"] if bkd(r) else None, c=BK[r["slug"]].get("reviews")) for r in RESORTS if photo(r, 0)}, separators=(",", ":")))
     open(f"{OUT}/assets/atolls.json", "w").write(json.dumps(amap_data(), separators=(",", ":")))
-    for r in RESORTS: write(f"/resorts/{r['slug']}/", detail(r))
+    import hotelpages, sys
+    for r in RESORTS:
+        tabs = '<nav class="rtabs" aria-label="' + E(r["name"]) + ' pages"><a href="/resorts/' + r["slug"] + '/" aria-current=page>Overview</a>' + "".join(f'<a href="/resorts/{r["slug"]}/{s_}/">{e_} {l_}</a>' for s_, l_, e_ in hotelpages.PAGES) + '</nav>'
+        page = detail(r)
+        page = page.replace('<div class="wrap"><div class="dgrid">', '<div class="wrap">' + tabs + '<div class="dgrid">', 1)
+        write(f"/resorts/{r['slug']}/", page)
+    SUBURLS = hotelpages.build_all(sys.modules[__name__])
     for b in BESTS: write(f"/best/{b['slug']}/", best_page(b))
     write("/best/", best_index())
     write("/compare/", compare())
@@ -1958,7 +1972,7 @@ def build():
     write("/updates/", updates_page()); write("/corrections/", corrections_page()); write("/editorial-standards/", editorial_page())  # Batch 18
     write("404.html", notfound())
     write("/search/", search_page())
-    urls = ["/", "/best/", "/compare/", "/blog/", "/methodology/", "/about/", "/accessibility/", "/updates/", "/corrections/", "/editorial-standards/", "/atolls/", "/vs/", "/when-to-go/"] + [murl(i) for i in range(12)] + [f"/atolls/{aslug(a)}/" for a in ATOLLS] + [f"/vs/{k}/" for k in pairs] + [f"/resorts/{r['slug']}/" for r in RESORTS] + [f"/best/{b['slug']}/" for b in BESTS] + [f"/blog/{p['slug']}/" for p in POSTS]
+    urls = ["/", "/best/", "/compare/", "/blog/", "/methodology/", "/about/", "/accessibility/", "/updates/", "/corrections/", "/editorial-standards/", "/atolls/", "/vs/", "/when-to-go/"] + [murl(i) for i in range(12)] + [f"/atolls/{aslug(a)}/" for a in ATOLLS] + [f"/vs/{k}/" for k in pairs] + [f"/resorts/{r['slug']}/" for r in RESORTS] + [f"/best/{b['slug']}/" for b in BESTS] + [f"/blog/{p['slug']}/" for p in POSTS] + SUBURLS
     def imgs_for(u):
         ma = re.match(r"^/atolls/([^/]+)/$", u); mb = re.match(r"^/best/([^/]+)/$", u)
         grp = [r for r in RESORTS if aslug(r["atoll"]) == ma.group(1)] if ma else (best_list(BESTS_BY[mb.group(1)])[:5] if mb and mb.group(1) in BESTS_BY else [])

@@ -1,0 +1,58 @@
+{
+ "joali-maldives": {
+  "photo": "https://imgcy.trivago.com/c_fill,d_dummy.jpeg,e_sharpen:60,f_auto,h_267,q_40,w_400/hotelier-images/51/b8/9fa93f824d589093b07f8867fbdeb91b1bcb63cb19f9ec035c94c59c189a",
+  "score": 9.6,
+  "reviews": 939,
+  "lat": 5.60792,
+  "lng": 72.952698
+ },
+ "velaa-private-island": {
+  "photo": "https://imgcy.trivago.com/c_fill,d_dummy.jpeg,e_sharpen:60,f_auto,h_267,q_40,w_400/partner-images/bd/33/a0055060ee6504700b3a78d698c0688ab2b4f71508434b066a4b6ef800e9",
+  "score": 9.3,
+  "reviews": 11,
+  "lat": 5.83137,
+  "lng": 73.209457
+ },
+ "one-and-only-reethi-rah": {
+  "photo": "https://imgcy.trivago.com/c_fill,d_dummy.jpeg,e_sharpen:60,f_auto,h_267,q_40,w_400/partner-images/a5/f2/d907319f74b19d68919c26586907b74b86218030281163c85fc3ebf704bd",
+  "score": 9.5,
+  "reviews": 2575,
+  "lat": 4.52051,
+  "lng": 73.366928
+ },
+ "raffles-meradhoo": {
+  "photo": "https://imgcy.trivago.com/c_fill,d_dummy.jpeg,e_sharpen:60,f_auto,h_267,q_40,w_400/hotelier-images/f5/ba/614b8c45c6d7f4bd051e7263a0f8aaf5cdef9ce90965a7160f7b6d39acff",
+  "score": 9.7,
+  "reviews": 1743,
+  "lat": 0.57833,
+  "lng": 73.094658
+ },
+ "kudadoo-private-island": {
+  "photo": "https://imgcy.trivago.com/c_fill,d_dummy.jpeg,e_sharpen:60,f_auto,h_267,q_40,w_400/partner-images/6b/01/03438f787a28228d1a455b4eb6590f13d0098c3c0fa8a2a2140ec206e4b3",
+  "score": 9.8,
+  "reviews": 460,
+  "lat": 5.50258,
+  "lng": 73.433609
+ },
+ "kuramathi": {
+  "photo": "https://imgcy.trivago.com/c_fill,d_dummy.jpeg,e_sharpen:60,f_auto,h_267,q_40,w_400/partner-images/54/83/370e9c4f29a7a83ed23fd5e2973fe08ebb6bbe6de872d49cc29aba559207",
+  "score": 9.4,
+  "reviews": 11359,
+  "lat": 4.25936,
+  "lng": 72.984688
+ },
+ "bandos-maldives": {
+  "photo": "https://imgcy.trivago.com/c_fill,d_dummy.jpeg,e_sharpen:60,f_auto,h_267,q_40,w_400/partner-images/19/10/daebbd04dba4b4f01a06dc281e5c251a458da1574cc89e3394adba3fd838",
+  "score": 9.0,
+  "reviews": 12437,
+  "lat": 4.26951,
+  "lng": 73.490936
+ },
+ "centara-grand-island": {
+  "photo": "https://imgcy.trivago.com/c_fill,d_dummy.jpeg,e_sharpen:60,f_auto,h_267,q_40,w_400/hotelier-images/cf/f0/85e443a5104552664ca3ff47607d26967142c0387ff979adbffccde18398",
+  "score": 9.5,
+  "reviews": 7676,
+  "lat": 3.59356,
+  "lng": 72.88356
+ }
+}
