@@ -1,3 +1,13 @@
+/* Self-hosted fonts (OFL, @fontsource) — 30-nov, no Google Fonts request */
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/inter-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Fraunces;font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/fraunces-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Fraunces;font-style:italic;font-weight:500;font-display:swap;src:url(/assets/fonts/fraunces-latin-500-italic.woff2) format('woff2')}
+@font-face{font-family:Fraunces;font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/fraunces-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Fraunces;font-style:italic;font-weight:700;font-display:swap;src:url(/assets/fonts/fraunces-latin-700-italic.woff2) format('woff2')}
 :root{--navy:#062a3d;--deep:#0a3d56;--lagoon:#17c3b2;--lagoon2:#9be7df;--lagoon-t:#087568;--sand:#f7f2ea;--ink:#13232d;--muted:#5d707b;--coral:#ff6b5a;--gold:#f4b942;--card:#fff;--line:#e6ded1;--r:18px;--shadow:0 10px 30px -12px rgba(6,42,61,.25)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--sand);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
@@ -832,3 +842,5 @@ tr.tfhit th,tr.tfhit td{background:#e9faf7!important}
 .xbot a.btn,.xcard a.btn{color:#fff}
 @media(min-width:821px){.nav nav a{white-space:nowrap}.nav nav{gap:14px}}
 @media(min-width:821px) and (max-width:1180px){.nav nav{gap:10px;font-size:13.5px}.nav nav a[href="/methodology/"]{display:none}.nsrch span{display:none}}
+.xshare{margin:8px 0 0}.xcopy{background:none;border:0;color:#0a7d72;font:600 13px Inter,sans-serif;cursor:pointer;padding:0}.xmic{border:1px solid #cfdde2;background:#fff;border-radius:14px;width:48px;height:52px;font-size:20px;cursor:pointer}.xmic.on{background:#ffe2e2;border-color:#f08}
+.nav .btn,.nsrch{white-space:nowrap}.nsrch kbd,.nsrch small{display:none}

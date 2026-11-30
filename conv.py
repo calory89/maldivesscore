@@ -100,7 +100,7 @@ $('#slprint').onclick=()=>print();$('#slclear').onclick=()=>{if(confirm('Remove 
 $('#slimp').onclick=()=>{f=[...new Set([...f,...shared])];save();location.href='/shortlist/'};
 draw()})();</script>'''.replace("__D__", json.dumps(data, separators=(",", ":")))
     top = "".join(mini(r, "shortlist-empty") for r in RESORTS[:6])
-    return head("Your Maldives shortlist | MaldivesScore", "The Maldives resorts you saved — compare them, share the list and check live prices for your dates.", "/shortlist/", '<meta name="robots" content="noindex">') + f'''
+    return head("Your Maldives shortlist | MaldivesScore", "The Maldives resorts you saved — compare them, share the list and check live prices for your dates.", "/shortlist/", robots="noindex,follow") + f'''
 <section class="dhero{phx(3)}"><div class="wrap"><div class="crumbs"><a href="/">Home</a> / Shortlist</div><h1 style="font-size:clamp(34px,5vw,56px);margin:10px 0">♥ <span id="slh">Your shortlist</span></h1><p style="opacity:.88;max-width:680px;font-size:18px">Tap ♥ on any resort to save it here. Your list stays on this device — share it with a link, compare it, or check prices for your dates.</p></div></section>
 <section style="padding-top:30px"><div class="wrap"><div class="sltools" id="sltools" hidden><a class="btn btn-primary" id="slcmp" href="/compare/">Compare</a><button type="button" class="btn btn-ghost" id="slshare">🔗 Share this list</button><button type="button" class="btn btn-ghost" id="slprint">🖨️ Print</button><button type="button" class="btn btn-ghost" id="slimp" hidden>♥ Save these to my shortlist</button><button type="button" class="btn btn-ghost" id="slclear">Clear</button></div>
 {avail(None, "shortlist-dates", "Set your dates once — every Check prices button uses them")}

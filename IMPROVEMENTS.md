@@ -610,3 +610,14 @@ Other page types:
 11. The /expert/ page has WebApplication + FAQ schema and a crawlable "what it knows" section.
 12. Nav and footer link to the Expert. The nav no longer wraps at 900–1366 px.
 13. ROADMAP.md: the 100-gap list (sections A–H), ranked, which drives batches 19–30.
+
+## Batch 19 (30-nov, evening): roadmap items 2, 3, 5, 10, 61, 65, 78, 82, 84, 88, 89
+1. Sitemap index plus 7 sitemaps by type (pages, rankings, guides, atolls, comparisons, months, resorts). The lastmod date only changes when a page's content changes (`lastmod.json`).
+2. `indexnow.py` pings Bing, Yandex and IndexNow with only the URLs that changed.
+3. Build guard `check_seo()`: unique titles and descriptions, canonical = own URL, no duplicate robots tags, no orphan pages. It already caught two robots tags on /search/ and /shortlist/ and one on 404, all fixed.
+4. Self-hosted fonts: Inter and Fraunces under the OFL licence. No more Google Fonts request (faster LCP, no third-party call).
+5. Organization schema on the home page (logo, publishing principles, corrections policy).
+6. Resort titles carry the search intent: "X Review 2026: Villas, Food, Reef & Transfer (score)".
+7. Maldives Expert: a "Share this answer" link (/expert/?q=), voice input (mic button), and the retrieve.js import is versioned (assets have a 1-year immutable cache). Permissions-Policy now allows the microphone on our own origin.
+8. The 404 page links to the Maldives Expert.
+9. Nav buttons no longer wrap at 1366 px.

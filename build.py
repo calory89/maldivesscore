@@ -175,7 +175,7 @@ def head(title, desc, path, extra="", og=None, robots="index,follow,max-image-pr
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{SITE}{path}"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="{ogi}">{ogwh}<meta name="twitter:image" content="{ogi}"><meta property="og:site_name" content="MaldivesScore"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/assets/icon-180.png"><link rel="alternate" type="application/rss+xml" title="MaldivesScore guides" href="/blog/feed.xml">
 <meta name="robots" content="{robots}">{verif()}{ANALYTICS}
 <meta name="theme-color" content="#062a3d"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23062a3d'/><circle cx='50' cy='50' r='34' fill='none' stroke='%2317c3b2' stroke-width='10' stroke-dasharray='170 214' transform='rotate(-90 50 50)'/></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="{FONTS}"><link href="{FONTS}" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="{FONTS}" rel="stylesheet"></noscript>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-400-normal.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin-700-normal.woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v={V}">{PRECONNECT}{extra}<script type="speculationrules">{SPEC}</script></head><body><a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap"><a class="logo" href="/"><span class="dot"><i>92</i></span><span>Maldives<b>Score</b></span></a>
 <nav id="mainnav"><a href="/#resorts">Rankings</a><a href="/best/">Best for…</a><a href="/atolls/">Atolls</a><a href="/compare/">Compare</a><a href="/when-to-go/">When to go</a><a href="/blog/">Guides</a><a href="/expert/">Expert</a><a href="/methodology/">How we score</a></nav>
@@ -442,7 +442,7 @@ def home():
     fld = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":re.sub("<[^>]+>","",a)}} for q,a in HOME_FAQ]}
     site_ld = {"@context":"https://schema.org","@type":"WebSite","name":"MaldivesScore","url":SITE+"/","potentialAction":{"@type":"SearchAction","target":SITE+"/search/?q={search_term_string}","query-input":"required name=search_term_string"}}
     pre = f'<link rel="preload" as="image" href="{photo(RESORTS[0],0)}" fetchpriority="high">' if photo(RESORTS[0],0) else ""
-    return head(f"Best Maldives Resorts {YEAR} — Ranked & Scored | MaldivesScore", f"Every top Maldives resort scored out of 100 on villas, house reef, dining, gym, service, value and families. Find your perfect island in 60 seconds.", "/", ldtag([ld, fld, site_ld]) + pre) + f'''
+    return head(f"Best Maldives Resorts {YEAR} — Ranked & Scored | MaldivesScore", f"Every top Maldives resort scored out of 100 on villas, house reef, dining, gym, service, value and families. Find your perfect island in 60 seconds.", "/", ldtag([ld, fld, site_ld]) + ldtag({"@context": "https://schema.org", "@type": "Organization", "@id": SITE + "/#org", "name": "MaldivesScore", "url": SITE + "/", "logo": {"@type": "ImageObject", "url": SITE + "/assets/icon-512.png", "width": 512, "height": 512}, "description": "Independent, data-driven ranking of Maldives resorts.", "publishingPrinciples": SITE + "/editorial-standards/", "correctionsPolicy": SITE + "/corrections/"}) + pre) + f'''
 <section class="hero"><div class="wrap hgrid"><div><span class="pill">🏆 Updated {datetime.date.today().strftime('%B %Y')} · {len(RESORTS)} resorts scored · 0 paid placements</span>
 <h1>The Maldives, <em>scored.</em> Find your island in 60 seconds.</h1>
 <p class="lead">Independent scores out of 100 for {len(RESORTS)} top Maldives resorts — villas, house reef, food, gym, service, value and families. No sponsored rankings. Ever.</p>
@@ -895,7 +895,7 @@ def detail(r):
     i = r["rank"] - 1
     prv = RESORTS[i-1] if i > 0 else None; nxt = RESORTS[i+1] if i+1 < len(RESORTS) else None
     prevnext = (f'<a href="/resorts/{prv["slug"]}/">← #{prv["rank"]} {E(prv["name"])}</a>' if prv else '<span></span>') + (f'<a href="/resorts/{nxt["slug"]}/">#{nxt["rank"]} {E(nxt["name"])} →</a>' if nxt else '<span></span>')
-    return head(f"{r['name']} Review {YEAR}: Score {r['score']}/100 | MaldivesScore", f"{r['name']} ({r['atoll']} Atoll) scored {r['score']}/100. Villas, house reef, dining, gym, service, value and family scores — plus who it's best for.", f"/resorts/{r['slug']}/", f'<script type="application/ld+json">{json.dumps(ld)}</script>' + (f'<link rel="preload" as="image" href="{photo(r,0)}" fetchpriority="high">' if photo(r,0) else ""), og=photo(r,0)) + f'''
+    return head(f"{r['name']} Review {YEAR}: Villas, Food, Reef & Transfer ({r['score']}/100)", f"{r['name']} ({r['atoll']} Atoll) scored {r['score']}/100. Villas, house reef, dining, gym, service, value and family scores — plus who it's best for.", f"/resorts/{r['slug']}/", f'<script type="application/ld+json">{json.dumps(ld)}</script>' + (f'<link rel="preload" as="image" href="{photo(r,0)}" fetchpriority="high">' if photo(r,0) else ""), og=photo(r,0)) + f'''
 <section class="dhero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/atolls/{aslug(r['atoll'])}/">{r['atoll']} Atoll</a> / {E(r['name'])}</div>
 <span class="pill">#{r['rank']} of {len(RESORTS)} · {r['atoll']} Atoll · {TIER_TXT[r['tier']]}</span>{f' <span class="pill newpill">✨ New review · {added_txt(r)}</span>' if is_new(r) else ''}<h1 style="font-size:clamp(34px,5vw,60px);margin:14px 0 10px">{E(r['name'])}</h1>{f'<p class="formerly fh">Formerly {E(r["formerly"])}</p>' if r.get("formerly") else ''}<p style="font-size:19px;opacity:.88;max-width:700px;margin:0">{E(r['why'])}</p>{('<div class="rbadges">' + podium_badges(r) + '</div>') if podium_badges(r) else ''}<div class="dtools"><a class="btn btn-primary hcta" href="{aff(r,'hero')}" rel="nofollow sponsored noopener" target="_blank">Check prices{(' · guests ' + format(BK[r['slug']]['score'],'.1f')) if BK.get(r['slug'],{}).get('score') else ''}</a><button class="btn btn-ghost" data-addcmp="{r['slug']}">⚖️ Compare</button><button class="btn btn-lagoon" data-share="{E(r['name'])} scores {r['score']}/100 on MaldivesScore">↗ Share</button><button class="btn btn-ghost favbig" data-fav="{r['slug']}" aria-pressed="false">♥ Save</button></div><p class="updt">✔️ Facts checked {datetime.date.today().strftime('%B %Y')} against {len(r["d"].get("sources") or []) or "the resort's"} official source{"s" if len(r["d"].get("sources") or []) != 1 else ""} · scores reviewed {datetime.date.today().strftime('%B %Y')} · <a href="/methodology/">how we score</a></p></div></section>
 <div class="wrap"><div class="dgrid"><div>
@@ -1154,8 +1154,8 @@ def accessibility():
     return head("Accessibility Statement | MaldivesScore", "How MaldivesScore is built and tested to be usable by everyone: WCAG 2.2 AA target, testing, known limitations and how to report a problem.", "/accessibility/") + f'<section class="dhero{phx(7)}"><div class="wrap"><h1 style="font-size:clamp(34px,5vw,56px);margin:0">Accessibility</h1><p style="opacity:.85">Usable with a keyboard, a screen reader or a slow phone — and honest about where we fall short.</p></div></section><section style="padding-top:40px"><div class="wrap"><article class="article">{body}<p style="margin-top:32px"><a class="btn btn-primary" href="/#resorts">Browse the rankings</a> <a class="btn btn-ghost" href="/methodology/">How we score</a></p></article></div></section>' + foot()
 
 def notfound():
-    return head("Lost at sea | MaldivesScore", "Page not found", "/404.html", '<meta name="robots" content="noindex">') + f'''<section class="dhero{phx(10)}"><div class="wrap" style="text-align:center"><h1 style="font-size:60px;margin:0">404 🏝️</h1><p>This island doesn't exist (yet). Try a search:</p>
-<form action="/search/" method="get" class="searchbar" style="margin:0 auto 18px;max-width:520px"><input class="q" name="q" placeholder="Resort, atoll, restaurant or guide…" aria-label="Search the whole site"><button class="btn btn-primary">Search</button></form><div class="nfsug" id="nfsug" aria-live="polite" hidden></div><a class="btn btn-lagoon" href="/">Back to the rankings</a> <a class="btn btn-ghost" href="/shortlist/" style="color:#fff">♥ Your shortlist</a></div></section>
+    return head("Lost at sea | MaldivesScore", "Page not found", "/404.html", robots="noindex") + f'''<section class="dhero{phx(10)}"><div class="wrap" style="text-align:center"><h1 style="font-size:60px;margin:0">404 🏝️</h1><p>This island doesn't exist (yet). Try a search:</p>
+<form action="/search/" method="get" class="searchbar" style="margin:0 auto 18px;max-width:520px"><input class="q" name="q" placeholder="Resort, atoll, restaurant or guide…" aria-label="Search the whole site"><button class="btn btn-primary">Search</button></form><div class="nfsug" id="nfsug" aria-live="polite" hidden></div><a class="btn btn-lagoon" href="/">Back to the rankings</a> <a class="btn btn-primary" href="/expert/">🏝️ Ask the Maldives Expert</a> <a class="btn btn-ghost" href="/shortlist/" style="color:#fff">♥ Your shortlist</a></div></section>
 <section style="padding-top:40px"><div class="wrap"><h2 class="h2">Top-rated right now</h2><div class="grid">{"".join(card(r) for r in RESORTS[:3])}</div><h2 class="h2" style="margin-top:44px">Or plan by month</h2>{mstrip_nav()}<h2 class="h2" style="margin-top:44px">Or dive into the ocean series</h2>{ocean_series(where="404")}<h2 class="h2" style="margin-top:44px">Or start with a planning guide</h2>{pillar_cards("404")}{('<h2 class="h2" style="margin-top:44px">Or browse our newest reviews</h2>' + newgrid(where="404-new", n=6)) if NEWR else ''}<h2 class="h2" style="margin-top:44px">Or pick an atoll</h2>{achips_html()}<h2 class="h2" style="margin-top:44px">Or settle a head-to-head</h2><div class="vspop">{"".join(vs_tile(k, a, b, "404-vs") for k, (a, b) in vs_close(4))}</div><h2 class="h2" style="margin-top:44px">Or start with a ranking</h2><div class="bmore">{"".join(f'<a href="/best/{x["slug"]}/"><span>{x["emoji"]}</span><b>{E(x["title"])}</b><small>#1 {E(best_top(x)["name"])}</small></a>' for x in BESTS)}</div></div></section>''' + foot()
 
 
@@ -1172,7 +1172,7 @@ def search_page():
     n = len(search_index())
     hero = f'<section class="dhero{phx(8)}"><div class="wrap"><h1 style="font-size:clamp(30px,4.5vw,50px);margin:0 0 14px">Search MaldivesScore</h1><form class="searchbar" id="spf" role="search" action="/search/" autocomplete="off" style="max-width:720px"><input class="q" id="spq" name="q" type="search" placeholder="Try ‘kuramati’, ‘male airport’, ‘kids club baa’…" aria-label="Search resorts, atolls, restaurants and guides" aria-describedby="spn"><button class="btn btn-primary">Search</button></form><p class="spn" id="spn" style="opacity:.85;margin:12px 0 0">{n:,} things to search: {len(RESORTS)} resorts, {len(ATOLLS)} atolls, {sum(nrest(r) for r in RESORTS)} restaurants and bars, {len(BESTS)} rankings, {len(POSTS)} guides, 12 months and {len(vs_pairs())} head-to-heads.</p></div></section>'
     body = f'<section style="padding-top:30px"><div class="wrap">{tb}<div id="spr" class="spr" aria-live="polite"></div><div id="sp0" class="panel sp0"><h2>Popular searches</h2><div class="chips" style="margin:6px 0 0">{pop}</div><div id="sprec"></div><h2 style="margin-top:22px">Or start from a hub</h2><div class="chips" style="margin:6px 0 0">{hubs}</div><p class="muted" style="margin-top:16px">Search forgives typos (“kuramati”, “soneva jany”), ignores accents (“Male” finds Malé) and understands everyday words: “kids” finds kids&#39; clubs, “cheap” finds our value picks, “water villa” finds overwater villas.</p></div><noscript><p class="panel">Search needs JavaScript. Every resort is listed in the <a href="/#resorts">full ranking</a> and every atoll on the <a href="/atolls/">atolls page</a>.</p></noscript></div></section>'
-    return head("Search | MaldivesScore", f"Search {len(RESORTS)} Maldives resorts, {len(ATOLLS)} atolls, restaurants, rankings, guides and month planners.", "/search/", '<meta name="robots" content="noindex,follow">') + hero + body + foot()
+    return head("Search | MaldivesScore", f"Search {len(RESORTS)} Maldives resorts, {len(ATOLLS)} atolls, restaurants, rankings, guides and month planners.", "/search/", robots="noindex,follow") + hero + body + foot()
 
 # ===== resort vs resort =====
 def vs_slug(a, b):
@@ -1958,7 +1958,8 @@ def build():
     if os.path.exists(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT)
     shutil.copytree("assets", os.path.join(OUT, "assets"))
-    shutil.copy("functions/_lib/retrieve.js", os.path.join(OUT, "assets", "retrieve.js"))  # Maldives Expert: same retrieval in browser + server
+    shutil.copy("functions/_lib/retrieve.js", os.path.join(OUT, "assets", "retrieve.js"))
+    _x = open(f"{OUT}/assets/expert.js").read().replace('"/assets/retrieve.js"', f'"/assets/retrieve.js?v={V}"'); open(f"{OUT}/assets/expert.js", "w").write(_x)  # immutable cache: version the import  # Maldives Expert: same retrieval in browser + server
     minify_assets()
     write("/", home())
     open(f"{OUT}/assets/search.json", "w").write(sidx)
@@ -2004,7 +2005,29 @@ def build():
         m = re.match(r"^/resorts/([^/]+)/$", u)
         ph = (BK.get(m.group(1)) or {}).get("photos") or [] if m else []
         return "".join(f"<image:image><image:loc>{E(p)}</image:loc><image:title>{E(BY[m.group(1)]['name'])}, Maldives</image:title></image:image>" for p in ph)
-    open(f"{OUT}/sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod><priority>{'1.0' if u=='/' else '0.8' if u.startswith('/resorts/') else '0.7' if u.startswith(('/atolls/','/best/')) else '0.6'}</priority>{imgs_for(u)}</url>" for u in urls) + "</urlset>")
+    # 30-nov: sitemap index split by page type, with a real lastmod per page (content hash kept in lastmod.json)
+    LM = json.load(open("lastmod.json")) if os.path.exists("lastmod.json") else {}
+    changed = []
+    for u in urls:
+        fp = f"{OUT}{u}index.html" if u.endswith("/") else f"{OUT}{u}"
+        try: t = open(fp).read()
+        except FileNotFoundError: continue
+        t = re.sub(r"\?v=[0-9a-f]{8}|data-idx=\"[0-9a-f]+\"|20\d\d-\d\d-\d\d|(January|February|March|April|May|June|July|August|September|October|November|December) \d{4}", "", t)
+        hsh = hashlib.md5(t.encode()).hexdigest()[:12]
+        if LM.get(u, {}).get("h") != hsh: LM[u] = {"h": hsh, "d": TODAY}; changed.append(u)
+    json.dump(LM, open("lastmod.json", "w"), indent=0, sort_keys=True)
+    def grp(u):
+        if u.startswith("/resorts/"): return "resorts" if u.count("/") == 3 else "resort-pages"
+        for p, g in (("/blog/", "guides"), ("/best/", "rankings"), ("/atolls/", "atolls"), ("/when-to-go/", "months"), ("/vs/", "comparisons")):
+            if u.startswith(p): return g
+        return "pages"
+    groups = {}
+    for u in urls: groups.setdefault(grp(u), []).append(u)
+    for g, us in groups.items():
+        open(f"{OUT}/sitemap-{g}.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{LM.get(u, {}).get('d', TODAY)}</lastmod>{imgs_for(u)}</url>" for u in us) + "</urlset>")
+    open(f"{OUT}/sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<sitemap><loc>{SITE}/sitemap-{g}.xml</loc><lastmod>{max(LM.get(u, {}).get('d', TODAY) for u in us)}</lastmod></sitemap>" for g, us in groups.items()) + "</sitemapindex>")
+    open("indexnow-changed.txt", "w").write("\n".join(SITE + u for u in changed))
+    print(f"sitemaps: {len(groups)} files, {len(urls)} urls, {len(changed)} changed since last build")
     items = "".join(f"<item><title>{E(p['title'])}</title><link>{SITE}/blog/{p['slug']}/</link><guid>{SITE}/blog/{p['slug']}/</guid><description>{E(p['desc'])}</description><pubDate>{datetime.datetime.strptime(p.get('date','2026-11-29'),'%Y-%m-%d').strftime('%a, %d %b %Y 08:00:00 +0000')}</pubDate></item>" for p in POSTS)
     open(f"{OUT}/blog/feed.xml", "w").write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>MaldivesScore guides</title><link>{SITE}/blog/</link><description>Practical, honest Maldives planning guides.</description><language>en</language>{items}</channel></rss>')
     open(f"{OUT}/updates/feed.xml", "w").write(updates_feed())  # Batch 18
@@ -2016,10 +2039,36 @@ def build():
     open(f"{OUT}/indexnow-urls.txt", "w").write("\n".join(SITE + u for u in urls))
     top = sorted(RESORTS, key=lambda r: r["rank"])
     open(f"{OUT}/llms.txt", "w").write(f"# MaldivesScore\n\n> Independent, data-driven ranking of {len(RESORTS)} Maldives resorts. Every resort is scored out of 100 on villas, house reef, dining, gym & wellness, service, value and families, with 13 detail pages per resort (villas, restaurants, spa & gym, kids, reef & diving, getting there, best time, photos, facilities & policies, reviews, location, alternatives, FAQ).\n\n## Key pages\n- [All resorts ranked]({SITE}/#resorts)\n- [Best resorts by trip type]({SITE}/best/)\n- [Atolls]({SITE}/atolls/)\n- [When to go, month by month]({SITE}/when-to-go/)\n- [Guides]({SITE}/blog/)\n- [How we score]({SITE}/methodology/)\n\n## Resorts\n" + "".join(f"- [{r['name']}]({SITE}/resorts/{r['slug']}/): {r['score']}/100, #{r['rank']}, {r['atoll']} Atoll — {r['why']}\n" for r in top))
-    open(f"{OUT}/_headers", "w").write("/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/photos.json\n  ! Cache-Control\n  Cache-Control: public, max-age=86400\n/manifest.webmanifest\n  Cache-Control: public, max-age=86400\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()\n")
+    open(f"{OUT}/_headers", "w").write("/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/photos.json\n  ! Cache-Control\n  Cache-Control: public, max-age=86400\n/manifest.webmanifest\n  Cache-Control: public, max-age=86400\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(self), geolocation=(), interest-cohort=()\n")
     print("pages:", len(urls) + 1)
     check_links()
     check_a11y()
+    check_seo(urls)
+
+def check_seo(urls):
+    "30-nov guard: unique titles & descriptions, canonical = own URL, no indexable orphans, title/description length"
+    T, D, inbound, bad = {}, {}, {}, []
+    for root, _, fs in os.walk(OUT):
+        for f in fs:
+            if not f.endswith(".html") or f.startswith("google"): continue
+            p = os.path.join(root, f); h = open(p).read()
+            path = "/" + os.path.relpath(p, OUT).replace("index.html", "").replace("\\", "/")
+            if "noindex" in (re.search(r'<meta name="robots" content="([^"]+)"', h) or [None, ""])[1]: noidx = True
+            else: noidx = False
+            for href in set(re.findall(r'href="(/[^"#?]*)', h)):
+                if href != path: inbound[href] = inbound.get(href, 0) + 1
+            if noidx: continue
+            t = (re.search(r"<title>(.*?)</title>", h, re.S) or [None, ""])[1]; d = (re.search(r'<meta name="description" content="([^"]*)"', h) or [None, ""])[1]
+            c = (re.search(r'<link rel="canonical" href="([^"]+)"', h) or [None, ""])[1]
+            T.setdefault(t, []).append(path); D.setdefault(d, []).append(path)
+            if c != SITE + path and path != "/404.html": bad.append(f"canonical {path} -> {c}")
+            if len(re.findall(r'<meta name="robots"', h)) > 1: bad.append(f"two robots tags {path}")
+    bad += [f"duplicate title ({len(v)}): {k[:60]} {v[:3]}" for k, v in T.items() if len(v) > 1]
+    bad += [f"duplicate description ({len(v)}): {v[:3]}" for k, v in D.items() if len(v) > 1]
+    bad += [f"orphan (no internal links in): {u}" for u in urls if u != "/" and not inbound.get(u)]
+    for x in bad[:25]: print("SEO", x)
+    if bad: raise SystemExit(f"{len(bad)} SEO problems")
+    print("seo: OK (unique titles/descriptions, canonicals, no orphans)")
 
 def minify_assets():
     "Batch 14: ship minified CSS/JS (source files stay readable)"

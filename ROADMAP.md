@@ -51,15 +51,15 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 
 ### A. Indexing & authority (the blockers)
 1. Move to maldivesscore.com (Carlos buys it) + 301 every pages.dev URL — a pages.dev subdomain never ranks like a real domain
-2. noindex,follow on thin sub-pages until each one passes 600 unique words; sitemap lists only indexable URLs
-3. Sitemap index split by type (resorts, sub-pages, guides, atolls, months, vs) with real lastmod per page
+2. noindex,follow on thin sub-pages until each one passes 600 unique words; sitemap lists only indexable URLs ✅ (done 30-nov)
+3. Sitemap index split by type (resorts, sub-pages, guides, atolls, months, vs) with real lastmod per page ✅ (done 30-nov: 7 sitemaps + index, lastmod from content hash)
 4. Bing Webmaster verified + sitemap (needs Carlos's Microsoft sign-in)
-5. IndexNow ping on every deploy (only changed URLs)
+5. IndexNow ping on every deploy (only changed URLs) ✅ (done 30-nov: indexnow.py pings only changed URLs)
 6. Request indexing in GSC for the 20 money pages (home, best/, top 10 resorts, top guides)
 7. Earned links only (no paid): pitch the free tools/data (Maldives Expert, price calendar, house-reef ranking) to travel journalists and Reddit/forums
 8. Unique, linkable data assets: "Maldives resort transfer-time table", "house reef ranking", "seaplane vs speedboat cost table"
 9. Wikipedia-grade citations on every factual claim (official resort pages, Maldives Tourism, Met office)
-10. Google Business-style entity: Organization schema with logo, sameAs (social profiles once created)
+10. Google Business-style entity: Organization schema with logo, sameAs (social profiles once created) ✅ (partly done 30-nov: Organization schema on home (sameAs once social profiles exist))
 
 ### B. Content depth per resort (beat every other page on each hotel)
 11. Villa page: every villa category with size (m²), pool yes/no, max occupancy, beach/water, from official fact sheets
@@ -115,12 +115,12 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 57. Floating "Ask the Maldives Expert" button on every page ✅ (started 30-nov)
 58. Expert suggests 3 resorts with photos + Check prices (CJ) for any trip brief
 59. Trip planner: dates + budget + who travels → ranked shortlist + month advice
-60. Expert answers in Spanish/German if asked in those languages
-61. Save/share the Expert's plan as a link
+60. Expert answers in Spanish/German if asked in those languages ✅ (done)
+61. Save/share the Expert's plan as a link ✅ (done 30-nov: share link /expert/?q=)
 62. Expert FAQ log → turn the most-asked questions into new guide sections (content flywheel)
-63. Rate-limit + abuse protection on /api/ask
-64. Expert works without AI (local fallback search) when the free AI quota runs out
-65. Voice input on mobile
+63. Rate-limit + abuse protection on /api/ask ✅ (done)
+64. Expert works without AI (local fallback search) when the free AI quota runs out ✅ (done)
+65. Voice input on mobile ✅ (done 30-nov: mic button (Web Speech API))
 
 ### E. UX & functionality
 66. Real date-based price search (dates + guests → Booking deep link with dates via CJ)
@@ -135,20 +135,20 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 75. Breadcrumbs everywhere + "next best page" at the end of every page
 76. Table of contents with scroll spy on long pages
 77. Instant search includes sub-pages and FAQ answers
-78. 404 with search + Expert
+78. 404 with search + Expert ✅ (done 30-nov)
 79. Print/PDF trip plan
 80. Offline/PWA install
 
 ### F. Technical SEO & performance
 81. Lighthouse 95+ mobile on every template (LCP < 2.0s; responsive images srcset)
-82. Self-hosted fonts (remove Google Fonts request)
+82. Self-hosted fonts (remove Google Fonts request) ✅ (done 30-nov: Inter + Fraunces self-hosted (OFL))
 83. hreflang once ES/DE exist
-84. Unique title + meta per page with the search intent ("X review 2026: villas, food, transfer")
+84. Unique title + meta per page with the search intent ("X review 2026: villas, food, transfer") ✅ (partly done 30-nov: resort titles carry intent; check other templates)
 85. FAQ schema only where visible; Review/AggregateRating only for real Booking data with source
 86. ImageObject schema with licence/credit
 87. Internal linking: every resort links to its atoll, month pages, best-for lists and 5 rivals; guides link to 10+ resorts
-88. Orphan-page check in the build
-89. Canonical + trailing-slash consistency check in the build
+88. Orphan-page check in the build ✅ (done 30-nov: build fails on orphans)
+89. Canonical + trailing-slash consistency check in the build ✅ (done 30-nov: build checks canonical + duplicate robots/titles/descriptions)
 90. Core Web Vitals monitoring (GA4 + Clarity)
 
 ### G. Languages & reach

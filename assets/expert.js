@@ -68,12 +68,27 @@ function mount(root) {
     if (!res || !res.answer) res = local(q);
     H.push({ role: "user", content: q }, { role: "assistant", content: res.answer });
     while (H.length > 8) H.shift();
-    wait.innerHTML = md(res.answer) + cards(res.picks);
+    wait.innerHTML = md(res.answer) + cards(res.picks) + `<p class="xshare"><button type="button" class="xcopy" data-q="${esc(q)}">🔗 Share this answer</button></p>`;
     log.scrollTop = wait.offsetTop - 8;
   }
   form.addEventListener("submit", e => { e.preventDefault(); ask(ta.value); });
   ta.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask(ta.value); } });
-  root.addEventListener("click", e => { const c = e.target.closest(".xchip"); if (c) ask(c.textContent); });
+  root.addEventListener("click", e => {
+    const c = e.target.closest(".xchip"); if (c) return ask(c.textContent);
+    const s = e.target.closest(".xcopy");
+    if (s) { const u = location.origin + "/expert/?q=" + encodeURIComponent(s.dataset.q); (navigator.share ? navigator.share({ title: "Maldives Expert", url: u }).catch(() => {}) : navigator.clipboard.writeText(u).then(() => { s.textContent = "✓ Link copied"; })); ev("expert_share"); }
+  });
+  // Voice input (where the browser supports it)
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (SR) {
+    const mic = document.createElement("button"); mic.type = "button"; mic.className = "xmic"; mic.setAttribute("aria-label", "Ask by voice"); mic.textContent = "🎤";
+    form.insertBefore(mic, form.querySelector("button[type=submit]"));
+    mic.addEventListener("click", () => {
+      const rec = new SR(); rec.lang = navigator.language || "en-US"; rec.interimResults = false;
+      mic.classList.add("on"); rec.onresult = e => { ta.value = e.results[0][0].transcript; ask(ta.value); };
+      rec.onend = () => mic.classList.remove("on"); rec.onerror = () => mic.classList.remove("on"); rec.start(); ev("expert_voice");
+    });
+  }
   return { ask, ta };
 }
 
