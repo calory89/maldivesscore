@@ -75,12 +75,35 @@ def build(B):
          "Maldives house reef ranking", f"Every resort we score ranked by its house reef — the reef you can snorkel straight from the beach — with the facts each resort publishes.",
          body, "maldives-house-reef-ranking.csv", ["rank", "resort", "atoll", "reef_score_10", "maldivesscore", "house_reef", "dive_centre", "url"], rows)
 
+    # ---- price snapshot (Batch 21, ROADMAP 21/22) ----
+    import prices as PR
+    pr = [(r, PR.get(r["slug"])) for r in R]; pr = [x for x in pr if x[1]]
+    full = [(r, p) for r, p in pr if all(k in p for k, _ in PR.SEASONS)]
+    drops = sorted(((round(100 * (p["peak"] - p["low"]) / p["peak"]), r, p) for r, p in full if p["peak"] > 0), key=lambda t: -t[0])
+    med = lambda xs: sorted(xs)[len(xs) // 2] if xs else 0
+    rows = []; trs = ""
+    for r, p in sorted(pr, key=lambda x: min(x[1].values())):
+        d = round(100 * (p["peak"] - p["low"]) / p["peak"]) if "peak" in p and "low" in p else ""
+        rows.append([r["name"], r["atoll"]] + [p.get(k, "") for k, _ in PR.SEASONS] + [d, r["score"], PR.META.get("captured", ""), f"{B.SITE}/resorts/{r['slug']}/best-time/"])
+        trs += f'<tr><th scope="row"><a href="/resorts/{r["slug"]}/best-time/">{E(r["name"])}</a></th><td>{E(r["atoll"])}</td>' + "".join(f'<td>{PR.usd(p[k]) if k in p else "—"}</td>' for k, _ in PR.SEASONS) + f'<td>{str(d) + "%" if d != "" else "—"}</td><td>{r["score"]}</td></tr>'
+    body = (f'<div class="panel"><h2>Key numbers</h2><ul class="ticks"><li><b>{len(pr)}</b> resorts priced on the same day ({PR.CAPTURED}) for the same three stays: peak {PR.stay("peak")}, shoulder {PR.stay("shoulder")} and low season {PR.stay("low")}.</li>'
+            + (f'<li>Across the <b>{len(full)}</b> resorts with all three prices, the median from-price was <b>{PR.usd(med([p["peak"] for _, p in full]))}</b> a night in February, <b>{PR.usd(med([p["shoulder"] for _, p in full]))}</b> in May and <b>{PR.usd(med([p["low"] for _, p in full]))}</b> in August.</li>' if full else "")
+            + (f'<li>Biggest seasonal drop: <a href="/resorts/{drops[0][1]["slug"]}/">{E(drops[0][1]["name"])}</a>, {drops[0][0]}% cheaper in August than in February.</li>' if drops else "")
+            + f'<li>Cheapest from-price in the table: <a href="/resorts/{min(pr, key=lambda x: min(x[1].values()))[0]["slug"]}/">{E(min(pr, key=lambda x: min(x[1].values()))[0]["name"])}</a>.</li></ul>'
+            f'<p>{E(PR.basis())} Taxes and service charges are as Booking.com returned them; check the final total before you book.</p></div>'
+            f'<div class="panel"><h2>Every resort, cheapest first</h2><div class="tscroll"><table class="cmptable"><thead><tr><th scope="col">Resort</th><th scope="col">Atoll</th><th scope="col">Peak (Feb)</th><th scope="col">Shoulder (May)</th><th scope="col">Low (Aug)</th><th scope="col">Peak→low</th><th scope="col">Score</th></tr></thead><tbody>{trs}</tbody></table></div></div>'
+            '<div class="panel"><h2>How to use it</h2><p>The same resort can cost half as much in the wet season. Read <a href="/blog/best-time-to-visit-maldives/">the best time to visit</a> and the <a href="/when-to-go/">month guides</a> before you pick dates, then compare live rates — this table is a dated snapshot, not a quote.</p></div>')
+    page("/data/price-seasonality/", "Maldives Resort Prices by Season: Dated Booking.com Snapshot (Open Data)", f"From-prices per night for {len(pr)} Maldives resorts in peak, shoulder and low season, captured on the same day from Booking.com. Free CSV (CC BY 4.0).",
+         "Maldives resort prices by season", f"What {len(pr)} resorts cost per night on the same day for a February, May and August stay — so you can see how much the season changes the price.",
+         body, "maldives-resort-prices-by-season.csv", ["resort", "atoll", "peak_feb_usd_night", "shoulder_may_usd_night", "low_aug_usd_night", "peak_to_low_drop_pct", "maldivesscore", "captured", "url"], rows)
+
     # ---- index ----
     body = ('<div class="panel"><h2>Datasets</h2><ul class="ticks">'
             f'<li><a href="/data/transfer-times/"><b>Resort transfer-time table</b></a> — {len(R)} resorts, transfer type, minutes, km from Malé airport, late-arrival rule. <a href="/data/maldives-resort-transfer-times.csv" download>CSV</a></li>'
             f'<li><a href="/data/house-reef-ranking/"><b>House reef ranking</b></a> — {len(R)} resorts ranked by reef score with official house-reef facts. <a href="/data/maldives-house-reef-ranking.csv" download>CSV</a></li>'
-            '</ul><p>All datasets are free to reuse under <b>CC BY 4.0</b>: credit “MaldivesScore” with a link. We never publish invented numbers; prices are not included because they change daily.</p></div>'
+            f'<li><a href="/data/price-seasonality/"><b>Resort prices by season</b></a> — {len(pr)} resorts, dated Booking.com from-prices for February, May and August. <a href="/data/maldives-resort-prices-by-season.csv" download>CSV</a></li>'
+            '</ul><p>All datasets are free to reuse under <b>CC BY 4.0</b>: credit “MaldivesScore” with a link. We never publish invented numbers; prices appear only as dated snapshots with their stay and capture dates.</p></div>'
             '<div class="panel"><h2>Ask the data</h2><p>The <a href="/expert/">Maldives Expert</a> answers questions from the same data, for free.</p></div>')
-    page("/data/", "Maldives Open Data: Resort Transfer Times & House Reef Ranking", "Free, citable Maldives resort datasets from MaldivesScore: transfer times and house reef ranking, with CSV downloads (CC BY 4.0).",
+    page("/data/", "Maldives Open Data: Transfer Times, House Reefs & Prices by Season", "Free, citable Maldives resort datasets from MaldivesScore: transfer times and house reef ranking, with CSV downloads (CC BY 4.0).",
          "Maldives open data", "Free tables built from our resort data — for travellers, journalists and anyone writing about the Maldives.", body)
     return out

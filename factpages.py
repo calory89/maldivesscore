@@ -244,3 +244,40 @@ def vs_rows(a, b):
             ("Restaurants & bars", str(len(fa.get("restaurants") or [])), str(len(fb.get("restaurants") or []))), ("Kids club", kc(fa), kc(fb)), ("Dive centre", dv(fa), dv(fb))]
     return (f'<div class="panel" id="official-vs"><h2>Official facts side by side</h2><div class="tscroll"><table class="cmptable"><thead><tr><th scope="col">Fact</th><th scope="col">{E(a["name"])}</th><th scope="col">{E(b["name"])}</th></tr></thead><tbody>'
             + "".join(f'<tr><th scope="row">{E(x)}</th><td>{E(y)}</td><td>{E(z)}</td></tr>' for x, y, z in rows) + f'</tbody></table></div><p class="muted fsrc">From each resort&#39;s website, checked {CHECKED}. Details: <a href="/resorts/{a["slug"]}/villas/">{E(a["name"])} villas</a> · <a href="/resorts/{b["slug"]}/villas/">{E(b["name"])} villas</a>.</p></div>')
+
+# ---------- couples / honeymoon (Batch 21, ROADMAP 19) ----------
+import re as _re
+_WATER = _re.compile(r"overwater|over the (lagoon|water|sea)|above the (lagoon|sea)|floating|underwater|undersea|lagoon", _re.I)
+_SAND = _re.compile(r"beach|sand|by the sea|seaside", _re.I)
+
+
+def couples(r):
+    """derived only from the official facts: villas with pools, venues by the water, adults-only rules, spa"""
+    f = get(r["slug"]); vs = f.get("villas") or []; rs = f.get("restaurants") or []
+    if not vs and not rs: return ""
+    n = E(r["name"]); li = []
+    one = [v for v in vs if v.get("private_pool") is True and v.get("bedrooms") in (1, "1", None) and isinstance(v.get("size_m2"), (int, float))]
+    ow = [v for v in one if (v.get("setting") or "").startswith(("overwater", "lagoon"))]
+    bc = [v for v in one if (v.get("setting") or "") in ("beach", "island")]
+    if ow:
+        b = max(ow, key=lambda v: v["size_m2"]); li.append(f'<li><b>Overwater with your own pool:</b> {len(ow)} one-bedroom categor{"y" if len(ow)==1 else "ies"}; the largest is {E(b["name"])} ({b["size_m2"]} m²).</li>')
+    if bc:
+        b = max(bc, key=lambda v: v["size_m2"]); li.append(f'<li><b>Beach villa with a pool:</b> {E(b["name"])} ({b["size_m2"]} m²) gives the most room on the sand for two.</li>')
+    wv = [x for x in rs if _WATER.search((x.get("setting") or "") + " " + (x.get("description") or ""))]
+    sv = [x for x in rs if x not in wv and _SAND.search(x.get("setting") or "")]
+    if wv: li.append(f'<li><b>Dinner over the water:</b> {", ".join(E(x["name"]) for x in wv[:4])}.</li>')
+    if sv: li.append(f'<li><b>Toes-in-the-sand dining:</b> {", ".join(E(x["name"]) for x in sv[:4])}.</li>')
+    ad = [x for x in rs if x.get("adults_only") or "adult" in (x.get("dress_code") or "").lower()]
+    if ad: li.append(f'<li><b>Adults-only venues:</b> {", ".join(E(x["name"]) for x in ad)}.</li>')
+    inv = [x for x in rs if _re.search(r"in[- ]villa|private dining|destination dining", (x.get("setting") or "") + " " + x.get("name", "") + " " + (x.get("description") or ""), _re.I)]
+    if inv: li.append(f'<li><b>Private and in-villa dining:</b> {", ".join(E(x["name"]) for x in inv[:3])}.</li>')
+    sp = f.get("spa_gym") or {}
+    if sp.get("spa"): li.append(f'<li><b>Spa:</b> {E(_v(sp["spa"]))}.</li>')
+    if r.get("adults"): li.append("<li><b>Adults-only island:</b> no children staying.</li>")
+    else:
+        k = f.get("kids_club") or {}
+        if k.get("name"): li.append(f'<li><b>Families stay too:</b> the kids&#39; club ({E(k["name"])}) keeps children busy; ask for a villa away from the family zone if quiet matters.</li>')
+    if len(li) < 2: return ""
+    return (f'<div class="panel" id="couples"><h2>💑 {n} for couples and honeymooners</h2><p>What the official villa and dining lists offer two people:</p><ul class="ticks">{"".join(li)}</ul>'
+            f'<p class="muted">Honeymoon perks and set-up dinners change by offer — ask the resort when you book. Compare in our <a href="/blog/maldives-honeymoon-guide/">honeymoon guide</a> and <a href="/best/honeymoon/">best honeymoon resorts</a>.</p></div>')
+

@@ -71,7 +71,10 @@ def band_strip(lst, where, label):
 
 def cost_faq(r):
     vm = sorted(VALUE_MONTHS, key=lambda i: mrank(i)[r["slug"]])[:2]
-    return (f"How much does {r['name']} cost?", f"Prices change daily, so we don't quote them. {r['name']} is in our {TIER[r['tier']]} {TIER_TXT[r['tier']].lower()} band ({band_count(r['tier'])} of {len(RESORTS)} resorts we score) and gets {r['s']['value']}/10 for value. If a price is shown before tax, add a 10% service charge, 17% T-GST and a green tax of US$12 per guest per night. The cheapest months to check are usually {MONTHS[vm[0]][0]} and {MONTHS[vm[1]][0]}.")
+    import prices as _PR
+    _p = _PR.get(r["slug"])
+    _snap = (f"On {_PR.CAPTURED} Booking.com showed from " + ", ".join(f"{_PR.usd(_p[k])} a night for a {_PR.stay(k)} stay" for k, _ in _PR.SEASONS if k in _p) + " (2 adults, 3 nights; a snapshot, not a quote). ") if _p else "Prices change daily, so we don't quote them. "
+    return (f"How much does {r['name']} cost?", _snap + f"{r['name']} is in our {TIER[r['tier']]} {TIER_TXT[r['tier']].lower()} band ({band_count(r['tier'])} of {len(RESORTS)} resorts we score) and gets {r['s']['value']}/10 for value. If a price is shown before tax, add a 10% service charge, 17% T-GST and a green tax of US$12 per guest per night. The cheapest months to check are usually {MONTHS[vm[0]][0]} and {MONTHS[vm[1]][0]}.")
 def list_cost_faq(lst, what):
     cnt = {t: sum(1 for x in lst if x["tier"] == t) for t in (5, 4, 3)}
     mix = ", ".join(f"{cnt[t]} {TIER_TXT[t].lower()}" for t in (5, 4, 3) if cnt[t])

@@ -44,7 +44,7 @@ function terms(q) {
 }
 
 function blob(r) {
-  return norm([r.n, r.at, r.tags.join(" "), r.why, r.best, r.hl, r.gym, r.din, r.vil.join(" "), r.rest.join(" "), r.kc, r.reef, r.spa, r.pros.join(" "), r.tr, r.ai, r.of || "", r.ad ? "adults-only adults only" : "kids family", r.tier].join(" "));
+  return norm([r.n, r.at, r.tags.join(" "), r.why, r.best, r.hl, r.gym, r.din, r.vil.join(" "), r.rest.join(" "), r.kc, r.reef, r.spa, r.pros.join(" "), r.tr, r.ai, r.of || "", r.px || "", r.ad ? "adults-only adults only" : "kids family", r.tier].join(" "));
 }
 
 export function retrieve(kb, ctxQ, q) {

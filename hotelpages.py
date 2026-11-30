@@ -6,6 +6,7 @@ Usage from build.py: import hotelpages; hotelpages.build_all(sys.modules[__name_
 """
 import json, math, re, os
 import factpages as FP
+import prices as PR
 
 BD = json.load(open("booking_details.json")) if os.path.exists("booking_details.json") else {}
 TV = json.load(open("trivago.json")) if os.path.exists("trivago.json") else {}
@@ -154,7 +155,7 @@ def build_all(B):
         ai = B.AI_PLANS.get(r["slug"])
         body = (f'<div class="panel"><h2>Restaurants & bars at {n}</h2><p>{E(r["dining"])}</p>'
                 + ('<table class="cmptable"><thead><tr><th scope="col">Venue</th><th scope="col">Cuisine / style</th></tr></thead><tbody>' + "".join(f'<tr><th scope="row">{E(x["name"])}</th><td>{E(x.get("style") or "")}</td></tr>' for x in rs) + '</tbody></table>' if rs else '<p>We could not confirm the venue list from official sources yet.</p>')
-                + f'<p class="muted">Dining score: <b>{r["s"]["dining"]}/10</b>. {len(rs)} venues confirmed.</p></div>' + FP.restaurants(r)
+                + f'<p class="muted">Dining score: <b>{r["s"]["dining"]}/10</b>. {len(rs)} venues confirmed.</p></div>' + FP.restaurants(r) + FP.couples(r)
                 + (f'<div class="panel"><h2>🍹 All-inclusive plan</h2><p><b>{E(ai["plan"])}</b></p>{ul(ai["inc"])}<p><a href="{ai["src"]}" rel="nofollow noopener" target="_blank">Resort source</a> · <a href="/blog/all-inclusive-maldives-resorts-guide/">How plans compare</a></p></div>' if ai else "")
                 + (f'<div class="panel"><h2>🌊 Undersea dining</h2><p>{n} is one of the resorts in our <a href="/blog/underwater-maldives-undersea-restaurants-spas/">undersea restaurants &amp; spas guide</a>.</p></div>' if r["slug"] in B.UNDER else "")
                 + f'<div class="panel"><h2>Food compared with nearby resorts</h2>{B.rank_table(sorted([r] + [x for x, _ in nb[:4]], key=lambda x: -x["s"]["dining"]), "dining", where="sub-dining-table")}<p><a href="/best/food/">Best Maldives resorts for food lovers →</a></p></div>')
@@ -202,7 +203,7 @@ def build_all(B):
 
         # 7 best time
         body = (f'<div class="panel"><h2>Best months for {n}</h2>{B.month_strip(r)}<p>{E(B.best_months(r))}</p><p>Its best months on our month rankings: {B.rmonths_html(r)}.</p></div>'
-                + '<div class="panel"><h2>Month by month</h2><table class="cmptable"><thead><tr><th scope="col">Month</th><th scope="col">Season</th><th scope="col">Prices</th></tr></thead><tbody>' + "".join(f'<tr><th scope="row"><a href="{B.murl(i)}">{m[0]}</a></th><td>{E(m[1])}</td><td>{E(m[2])}</td></tr>' for i, m in enumerate(B.MONTHS)) + '</tbody></table></div>')
+                + '<div class="panel"><h2>Month by month</h2><table class="cmptable"><thead><tr><th scope="col">Month</th><th scope="col">Season</th><th scope="col">Prices</th></tr></thead><tbody>' + "".join(f'<tr><th scope="row"><a href="{B.murl(i)}">{m[0]}</a></th><td>{E(m[1])}</td><td>{E(m[2])}</td></tr>' for i, m in enumerate(B.MONTHS)) + '</tbody></table></div>' + PR.table(r, B.aff))
         urls.append(shell(r, "best-time", f"Best Time to Visit {r['name']}: Month by Month", f"Weather, prices and marine life month by month for a stay at {r['name']} in {r['atoll']} Atoll.", f"Best time to visit {n}", body, [(f"When is the best time to visit {r['name']}?", E(B.best_months(r)))]))
 
         # 8 photos
@@ -256,6 +257,8 @@ def build_all(B):
                 + (f'<div class="panel"><h2>Other {E(r["atoll"])} resorts</h2><div class="minis">{"".join(B.mini(x, "sub-alt-atoll") for x in same)}</div></div>' if same else "")
                 + f'<div class="panel"><h2>Same price level ({B.TIER_TXT[r["tier"]]})</h2><div class="minis">{"".join(B.mini(x, "sub-alt-tier") for x in tier)}</div></div>'
                 + (f'<div class="panel"><h2>Head-to-head comparisons</h2><ul class="ticks">{"".join(f"<li><a href=/vs/{k}/>{E(a["name"])} vs {E(b["name"])}</a></li>" for k, a, b in vsl)}</ul></div>' if vsl else ""))
+        _seen = set(); pc = PR.compare([x for x in [r] + tier + same if not (x['slug'] in _seen or _seen.add(x['slug']))][:9])
+        if pc: body += f'<div class="panel" id="price-compare"><h2>{n} vs similar resorts: dated Booking.com prices</h2><p>The same three stays priced on the same day, so the rows are directly comparable.</p>{pc}</div>'
         urls.append(shell(r, "alternatives", f"Alternatives to {r['name']}: Similar Maldives Resorts", f"Resorts similar to {r['name']} — closest rivals, same atoll, same price level and head-to-head comparisons.", f"Alternatives to {n}", body))
 
         # 13 FAQ (the big one)

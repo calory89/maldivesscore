@@ -1,0 +1,291 @@
+{
+ "_meta": {
+  "source": "Booking.com connector (accommodations_search_headless)",
+  "captured": "2026-11-30",
+  "basis": "cheapest available stay for 2 adults, 3 nights, USD, taxes as returned by Booking",
+  "stays": {
+   "peak": [
+    "2027-02-10",
+    "2027-02-13"
+   ],
+   "shoulder": [
+    "2027-05-12",
+    "2027-05-15"
+   ],
+   "low": [
+    "2027-08-11",
+    "2027-08-14"
+   ]
+  }
+ },
+ "four-seasons-landaa-giraavaru": {
+  "peak": 3364,
+  "shoulder": 2349,
+  "low": 2501
+ },
+ "soneva-fushi": {
+  "peak": 5051,
+  "shoulder": 2658,
+  "low": 2658
+ },
+ "soneva-jani": {
+  "peak": 4213,
+  "shoulder": 3016,
+  "low": 3016
+ },
+ "six-senses-laamu": {
+  "peak": 2747,
+  "shoulder": null,
+  "low": null
+ },
+ "waldorf-astoria-ithaafushi": {
+  "peak": 5236,
+  "shoulder": 3756,
+  "low": 4014
+ },
+ "gili-lankanfushi": {
+  "peak": 3121,
+  "shoulder": 2100,
+  "low": 2100
+ },
+ "amilla-maldives": {
+  "peak": 2207,
+  "shoulder": 1129,
+  "low": 1183
+ },
+ "cheval-blanc-randheli": {
+  "peak": 7598,
+  "shoulder": 4814,
+  "low": 4342
+ },
+ "joali-being": {
+  "peak": 5466,
+  "shoulder": 3808,
+  "low": 3808
+ },
+ "anantara-kihavah": {
+  "peak": 3679,
+  "shoulder": 1778,
+  "low": 1778
+ },
+ "kandolhu-maldives": {
+  "peak": null,
+  "shoulder": 1465,
+  "low": 1186
+ },
+ "ritz-carlton-maldives-fari-islands": {
+  "peak": 4426,
+  "shoulder": 3476,
+  "low": 3476
+ },
+ "conrad-maldives-rangali": {
+  "peak": 1882,
+  "shoulder": 843,
+  "low": 1141
+ },
+ "st-regis-vommuli": {
+  "peak": 3822,
+  "shoulder": 2792,
+  "low": 2921
+ },
+ "vakkaru-maldives": {
+  "peak": 2787,
+  "shoulder": 1431,
+  "low": 1431
+ },
+ "four-seasons-kuda-huraa": {
+  "peak": 1882,
+  "shoulder": 1249,
+  "low": 1214
+ },
+ "patina-maldives": {
+  "peak": 3276,
+  "shoulder": 2555,
+  "low": 2649
+ },
+ "the-nautilus": {
+  "peak": 4159,
+  "shoulder": 3014,
+  "low": 3014
+ },
+ "emerald-maldives": {
+  "peak": 1738,
+  "shoulder": 816,
+  "low": 922
+ },
+ "lily-beach": {
+  "peak": 1897,
+  "shoulder": 883,
+  "low": 972
+ },
+ "milaidhoo-maldives": {
+  "peak": 2622,
+  "shoulder": 1448,
+  "low": 1538
+ },
+ "como-maalifushi": {
+  "peak": 2401,
+  "shoulder": 1777,
+  "low": 1761
+ },
+ "constance-halaveli": {
+  "peak": 1852,
+  "shoulder": 1021,
+  "low": 1227
+ },
+ "baros-maldives": {
+  "peak": 1357,
+  "shoulder": 720,
+  "low": 879
+ },
+ "sun-siyam-iru-fushi": {
+  "peak": 1008,
+  "shoulder": 591,
+  "low": 591
+ },
+ "cocoa-island-como": {
+  "peak": 1690,
+  "shoulder": 1332,
+  "low": 1332
+ },
+ "ozen-reserve-bolifushi": {
+  "peak": 3273,
+  "shoulder": 2245,
+  "low": 2245
+ },
+ "lux-south-ari-atoll": {
+  "peak": 1308,
+  "shoulder": 631,
+  "low": 631
+ },
+ "siyam-world": {
+  "peak": 1505,
+  "shoulder": 951,
+  "low": 951
+ },
+ "coco-bodu-hithi": {
+  "peak": 1337,
+  "shoulder": 1012,
+  "low": 1168
+ },
+ "niva-kurumba": {
+  "peak": 509,
+  "shoulder": 309,
+  "low": 328
+ },
+ "finolhu": {
+  "peak": 1354,
+  "shoulder": 856,
+  "low": 856
+ },
+ "constance-moofushi": {
+  "peak": null,
+  "shoulder": 1205,
+  "low": 1259
+ },
+ "niva-velassaru": {
+  "peak": 771,
+  "shoulder": 427,
+  "low": 456
+ },
+ "hurawalhi": {
+  "peak": 1573,
+  "shoulder": 774,
+  "low": 774
+ },
+ "intercontinental-maamunagau": {
+  "peak": 2456,
+  "shoulder": 1172,
+  "low": 1239
+ },
+ "sirru-fen-fushi": {
+  "peak": 1097,
+  "shoulder": 794,
+  "low": 794
+ },
+ "vilamendhoo": {
+  "peak": null,
+  "shoulder": null,
+  "low": null
+ },
+ "w-maldives": {
+  "peak": 2760,
+  "shoulder": 2151,
+  "low": 2151
+ },
+ "park-hyatt-hadahaa": {
+  "peak": 1446,
+  "shoulder": 1054,
+  "low": 1053
+ },
+ "angsana-velavaru": {
+  "peak": 2149,
+  "shoulder": 621,
+  "low": 663
+ },
+ "banyan-tree-vabbinfaru": {
+  "peak": 1819,
+  "shoulder": 919,
+  "low": 873
+ },
+ "anantara-dhigu": {
+  "peak": 1371,
+  "shoulder": 770,
+  "low": 770
+ },
+ "kuda-villingili": {
+  "peak": null,
+  "shoulder": null,
+  "low": null
+ },
+ "six-senses-kanuhura": {
+  "peak": 1884,
+  "shoulder": 1382,
+  "low": 1382
+ },
+ "nova-maldives": {
+  "peak": 1197,
+  "shoulder": 542,
+  "low": 595
+ },
+ "oblu-select-lobigili": {
+  "peak": null,
+  "shoulder": 1221,
+  "low": 1221
+ },
+ "le-meridien-maldives": {
+  "peak": 1322,
+  "shoulder": 800,
+  "low": 800
+ },
+ "jumeirah-olhahali": {
+  "peak": 2240,
+  "shoulder": 1195,
+  "low": 1257
+ },
+ "westin-maldives-miriandhoo": {
+  "peak": null,
+  "shoulder": 905,
+  "low": 905
+ },
+ "heritance-aarah": {
+  "peak": 1705,
+  "shoulder": 1039,
+  "low": 1115
+ },
+ "kandima-maldives": {
+  "peak": 326,
+  "shoulder": 264,
+  "low": 264
+ },
+ "huvafen-fushi": {
+  "peak": 2677,
+  "shoulder": 1568,
+  "low": 1664
+ },
+ "hilton-maldives-amingiri": {
+  "peak": 1427,
+  "shoulder": 1032,
+  "low": 1099
+ }
+}

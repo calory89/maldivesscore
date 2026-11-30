@@ -319,3 +319,7 @@ for _p in POSTS:
     if _p["slug"] == "best-house-reefs-maldives": _p.update(_OC.SNORKEL)
     if _p["slug"] == "underwater-maldives-undersea-restaurants-spas": _p["ocean"] = True
 POSTS.extend(_OC.POSTS)
+
+# Batch 21 — taxes & fees, visa & entry, alcohol rules (ROADMAP 32–34)
+import guides21 as _G21
+POSTS.extend(_G21.POSTS)

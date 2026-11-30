@@ -14,6 +14,8 @@ SUGGEST = [
     "Is November a good month to go?",
     "Soneva Jani or Gili Lankanfushi?",
     "How big are the villas at JOALI Maldives?",
+    "Do I need a visa for the Maldives?",
+    "What did Soneva Fushi cost in August?",
     "Mejor resort todo incluido para ir con niños",
     "All-inclusive resorts with overwater villas",
 ]
@@ -41,7 +43,7 @@ def build(B):
             kc=d.get("kids_club"), reef=d.get("house_reef"), spa=d.get("spa_gym"), pros=d.get("pros") or [], cons=d.get("cons") or [],
             gs=bk.get("score") or tv.get("score"), gr=bk.get("reviews") or tv.get("reviews"),
             bm=B.best_months(r), ci=pol["ci"], co=pol["co"], kids=pol["beds"], age=pol["age"],
-            km=round(HP.km(c, (4.1918, 73.5291))) if c else None, of=" | ".join(f"{t}: {x}" for t, u, x in FP.kb_chunks(r)), ai=(B.AI_PLANS.get(r["slug"]) or {}).get("plan"),
+            km=round(HP.km(c, (4.1918, 73.5291))) if c else None, of=" | ".join(f"{t}: {x}" for t, u, x in FP.kb_chunks(r)), px=(__import__("prices").kb(r) or (None, None, None))[2], ai=(B.AI_PLANS.get(r["slug"]) or {}).get("plan"),
         ))
     guides = [dict(k="g", n=p["title"], u=f"/blog/{p['slug']}/", d=p["desc"],
                    t=p["takeaways"] if isinstance(p.get("takeaways"), list) else []) for p in B.POSTS]

@@ -2447,5 +2447,2251 @@
    "src": "https://gili-lankanfushi.com/",
    "src_alt": "https://gili-lankanfushi.com/plan-your-visit/"
   }
+ },
+ "amilla-maldives": {
+  "villas": [
+   {
+    "name": "Water Pool Villa",
+    "size_m2": 100,
+    "size_note": "100 sqm interior as stated in 2026 fact sheet",
+    "private_pool": true,
+    "pool_note": "private infinity pool",
+    "max_occupancy": "2 adults + 1 child, or 3 adults",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with ocean views and a private infinity pool.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf",
+    "count": 10
+   },
+   {
+    "name": "Lagoon Water Pool Villa",
+    "size_m2": 130,
+    "size_note": "130 sqm interior as stated in 2026 fact sheet",
+    "private_pool": true,
+    "pool_note": "freshwater infinity pool",
+    "max_occupancy": "2 adults + 2 children, or 3 adults",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa facing the lagoon with a freshwater infinity pool.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf",
+    "count": 9,
+    "accessible": true
+   },
+   {
+    "name": "Reef Water Pool Villa",
+    "size_m2": 130,
+    "size_note": "130 sqm interior as stated in 2026 fact sheet",
+    "private_pool": true,
+    "pool_note": "infinity pool with daybeds",
+    "max_occupancy": "2 adults + 2 children, or 3 adults",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with direct reef access and an infinity pool with daybeds.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf",
+    "count": 23,
+    "accessible": true
+   },
+   {
+    "name": "Family Water Pool Villa",
+    "size_m2": 180,
+    "size_note": "180 sqm interior as stated in 2026 fact sheet",
+    "private_pool": true,
+    "pool_note": "freshwater infinity pool",
+    "max_occupancy": "2 adults + 2 children, or 4 adults",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Larger overwater villa with king and twin bedding and direct lagoon access.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf",
+    "count": 2,
+    "bedrooms_note": "king bedroom plus twin room as listed"
+   },
+   {
+    "name": "Beach Pool Villa",
+    "size_m2": 220,
+    "size_note": "220 sqm interior as stated in 2026 fact sheet",
+    "private_pool": true,
+    "pool_note": "private lap pool",
+    "max_occupancy": "2 adults + 1 child, or 3 adults",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachside villa reached by a tropical path, with a private lap pool.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf",
+    "count": 6
+   },
+   {
+    "name": "Two-Bedroom Beach Pool Villa",
+    "size_m2": 235,
+    "size_note": "235 sqm interior as stated in 2026 fact sheet",
+    "private_pool": true,
+    "pool_note": "private lap pool",
+    "max_occupancy": "4 adults + 2 children",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beachside villa with a private lap pool.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf",
+    "count": 4,
+    "accessible": true
+   },
+   {
+    "name": "Two-Bedroom Treetop Pool Villa",
+    "size_m2": 170,
+    "size_note": "170 sqm interior as stated in 2026 fact sheet",
+    "private_pool": true,
+    "pool_note": "freshwater pools",
+    "max_occupancy": "2 adults + 2 children, or 4 adults",
+    "bedrooms": 2,
+    "setting": "treetop",
+    "description": "Elevated two-bedroom villa among the trees with balconies and freshwater pools.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf",
+    "count": 5
+   },
+   {
+    "name": "Four-Bedroom Beach Residence",
+    "size_m2": 630,
+    "size_note": "630 sqm interior as stated in 2026 fact sheet",
+    "private_pool": true,
+    "pool_note": "private pool",
+    "max_occupancy": "8 adults + 2 children",
+    "bedrooms": 4,
+    "setting": "beach",
+    "description": "Four-bedroom beachfront residence with its own pool.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf",
+    "count": 6
+   },
+   {
+    "name": "The Great Beach Residence",
+    "size_m2": 1090,
+    "size_note": "1,090 sqm interior as stated in 2026 fact sheet",
+    "private_pool": true,
+    "pool_note": "two private pools",
+    "max_occupancy": "16 adults + 4 children",
+    "bedrooms": 8,
+    "setting": "beach",
+    "description": "Eight-bedroom two-wing residence with beach and lagoon access and two pools.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf",
+    "count": 1
+   },
+   {
+    "name": "The Amilla Estate",
+    "size_m2": 900,
+    "size_note": "900 sqm interior as stated in 2026 fact sheet",
+    "private_pool": true,
+    "pool_note": "20 m pool",
+    "max_occupancy": "12 adults + 2 children",
+    "bedrooms": 6,
+    "setting": "beach",
+    "description": "Six-bedroom mansion with a 20 m pool, rooftop bar, movie room, gym and spa.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf",
+    "count": 1,
+    "setting_note": "setting described as a mansion; beach location not explicitly stated in fact sheet"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Fresh",
+    "cuisine": "Breakfast buffet or a la carte",
+    "meals": [
+     "breakfast"
+    ],
+    "hours": "7:00am-11:00am daily",
+    "seats": 50,
+    "description": "Breakfast venue with tropical fruit, wellness bowls and homemade yoghurt.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf"
+   },
+   {
+    "name": "Barolo",
+    "cuisine": "Homemade Italian",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "6:30pm-10:00pm",
+    "seats": 40,
+    "setting": "pool and ocean views",
+    "description": "Italian dinner restaurant overlooking the pool and ocean.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf"
+   },
+   {
+    "name": "East",
+    "cuisine": "Asian (Indonesian, Chinese, Indian, Thai)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "6:30pm-10:00pm",
+    "seats": 25,
+    "description": "Pan-Asian dinner restaurant.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf"
+   },
+   {
+    "name": "Feeling Koi",
+    "cuisine": "Japanese",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "6:30pm-10:00pm",
+    "seats": 40,
+    "setting": "overwater deck",
+    "description": "Japanese restaurant serving sushi and sashimi on an overwater deck.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf"
+   },
+   {
+    "name": "Tessera",
+    "cuisine": "Arabian-inspired sharing dishes",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "12:00pm-3:30pm and 6:30pm-10:00pm",
+    "seats": 40,
+    "description": "Arabian-inspired restaurant built around shared plates.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf"
+   },
+   {
+    "name": "Joe's Pizza",
+    "cuisine": "Pizza",
+    "hours": "12:00pm-9:00pm daily",
+    "seats": 20,
+    "description": "Casual spot for custom pizzas.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf"
+   },
+   {
+    "name": "The Emperor Beach Club",
+    "cuisine": "Casual lunch",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "12:30pm-3:30pm daily",
+    "seats": 40,
+    "setting": "beachside",
+    "description": "Relaxed beachside lunch venue.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf"
+   },
+   {
+    "name": "Baa Bar",
+    "cuisine": "Cocktails, beer and wine",
+    "hours": "4:00pm-12:00am daily",
+    "seats": 30,
+    "setting": "beachside",
+    "description": "Beach bar with a resident DJ.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf"
+   },
+   {
+    "name": "Sunset Bar",
+    "cuisine": "Champagne, gin and house tonics",
+    "hours": "5:30pm-10:00pm daily",
+    "seats": 20,
+    "description": "Sunset bar focused on champagne and gin.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf"
+   },
+   {
+    "name": "The Cellar Door",
+    "cuisine": "Wine cellar and tastings",
+    "hours": "by appointment only",
+    "seats": 24,
+    "description": "Wine cellar hosting tastings by appointment.",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf"
+   }
+  ],
+  "dining_extras": {
+   "items": [
+    "Home Delivery (in-villa breakfast, all-day and late-night menus)",
+    "Garden Pop-Up Experiences (by appointment)",
+    "Dine by Design private dining (by appointment)",
+    "Special nights: Treasure of the Sea (Tuesdays), Maldivian Night (Fridays)"
+   ],
+   "dress_code": "Resort casual for all restaurants",
+   "dress_code_src": "https://amilla.com/maldives-faq/",
+   "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf"
+  },
+  "meal_plans": {
+   "offered": [
+    "Bed & Breakfast",
+    "Half Board",
+    "Full Board"
+   ],
+   "notes": "Plans include dine-around access to resort venues; beverage packages sold separately. The FAQ also lists Full Board + Premium Beverage and a Dine Around All Inclusive plan (both include the minibar). Children 0-4 get up to three complimentary meals a day on the parents' plan; ages 5-12 have reduced-rate plans.",
+   "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf",
+   "src_extra": "https://amilla.com/maldives-faq/"
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "domestic flight + speedboat"
+   ],
+   "duration_min": 35,
+   "duration_note": "35-minute shared or private seaplane from Velana International Airport, or 20-minute domestic flight (to Dharavandhoo) followed by a 10-minute boat transfer.",
+   "notes": "Transfers booked with partner Manta Airways. Luggage allowance and daylight rules not stated on the official pages read.",
+   "src": "https://amilla.com/maldives-faq/"
+  },
+  "house_reef": {
+   "description": "Reef within paddling distance of the island; Amilla's Blue Hole is described by the resort as a top-10 house reef in the Maldives. Fish feeding, fishing and crabbing are not allowed; snorkel gear is delivered to villas free, and a free safety briefing is given (no lifeguard on duty).",
+   "src": "https://amilla.com/maldives-faq/",
+   "src_extra": "https://amilla.com/maldives-activities/"
+  },
+  "dive_centre": {
+   "operator": "Dive Butler International",
+   "sites": [
+    "Hanifaru Bay (mantas and occasional whale sharks, July-October)",
+    "Amilla Blue Hole (house reef)"
+   ],
+   "note": "PADI/SSI affiliation and adult course list not stated on official pages read; PADI Bubblemaker listed for kids in the FAQ.",
+   "src": "https://amilla.com/maldives-activities/"
+  },
+  "kids_club": {
+   "name": "Kids Club",
+   "ages": "4 to 12 years (children 3 and under may attend with a parent, guardian or dedicated team member)",
+   "free": true,
+   "babysitting": true,
+   "babysitting_note": "Babysitting available at an hourly charge.",
+   "note": "Opening hours not stated (published as a separate schedule PDF); teen club not mentioned.",
+   "src": "https://amilla.com/maldives-faq/",
+   "src_free": "https://amilla.com/maldives-activities/"
+  },
+  "spa_gym": {
+   "spa_name": "Javvu Spa",
+   "facilities": [
+    "eight massage pods",
+    "light therapy room",
+    "private yoga spaces",
+    "Alchemy Bar",
+    "beauty and skin bar",
+    "overwater spa pavilion",
+    "movement pavilion",
+    "steam and sauna",
+    "Sensora therapy",
+    "mini spa for kids",
+    "tranquility pool",
+    "meditation path"
+   ],
+   "gym": true,
+   "gym_note": "Open-air Jungle Gym, Strength Studio and Cardio Studio",
+   "sports": [
+    "tennis",
+    "football",
+    "island courts",
+    "clay art studio",
+    "cinema"
+   ],
+   "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf"
+  },
+  "sustainability": [
+   {
+    "programme": "EarthCheck Gold certification",
+    "src": "https://amilla.com/maldives-sustainability/"
+   },
+   {
+    "programme": "IncluCare accessibility and inclusion certification",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf"
+   },
+   {
+    "programme": "Atoll Marine Centre partnership (turtle monitoring, rescue and rehabilitation; on-site marine biologist)",
+    "src": "https://amilla.com/maldives-sustainability/"
+   },
+   {
+    "programme": "Coral reef planting on metal frames",
+    "src": "https://amilla.com/maldives-sustainability/"
+   },
+   {
+    "programme": "Maldives Resilient Reefs 'Laamaseelu Masiveriyaa' responsible reef-fish market",
+    "src": "https://amilla.com/maldives-sustainability/"
+   },
+   {
+    "programme": "Homegrown at Amilla gardens and hydroponics",
+    "src": "https://amilla.com/maldives-sustainability/"
+   },
+   {
+    "programme": "The Nut coconut facility (oil, milk, cream, coco peat)",
+    "src": "https://amilla.com/maldives-sustainability/"
+   },
+   {
+    "programme": "UN(DO) waste management centre",
+    "src": "https://amilla.com/maldives-sustainability/"
+   },
+   {
+    "programme": "Reverse-osmosis drinking water in glass bottles",
+    "src": "https://amilla.com/maldives-sustainability/"
+   },
+   {
+    "programme": "Solar power (about 950,000 kWh a year)",
+    "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf"
+   }
+  ],
+  "totals": {
+   "villas": 67,
+   "villa_categories": 10,
+   "island": "About 1.5 km long and 800 m wide, 23.5 hectares (about 58 acres), Baa Atoll UNESCO Biosphere Reserve, about 15 minutes from Hanifaru Bay",
+   "src": "https://amilla.com/wp-content/uploads/Amilla-Maldives_Fact-Sheet_2026.pdf"
+  }
+ },
+ "sirru-fen-fushi": {
+  "villas": [
+   {
+    "name": "Sunrise Beach Villa with Pool",
+    "size_m2": 360,
+    "size_note": "360 sq m as stated (interior/total not specified)",
+    "private_pool": true,
+    "setting": "beach",
+    "description": "Sunrise-facing beach villa with private pool and a personal villa host.",
+    "src": "https://sirrufenfushi.com/villas/"
+   },
+   {
+    "name": "Sunset Beach Villa with Pool",
+    "size_m2": 360,
+    "size_note": "360 sq m as stated (interior/total not specified)",
+    "private_pool": true,
+    "setting": "beach",
+    "description": "Sunset-facing beach villa on the lagoon with private pool.",
+    "src": "https://sirrufenfushi.com/villas/"
+   },
+   {
+    "name": "Sunrise Deluxe Beach Villa with Pool",
+    "size_m2": 495,
+    "size_note": "495 sq m as stated (interior/total not specified)",
+    "private_pool": true,
+    "setting": "beach",
+    "description": "Larger sunrise-side beach villa with pool, suited to couples or families.",
+    "src": "https://sirrufenfushi.com/villas/"
+   },
+   {
+    "name": "Sunset Deluxe Beach Villa with Pool",
+    "size_m2": 495,
+    "size_note": "495 sq m as stated (interior/total not specified)",
+    "private_pool": true,
+    "setting": "beach",
+    "description": "Larger sunset-side beach villa with pool, suited to couples or families.",
+    "src": "https://sirrufenfushi.com/villas/"
+   },
+   {
+    "name": "Safari Tented Beach Villa with Pool",
+    "size_m2": 525,
+    "size_note": "525 sq m as stated (interior/total not specified)",
+    "private_pool": true,
+    "setting": "beach",
+    "description": "Tent-style beach villa with rustic-chic interiors and a private pool.",
+    "src": "https://sirrufenfushi.com/villas/",
+    "note": "Villas page also lists a 'Safari Beach Villla with Pool' at the same size; treated as the same category."
+   },
+   {
+    "name": "Two Bedroom Sunset Beach Villa with Pool",
+    "size_m2": 750,
+    "size_note": "750 sq m as stated (interior/total not specified)",
+    "private_pool": true,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom sunset beach villa with outdoor terraces and pool.",
+    "src": "https://sirrufenfushi.com/villas/",
+    "occupancy_note": "page text says up to 5 or 6 guests (ambiguous)"
+   },
+   {
+    "name": "Three Bedroom Sunset Beach Villa with Pool",
+    "size_m2": 1155,
+    "size_note": "1,155 sq m as stated (interior/total not specified)",
+    "private_pool": true,
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Three-bedroom beach villa with terraces opening onto the sand.",
+    "src": "https://sirrufenfushi.com/villas/"
+   },
+   {
+    "name": "Sunrise Water Villa with Pool",
+    "size_m2": 164,
+    "size_note": "164 sq m as stated (interior/total not specified)",
+    "private_pool": true,
+    "setting": "overwater",
+    "description": "Overwater villa with alfresco terrace and pool above the lagoon.",
+    "src": "https://sirrufenfushi.com/villas/"
+   },
+   {
+    "name": "Sunset Grand Water Villa with Pool",
+    "size_m2": 235,
+    "size_note": "235 sq m as stated (interior/total not specified)",
+    "private_pool": true,
+    "setting": "overwater",
+    "description": "Larger sunset-facing overwater villa with pool and ocean views.",
+    "src": "https://sirrufenfushi.com/villas/"
+   },
+   {
+    "name": "Two Bedroom Sunrise Water Villa with Pool",
+    "size_m2": 428,
+    "size_note": "428 sq m as stated (interior/total not specified)",
+    "private_pool": true,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom overwater villa with steps into the lagoon.",
+    "src": "https://sirrufenfushi.com/villas/"
+   },
+   {
+    "name": "Two Bedroom Sunset Water Villa with Pool",
+    "size_m2": 428,
+    "size_note": "428 sq m as stated (interior/total not specified)",
+    "private_pool": true,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom sunset overwater villa with alfresco terrace.",
+    "src": "https://sirrufenfushi.com/villas/"
+   },
+   {
+    "name": "Three Bedroom Sunset Water Villa with Pool",
+    "size_m2": 525,
+    "size_note": "525 sq m as stated (interior/total not specified)",
+    "private_pool": true,
+    "bedrooms": 3,
+    "setting": "overwater",
+    "description": "Three-bedroom overwater villa with lagoon access from the terrace.",
+    "src": "https://sirrufenfushi.com/villas/"
+   },
+   {
+    "name": "Safari Tented Jungle Villa with Pool",
+    "size_m2": 525,
+    "size_note": "525 sq m as stated (interior/total not specified)",
+    "private_pool": true,
+    "setting": "jungle",
+    "description": "Tented jungle-camp villa inland with a private pool and villa host.",
+    "src": "https://sirrufenfushi.com/villas/"
+   },
+   {
+    "name": "Seven Bedroom Sirru Residence",
+    "size_m2": 2500,
+    "size_note": "2,500 sq m as stated (interior/total not specified)",
+    "private_pool": true,
+    "bedrooms": 7,
+    "setting": "beach",
+    "description": "Seven-bedroom estate (three villas combined) on a secluded beach with direct lagoon access.",
+    "src": "https://sirrufenfushi.com/villas/"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Raha Market",
+    "cuisine": "International buffet and a la carte (Italian pizza, Asian, Indian, Arab-inspired, seafood, steak)",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "Breakfast from 7:00am; lunch from 12:30pm; dinner 7:00pm-10:00pm (closing times for breakfast/lunch vary on the page)",
+    "description": "All-day main restaurant with themed buffet nights.",
+    "src": "https://sirrufenfushi.com/taste/"
+   },
+   {
+    "name": "Kata",
+    "cuisine": "Japanese",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "7:00pm-10:00pm; closed Sunday, Tuesday, Thursday and Saturday",
+    "setting": "overwater, with rooftop terrace and lounge",
+    "description": "Overwater Japanese restaurant for sushi, ramen and yakitori.",
+    "src": "https://sirrufenfushi.com/taste/"
+   },
+   {
+    "name": "Azure",
+    "cuisine": "Seafood fine dining",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "7:00pm-10:00pm; closed Monday, Wednesday and Friday",
+    "setting": "open kitchen with lagoon and sea views",
+    "description": "A la carte seafood restaurant built around the catch of the day.",
+    "src": "https://sirrufenfushi.com/taste/"
+   },
+   {
+    "name": "Spice Box",
+    "cuisine": "Southeast Asian street food",
+    "hours": "12:00pm-5:00pm daily",
+    "setting": "beachfront on Onu Onu Beach",
+    "description": "Barefoot beach spot for pad Thai, satay and other street food.",
+    "src": "https://sirrufenfushi.com/taste/"
+   },
+   {
+    "name": "Onu Onu",
+    "cuisine": "Cocktails, beers, wines, smoothies and light bites",
+    "hours": "Bar 12:00pm-12:00am; lunch 12:30pm-5:30pm",
+    "setting": "beachfront, poolside",
+    "description": "Balinese-style beach and pool bar.",
+    "src": "https://sirrufenfushi.com/taste/"
+   },
+   {
+    "name": "Raha Bar & Cafe",
+    "cuisine": "Cocktails, coffee and tea",
+    "hours": "11:00am-7:00pm daily",
+    "setting": "poolside",
+    "description": "Poolside cafe-bar for coffees and cocktails.",
+    "src": "https://sirrufenfushi.com/taste/"
+   }
+  ],
+  "dining_extras": {
+   "items": [
+    "24-hour in-villa dining",
+    "Destination dining on request (Madi Point candlelit dinner, Kata Beach barbecue, jungle cinema, Bodu Beru sunset cruise)"
+   ],
+   "dietary": "Vegetarian, vegan, halal and gluten-free options",
+   "src": "https://sirrufenfushi.com/taste/",
+   "src_extra": "https://sirrufenfushi.com/frequently-asked-questions/"
+  },
+  "meal_plans": {
+   "notes": "Various meal plans and all-inclusive packages offered; specific plans not listed on the official FAQ.",
+   "src": "https://sirrufenfushi.com/frequently-asked-questions/"
+  },
+  "transfer": {
+   "types": [
+    "seaplane"
+   ],
+   "notes": "Reached by seaplane from Male (Velana) International Airport. Duration, luggage and daylight rules not stated on official pages read.",
+   "src": "https://sirrufenfushi.com/frequently-asked-questions/"
+  },
+  "house_reef": {
+   "length_km": 9,
+   "description": "9 km house reef used for snorkelling and diving, with manta ray cleaning stations; set in a 600-hectare private lagoon.",
+   "src": "https://sirrufenfushi.com/sub-oceanic-watersports-dive-center/",
+   "src_extra": "https://sirrufenfushi.com/"
+  },
+  "dive_centre": {
+   "operator": "Sub-Oceanic Watersports & Dive Center",
+   "affiliation": "SSI",
+   "note": "Specific courses and named dive sites not stated.",
+   "src": "https://sirrufenfushi.com/sub-oceanic-watersports-dive-center/"
+  },
+  "kids_club": {
+   "name": "Kids' Club",
+   "ages": "4 to 12 years",
+   "note": "Hours, fees, teen club and babysitting not stated. Children under 12 fly, stay and dine free on stays of 5+ nights (family offer page).",
+   "src": "https://sirrufenfushi.com/family-vacations/"
+  },
+  "spa_gym": {
+   "spa_name": "Arufen Spa",
+   "treatment_rooms": 8,
+   "hours": "9:00am-9:00pm",
+   "facilities": [
+    "2,000 sqm wellness area",
+    "200-metre infinity pool with adult and family sections",
+    "adult-only spa pool and Jacuzzi"
+   ],
+   "gym": true,
+   "gym_note": "24-hour gym; personal trainer on request",
+   "yoga": "Yoga, meditation and aerial yoga",
+   "sports": [
+    "full-size tennis court (Tipsarevic Luxury Tennis coaching)",
+    "badminton",
+    "beach volleyball",
+    "football"
+   ],
+   "src": "https://sirrufenfushi.com/spa-wellness-maldives/",
+   "src_extra": "https://sirrufenfushi.com/frequently-asked-questions/"
+  },
+  "sustainability": [
+   {
+    "programme": "Coralarium underwater art installation and coral breeding ground by Jason deCaires Taylor",
+    "src": "https://sirrufenfushi.com/sustainability/"
+   },
+   {
+    "programme": "Sustainability Lab plastic recycling facility",
+    "src": "https://sirrufenfushi.com/sustainability/"
+   },
+   {
+    "programme": "Turtle protection with data shared with the Olive Ridley Project",
+    "src": "https://sirrufenfushi.com/sustainability/"
+   },
+   {
+    "programme": "Chef's Garden composting and organic produce",
+    "src": "https://sirrufenfushi.com/sustainability/"
+   },
+   {
+    "programme": "Desalinated island water in reusable glass bottles",
+    "src": "https://sirrufenfushi.com/sustainability/"
+   },
+   {
+    "programme": "Solar array of 3,307 panels (1,041.7 kW)",
+    "src": "https://sirrufenfushi.com/sustainability/"
+   },
+   {
+    "programme": "Green Globe certification (Hotels & Resorts 2025)",
+    "src": "https://sirrufenfushi.com/sustainability/"
+   }
+  ],
+  "totals": {
+   "villas": 120,
+   "island": "Shaviyani Atoll; 600-hectare private lagoon. Island size not stated.",
+   "src": "https://sirrufenfushi.com/"
+  }
+ },
+ "cheval-blanc-randheli": {
+  "villas": [
+   {
+    "name": "Water Villa",
+    "size_m2": 220,
+    "size_note": "220 sqm (2,370 sq ft) as stated (interior/total not specified)",
+    "private_pool": true,
+    "pool_note": "12.5-metre private infinity pool on the overwater deck",
+    "max_occupancy": "2",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa on stilts above the lagoon with ocean-view living room, decks and a 12.5 m infinity pool.",
+    "src": "https://www.chevalblanc.com/en/maison/randheli/rooms-and-suites/water-villa/"
+   },
+   {
+    "name": "Lagoon Villa",
+    "size_m2": 220,
+    "size_note": "220 sqm (2,370 sq ft) as stated",
+    "private_pool": true,
+    "pool_note": "12.5-metre private infinity pool on the terrace",
+    "max_occupancy": "2",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Stilted villa over the turquoise lagoon with overwater dining and lounge decks and a double dressing room.",
+    "src": "https://www.chevalblanc.com/en/maison/randheli/rooms-and-suites/lagoon-villa/"
+   },
+   {
+    "name": "Horizon Villa",
+    "size_m2": 220,
+    "size_note": "220 sqm (2,370 sq ft) as stated",
+    "private_pool": true,
+    "pool_note": "12.5-metre private infinity pool",
+    "max_occupancy": "2",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa at the very end of the pontoon facing the Indian Ocean, with floating hammocks on the deck.",
+    "src": "https://www.chevalblanc.com/en/maison/randheli/rooms-and-suites/horizon-villa/"
+   },
+   {
+    "name": "1-Bedroom Garden Water Villa",
+    "size_m2": 220,
+    "size_note": "220 sqm (2,370 sq ft) as stated",
+    "private_pool": true,
+    "pool_note": "12.5-metre infinity pool listed as a villa feature; the resort states all 46 villas have a private infinity pool",
+    "max_occupancy": "2",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "setting_note": "overwater decks plus a private garden",
+    "description": "Ocean-facing villa combining overwater decks with a private garden and garden dining area.",
+    "src": "https://www.chevalblanc.com/en/maison/randheli/rooms-and-suites/garden-water-villa-1-bedroom/"
+   },
+   {
+    "name": "1-Bedroom Island Villa",
+    "size_m2": 240,
+    "size_note": "240 sqm (2,580 sq ft) as stated",
+    "private_pool": true,
+    "pool_note": "12.5-metre infinity pool listed as a villa feature",
+    "max_occupancy": "2",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront villa between jungle and ocean, with a garden, outdoor dining pergola and oversized bathtub.",
+    "src": "https://www.chevalblanc.com/en/maison/randheli/rooms-and-suites/island-villa-1-bedroom/"
+   },
+   {
+    "name": "2-Bedroom Garden Water Villa",
+    "size_m2": 295,
+    "size_note": "295 sqm (3,175 sq ft) as stated",
+    "private_pool": true,
+    "pool_note": "12.5-metre infinity pool listed as a villa feature",
+    "max_occupancy": "4",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "setting_note": "overwater decks plus a private garden",
+    "description": "Two-bedroom villa opening onto both gardens and ocean, with overwater decks and a private garden.",
+    "src": "https://www.chevalblanc.com/en/maison/randheli/rooms-and-suites/garden-water-villa-2-bedroom/"
+   },
+   {
+    "name": "2-Bedroom Lagoon Garden Villa",
+    "size_m2": 295,
+    "size_note": "295 sqm (3,175 sq ft) as stated",
+    "private_pool": true,
+    "pool_note": "12.5-metre infinity pool listed as a villa feature",
+    "max_occupancy": "4",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "setting_note": "between gardens and the lagoon, with overwater decks and a garden",
+    "description": "Two-bedroom villa where jungle garden meets lagoon, with overwater decks and a garden dining area.",
+    "src": "https://www.chevalblanc.com/en/maison/randheli/rooms-and-suites/lagoon-garden-villa/"
+   },
+   {
+    "name": "2-Bedroom Island Villa",
+    "size_m2": 315,
+    "size_note": "315 sqm (3,390 sq ft) as stated",
+    "private_pool": true,
+    "pool_note": "12.5-metre infinity pool listed as a villa feature",
+    "max_occupancy": "4",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beachfront villa with garden, outdoor dining pergola and jungle on one side, ocean on the other.",
+    "src": "https://www.chevalblanc.com/en/maison/randheli/rooms-and-suites/island-villa-2-bedroom/"
+   },
+   {
+    "name": "Cheval Blanc Randheli Private Island",
+    "size_m2": 2200,
+    "size_note": "2,200 sqm as stated (no sq ft given); set on a one-hectare island",
+    "private_pool": true,
+    "pool_note": "25-metre swimming pool at the main house",
+    "max_occupancy": "8",
+    "bedrooms": 4,
+    "setting": "island",
+    "setting_note": "own one-hectare island reached by private jetty",
+    "description": "Four-bedroom private island retreat with a 25 m pool, guest villa, private spa room, fitness centre and dedicated staff.",
+    "src": "https://www.chevalblanc.com/en/maison/randheli/rooms-and-suites/private-island/"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "The White",
+    "cuisine": "Contemporary, island-inspired",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "Daily; breakfast 7:00-11:00, lunch 12:00-16:00, dinner 19:00-22:30",
+    "setting": "between ocean views and a tropical garden",
+    "description": "All-day main restaurant serving island-inspired dishes and Indian Ocean fare.",
+    "src": "https://www.chevalblanc.com/en/maison/randheli/restaurants-and-bars/the-white/"
+   },
+   {
+    "name": "Le 1947",
+    "cuisine": "French gastronomy (multi-course tasting menu)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "Monday to Wednesday, 19:00-22:30",
+    "setting": "overlooking a tropical garden",
+    "dress_code": "Island Chic",
+    "description": "Gastronomic French restaurant with an eleven-course tasting menu and an evening lounge with live piano.",
+    "src": "https://www.chevalblanc.com/en/maison/randheli/restaurants-and-bars/le-1947-randheli/"
+   },
+   {
+    "name": "Deelani",
+    "cuisine": "Mediterranean seafood with Italian signatures",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "Daily; lunch 12:00-16:00, dinner 19:00-22:30",
+    "setting": "overwater, on stilts above the lagoon",
+    "description": "Overwater Mediterranean restaurant with its own lagoon-side cocktail bar.",
+    "src": "https://www.chevalblanc.com/en/maison/randheli/restaurants-and-bars/deelani/"
+   },
+   {
+    "name": "Diptyque",
+    "cuisine": "Japanese and East Asian, plus teppanyaki",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "Diptyque Friday-Sunday, Teppanyaki Friday-Wednesday, 19:00-22:30",
+    "setting": "open kitchens, with outdoor dining in a tropical garden",
+    "description": "Dual-concept dinner venue for Japanese and East Asian cuisine with a teppanyaki counter.",
+    "src": "https://www.chevalblanc.com/en/maison/randheli/restaurants-and-bars/le-diptyque/"
+   },
+   {
+    "name": "The White Bar",
+    "cuisine": "Cocktails, pastries and light snacks",
+    "hours": "Daily, 10:00 to midnight",
+    "setting": "poolside, with water views",
+    "description": "Poolside bar serving all-day cocktails and light bites; a separate White Bar Beach Club is also listed.",
+    "src": "https://www.chevalblanc.com/en/maison/randheli/restaurants-and-bars/white-bar-randheli/"
+   },
+   {
+    "name": "The Spa Bar",
+    "cuisine": "Fresh juices and healthy small plates",
+    "hours": "Daily; beverages 11:00-20:00, light fare 12:00-18:00",
+    "hours_note": "the wellness page lists 10:00-21:00; figures here are from the Spa Bar's own page",
+    "setting": "on the Spa Island beside an infinity pool",
+    "description": "Juice bar and light-dining spot on the spa island.",
+    "src": "https://www.chevalblanc.com/en/maison/randheli/restaurants-and-bars/spa-bar/"
+   },
+   {
+    "name": "Carte Blanche (In-Villa Dining)",
+    "cuisine": "In-villa and private dining",
+    "description": "Dining in or around the villa, including private sandbank picnics.",
+    "src": "https://www.chevalblanc.com/en/maison/randheli/restaurants-and-bars/deelani/"
+   }
+  ],
+  "transfer": {
+   "types": [
+    "seaplane",
+    "speedboat"
+   ],
+   "duration_min": 40,
+   "duration_note": "\"about 40 minutes away from the capital Male' by seaplane\"",
+   "notes": "Seaplane and speedboat transfers both available on reservation; villa pages state the resort is accessible only by seaplane. Daylight/luggage rules not stated on pages read.",
+   "src": "https://www.chevalblanc.com/en/maison/randheli/careers/a-surprising-venue-randheli/",
+   "src_2": "https://www.chevalblanc.com/en/maison/randheli/contact/"
+  },
+  "house_reef": {
+   "description": "Official experiences page mentions snorkelling right outside the villas, coral reefs and night and scooter dives; no house reef is described by name.",
+   "src": "https://www.chevalblanc.com/en/maison/randheli/experiences/adventures-destination-randheli/"
+  },
+  "dive_centre": {
+   "note": "Night dives and scooter dives offered; operator, PADI/SSI affiliation, courses and named sites not stated on the official pages read.",
+   "src": "https://www.chevalblanc.com/en/maison/randheli/experiences/adventures-destination-randheli/"
+  },
+  "kids_club": {
+   "name": "Le Carrousel",
+   "hours": "Daily 10:00-18:00",
+   "facilities": [
+    "500 sqm space",
+    "playroom",
+    "outdoor trampoline",
+    "climbing wall",
+    "water slide",
+    "shallow pool"
+   ],
+   "teen_club": true,
+   "teen_note": "Le Paddock teen lounge, open daily 09:00-22:00, with VR helmets, drawing walls, creative and sports areas and a surf simulator.",
+   "note": "Ages, whether free, and babysitting not stated on the official page read.",
+   "src": "https://www.chevalblanc.com/en/maison/randheli/experiences/families-randheli/"
+  },
+  "spa_gym": {
+   "spa_name": "Cheval Blanc Spa",
+   "brand": "Guerlain",
+   "setting": "on its own dedicated spa island",
+   "hours": "Daily 10:00-21:00 (as listed on the wellness page)",
+   "facilities": [
+    "Hair Spa by Leonor Greyl (daily 10:00-20:00)",
+    "Spa Bar",
+    "Spa Boutique",
+    "yoga and meditation on the sand, in the jungle or in an overwater pavilion",
+    "Main Pool"
+   ],
+   "tennis_padel": "Tennis and padel courts described as 'just minutes from' the resort",
+   "note": "Treatment room count and resort gym not stated on official pages read (the Private Island has its own fitness centre).",
+   "src": "https://www.chevalblanc.com/en/maison/randheli/wellness/",
+   "src_2": "https://www.chevalblanc.com/en/maison/randheli/wellness/cheval-blanc-spa-randheli/"
+  },
+  "totals": {
+   "villas": 46,
+   "villas_note": "\"46 private villas ... each featuring a private infinity pool\" (excludes the separate Private Island)",
+   "island": "Randheli, Noonu Atoll",
+   "islands_note": "careers page says the Maison spans 'over 5 islands'; wellness page refers to 'six islands'",
+   "opened": "November 2013",
+   "operator": "LVMH Hotel Management",
+   "src": "https://www.chevalblanc.com/en/maison/randheli/careers/an-inspiring-maison-randheli/"
+  }
+ },
+ "joali-being": {
+  "villas": [
+   {
+    "name": "Ocean Pool Villa",
+    "size_m2": 260,
+    "size_note": "Total 260 sqm (2,799 sq ft); interior 87 sqm (936 sq ft)",
+    "private_pool": true,
+    "pool_note": "33 sqm overwater infinity pool",
+    "max_occupancy": "2 adults + 1 child or 3 adults",
+    "bedrooms_note": "one king bed; bedroom count not stated on page",
+    "setting": "overwater",
+    "description": "Overwater villa with ocean views, sundeck, hammock and private infinity pool.",
+    "src": "https://www.joali.com/joali-being/villas-and-residences/ocean-pool-villa/"
+   },
+   {
+    "name": "Sunset Ocean Pool Villa",
+    "size_m2": 260,
+    "size_note": "Total 260 sqm (2,799 sq ft); interior 87 sqm (936 sq ft)",
+    "private_pool": true,
+    "pool_note": "33 sqm overwater infinity pool",
+    "max_occupancy": "2 adults + 1 child or 3 adults",
+    "bedrooms_note": "one king bed; bedroom count not stated on page",
+    "setting": "overwater",
+    "description": "Sunset-facing overwater villa with floor-to-ceiling windows and direct lagoon access.",
+    "src": "https://www.joali.com/joali-being/villas-and-residences/sunset-ocean-pool-villa/"
+   },
+   {
+    "name": "Grand Ocean Pool Villa",
+    "size_m2": 230,
+    "size_note": "Total 230 sqm (2,476 sq ft); interior 92 sqm (990 sq ft) (total smaller than Ocean Pool Villa as published)",
+    "private_pool": true,
+    "pool_note": "33 sqm infinity pool",
+    "max_occupancy": "2 adults + 2 children or 3 adults",
+    "bedrooms_note": "one king bed; bedroom count not stated on page",
+    "setting": "overwater",
+    "description": "Larger-interior water villa with a separate living area and open ocean views.",
+    "src": "https://www.joali.com/joali-being/villas-and-residences/grand-ocean-pool-villa/"
+   },
+   {
+    "name": "Sunset Grand Ocean Pool Villa",
+    "size_m2": 230,
+    "size_note": "Total 230 sqm (2,476 sq ft); interior 92 sqm (990 sq ft)",
+    "private_pool": true,
+    "pool_note": "33 sqm private infinity pool",
+    "max_occupancy": "2 adults + 2 children or 3 adults",
+    "bedrooms_note": "one king bed; bedroom count not stated on page",
+    "setting": "overwater",
+    "description": "Sunset-side grand water villa with separate living area and sundeck.",
+    "src": "https://www.joali.com/joali-being/villas-and-residences/sunset-grand-ocean-pool-villa/"
+   },
+   {
+    "name": "Beach Pool Villa",
+    "size_m2": 503,
+    "size_note": "Total 503 sqm (5,414 sq ft); interior 93 sqm (1,001 sq ft)",
+    "private_pool": true,
+    "pool_note": "25 sqm infinity pool",
+    "max_occupancy": "2 adults + 1 child or 3 adults",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "One-bedroom beachfront villa with private beach access and an outdoor sunken bathtub.",
+    "src": "https://www.joali.com/joali-being/villas-and-residences/beach-pool-villa/"
+   },
+   {
+    "name": "Grand Beach Pool Villa",
+    "size_m2": 646,
+    "size_note": "Total 646 sqm (6,953 sq ft); interior 106 sqm (1,141 sq ft)",
+    "private_pool": true,
+    "pool_note": "35 sqm infinity pool",
+    "max_occupancy": "2 adults + 2 children or 3 adults",
+    "bedrooms_note": "one king bed; bedroom count not stated on page",
+    "setting": "beach",
+    "description": "Larger beachfront villa with separate living area, outdoor sunken bathtub and garden shower.",
+    "src": "https://www.joali.com/joali-being/villas-and-residences/grand-beach-pool-villa/"
+   },
+   {
+    "name": "Two Bedroom Ocean Pool Villa",
+    "size_m2": 344,
+    "size_note": "Total 344 sqm (3,703 sq ft); interior 122 sqm (1,313 sq ft)",
+    "private_pool": true,
+    "pool_note": "33 sqm infinity pool",
+    "max_occupancy": "4 adults + 2 children or 5 adults",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom overwater villa with direct lagoon access and private infinity pool.",
+    "src": "https://www.joali.com/joali-being/villas-and-residences/two-bedroom-ocean-pool-villa/"
+   },
+   {
+    "name": "Grand Two Bedroom Ocean Pool Villa",
+    "size_m2": 382,
+    "size_note": "Total 382 sqm (4,112 sq ft); interior 159 sqm (1,712 sq ft)",
+    "private_pool": true,
+    "pool_note": "33 sqm infinity pool",
+    "max_occupancy": "4 adults + 2 children or 5 adults",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "The largest standard two-bedroom water villa, with separate living area and sundeck.",
+    "src": "https://www.joali.com/joali-being/villas-and-residences/grand-two-bedroom-ocean-pool-villa/"
+   },
+   {
+    "name": "Two Bedroom Beach Pool Villa",
+    "size_m2": 630,
+    "size_note": "Total 630 sqm (6,781 sq ft); interior 155 sqm (1,668 sq ft)",
+    "private_pool": true,
+    "pool_note": "page gives both 33 sqm and 35 sqm for the pool",
+    "max_occupancy": "4 adults + 2 children or 5 adults",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom villa in a tropical garden with direct beach access.",
+    "src": "https://www.joali.com/joali-being/villas-and-residences/two-bedroom-beach-pool-villa/"
+   },
+   {
+    "name": "Two Bedroom Wellbeing Beach Pool Villa",
+    "size_m2": 1180,
+    "size_note": "Total 1,180 sqm (12,701 sq ft); interior 258 sqm (2,777 sq ft)",
+    "private_pool": true,
+    "pool_note": "85 sqm infinity pool",
+    "max_occupancy": "4 adults + 2 children or 5 adults",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Beachside wellbeing villa with open-to-sky terraces, sunken outdoor tubs and fitness equipment.",
+    "src": "https://www.joali.com/joali-being/villas-and-residences/two-bedroom-wellbeing-beach-pool-villa/"
+   },
+   {
+    "name": "Two Bedroom Wellbeing Beach Pool Residence",
+    "size_m2": 1260,
+    "size_note": "Total 1,260 sqm (13,563 sq ft); interior 274 sqm (2,949 sq ft)",
+    "private_pool": true,
+    "pool_note": "60 sqm infinity pool",
+    "max_occupancy": "4 adults + 2 children or 5 adults",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Beachfront residence with private cabana, indoor dining room, wellbeing bar and fitness equipment.",
+    "src": "https://www.joali.com/joali-being/villas-and-residences/two-bedroom-wellbeing-beach-pool-residence/"
+   },
+   {
+    "name": "Three Bedroom Wellbeing Beach Pool Residence",
+    "size_m2": 1700,
+    "size_note": "Total 1,700 sqm (18,299 sq ft); interior 345 sqm (3,714 sq ft)",
+    "private_pool": true,
+    "pool_note": "105 sqm infinity pool",
+    "max_occupancy": "6 adults + 2 children or 7 adults",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Three-bedroom beachfront residence with a spa and fitness cabana and a large infinity pool.",
+    "src": "https://www.joali.com/joali-being/villas-and-residences/three-bedroom-wellbeing-beach-pool-residence/"
+   },
+   {
+    "name": "Four Bedroom Beach Pool Residence with Two Pools",
+    "size_m2": 1260,
+    "size_note": "Total 1,260 sqm (13,562 sq ft); interior 310 sqm (3,336 sq ft)",
+    "private_pool": true,
+    "pool_note": "two infinity pools (sizes not stated)",
+    "max_occupancy": "8 adults + 4 children or 10 adults",
+    "bedrooms": 4,
+    "setting": "beach",
+    "description": "Four-bedroom beach residence with two pools and a spa and fitness cabana; minimum 6-night stay for multi-bedroom villas.",
+    "src": "https://www.joali.com/joali-being/villas-and-residences/four-bedroom-beach-pool-residence-with-two-pools/"
+   },
+   {
+    "name": "Four Bedroom Private Wellbeing Ocean Pool Residence",
+    "size_m2": 1050,
+    "size_note": "Total 1,050 sqm (11,302 sq ft); interior 491 sqm (5,285 sq ft), from the villas listing page",
+    "private_pool": true,
+    "pool_note": "118 sqm infinity pool",
+    "max_occupancy": "8 adults + 2 children or 10 adults",
+    "bedrooms": 4,
+    "setting_note": "'Ocean' residence; overwater vs beach not confirmed (individual page could not be read)",
+    "description": "Top-tier four-bedroom wellbeing residence with a 118 sqm infinity pool.",
+    "src": "https://www.joali.com/joali-being/villas-and-residences/"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "FLOW",
+    "cuisine": "Earth-to-table international, three kitchens: Su (pescatarian), Plantae (vegetarian/vegan), B'Well (with meat and poultry)",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "Breakfast 7:00-10:30, dinner 18:30-21:30",
+    "setting": "open-plan interactive dining space; houses the Wine Cellar",
+    "description": "Main restaurant with three signature kitchens and a wine cellar for tastings and pairing dinners.",
+    "src": "https://www.joali.com/joali-being/restaurants/flow/"
+   },
+   {
+    "name": "MOJO",
+    "cuisine": "Mediterranean and global favourites",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "Lunch 12:00-16:00, dinner 18:30-21:30 on selected evenings",
+    "setting": "beach and poolside, three-level sundeck with sunset views",
+    "description": "Beach and pool restaurant for Mediterranean lunches and sunset dinners.",
+    "src": "https://www.joali.com/joali-being/restaurants/mojo/"
+   },
+   {
+    "name": "Yutori",
+    "cuisine": "Innovative Japanese",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:30-21:30 on selected evenings",
+    "setting": "surrounded by the ocean",
+    "description": "Japanese dinner restaurant set over the ocean.",
+    "src": "https://www.joali.com/joali-being/restaurants/yutori/"
+   },
+   {
+    "name": "Rakuzen",
+    "cuisine": "Private teppanyaki",
+    "setting": "views of the Gate of Zero",
+    "description": "Private teppanyaki experience for small groups.",
+    "src": "https://www.joali.com/joali-being/restaurants/"
+   },
+   {
+    "name": "VARU GE",
+    "cuisine": "Breakfast buffet selection",
+    "meals": [
+     "breakfast"
+    ],
+    "setting": "'our energy house'",
+    "description": "Breakfast venue with a buffet-style selection.",
+    "src": "https://www.joali.com/joali-being/restaurants/"
+   },
+   {
+    "name": "MOJO Bar",
+    "cuisine": "Non-alcoholic and alcoholic drinks, kombuchas, low-ABV and classic cocktails",
+    "hours": "10:00-23:00",
+    "setting": "poolside at MOJO",
+    "description": "Pool bar with house kombuchas and alcohol-free cocktails alongside classics.",
+    "src": "https://www.joali.com/joali-being/restaurants/mojo-bar/"
+   },
+   {
+    "name": "SAI Tea Lounge",
+    "cuisine": "Teas and brews",
+    "hours": "10:00-23:00",
+    "setting": "at MOJO",
+    "description": "Tea lounge with ceremonies and sessions led by resident tea experts.",
+    "src": "https://www.joali.com/joali-being/restaurants/sai-tea-lounge/"
+   }
+  ],
+  "meal_plans": {
+   "offered": [
+    "Bed and Breakfast",
+    "Half Board",
+    "Full Board"
+   ],
+   "notes": "Restaurants page FAQ: 'Bed and Breakfast at FLOW, Half Board and Full Board options at MOJO and Yutori'; a-la-carte also available. All-inclusive not stated. Christmas Eve and New Year's Eve gala dinners are mandatory for guests in house.",
+   "src": "https://www.joali.com/joali-being/restaurants/"
+  },
+  "transfer": {
+   "types": [
+    "seaplane"
+   ],
+   "duration_min": 40,
+   "duration_note": "40-minute scenic seaplane journey",
+   "notes": "Guests are met at arrivals and taken to the private JOALI Lounge. Seaplanes fly in daylight only; international arrivals after 3:30 pm Male time should overnight near the airport. Speedboat/yacht possible but not recommended (6-8 hours). Private jets: Maafaru or Velana airports. Luggage rules not stated. From 1 July 2026 the island runs on GMT+6 (one hour ahead of Male).",
+   "src": "https://www.joali.com/joali-being/"
+  },
+  "house_reef": {
+   "description": "Official marine page refers to the house reef with a coral nursery and guest Coral Health Chart monitoring.",
+   "src": "https://www.joali.com/joali-being/marine-conservation-and-ocean-discovery/"
+  },
+  "dive_centre": {
+   "operator": "JOALI BEING Marine and Water Sports Centre (in-house)",
+   "affiliation": "PADI",
+   "courses": "A wide range of PADI diving courses; excursions for experienced divers",
+   "note": "Named dive sites not stated. Water sports include catamaran sailing, kayaking, SUP, wake surfing, jet ski, parasailing, semi-submarine trips and dolphin sailing.",
+   "src": "https://www.joali.com/joali-being/joyful-experiences/marine-and-water-sports/"
+  },
+  "kids_club": {
+   "name": "B'Kidult",
+   "ages": "All ages (multigenerational); kids' wellbeing menu for ages 4 to 16",
+   "babysitting": "Available from certified hosts at extra charge; under-4s need a babysitter if not joining with an adult",
+   "teen_club": false,
+   "teen_note": "No separate teen club; B'Kidult activities are aimed at kids and teens. Under-16s cannot use KAASHI or the Quiet Zone, or CORE outside designated classes; Areka and CORE wellbeing facilities are for 12+.",
+   "note": "Hours and whether activities are free not stated on the official page read.",
+   "src": "https://www.joali.com/joali-being/bkidult-multigenerational-playground/"
+  },
+  "spa_gym": {
+   "treatment_rooms": 37,
+   "pillars": [
+    "Mind",
+    "Skin",
+    "Microbiome",
+    "Energy"
+   ],
+   "facilities": [
+    "KAASHI hydrotherapy hall with banya, sauna, Watsu pool and salt inhalation room (10:00-19:00)",
+    "SEDA sound therapy (14 instruments) and Discovery Sound Path",
+    "LOTUS yoga and meditation (7:00-20:00)",
+    "Ocean Sala",
+    "AKTAR"
+   ],
+   "gym": true,
+   "gym_note": "CORE Movement & Fitness Zone, open 24 hours, specialists 7:00-20:00",
+   "hours": "Areka 9:00-20:00",
+   "src": "https://www.joali.com/joali-being/wellbeing-approach/",
+   "spa_note": "JOALI BEING describes itself as a wellbeing island; Areka is the main wellbeing zone"
+  },
+  "sustainability": [
+   {
+    "programme": "Raa Atoll Sea Turtle Care Centre, with the Olive Ridley Project (since 2021)",
+    "src": "https://www.joali.com/joali-being/marine-conservation-and-ocean-discovery/"
+   },
+   {
+    "programme": "Coral planting / Coral Conservation Journey on the house-reef nursery",
+    "src": "https://www.joali.com/joali-being/marine-conservation-and-ocean-discovery/"
+   },
+   {
+    "programme": "Ray Researchers manta identification (Maldivian Manta Ray Database)",
+    "src": "https://www.joali.com/joali-being/marine-conservation-and-ocean-discovery/"
+   },
+   {
+    "programme": "Joy of Caring CSR framework and JOALI Sustainability Fund for Raa Atoll projects",
+    "src": "https://www.joali.com/sustainability-and-csr-at-joali/"
+   },
+   {
+    "programme": "EarthCheck Silver Certified",
+    "src": "https://www.joali.com/sustainability-and-csr-at-joali/"
+   }
+  ],
+  "totals": {
+   "villas": 68,
+   "villas_note": "\"68 luxury accommodations\"; 14 categories, all with private pools",
+   "island": "Bodufushi Island, Raa Atoll",
+   "src": "https://www.joali.com/joali-being/"
+  }
+ },
+ "one-and-only-reethi-rah": {
+  "villas": [
+   {
+    "name": "Water Villa",
+    "size_m2": 81,
+    "size_note": "81 sqm / 872 sq ft interior; 104 sqm / 1,119 sq ft exterior as stated on the villa page (the /stays listing shows 185 sqm, inconsistent; figure copied from villa page)",
+    "private_pool": false,
+    "max_occupancy": "4 (max 3 adults)",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa above the lagoon with a terrace, netted hammocks and an oversize sunken bath.",
+    "src": "https://www.oneandonlyresorts.com/reethi-rah/stays/water-villas/water-villa"
+   },
+   {
+    "name": "Water Villa With Pool",
+    "size_m2": 81,
+    "size_note": "From 81 sqm / 872 sq ft interior; from 120 sqm / 1,292 sq ft exterior as stated",
+    "private_pool": true,
+    "pool_note": "infinity pool",
+    "max_occupancy": "4 (max 3 adults)",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with a private infinity pool, overwater terrace and direct water access.",
+    "src": "https://www.oneandonlyresorts.com/reethi-rah/stays/water-villas/water-villa-with-pool"
+   },
+   {
+    "name": "Grand Water Villa With Pool",
+    "size_m2": 133,
+    "size_note": "133 sqm / 1,432 sq ft interior; 183 sqm / 1,970 sq ft exterior as stated",
+    "private_pool": true,
+    "pool_note": "20-metre infinity pool and jacuzzi",
+    "max_occupancy": "4 (max 3 adults)",
+    "setting": "overwater",
+    "description": "Largest overwater category with a 20-metre infinity pool, jacuzzi and cabana.",
+    "src": "https://www.oneandonlyresorts.com/reethi-rah/stays/water-villas/grand-water-villa-with-pool"
+   },
+   {
+    "name": "Beach Villa",
+    "size_m2": 81,
+    "size_note": "81 sqm / 872 sq ft interior; 108 sqm / 1,109 sq ft exterior as stated (the /stays listing shows 184 sqm, inconsistent)",
+    "private_pool": false,
+    "max_occupancy": "4 (max 3 adults)",
+    "setting": "beach",
+    "description": "Beachfront villa with a private beach, outdoor rain shower and hammock.",
+    "src": "https://www.oneandonlyresorts.com/reethi-rah/stays/beach-villas/beach-villa"
+   },
+   {
+    "name": "Beach Villa With Pool",
+    "size_m2": 81,
+    "size_note": "81 sqm / 872 sq ft interior; 126 sqm / 1,356 sq ft exterior as stated",
+    "private_pool": true,
+    "max_occupancy": "4 (max 3 adults)",
+    "setting": "beach",
+    "description": "Beach villa with a private pool, alfresco dining terrace and direct beach access.",
+    "src": "https://www.oneandonlyresorts.com/reethi-rah/stays/beach-villas/beach-villa-with-pool"
+   },
+   {
+    "name": "Two Villa Residence With Pool",
+    "size_m2": 162,
+    "size_note": "162 sqm / 1,744 sq ft interior; 229 sqm / 2,466 sq ft exterior as stated (listing page shows 391 sqm combined)",
+    "private_pool": true,
+    "max_occupancy": "8 (max 6 adults)",
+    "bedrooms": 2,
+    "bedrooms_note": "two freestanding villas",
+    "setting": "beach",
+    "description": "Two freestanding beach villas sharing a pool and private beach, suited to families.",
+    "src": "https://www.oneandonlyresorts.com/reethi-rah/stays/beach-villas/two-villa-residence-with-pool"
+   },
+   {
+    "name": "Grand Beach Villa With Pool",
+    "size_m2": 185,
+    "size_note": "185 sqm / 1,992 sq ft interior; 183 sqm / 1,970 sq ft exterior as stated (listing page shows 368 sqm combined)",
+    "private_pool": true,
+    "pool_note": "50 sqm pool",
+    "max_occupancy": "6 (max 4 adults)",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beach villa with a separate lounge, oversized pool and canopied day beds.",
+    "src": "https://www.oneandonlyresorts.com/reethi-rah/stays/beach-villas/grand-beach-villa-with-pool"
+   },
+   {
+    "name": "Grand Residence",
+    "size_m2": 436,
+    "size_note": "436 sqm / 4,693 sq ft interior; 639 sqm / 6,878.1 sq ft exterior as stated (residences listing shows 1,075 sqm)",
+    "private_pool": true,
+    "pool_note": "210 sqm infinity pool, heated jacuzzi and kids' pool",
+    "max_occupancy": "12 (max 9 adults)",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Three-bedroom beach residence with a large infinity pool, outdoor kitchen, beach cinema and wine room.",
+    "src": "https://www.oneandonlyresorts.com/reethi-rah/stays/residences/grand-residence"
+   },
+   {
+    "name": "Grand Sunset Residence",
+    "size_m2": 460,
+    "size_note": "460 sqm / 4,951 sq ft interior; 733 sqm / 7,890 sq ft exterior as stated (residences listing shows 1,193 sqm)",
+    "private_pool": true,
+    "pool_note": "two swimming pools plus jacuzzi",
+    "max_occupancy": "12 (max 9 adults)",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Three-bedroom residence across two beach villas with two pools, fire pit and 24-hour host.",
+    "src": "https://www.oneandonlyresorts.com/reethi-rah/stays/residences/grand-sunset-residence"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Reethi",
+    "cuisine": "International (Mediterranean, French Riviera and pan-Asian stations)",
+    "hours": "Breakfast 7:00am-10:30am; dinner 7:00pm-10:00pm on select days",
+    "setting": "overwater deck",
+    "dress_code": "Breakfast casual (no singlets or bare feet); dinner resort chic",
+    "description": "Main restaurant for breakfast with live stations, plus themed dinners and a glass wine cellar.",
+    "src": "https://www.oneandonlyresorts.com/reethi-rah/dining/reethi"
+   },
+   {
+    "name": "Tapasake",
+    "cuisine": "Japanese-Mediterranean (sushi, sashimi, teppanyaki)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "Dinner 7:00pm-10:30pm; Sunset Bar 6:00pm-1:00am; certain days only",
+    "setting": "by the water's edge with Indian Ocean views",
+    "dress_code": "Resort chic, no shorts",
+    "description": "Japanese-Mediterranean dinner venue with a sunset bar.",
+    "src": "https://www.oneandonlyresorts.com/reethi-rah/dining/tapasake"
+   },
+   {
+    "name": "Botanica",
+    "cuisine": "Farm-to-table, seasonal, grilled meat and fish",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "Dinner 7:00pm-10:30pm; Gin Bar 6:30pm-11:00pm; selected days",
+    "setting": "candle-lit hidden garden",
+    "dress_code": "Resort chic, no activewear or swimwear",
+    "description": "Garden restaurant with seasonal grilled dishes and a gin bar.",
+    "src": "https://www.oneandonlyresorts.com/reethi-rah/dining/botanica"
+   },
+   {
+    "name": "Rabarbaro",
+    "cuisine": "Rustic Italian, woodfired pizza, gelato",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "Lunch 12:30pm-5:00pm; Tea O'Clock 3:00pm-5:00pm; bar 11:00am-1:00am",
+    "setting": "poolside with ocean views",
+    "dress_code": "Day casual (shoes in the bar); night resort chic",
+    "description": "Poolside Italian for long lunches and gelato.",
+    "src": "https://www.oneandonlyresorts.com/reethi-rah/dining/rabarbaro"
+   },
+   {
+    "name": "Rah Bar",
+    "cuisine": "Cocktails and drinks",
+    "setting": "poolside (Rabarbaro space by night)",
+    "description": "Evening bar with cocktails, live music and dancing.",
+    "src": "https://www.oneandonlyresorts.com/reethi-rah/dining/rabarbaro"
+   },
+   {
+    "name": "Fanditha",
+    "cuisine": "Middle Eastern (Levant and Moroccan mezze, grills)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "7:00pm-10:30pm on selected days; reservations required",
+    "setting": "beachfront, northern tip of the island",
+    "dress_code": "Resort chic, no activewear or swimwear",
+    "description": "Casual beachfront Middle Eastern dinner spot with day beds on the sand.",
+    "src": "https://www.oneandonlyresorts.com/reethi-rah/dining/fanditha"
+   }
+  ],
+  "meal_plans": {
+   "offered": [
+    "bed and breakfast"
+   ],
+   "notes": "Room rates include daily breakfast at Reethi; no other board plans stated. Mandatory festive gala dinner supplements apply on certain dates.",
+   "src": "https://www.oneandonlyresorts.com/reethi-rah/booking-terms"
+  },
+  "transfer": {
+   "types": [
+    "boat/yacht",
+    "private speedboat",
+    "private seaplane"
+   ],
+   "duration_min": 45,
+   "duration_note": "Luxury yacht/speedboat 45-50 minutes; seaplane 15-20 minutes (resort 'about' page)",
+   "notes": "Booking terms: shared luxury boat transfers from Velana International Airport; private seaplane via Maldivian Air Taxi with at least 14 days' notice; shared seaplanes not offered (older 'about' page lists one). Transfers must be prepaid. Resort time is one hour ahead of Malé. Luggage limits not stated.",
+   "src": "https://www.oneandonlyresorts.com/reethi-rah/booking-terms",
+   "src_duration": "https://www.oneandonlyresorts.com/one-and-only-reethi-rah-maldives/about"
+  },
+  "house_reef": {
+   "description": "Official pages do not use the term house reef; they mention nearby coral reefs and snorkelling with turtles, with snorkel equipment free to use.",
+   "src": "https://www.oneandonlyresorts.com/reethi-rah/experiences/water"
+  },
+  "dive_centre": {
+   "affiliation": "PADI",
+   "courses": [
+    "PADI courses",
+    "freediving with PADI instructors"
+   ],
+   "note": "Operator name and named dive sites not stated on official pages read.",
+   "src": "https://www.oneandonlyresorts.com/reethi-rah/experiences/water"
+  },
+  "kids_club": {
+   "name": "KidsOnly",
+   "teen_club": true,
+   "teen_note": "One Tribe teen programme with a dedicated teen space",
+   "babysitting": "available subject to availability and booking notice",
+   "note": "Ages, hours and whether it is free not stated. Children of all ages may stay in Water Villas only after signing a waiver at check-in.",
+   "src": "https://www.oneandonlyresorts.com/reethi-rah/experiences/family"
+  },
+  "spa_gym": {
+   "spa_name": "One&Only Spa",
+   "facilities": [
+    "vitality pool",
+    "crystal steam rooms",
+    "saunas",
+    "oceanside Watsu pool"
+   ],
+   "gym": true,
+   "gym_note": "Fitness Centre open 24 hours; personal training 7:00am-9:00pm",
+   "note": "Treatment room count, tennis and padel not stated on the spa page.",
+   "src": "https://oneandonlyresorts.com/reethi-rah/experiences/spa"
+  },
+  "sustainability": [
+   {
+    "programme": "Supports the Olive Ridley Project (ghost nets / turtle rescue)",
+    "src": "https://www.oneandonlyresorts.com/one-and-only-reethi-rah-maldives/about"
+   }
+  ],
+  "totals": {
+   "island": "44 hectares; one of the largest islands in North Malé Atoll; 6 km of coastline with 12 beaches",
+   "villa_categories": 9,
+   "note": "Total villa count not stated. 'About' page mentions 37 private villa pools.",
+   "src": "https://www.oneandonlyresorts.com/reethi-rah/experiences/family",
+   "src_extra": "https://www.oneandonlyresorts.com/one-and-only-reethi-rah-maldives/about"
+  }
+ },
+ "anantara-kihavah": {
+  "villas": [
+   {
+    "name": "Beach Pool Villa",
+    "private_pool": true,
+    "pool_note": "infinity pool",
+    "setting": "beach",
+    "description": "Beach villa with infinity pool, dining sala and open-air bathroom with a soaking tub.",
+    "note": "Size and occupancy not shown on the official page read.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/villas/beach-pool-villa"
+   },
+   {
+    "name": "Sunset Beach Pool Villa",
+    "size_m2": 258,
+    "size_note": "258 sqm as stated",
+    "private_pool": true,
+    "pool_note": "infinity pool",
+    "max_occupancy": "2 adults + 2 children, or 3 adults",
+    "setting": "beach",
+    "description": "West-facing beachfront villa with infinity pool, swinging daybed and open-air bathroom.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/villas/accommodations/sunset-beach-pool-villa"
+   },
+   {
+    "name": "Over Water Pool Villa",
+    "size_m2": 267,
+    "size_note": "267 sqm / 2,873 sq ft as stated",
+    "private_pool": true,
+    "pool_note": "infinity-edge pool",
+    "max_occupancy": "3 adults",
+    "setting": "overwater",
+    "description": "Overwater villa with infinity-edge pool, overwater hammock and sundeck.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/villas/over-water-pool-villa"
+   },
+   {
+    "name": "Sunset Over Water Pool Villa",
+    "private_pool": true,
+    "setting": "overwater",
+    "description": "West-facing overwater pool villa with a glass-bottom tub and direct house reef access.",
+    "note": "Size and occupancy not shown on the official page read.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/villas/sunset-over-water-pool-villa"
+   },
+   {
+    "name": "One Bedroom Family Beach Pool Villa",
+    "size_m2": 258,
+    "size_note": "258 sqm / 2,776 sq ft as stated",
+    "private_pool": true,
+    "max_occupancy": "2 adults & 3 children",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "One-bedroom beach pool villa with king and twin beds for families.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/villas/one-bedroom-family-beach-pool-villa"
+   },
+   {
+    "name": "Two Bedroom Family Beach Pool Villa",
+    "size_m2": 412,
+    "size_note": "412 sqm / 4,433 sq ft as stated",
+    "private_pool": true,
+    "max_occupancy": "4 adults & 1 child",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom family beach villa with private pool, dining sala and villa host.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/villas/two-bedroom-family-beach-pool-villa"
+   },
+   {
+    "name": "Two Bedroom Beach Pool Residence",
+    "size_m2": 1330,
+    "size_note": "1,330 sqm / 14,311 sq ft as stated",
+    "private_pool": true,
+    "max_occupancy": "6 adults",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beachfront residence with a private path to the beach and house reef.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/residences/two-bedroom-beach-pool-residence"
+   },
+   {
+    "name": "Two Bedroom Sunset Over Water Pool Residence",
+    "size_m2": 1500,
+    "size_note": "1,500 sqm / 16,140 sq ft as stated",
+    "private_pool": true,
+    "pool_note": "overwater infinity pool",
+    "max_occupancy": "6 adults",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Overwater residence at the end of the boardwalk with two ensuite bedrooms and turtle-viewing glass panels.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/residences/two-bedroom-sunset-over-water-pool-residence"
+   },
+   {
+    "name": "Three Bedroom Beach Pool Residence",
+    "size_m2": 1770,
+    "size_note": "1,770 sqm / 19,045 sq ft as stated",
+    "private_pool": true,
+    "max_occupancy": "6 adults & 6 children",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Three-bedroom residence in greenery with an infinity-style pool, full kitchen and beach walkway.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/residences/three-bedroom-beach-pool-residence"
+   },
+   {
+    "name": "Four Bedroom Beach Pool Residence",
+    "size_m2": 2000,
+    "size_note": "2,000 sqm / 21,520 sq ft as stated",
+    "private_pool": true,
+    "pool_note": "two connected infinity pools",
+    "max_occupancy": "8 adults & 6 children",
+    "bedrooms": 4,
+    "setting": "beach",
+    "description": "Largest beach residence, combining a three-bedroom residence with a beach pool villa, with a private spa room.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/residences/four-bedroom-beach-pool-residence"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "SEA",
+    "cuisine": "International fine dining, speciality caviar",
+    "meals": [
+     "breakfast (on request)",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "Breakfast 8:30am-10:30am on request; lunch 12:00-2:00pm; dinner from 7:00pm; closed Fridays",
+    "setting": "underwater",
+    "adults_only": "dinner adults-only except Mondays and Thursdays",
+    "description": "Underwater restaurant with what the resort calls the world's first underwater wine cellar.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/restaurants/sea"
+   },
+   {
+    "name": "FIRE",
+    "cuisine": "Flat-top grill (teppanyaki-style)",
+    "setting": "overwater complex",
+    "description": "Grill counter in the overwater dining complex.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/restaurants"
+   },
+   {
+    "name": "SPICE",
+    "cuisine": "Asian",
+    "setting": "overwater complex with open kitchens",
+    "description": "Pan-Asian restaurant in the overwater dining complex.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/restaurants"
+   },
+   {
+    "name": "SKY",
+    "cuisine": "Drinks",
+    "setting": "overwater, elevated above the dining complex",
+    "description": "Elevated bar for sunsets and stargazing above the overwater complex.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/restaurants"
+   },
+   {
+    "name": "Plates",
+    "cuisine": "Maldivian and international",
+    "meals": [
+     "breakfast"
+    ],
+    "hours": "Breakfast 7:30am-11:00am",
+    "setting": "beachfront, open-air",
+    "description": "Casual open-air beachfront restaurant for breakfast.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/restaurants/plates"
+   },
+   {
+    "name": "Manzaru",
+    "cuisine": "Mediterranean",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "Lunch 12:00-5:00pm",
+    "setting": "beachfront poolside",
+    "description": "Poolside Mediterranean lunch venue.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/restaurants"
+   },
+   {
+    "name": "Manzaru Pool Bar",
+    "cuisine": "Poolside bites and drinks",
+    "hours": "9:00am-6:00pm",
+    "setting": "poolside",
+    "description": "Daytime pool bar.",
+    "src": "https://www.anantara.com/en/kihavah-maldives/restaurants"
+   }
+  ],
+  "transfer": {
+   "types": [
+    "seaplane",
+    "domestic flight + speedboat"
+   ],
+   "duration_min": 35,
+   "duration_note": "35-minute seaplane from Velana International Airport; domestic flight to Dharavandhoo then 30-minute speedboat",
+   "notes": "Seaplanes operate 6:00am-4:00pm, daylight only and weather dependent; international arrivals after 3:30pm transfer via domestic flight to Dharavandhoo and speedboat (available day or night). Seaplane luggage: 25 kg checked per passenger, hand luggage 5 kg (20 x 12 x 7 in). Send flight details at least three days before arrival.",
+   "src": "https://www.anantara.com/en/kihavah-maldives/contact",
+   "src_duration": "https://www.anantara.com/en/kihavah-maldives"
+  },
+  "house_reef": {
+   "description": "House reef with the Yellow Wall, a vertical section dropping to 25 m with gold and yellow soft corals visible while snorkelling; most shallow coral was lost in the 2015-2016 El Niño events.",
+   "src": "https://www.anantara.com/en/kihavah-maldives/the-reef"
+  },
+  "dive_centre": {
+   "sites": [
+    "Yellow Wall (house reef)"
+   ],
+   "courses": [
+    "Kids Marine Biology Programmes (age 8+)"
+   ],
+   "note": "Resident marine biologist; operator name and PADI/SSI affiliation not stated on official pages read.",
+   "src": "https://www.anantara.com/en/kihavah-maldives/the-reef"
+  },
+  "kids_club": {
+   "name": "Thiththi Boli Kids' Club",
+   "ages": "4 to 12 years",
+   "hours": "daily 10:00am-6:00pm",
+   "teen_club": false,
+   "teen_note": "No dedicated teen club; teens use the recreation area and family games.",
+   "babysitting": "professional sitters (First Aid/CPR trained) for babies from three months",
+   "note": "Whether the club is free is not stated.",
+   "src": "https://www.anantara.com/en/kihavah-maldives/family"
+  },
+  "spa_gym": {
+   "spa_name": "Overwater Spa at Anantara Kihavah Maldives",
+   "treatment_rooms": 6,
+   "treatment_rooms_note": "six overwater treatment rooms",
+   "facilities": [
+    "infrared sauna",
+    "Finnish sauna",
+    "steam room",
+    "overwater relaxation area with cold and warm plunge pools"
+   ],
+   "note": "Gym, yoga and tennis not stated on the spa page.",
+   "src": "https://www.anantara.com/en/kihavah-maldives/spa"
+  },
+  "sustainability": [
+   {
+    "programme": "Coral Adoption Programme (lagoon nursery, transplant to house reef)",
+    "src": "https://www.anantara.com/en/kihavah-maldives/the-reef"
+   }
+  ],
+  "totals": {
+   "villas": 80,
+   "island": "Baa Atoll (UNESCO Biosphere Reserve); island size not stated",
+   "note": "80 beach and overwater pool villas and residences. Home page gives villas 258-412 sqm and residences 786-2,994 sqm, which differs from the residence pages (1,330-2,000 sqm).",
+   "src": "https://www.anantara.com/en/kihavah-maldives"
+  }
+ },
+ "kandolhu-maldives": {
+  "villas": [
+   {
+    "name": "Beach Villa",
+    "size_m2": 85,
+    "size_note": "85 sqm as stated (interior/total not specified)",
+    "private_pool": false,
+    "max_occupancy": "2",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa with a verandah daybed, shaded path to a sheltered beach and an open-air garden bathroom with bathtub.",
+    "src": "https://www.kandolhu.com/villas/beach-villas/"
+   },
+   {
+    "name": "Duplex Pool Villa",
+    "size_m2": 150,
+    "size_note": "150 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "3",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Two-storey villa with living room below, bedroom and balcony above, and a private pool with a shallow entry.",
+    "src": "https://www.kandolhu.com/villas/duplex-pool-villas/"
+   },
+   {
+    "name": "Pool Villa",
+    "size_m2": 150,
+    "size_note": "150 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "3",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "East-facing walled beach villa with a shaded private pool, freestanding tub on the deck and garden shower.",
+    "src": "https://www.kandolhu.com/villas/pool-villas/",
+    "setting_note": "faces east toward the sunrise; a short walk to the restaurants"
+   },
+   {
+    "name": "Ocean Pool Villa",
+    "size_m2": 90,
+    "size_note": "90 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "3",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa above the house reef with a plunge pool, glass-walled bathroom and steps down to the reef.",
+    "src": "https://www.kandolhu.com/villas/ocean-pool-villas/",
+    "pool_note": "private plunge pool",
+    "occupancy_note": "third guest on a daybed"
+   },
+   {
+    "name": "Deluxe Ocean Pool Villa",
+    "size_m2": 120,
+    "size_note": "120 sqm as stated (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": "3",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Largest overwater category, with a 23 sqm infinity-edge pool, catamaran net over the sea and reef access from the deck.",
+    "src": "https://www.kandolhu.com/villas/deluxe-ocean-pool-villas/",
+    "pool_note": "private pool of about 23 sqm with infinity edge"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "The Market",
+    "cuisine": "International and Maldivian",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "setting": "open to the ocean",
+    "description": "All-day restaurant with a small breakfast buffet plus à la carte, lighter plates at lunch and international dinners.",
+    "src": "https://www.kandolhu.com/dining/the-market/"
+   },
+   {
+    "name": "Olive",
+    "cuisine": "Mediterranean",
+    "meals": [
+     "dinner"
+    ],
+    "setting": "open-air raised deck with ocean view",
+    "description": "Mediterranean dinners inspired by the Italian coast, served at a relaxed pace at sunset.",
+    "src": "https://www.kandolhu.com/dining/olive/"
+   },
+   {
+    "name": "Sea Grill",
+    "cuisine": "Grilled seafood and meats",
+    "meals": [
+     "dinner"
+    ],
+    "setting": "beachfront",
+    "description": "Beach restaurant cooking the day's catch over an open flame, opening at sunset, with themed nights on select evenings.",
+    "src": "https://www.kandolhu.com/dining/sea-grill/"
+   },
+   {
+    "name": "Banzai",
+    "cuisine": "Japanese (sushi, sashimi and teppan)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "two dinner seatings (times not stated)",
+    "setting": "open-air, intimate",
+    "description": "Small Japanese venue serving sushi then teppan combination plates in two nightly seatings.",
+    "src": "https://www.kandolhu.com/dining/banzai/"
+   },
+   {
+    "name": "Ata Roa",
+    "cuisine": "Mexican and Peruvian",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "two lunch seatings (times not stated)",
+    "setting": "counter above the lagoon under a thatched roof",
+    "description": "Overwater lunch counter for tacos and ceviche with limited seats.",
+    "src": "https://www.kandolhu.com/dining/ata-roa/"
+   },
+   {
+    "name": "Vilu Bar",
+    "cuisine": "Cocktails and light bites",
+    "setting": "deck at the sand's edge",
+    "description": "Beach bar for afternoon drinks, sundowners and bespoke cocktails.",
+    "src": "https://www.kandolhu.com/dining/"
+   }
+  ],
+  "dress_code": {
+   "note": "No formal dress code; swimwear must be covered in restaurants, at reception and in the bar in the evening; topless sunbathing not permitted.",
+   "src": "https://www.kandolhu.com/kandolhu-maldives/faq/"
+  },
+  "meal_plans": {
+   "offered": [
+    "Bed & Breakfast",
+    "À La Carte Dining",
+    "Ultimate Inclusions"
+   ],
+   "notes": "Bed & Breakfast: breakfast at The Market. À La Carte Dining: breakfast, lunch and dinner at all five restaurants. Ultimate Inclusions: meals at all five restaurants plus wines, spirits, cocktails, beers and soft drinks, 10% off Varu Spa treatments and one house reef snorkelling tour or sunset cruise. All plans include still/sparkling water, snorkelling equipment and unlimited non-motorised water sports.",
+   "src": "https://www.kandolhu.com/meal-plans/"
+  },
+  "transfer": {
+   "types": [
+    "seaplane",
+    "speedboat"
+   ],
+   "duration_min": 35,
+   "duration_note": "approximately 25 minutes by seaplane (Trans Maldivian Airways) plus a 10-minute speedboat ride from a floating platform",
+   "notes": "Seaplanes operate in daylight hours only; if the international flight arrives too late, contact reservations before booking. Luggage allowance 25 kg per person (20 kg checked + 5 kg hand) per TMA; excess is charged.",
+   "src": "https://www.kandolhu.com/kandolhu-maldives/getting-here/"
+  },
+  "house_reef": {
+   "description": "House reef rings the whole island and starts where the shallows end; marked snorkel channels lead from the beach to the reef edge. Hawksbill turtles, reef sharks and eagle rays mentioned.",
+   "src": "https://www.kandolhu.com/experience/kandolhu-house-reef/"
+  },
+  "dive_centre": {
+   "operator": "Noovilu Sports (Noovilu Dive Services), diving from the island's dhoni Hammerhead",
+   "affiliation": "PADI and SSI certification courses (per FAQ)",
+   "affiliation_src": "https://www.kandolhu.com/kandolhu-maldives/faq/",
+   "courses": [
+    "Try Scuba (two-hour house reef introduction)",
+    "Open Water certification",
+    "Advanced and specialty courses (night, wreck, underwater photography)"
+   ],
+   "sites": [
+    "House Reef",
+    "Blue Caves",
+    "Hafza Thila",
+    "Maaya Thila",
+    "Fish Head",
+    "Fesdu Wreck",
+    "Moofushi Manta Point",
+    "Donkalo Thila",
+    "Orimas Thila (Maaga Thila)"
+   ],
+   "src": "https://www.kandolhu.com/experience/diving/"
+  },
+  "kids_policy": {
+   "note": "Children aged eight and above are welcome; children under eight cannot be accommodated. No kids club mentioned.",
+   "min_age": 8,
+   "src": "https://www.kandolhu.com/kandolhu-maldives/faq/"
+  },
+  "spa_gym": {
+   "spa_name": "VARU Spa",
+   "facilities": [
+    "individual treatments",
+    "full-day packages",
+    "multi-day Varu Journeys",
+    "couples' treatments (Moments for Two)"
+   ],
+   "gym": true,
+   "gym_note": "fully equipped gym among the trees with treadmills and free weights",
+   "note": "Number of treatment rooms and yoga not stated on the official page read.",
+   "src": "https://www.kandolhu.com/wellbeing/"
+  },
+  "sustainability": [
+   {
+    "programme": "Partnership with the Olive Ridley Project, including adopting green sea turtle Ufaa",
+    "src": "https://www.kandolhu.com/sustainability/"
+   },
+   {
+    "programme": "Reducing single-use plastics (Environment Policy)",
+    "src": "https://www.kandolhu.com/sustainability/"
+   },
+   {
+    "programme": "Published Public Sustainability Statement and Responsible Guest Guide",
+    "src": "https://www.kandolhu.com/sustainability/"
+   }
+  ],
+  "totals": {
+   "villas": 30,
+   "villa_categories": 5,
+   "island": "Kandolhu, North Ari Atoll; island measures 150 by 200 metres",
+   "note": "Per-category villa counts not stated on the official pages read.",
+   "src": "https://www.kandolhu.com/kandolhu-maldives/faq/"
+  }
+ },
+ "six-senses-kanuhura": {
+  "villas": [
+   {
+    "name": "Beach Villa",
+    "size_m2": 87,
+    "size_note": "937 sq ft / 87 sq m as stated",
+    "private_pool": false,
+    "max_occupancy": "2",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront villa in greenery with direct beach access and a sun-lounger deck.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/accommodation"
+   },
+   {
+    "name": "Beach Villa With Pool",
+    "size_m2": 101,
+    "size_note": "1,087 sq ft / 101 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "2",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront villa with private beach access and a private pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/accommodation",
+    "pool_note": "15 sq m private pool"
+   },
+   {
+    "name": "Deluxe Beach Villa With Pool",
+    "size_m2": 122,
+    "size_note": "1,313 sq ft / 122 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "2",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa with a glass-enclosed living and dining area and private pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/accommodation",
+    "pool_note": "15 sq m private pool"
+   },
+   {
+    "name": "Deluxe Beach Villa Suite With Pool",
+    "size_m2": 170,
+    "size_note": "1,830 sq ft / 170 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "2",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront suite with a shaded pool terrace and private sitting deck.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/accommodation",
+    "pool_note": "16 sq m private pool"
+   },
+   {
+    "name": "Two Bedroom Beach Villa With Pool",
+    "size_m2": 262,
+    "size_note": "2,820 sq ft / 262 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "4",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two independent bedrooms separated by the pool and pool deck.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/accommodation",
+    "pool_note": "32 sq m private pool"
+   },
+   {
+    "name": "Two Bedroom Beach Villa Suite With Pool",
+    "size_m2": 250,
+    "size_note": "2,691 sq ft / 250 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "4",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beach suite with shared outdoor areas for families or friends.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/accommodation",
+    "pool_note": "40 sq m private pool"
+   },
+   {
+    "name": "Three Bedroom Beach Villa Suite With Pool",
+    "size_m2": 415,
+    "size_note": "4,467 sq ft / 415 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "6",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Three-bedroom family beach villa facing the lagoon.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/accommodation",
+    "pool_note": "30 sq m private pool",
+    "setting_note": "lagoon view"
+   },
+   {
+    "name": "Water Villa With Pool",
+    "size_m2": 115,
+    "size_note": "1,238 sq ft / 115 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "2",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa above the lagoon with direct water access and a private pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/accommodation",
+    "pool_note": "16 sq m private pool"
+   },
+   {
+    "name": "Family Water Villa With Pool",
+    "size_m2": 126,
+    "size_note": "1,356 sq ft / 126 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "3",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Family overwater villa with a shaded dining area and private pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/accommodation",
+    "pool_note": "16 sq m private pool"
+   },
+   {
+    "name": "Two Bedroom Water Villa With Pool",
+    "size_m2": 305,
+    "size_note": "3,283 sq ft / 305 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "3",
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Two-bedroom overwater family villa with a large infinity pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/accommodation",
+    "pool_note": "43 sq m private pool",
+    "occupancy_note": "max 3 as listed on the accommodation overview; looks low for two bedrooms, verify on the category page"
+   },
+   {
+    "name": "Beach Retreat With Pool",
+    "size_m2": 170,
+    "size_note": "1,830 sq ft / 170 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "3",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Retreat villa a few metres from the ocean with a large private pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/accommodation",
+    "pool_note": "48 sq m private pool"
+   },
+   {
+    "name": "Family Beach Retreat With Pool",
+    "size_m2": 195,
+    "size_note": "2,099 sq ft / 195 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "3",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Family retreat villa right on the beach with a large private pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/accommodation",
+    "pool_note": "48 sq m private pool"
+   },
+   {
+    "name": "Two Bedroom Beach Retreat With Pool",
+    "size_m2": 262,
+    "size_note": "2,820 sq ft / 262 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "4",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom retreat facing the lagoon and the beach of Jehunuhura.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/accommodation",
+    "pool_note": "51 sq m private pool",
+    "setting_note": "lagoon view"
+   },
+   {
+    "name": "Three Bedroom Beach Reserve",
+    "size_m2": 320,
+    "size_note": "3,444 sq ft / 320 sq m as stated",
+    "private_pool": true,
+    "max_occupancy": "6",
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Largest listed residence, oceanfront with uninterrupted sunset views and a 67 sq m pool.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/accommodation",
+    "pool_note": "67 sq m private pool",
+    "setting_note": "oceanfront, sunset views"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "The Market",
+    "cuisine": "International",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "setting": "open-air under a thatched ceiling with garden views",
+    "description": "Main restaurant with Southeast Asian, Italian, Indian and Japanese influences and signature buffets at dinner.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/dining/"
+   },
+   {
+    "name": "Bottega",
+    "cuisine": "Italian",
+    "setting": "open-air deck among palm trees",
+    "description": "Italian venue with sourdough pizzas from a central oven and homemade pasta.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/dining/"
+   },
+   {
+    "name": "Drift",
+    "meals": [
+     "lunch"
+    ],
+    "setting": "beach on Jehunuhura, a small private island about a 7-minute boat ride away",
+    "description": "Beach lunch spot on a neighbouring private island.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/dining/"
+   },
+   {
+    "name": "Sip & Sand",
+    "cuisine": "Japanese fusion; charcoal grill at lunch",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "setting": "poolside with ocean views",
+    "description": "Poolside grill by day, sushi, sashimi and tempura in the evening.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/dining/"
+   },
+   {
+    "name": "The Point",
+    "cuisine": "Spanish-influenced tapas and wine bar",
+    "setting": "beach on the northern tip of the island",
+    "description": "Sharing tapas and a wine bar at the island's northern point.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/dining/"
+   },
+   {
+    "name": "Scoops",
+    "cuisine": "Ice cream and fresh juices",
+    "description": "Café with complimentary Six Senses ice cream and freshly squeezed juices.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/dining/"
+   },
+   {
+    "name": "Sunset Point",
+    "cuisine": "Light bites and drinks",
+    "setting": "bar beside an infinity pool",
+    "description": "Sunset bar by the infinity pool with a resident DJ.",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/dining/"
+   }
+  ],
+  "transfer": {
+   "types": [
+    "seaplane"
+   ],
+   "duration_min": 40,
+   "duration_note": "40-minute seaplane ride from Velana International Airport (MLE); may stop at other resorts",
+   "notes": "Seaplanes operate sunrise to sunset only, scheduled around the international flight. Baggage 25 kg checked + 5 kg hand luggage per person; excess charged by the airline; oversized items (surfboards, strollers) need advance notice.",
+   "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/destination/how-to-get-there/"
+  },
+  "house_reef": {
+   "description": "Official homepage refers to a 'vibrant house reef'.",
+   "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/"
+  },
+  "dive_centre": {
+   "operator": "Deep Blue Divers",
+   "affiliation": "PADI",
+   "courses": [
+    "PADI Bubblemaker and Seal Team (ages 8+)",
+    "PADI Discover Scuba Diving",
+    "PADI Scuba Diver",
+    "PADI Open Water Diver",
+    "PADI Advanced Open Water Diver",
+    "PADI Enriched Air Nitrox (min age 12)",
+    "PADI Mermaid programmes",
+    "PADI Rescue Diver",
+    "EFR",
+    "PADI Scuba Review / Reactivate"
+   ],
+   "note": "No named dive sites; channel, outer-reef, inner-reef and night dives described.",
+   "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/experiences/scuba-diving/"
+  },
+  "kids_club": {
+   "name": "Grow With Six Senses Children's Club",
+   "ages": "3 to 11 years",
+   "free": true,
+   "teen_club": true,
+   "teen_note": "Island Hideout teens club and games room (age range not stated)",
+   "babysitting": "available on request at additional charge",
+   "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/experiences/family/"
+  },
+  "spa_gym": {
+   "spa_name": "Six Senses Spa Kanuhura",
+   "treatment_rooms": 8,
+   "treatment_rooms_note": "eight treatment rooms including one couple's suite and one VIP suite",
+   "facilities": [
+    "Alchemy Bar",
+    "Biohacking Recovery Lounge",
+    "separate heat and water facilities for women and men",
+    "Nail Bar",
+    "Wellness Consultation room"
+   ],
+   "gym": true,
+   "yoga": "Yoga Studio and outdoor beachfront yoga pavilion",
+   "tennis": "one tennis and squash court",
+   "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/wellness-spa/"
+  },
+  "sustainability": [
+   {
+    "programme": "Marine Biology team monitoring turtles, coral and seagrass (resident sea turtle biologist)",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/"
+   },
+   {
+    "programme": "Earth Lab turning waste into useful items",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/"
+   },
+   {
+    "programme": "Sustainability Tour: water bottling plant, Organic and Orchid Gardens (Dendrobium Kanuhura orchid), microgreens nursery",
+    "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/experiences/sustainability-tour/"
+   }
+  ],
+  "totals": {
+   "villas": 85,
+   "villa_categories": 14,
+   "island": "Kanuhura, Lhaviyani Atoll; three private islands including two deserted islands for castaway experiences",
+   "src": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/"
+  }
  }
 }
