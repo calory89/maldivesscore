@@ -16,10 +16,10 @@ Goal (Carlos, 29-nov-2026): the most complete Maldives site in the world, with t
 
 ## Batch themes (each batch: 30 improvements, ~half on the theme, the rest spread across all page types)
 1–3. Foundations, facts, new resorts (done)
-4. Resort pages: villa types, restaurants, kids club, house reef detail, pros/cons ✅ (done in Batch 4)
+4. Resort pages: villa types, restaurants, kids club, house reef detail, pros/cons ✅ (done in Batch 4) ⏸ (needs Carlos)
 5. Home UX: above-the-fold, speed, filters, mobile ✅ (done in Batch 5)
 6. Photos everywhere + Booking scores, gallery lightbox, image performance ✅ (done in Batch 6)
-7. Best-for pages: depth, tables, FAQ ✅ (done in Batch 7)
+7. Best-for pages: depth, tables, FAQ ✅ (done in Batch 7) ⏸ (needs Carlos)
 8. Atoll pages + interactive map ✅ (done in Batch 8)
 9. 10 more resorts (with booking.json) ✅ (done in Batch 9)
 10. Compare & vs pages: verdicts, photos ✅ (done in Batch 10)
@@ -50,7 +50,7 @@ Facts checked on 30-nov: zero pages indexed yet (site: search returns nothing). 
 Ranked by impact. Batches 19–30 work through this list top-down; each batch ticks off items and logs them in IMPROVEMENTS.md.
 
 ### A. Indexing & authority (the blockers)
-1. Move to maldivesscore.com (Carlos buys it) + 301 every pages.dev URL — a pages.dev subdomain never ranks like a real domain
+1. Move to maldivesscore.com (Carlos buys it) + 301 every pages.dev URL — a pages.dev subdomain never ranks like a real domain ⏸ (needs Carlos)
 2. noindex,follow on thin sub-pages until each one passes 600 unique words; sitemap lists only indexable URLs ✅ (done 30-nov)
 3. Sitemap index split by type (resorts, sub-pages, guides, atolls, months, vs) with real lastmod per page ✅ (done 30-nov: 7 sitemaps + index, lastmod from content hash)
 4. Bing Webmaster verified + sitemap (needs Carlos's Microsoft sign-in)
@@ -158,7 +158,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 94. Russian/Chinese later if data shows demand
 
 ### H. Trust & E-E-A-T
-95. Author page with real person (Carlos) and editorial team, photo, credentials
+95. Author page with real person (Carlos) and editorial team, photo, credentials ⏸ (needs Carlos)
 96. "How we score" with worked example per sub-score
 97. Last-verified date on every fact block + source link
 98. Corrections log public
