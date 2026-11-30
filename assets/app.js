@@ -274,3 +274,15 @@ document.querySelectorAll('[data-tcalc]').forEach(c=>{const g=n=>c.querySelector
     o('room').textContent=M(room);o('sc').textContent=M(sc);o('gst').textContent=M(gst);o('green').textContent=M(green);o('tot').textContent=M(tot);o('pn').textContent=M(tot/n);
     c.querySelector('.tcnote').textContent=inc?`Your price already includes taxes: about ${M(room/n)} a night is the room itself, ${M((tot-room)/n)} a night is tax.`:`Taxes and fees add ${M(tot-room)} — ${Math.round((tot-room)/room*100)}% on top of the price you typed.`})});
 sync()})();
+// ===== Batch 14: accessibility helpers =====
+(()=>{const b=document.querySelector('.burger'),nv=document.querySelector('.nav nav');if(!b||!nv)return;
+const set=o=>{nv.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');b.textContent=o?'✕':'☰'};
+b.onclick=()=>{const o=!nv.classList.contains('open');set(o);if(o){const f=nv.querySelector('a');f&&f.focus()}};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nv.classList.contains('open')){set(false);b.focus()}});
+document.addEventListener('click',e=>{if(nv.classList.contains('open')&&!nv.contains(e.target)&&!b.contains(e.target))set(false)});
+nv.addEventListener('click',e=>{if(e.target.closest('a'))set(false)})})();
+// "/" jumps to the page's search box (like GitHub, YouTube); ignored while typing
+(()=>{const q=document.querySelector('input.q,#gq,input[type=search]');if(!q)return;
+document.addEventListener('keydown',e=>{if(e.key!=='/'||e.ctrlKey||e.metaKey||e.altKey)return;const t=e.target;if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))return;e.preventDefault();q.focus();q.select&&q.select()});
+if(!q.getAttribute('aria-keyshortcuts'))q.setAttribute('aria-keyshortcuts','/');
+if(!q.title)q.title='Press / to search'})();

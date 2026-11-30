@@ -421,3 +421,39 @@ Other page types:
 - Home FAQ: "How much does a Maldives resort cost?" (in FAQ schema) with the tax stack and calculator link
 - 404: link to the shortlist; search: shortlist and calculator are searchable ("green tax", "how much")
 - Mobile: header fits at 390 px with the new heart (tighter gap, Quiz button no longer wraps); new tables and boxes have scoped headers, captions, 44 px touch targets, visible focus rings and aria-live summaries; print styles for the shortlist hide tools and bars
+
+## Batch 14 — 2026-11-30
+Theme: Accessibility + performance pass on every page. Audit (axe-core 4.10 + Lighthouse 12 on one page of every type at 1366 and 390 px; no JS errors, no horizontal scroll) found: teal-on-sand/white text at 2.0–2.2:1 contrast on every page (logo, kickers, list numbers, "why" lines), grey counts and winner cells under 4.5:1, duplicate image-only links with no accessible name in every mini card, the atoll map and charts exposed as images while containing links, ARIA misuse (labels on plain spans, a list without list items), empty or <td> table headers, footer headings out of order, a guide sidebar landmark nested in main, winners shown by colour only, 156 pages with duplicate SVG ids, and a newsletter form that claimed "You're in" but stored nothing. Lighthouse accessibility was 91–92; it is now 100 on every page type tested.
+Theme (accessibility + performance):
+- New --lagoon-t colour token: deep teal (#087568, 5.6:1 on white) for teal text on light surfaces, bright lagoon kept on dark ones (hero, footer, lightbox, bars) — fixes the contrast failures on every page
+- Greys and greens raised to ≥4.5:1: chip counts, trip-fit labels, "trip" boxes (no more 70% opacity), winner cells, vs tags, small-sample notes, photo credit and gallery counter overlays, guest-score small text
+- Duplicate photo links in mini cards (every page) and guide shortlists removed from the tab order and screen readers — one link per resort instead of an unnamed one plus a named one
+- Atoll map: role="group" instead of "img" (it contains links) and an SVG title for every atoll ("Baa Atoll: 8 resorts we score") so the accessible name matches what you see
+- Sitewide post-processing in write(): any SVG chart that contains links becomes a group (rainfall chart, scatter), so keyboard and screen-reader users can reach its links
+- Table headers fixed everywhere: header-row cells become <th scope="col">, empty headers get screen-reader text, resort venue tables get proper headers
+- Month rating dots get role="img"; the atoll month strip is a labelled group with full spoken labels ("June: wet season, low prices, manta season")
+- Footer headings are now <h2> (heading order valid on every page); best-for index cards and the month planner use the right heading levels
+- Guide table of contents is a <nav aria-label="On this page"> instead of a nested <aside>
+- Removed the fake newsletter form (footer + home band) that said "You're in" but saved no email; replaced with honest "Follow every score change" links to the RSS feed and the public update log
+- Mobile menu: Escape closes it and returns focus, tapping outside or a link closes it, the button says "Open menu"/"Close menu" and shows ✕ when open; focus moves into the menu
+- Speculation rules on every page: Chrome prepares internal pages when you hover or touch a link, so most clicks open almost instantly (compare/shortlist and all affiliate links excluded)
+- Minified CSS and JS shipped in dist/ (source files stay readable)
+- content-visibility:auto on heavy below-the-fold blocks (newsletter band, mini-card grids, guide grids, vs grids) to cut rendering work on long pages
+- _headers: security headers on every page (X-Frame-Options, Permissions-Policy) and sensible caching for photos.json and the web manifest
+- New /accessibility/ statement: WCAG 2.2 AA target, how we test, what is built in, known limitations (Booking.com photo alt text, schematic map, Booking.com pages) — linked from the footer and in the sitemap
+- Build-time accessibility guard (check_a11y): the build fails on an image without alt, an empty table header, an SVG "image" containing links, duplicate ids, a missing lang or anything but one <h1> per page
+- That guard found duplicate SVG gradient ids on 156 pages (the same illustration twice on a page); ids are now made unique per page
+Other page types:
+- Home, resort, compare: every score bar is a meter for screen readers ("Villas: 9 out of 10"); the big score number is announced once instead of twice; the card photo link now names the resort, rank, highlight and scores it shows
+- Compare tool, vs pages and resort rival tables: winners are labelled in text ("Better:"/"Best:" for screen readers), not by colour only (WCAG 1.4.1)
+- Best-for and atoll ranking tables: screen-reader captions ("15 resorts ranked by Reef & snorkel; use the column buttons to sort")
+- Every scrollable table (best-for, atoll, resort, vs, month, guides, methodology) is keyboard-focusable with a visible focus ring and a unique label, so phone-width tables can be scrolled without a mouse
+- When-to-go hub and all 12 month pages: the rainfall chart gets a "Show the data as a table" alternative (month, rain, daytime high, sea temperature, season) that also prints; chart bars get titles so names match what is shown
+- Methodology: the score histogram and the score-vs-guest-score scatter each get a data-table alternative (all resorts, both scores, review counts)
+- Every page with a search box: press "/" to jump into it (announced with aria-keyshortcuts and a tooltip)
+- Resort pages: the "All photos" button announces that it opens a dialog; compare tray is a labelled region with live names and a labelled clear button
+- Skip link now really moves focus into the main content (main is focusable), and month chips, footer links and footer month links meet the 24 px target size (WCAG 2.5.8)
+- Keyboard focus is visible on whole cards: home/best-for resort cards, guide cards and mini cards light up with a lagoon ring when anything inside has focus
+- Windows High Contrast / forced-colours mode: score bars, meters, month dots, rainfall bars, selected chips and buttons keep visible outlines and fills
+- Site search (home, 404): the accessibility statement and "How we score" are now searchable ("screen reader", "wcag", "update log")
+Results: Lighthouse accessibility 100 on home, resort, best-for, atoll index, compare, vs index, when-to-go hub and month page, guide, methodology, shortlist and the new statement page (was 91–92); axe-core reports zero violations on every page type at 1366 and 390 px
