@@ -595,3 +595,18 @@ Other page types:
 - Blog index: "🧭 How our guides are made" box
 - Best-for, atolls and vs indexes: one-method facts boxes explaining how every ranking, atoll page and head-to-head is built
 - Search: the update log, corrections, editorial standards and about pages are searchable ("corrections", "what's new", "sponsored", "rebrand"…); sitemap lists the three new pages
+
+## 30-nov-2026 (afternoon) — SEO honesty fix + Maldives Expert
+1. Honest audit: 0 pages indexed yet; sub-pages were 250–380 words and 64–82% identical between resorts (scaled-content risk).
+2. Sub-pages with fewer than 600 words are now `noindex,follow` and left out of the sitemap (all 819 for now). They come back one by one as batches add real resort-specific facts.
+3. Sitemap now lists 455 solid pages instead of 1,272.
+4. `head()` takes a `robots` value per page.
+5. NEW Maldives Expert: free AI guide at /expert/ plus a floating "Ask the Maldives Expert" button on every page.
+6. Pages Function `functions/api/ask.js` runs on Cloudflare Workers AI (Llama 3.3 70B, falling back to 3.1 8B). It answers only from `/expert/kb.json` (63 resorts, 34 guides and rankings, 12 months, atolls) and never invents prices.
+7. The Expert has a browser fallback with no AI (same retrieval, `assets/retrieve.js`) for when AI is unavailable or the free quota is used up.
+8. Resort cards inside answers show a photo, the score, the transfer and a Check prices button via CJ (sid=maldivesscore-expert).
+9. It answers in the user's language and handles EN/ES/DE/IT/FR synonyms in retrieval.
+10. A rate limit of 25 questions per 10 minutes per IP; questions are capped at 500 characters.
+11. The /expert/ page has WebApplication + FAQ schema and a crawlable "what it knows" section.
+12. Nav and footer link to the Expert. The nav no longer wraps at 900–1366 px.
+13. ROADMAP.md: the 100-gap list (sections A–H), ranked, which drives batches 19–30.

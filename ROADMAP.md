@@ -43,3 +43,124 @@ Goal (Carlos, 29-nov-2026): the most complete Maldives site in the world, with t
 28. Final facts verification of every resort
 29. Full visual QA of every page at 390px and 1366px
 30. Launch checklist for the domain move (maldivesscore.com), summary for Carlos
+
+## Honest SEO audit (30-nov-2026) and the 100 gaps to close
+Facts checked on 30-nov: zero pages indexed yet (site: search returns nothing). The site sits on maldivesscore.pages.dev (a subdomain with no authority), has no backlinks, and is 2 days old. The 13 sub-pages per resort are thin: 250–380 words each and 64–82% identical text between two resorts. Main resort pages are fine (about 3,000 words, 61% shared). At this point Google sees 819 near-template pages, which is a scaled-content risk. **Rule from now on: a sub-page is only indexable if it has at least 600 words of resort-specific facts. Otherwise it is noindex,follow until it earns it.**
+
+Ranked by impact. Batches 19–30 work through this list top-down; each batch ticks off items and logs them in IMPROVEMENTS.md.
+
+### A. Indexing & authority (the blockers)
+1. Move to maldivesscore.com (Carlos buys it) + 301 every pages.dev URL — a pages.dev subdomain never ranks like a real domain
+2. noindex,follow on thin sub-pages until each one passes 600 unique words; sitemap lists only indexable URLs
+3. Sitemap index split by type (resorts, sub-pages, guides, atolls, months, vs) with real lastmod per page
+4. Bing Webmaster verified + sitemap (needs Carlos's Microsoft sign-in)
+5. IndexNow ping on every deploy (only changed URLs)
+6. Request indexing in GSC for the 20 money pages (home, best/, top 10 resorts, top guides)
+7. Earned links only (no paid): pitch the free tools/data (Maldives Expert, price calendar, house-reef ranking) to travel journalists and Reddit/forums
+8. Unique, linkable data assets: "Maldives resort transfer-time table", "house reef ranking", "seaplane vs speedboat cost table"
+9. Wikipedia-grade citations on every factual claim (official resort pages, Maldives Tourism, Met office)
+10. Google Business-style entity: Organization schema with logo, sameAs (social profiles once created)
+
+### B. Content depth per resort (beat every other page on each hotel)
+11. Villa page: every villa category with size (m²), pool yes/no, max occupancy, beach/water, from official fact sheets
+12. Restaurant page: each venue with cuisine, meal times, dress code, adults-only, à la carte vs buffet, signature dish
+13. Meal plans explained per resort: HB/FB/AI, what all-inclusive actually covers
+14. Transfer page: exact seaplane/domestic/speedboat times, luggage limits (seaplane 20 kg), last-seaplane cut-off, daylight rule
+15. House reef page: entry points, drop-off distance, current notes, what you'll see, best tide
+16. Dive centre: operator name, PADI/SSI, courses, nearby named dive sites with depth and level
+17. Spa & gym page: treatments list, gym equipment level, classes timetable type, tennis/padel
+18. Kids page: kids club ages, hours, cost (free/paid), babysitting, kids' menu, teen club
+19. Honeymoon page per resort: honeymoon perks, private dining spots, best villa for couples
+20. "Best room to book" verdict per resort (which category is the sweet spot and why)
+21. Real price ranges per season from Booking/trivago snapshots (dated, "from $X/night", never invented)
+22. Price calendar per resort: cheapest months (dated snapshots)
+23. Guest-review summary: what Booking guests praise/complain about (paraphrased themes, with score and count)
+24. Getting-there timeline graphic: landing → transfer lounge → seaplane → arrival
+25. Map per resort with nearby dive sites, sandbanks, local islands
+26. "What's new" per resort: renovations, openings (dated, sourced)
+27. Accessibility info per resort (step-free villas, buggies)
+28. Sustainability facts per resort (solar, plastic-free, marine programmes) — sourced
+29. Photo page with 15+ photos grouped (villas, food, beach, underwater) — only Booking/trivago licensed
+30. Video embeds from the resort's official YouTube (embed, not copy)
+
+### C. Guides & topical authority (Google must see a complete Maldives library)
+31. Cost guide: what a Maldives trip really costs (flights, resort, transfer, food, taxes: 17% T-GST + 10% service + green tax)
+32. Taxes & fees explainer (green tax per night, T-GST) from official sources
+33. Visa & entry (free 30-day on arrival, IMUGA form) from official sources
+34. Alcohol rules (resorts yes, local islands no)
+35. Seaplane guide: how it works, weight limits, schedules, no night flights
+36. Malé & Velana airport guide: terminals, lounges, transit hotels
+37. Local islands guide expanded per island (Maafushi, Thulusdhoo, Dhigurah, Ukulhas, Fulidhoo…)
+38. Budget Maldives: guesthouses + cheapest resorts, real numbers
+39. Maldives with a baby/toddler guide
+40. Maldives for solo travellers
+41. Maldives in each month (12 deep pages) — already exist, deepen with sea temperature, rain days, visibility
+42. Marine life calendar: mantas, whale sharks, turtles, dolphins, bioluminescence by atoll and month
+43. Sandbank & picnic island trips guide
+44. Fishing (sunset, big-game) guide
+45. Surf season by break, boat-trip vs resort
+46. Liveaboard guide (Maldives diving safaris)
+47. Wellness/yoga retreats guide
+48. Overwater villa guide: what to check (privacy, steps to the lagoon, sunset vs sunrise side)
+49. Maldives vs Bora Bora / vs Seychelles / vs Mauritius / vs Bali comparisons
+50. Climate change & reef health (honest, sourced)
+51. Packing list (reef-safe sunscreen, adapters type D/G)
+52. Health & safety: travel insurance, hyperbaric chambers, sun, currents
+53. Etiquette & Ramadan/Eid dates
+54. Atoll guide for all 20 atolls (not only where we have resorts)
+55. Glossary: atoll, faru, thila, kandu, giri…
+
+### D. Maldives Expert (our free AI guide)
+56. Ask-anything chat page /expert/ answering only from our verified data, with links to resorts and guides ✅ (started 30-nov)
+57. Floating "Ask the Maldives Expert" button on every page ✅ (started 30-nov)
+58. Expert suggests 3 resorts with photos + Check prices (CJ) for any trip brief
+59. Trip planner: dates + budget + who travels → ranked shortlist + month advice
+60. Expert answers in Spanish/German if asked in those languages
+61. Save/share the Expert's plan as a link
+62. Expert FAQ log → turn the most-asked questions into new guide sections (content flywheel)
+63. Rate-limit + abuse protection on /api/ask
+64. Expert works without AI (local fallback search) when the free AI quota runs out
+65. Voice input on mobile
+
+### E. UX & functionality
+66. Real date-based price search (dates + guests → Booking deep link with dates via CJ)
+67. Filters that combine: budget, transfer type, transfer time, adults-only, kids club, house reef, all-inclusive
+68. Shortlist sync across devices (link)
+69. Compare up to 4 resorts with every attribute
+70. Interactive map with all resorts, filter on map
+71. Quiz → shareable result card
+72. Price-drop alerts by email (opt-in)
+73. Mobile bottom nav (Search · Expert · Shortlist · Deals)
+74. Dark mode
+75. Breadcrumbs everywhere + "next best page" at the end of every page
+76. Table of contents with scroll spy on long pages
+77. Instant search includes sub-pages and FAQ answers
+78. 404 with search + Expert
+79. Print/PDF trip plan
+80. Offline/PWA install
+
+### F. Technical SEO & performance
+81. Lighthouse 95+ mobile on every template (LCP < 2.0s; responsive images srcset)
+82. Self-hosted fonts (remove Google Fonts request)
+83. hreflang once ES/DE exist
+84. Unique title + meta per page with the search intent ("X review 2026: villas, food, transfer")
+85. FAQ schema only where visible; Review/AggregateRating only for real Booking data with source
+86. ImageObject schema with licence/credit
+87. Internal linking: every resort links to its atoll, month pages, best-for lists and 5 rivals; guides link to 10+ resorts
+88. Orphan-page check in the build
+89. Canonical + trailing-slash consistency check in the build
+90. Core Web Vitals monitoring (GA4 + Clarity)
+
+### G. Languages & reach
+91. Spanish version (biggest gap: Spanish-language Maldives search has weak competition)
+92. German version
+93. Italian version (Italy is a top Maldives source market)
+94. Russian/Chinese later if data shows demand
+
+### H. Trust & E-E-A-T
+95. Author page with real person (Carlos) and editorial team, photo, credentials
+96. "How we score" with worked example per sub-score
+97. Last-verified date on every fact block + source link
+98. Corrections log public
+99. Contact + press page
+100. Reader submissions: "I stayed here" tips (moderated) → real first-hand experience signal

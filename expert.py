@@ -1,0 +1,123 @@
+# Maldives Expert — free AI guide that answers only from MaldivesScore's own verified data.
+# Build step: writes dist/expert/kb.json (the knowledge base the /api/ask function and the
+# browser fallback both use) and the /expert/ page. The answering happens in functions/api/ask.js
+# (Cloudflare Pages Function + Workers AI); if AI is unavailable the browser answers from kb.json.
+import json, re
+import hotelpages as HP
+
+SUGGEST = [
+    "Best resort for a honeymoon under 1 hour from Malé?",
+    "Which resorts have the best house reef for snorkelling?",
+    "Where can I see manta rays, and when?",
+    "Best family resort with a kids' club and a short transfer?",
+    "Is November a good month to go?",
+    "Soneva Jani or Gili Lankanfushi?",
+    "Mejor resort todo incluido para ir con niños",
+    "All-inclusive resorts with overwater villas",
+]
+
+
+def _txt(s):
+    return re.sub(r"\s+", " ", re.sub("<[^>]+>", " ", str(s or ""))).strip()
+
+
+def build(B):
+    R = B.RESORTS
+    docs = []
+    for r in R:
+        d = r["d"]
+        bk = B.BK.get(r["slug"]) or {}
+        pol = HP.policies(r); c = HP.coords(r)
+        tv = B.TVP.get(r["slug"]) or {}
+        docs.append(dict(
+            k="r", slug=r["slug"], n=r["name"], u=f"/resorts/{r['slug']}/", a=B.aff(r, "expert"),
+            p=B.photo(r, 0) or tv.get("photo") or "",
+            sc=r["score"], rk=r["rank"], at=r["atoll"], tier=B.TIER_TXT[r["tier"]], pr=B.TIER[r["tier"]],
+            tr=r["transfer"], m=r["mins"], ad=r["adults"], tags=r["tags"], s=r["s"],
+            why=r["why"], best=r["best"], nf=r["notfor"], gym=r["gym"], din=r["dining"], hl=r["highlight"],
+            vil=d.get("villas") or [], vc=d.get("villa_count"), rest=[f'{x["name"]} ({x.get("style","")})' for x in d.get("restaurants") or []],
+            kc=d.get("kids_club"), reef=d.get("house_reef"), spa=d.get("spa_gym"), pros=d.get("pros") or [], cons=d.get("cons") or [],
+            gs=bk.get("score") or tv.get("score"), gr=bk.get("reviews") or tv.get("reviews"),
+            bm=B.best_months(r), ci=pol["ci"], co=pol["co"], kids=pol["beds"], age=pol["age"],
+            km=round(HP.km(c, (4.1918, 73.5291))) if c else None, ai=(B.AI_PLANS.get(r["slug"]) or {}).get("plan"),
+        ))
+    guides = [dict(k="g", n=p["title"], u=f"/blog/{p['slug']}/", d=p["desc"],
+                   t=p["takeaways"] if isinstance(p.get("takeaways"), list) else []) for p in B.POSTS]
+    bests = [dict(k="b", n=f"Best Maldives resorts: {b['title']}", u=f"/best/{b['slug']}/", d=b["desc"],
+                  top=[x["name"] for x in sorted(R, key=b["key"], reverse=True)[:5]]) for b in B.BESTS]
+    months = [dict(k="m", n=m[0], u=B.murl(i), wx=m[1], season=m[2], d=m[3], life=B.MLIFE[i], crowd=B.CROWDS[i]) for i, m in enumerate(B.MONTHS)]
+    atolls = [dict(k="a", n=f"{a} Atoll", u=f"/atolls/{B.aslug(a)}/", rs=[x["name"] for x in sorted(R, key=lambda x: -x["score"]) if x["atoll"] == a]) for a in B.ATOLLS]
+    kb = dict(v=B.TODAY, resorts=docs, guides=guides + bests, months=months, atolls=atolls)
+    import os
+    os.makedirs(f"{B.OUT}/expert", exist_ok=True)
+    open(f"{B.OUT}/expert/kb.json", "w").write(json.dumps(kb, separators=(",", ":"), ensure_ascii=False))
+
+    E = B.E
+    chips = "".join(f'<button type="button" class="xchip">{E(q)}</button>' for q in SUGGEST)
+    top = sorted(R, key=lambda x: -x["score"])[:6]
+    faq = [
+        ("Is the Maldives Expert free?", "Yes. It is free and needs no sign-up."),
+        ("Where do its answers come from?", f"Only from MaldivesScore's own data: our editorial scores and reviews of {len(R)} resorts, facts from official resort sources, Booking.com listing data (guest scores, check-in times, policies), our month-by-month planner and our guides. If something is not in our data, it says so instead of guessing."),
+        ("Does it know live prices?", "No. Prices change by the day, so it never invents them. Every resort it suggests has a Check prices button that opens live prices and availability."),
+        ("Can I ask in Spanish or another language?", "Yes. Ask in your language and it answers in the same language."),
+        ("Is it paid to recommend resorts?", "No. It ranks with the same editorial scores as the rest of the site. We may earn a commission if you book through our links, which never changes a score."),
+    ]
+    ld = [B.crumbs_ld([("Home", "/"), ("Maldives Expert", "/expert/")]),
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
+          {"@context": "https://schema.org", "@type": "WebApplication", "name": "Maldives Expert", "url": f"{B.SITE}/expert/", "applicationCategory": "TravelApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free AI guide to the Maldives that answers from MaldivesScore's verified resort data."}]
+    html = B.head("Maldives Expert: Ask Anything About the Maldives (Free AI Guide)",
+                  f"Ask our free Maldives Expert anything: which resort, which atoll, which month, mantas, house reefs, transfers. Answers come only from our verified data on {len(R)} resorts.",
+                  "/expert/", "".join(B.ldtag(x) for x in ld)) + f'''
+<section class="dhero xhero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> / Maldives Expert</div>
+<h1 style="font-size:clamp(32px,5vw,56px);margin:10px 0 8px">Ask the Maldives Expert</h1>
+<p style="opacity:.9;max-width:680px;margin:0">Free, no sign-up. Tell it who is travelling, when and what you love — it answers from our verified data on {len(R)} resorts, 12 months and {len(guides)} guides, and never invents prices.</p></div></section>
+<div class="wrap xpage"><div class="xchat panel" id="xchat" data-expert="page">
+<div class="xlog" id="xlog" aria-live="polite"><div class="xmsg xbot"><p>Hi! I know every resort we rank, every atoll and every month. Ask me anything — for example:</p><div class="xchips">{chips}</div></div></div>
+<form class="xform" id="xform" autocomplete="off"><label class="sr" for="xq">Your question</label><textarea id="xq" rows="2" maxlength="500" placeholder="E.g. honeymoon in March, overwater villa, great snorkelling, under $1,000 a night"></textarea><button class="btn btn-primary" type="submit">Ask</button></form>
+<p class="muted xnote">Answers come only from MaldivesScore data and can still be wrong — check key details on the resort&#39;s page. Don&#39;t share personal information.</p></div>
+<div class="panel"><h2>What the Expert knows</h2><ul class="ticks"><li>Scores, villas, restaurants, gyms, kids&#39; clubs and house reefs for {len(R)} resorts</li><li>Transfer type and time from Malé for every resort</li><li>Month-by-month weather, crowds and marine life (mantas, whale sharks)</li><li>Booking.com guest scores, check-in times and child policies</li><li>Our {len(guides)} guides and {len(bests)} best-for rankings</li></ul>
+<p>Top-ranked right now: {", ".join(f'<a href="/resorts/{x["slug"]}/">{E(x["name"])}</a>' for x in top)}. See <a href="/#resorts">all rankings</a> or <a href="/methodology/">how we score</a>.</p></div>
+<div class="panel faq"><h2>Questions about the Expert</h2>{"".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in faq)}</div></div>''' + B.foot()
+    B.write("/expert/index.html", html)
+    return ["/expert/"]
+
+
+CSS = r"""
+/* Maldives Expert (30-nov) */
+.xhero{padding-bottom:28px}
+.xpage{display:grid;gap:18px;margin:22px auto 40px}
+.xchat{display:flex;flex-direction:column;gap:12px;min-height:420px}
+.xlog{display:flex;flex-direction:column;gap:12px;max-height:min(62vh,640px);overflow:auto;padding:4px 2px}
+.xmsg{max-width:92%;padding:12px 14px;border-radius:16px;line-height:1.5}
+.xmsg p{margin:0 0 8px}.xmsg p:last-child{margin:0}.xmsg ul{margin:6px 0;padding-left:20px}
+.xbot{background:#eef8f7;color:#0b2a36;align-self:flex-start;border-top-left-radius:4px}
+.xme{background:var(--navy,#062a3d);color:#fff;align-self:flex-end;border-top-right-radius:4px}
+.xbot a{color:#0a7d72;font-weight:600}
+.xchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.xchip{border:1px solid #b9e3df;background:#fff;color:#0b2a36;border-radius:999px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer}
+.xchip:hover,.xchip:focus-visible{background:#17c3b2;color:#fff;border-color:#17c3b2}
+.xform{display:flex;gap:8px;align-items:flex-end}
+.xform textarea{flex:1;resize:none;border:1px solid #cfdde2;border-radius:14px;padding:12px 14px;font:inherit;font-size:16px;min-height:52px}
+.xform textarea:focus{outline:2px solid #17c3b2;border-color:#17c3b2}
+.xnote{font-size:12.5px;margin:0}
+.xcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:10px}
+.xcard{background:#fff;border:1px solid #dbe8ec;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.xcard img{width:100%;height:110px;object-fit:cover;display:block;background:#cfe9ec}
+.xcard div{padding:9px 10px;display:flex;flex-direction:column;gap:6px;flex:1}
+.xcard b{font-size:14.5px;line-height:1.25}.xcard small{color:#4b6470}
+.xcard .btn{padding:7px 10px;font-size:13px;text-align:center;margin-top:auto}
+.xtyping{display:inline-flex;gap:4px}.xtyping i{width:7px;height:7px;border-radius:50%;background:#17c3b2;animation:xb 1s infinite}
+.xtyping i:nth-child(2){animation-delay:.15s}.xtyping i:nth-child(3){animation-delay:.3s}
+@keyframes xb{0%,80%,100%{opacity:.25}40%{opacity:1}}
+.xfab{position:fixed;right:16px;bottom:84px;z-index:60;display:flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:12px 16px;background:linear-gradient(135deg,#17c3b2,#0a7d72);color:#fff;font:600 15px Inter,system-ui,sans-serif;box-shadow:0 10px 28px rgba(6,42,61,.3);cursor:pointer}
+.xfab span{white-space:nowrap}
+.xpanel{position:fixed;right:16px;bottom:84px;z-index:61;width:min(420px,calc(100vw - 24px));height:min(640px,calc(100vh - 110px));background:#fff;border-radius:20px;box-shadow:0 24px 60px rgba(6,42,61,.35);display:none;flex-direction:column;overflow:hidden}
+.xpanel.open{display:flex}
+.xpanel header{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;background:var(--navy,#062a3d);color:#fff}
+.xpanel header b{font-size:16px}.xpanel header a{color:#9ff0e7;font-size:13px}
+.xpanel header button{background:none;border:0;color:#fff;font-size:24px;cursor:pointer;line-height:1}
+.xpanel .xchat{padding:12px;min-height:0;flex:1;box-shadow:none;border:0;margin:0}
+.xpanel .xlog{max-height:none;flex:1}
+@media (max-width:640px){.xfab span{display:none}.xfab{padding:14px;bottom:80px}.xpanel{right:6px;left:6px;width:auto;bottom:72px;height:calc(100vh - 90px)}}
+@media print{.xfab,.xpanel{display:none!important}}
+"""

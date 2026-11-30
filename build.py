@@ -49,7 +49,7 @@ BKAVG = round(sum(b["score"] for b in BK.values() if b.get("score")) / max(1, su
 PRECONNECT = '<link rel="preconnect" href="https://q-xx.bstatic.com" crossorigin><link rel="dns-prefetch" href="https://q-xx.bstatic.com">'
 BY = {r["slug"]: r for r in RESORTS}
 TODAY = datetime.date.today().isoformat()
-V = hashlib.md5((open("assets/style.css").read()+open("assets/app.js").read()).encode()).hexdigest()[:8]
+V = hashlib.md5((open("assets/style.css").read()+open("assets/app.js").read()+open("assets/expert.js").read()+open("functions/_lib/retrieve.js").read()).encode()).hexdigest()[:8]
 def aslug(a): return a.lower().replace("é","e").replace(" ","-")
 ATOLLS = sorted({r["atoll"] for r in RESORTS})
 def crumbs_ld(items):
@@ -167,25 +167,25 @@ ANALYTICS = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={G
     f'<script>(function(c,l,a,r,i,t,y){{c[a]=c[a]||function(){{(c[a].q=c[a].q||[]).push(arguments)}};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);}})(window,document,"clarity","script","{CLARITY}");clarity("set","site","maldivesscore");</script>')
 def verif():
     return (f'<meta name="google-site-verification" content="{GSC_META}">' if GSC_META else "") + (f'<meta name="msvalidate.01" content="{BING_META}">' if BING_META else "")
-def head(title, desc, path, extra="", og=None):
+def head(title, desc, path, extra="", og=None, robots="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"):
     ogi = og or f"{SITE}/assets/og.png"
     ogwh = '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">' if not og else '<meta property="og:image:width" content="500"><meta property="og:image:height" content="334"><meta property="og:image:alt" content="Photo via Booking.com">'
     return f'''<!doctype html><html lang="en" data-idx="{IDXH}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{SITE}{path}">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{SITE}{path}"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="{ogi}">{ogwh}<meta name="twitter:image" content="{ogi}"><meta property="og:site_name" content="MaldivesScore"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/assets/icon-180.png"><link rel="alternate" type="application/rss+xml" title="MaldivesScore guides" href="/blog/feed.xml">
-<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">{verif()}{ANALYTICS}
+<meta name="robots" content="{robots}">{verif()}{ANALYTICS}
 <meta name="theme-color" content="#062a3d"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23062a3d'/><circle cx='50' cy='50' r='34' fill='none' stroke='%2317c3b2' stroke-width='10' stroke-dasharray='170 214' transform='rotate(-90 50 50)'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="{FONTS}"><link href="{FONTS}" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="{FONTS}" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v={V}">{PRECONNECT}{extra}<script type="speculationrules">{SPEC}</script></head><body><a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap"><a class="logo" href="/"><span class="dot"><i>92</i></span><span>Maldives<b>Score</b></span></a>
-<nav id="mainnav"><a href="/#resorts">Rankings</a><a href="/best/">Best for…</a><a href="/atolls/">Atolls</a><a href="/compare/">Compare</a><a href="/when-to-go/">When to go</a><a href="/blog/">Guides</a><a href="/methodology/">How we score</a></nav>
+<nav id="mainnav"><a href="/#resorts">Rankings</a><a href="/best/">Best for…</a><a href="/atolls/">Atolls</a><a href="/compare/">Compare</a><a href="/when-to-go/">When to go</a><a href="/blog/">Guides</a><a href="/expert/">Expert</a><a href="/methodology/">How we score</a></nav>
 <a class="nsrch" href="/search/" data-search aria-label="Search MaldivesScore (Ctrl+K)" title="Search — press / or Ctrl+K"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Search</span></a><a class="navsl" href="/shortlist/" aria-label="Your shortlist">♥<span data-slc></span></a><a class="btn btn-primary" href="/#quiz" data-quiz>Find my resort</a><a class="mquiz" href="/#quiz" data-quiz aria-label="Find my resort quiz">✨<span> Quiz</span></a><button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mainnav">☰</button></div></header><main id="main" tabindex="-1">'''
 
 def foot():
     return f'''</main><footer><div class="wrap"><div class="cols"><div><a class="logo" href="/" style="color:#fff;opacity:1"><span class="dot"><i style="background:var(--navy);color:#fff">92</i></span><span>Maldives<b>Score</b></span></a><p style="max-width:340px;opacity:.75">The independent, data-driven ranking of Maldives resorts. One score. No fluff. Pick the right island in minutes.</p>
 <p class="follow"><a href="/blog/feed.xml">📰 RSS feed of new guides</a><a href="/updates/">🛠 Public update log</a><a href="/updates/feed.xml">🔔 Updates feed</a><a href="/accessibility/">♿ Accessibility</a></p></div>
 <div><h2 class="fh">Rankings</h2><a href="/#resorts">All resorts</a><a href="/best/honeymoon/">Honeymoon</a><a href="/best/families/">Families</a><a href="/best/snorkelling/">Snorkelling</a><a href="/best/diving/">Diving & marine life</a><a href="/best/overwater/">Overwater villas</a><a href="/best/value/">Best value</a><a href="/best/">All rankings →</a></div>
-<div><h2 class="fh">Plan</h2><a href="/when-to-go/">Month-by-month planner</a><a href="/atolls/">Atoll map</a><a href="/vs/">Resort vs resort</a><a href="/blog/seaplane-vs-speedboat/">Seaplane vs speedboat</a><a href="/blog/maldives-on-a-budget/">Maldives on a budget</a><a href="/compare/">Compare resorts</a></div>
+<div><h2 class="fh">Plan</h2><a href="/expert/">🏝️ Ask the Maldives Expert (free)</a><a href="/when-to-go/">Month-by-month planner</a><a href="/atolls/">Atoll map</a><a href="/vs/">Resort vs resort</a><a href="/blog/seaplane-vs-speedboat/">Seaplane vs speedboat</a><a href="/blog/maldives-on-a-budget/">Maldives on a budget</a><a href="/compare/">Compare resorts</a></div>
 <div><h2 class="fh">MaldivesScore</h2><a href="/methodology/">How we score</a><a href="/about/">About us</a><a href="/editorial-standards/">Editorial standards</a><a href="/corrections/">Corrections</a><a href="/updates/">What&#39;s new</a><a href="/methodology/#money">How we make money</a><a href="/accessibility/">Accessibility</a></div></div>
 <p class="ftrust" aria-label="Our promises"><span>✓ Same method for every resort</span><span>✓ No paid placements</span><span>✓ Facts traced to official sources</span><span>✓ Corrections logged in public</span></p>
 <p class="fpop"><b>Popular searches:</b> {" ".join(f'<a href="/search/?q={_q(p)}">{E(p)}</a>' for p in POPULAR[:8])}</p><p class="fmonths"><b>The Maldives by month:</b> {" ".join(f'<a href="/when-to-go/{m[0].lower()}/">{m[0][:3]}</a>' for m in MONTHS)}</p>
@@ -194,7 +194,7 @@ def foot():
 <button class="totop" id="totop" aria-label="Back to top">↑</button>
 <div class="modal srm" id="srm"><div class="dialog sdlg" role="dialog" aria-modal="true" aria-label="Search MaldivesScore" tabindex="-1"><form class="sform" role="search" action="/search/" autocomplete="off"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><input id="gsq" name="q" type="search" placeholder="Resorts, atolls, restaurants, guides, months…" aria-label="Search resorts, atolls, restaurants and guides" role="combobox" aria-expanded="true" aria-controls="gsr" aria-autocomplete="list"><button type="button" class="sx" aria-label="Close search">Esc</button></form><div class="gsr" id="gsr" role="listbox" aria-label="Search results"></div><p class="shint"><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Enter</kbd> open · <kbd>Esc</kbd> close · works with typos and accents</p></div></div>
 <div class="modal" id="quiz"><div class="dialog" role="dialog" aria-modal="true" aria-label="Find my resort quiz" tabindex="-1"><button class="x" aria-label="Close">×</button><div class="qbody"></div></div></div>
-<script src="/assets/app.js?v={V}" defer></script></body></html>'''
+<script src="/assets/app.js?v={V}" defer></script><script type="module" src="/assets/expert.js?v={V}"></script></body></html>'''
 
 import underwater as UWG
 UNDER = {r["slug"] for r, _ in UWG.undersea_restaurants(RESORTS)} | {"huvafen-fushi", "kudadoo-private-island"}  # Batch 15
@@ -1958,6 +1958,7 @@ def build():
     if os.path.exists(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT)
     shutil.copytree("assets", os.path.join(OUT, "assets"))
+    shutil.copy("functions/_lib/retrieve.js", os.path.join(OUT, "assets", "retrieve.js"))  # Maldives Expert: same retrieval in browser + server
     minify_assets()
     write("/", home())
     open(f"{OUT}/assets/search.json", "w").write(sidx)
@@ -1990,7 +1991,8 @@ def build():
     write("/updates/", updates_page()); write("/corrections/", corrections_page()); write("/editorial-standards/", editorial_page())  # Batch 18
     write("404.html", notfound())
     write("/search/", search_page())
-    urls = ["/", "/best/", "/compare/", "/blog/", "/methodology/", "/about/", "/accessibility/", "/updates/", "/corrections/", "/editorial-standards/", "/atolls/", "/vs/", "/when-to-go/"] + [murl(i) for i in range(12)] + [f"/atolls/{aslug(a)}/" for a in ATOLLS] + [f"/vs/{k}/" for k in pairs] + [f"/resorts/{r['slug']}/" for r in RESORTS] + [f"/best/{b['slug']}/" for b in BESTS] + [f"/blog/{p['slug']}/" for p in POSTS] + SUBURLS
+    import expert; XURLS = expert.build(sys.modules[__name__])  # 30-nov: Maldives Expert (free AI guide)
+    urls = ["/", "/best/", "/compare/", "/blog/", "/methodology/", "/about/", "/accessibility/", "/updates/", "/corrections/", "/editorial-standards/", "/atolls/", "/vs/", "/when-to-go/"] + [murl(i) for i in range(12)] + [f"/atolls/{aslug(a)}/" for a in ATOLLS] + [f"/vs/{k}/" for k in pairs] + [f"/resorts/{r['slug']}/" for r in RESORTS] + [f"/best/{b['slug']}/" for b in BESTS] + [f"/blog/{p['slug']}/" for p in POSTS] + XURLS + SUBURLS
     def imgs_for(u):
         ma = re.match(r"^/atolls/([^/]+)/$", u); mb = re.match(r"^/best/([^/]+)/$", u)
         grp = [r for r in RESORTS if aslug(r["atoll"]) == ma.group(1)] if ma else (best_list(BESTS_BY[mb.group(1)])[:5] if mb and mb.group(1) in BESTS_BY else [])

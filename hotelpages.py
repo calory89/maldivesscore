@@ -10,6 +10,8 @@ BD = json.load(open("booking_details.json")) if os.path.exists("booking_details.
 TV = json.load(open("trivago.json")) if os.path.exists("trivago.json") else {}
 MLE = (4.1918, 73.5291)  # Velana International Airport
 
+MIN_WORDS = 600  # sub-page indexing threshold (ROADMAP, 30-nov audit)
+STATS = []
 PAGES = [  # slug, tab label, emoji
     ("villas", "Villas", "🏝️"), ("restaurants", "Restaurants", "🍽️"), ("spa-gym", "Spa & gym", "💆"),
     ("kids", "Kids & families", "👨‍👩‍👧"), ("snorkelling-diving", "Reef & diving", "🐠"),
@@ -115,7 +117,10 @@ def build_all(B):
         og = B.photo(r, 0) or (TV.get(r["slug"]) or {}).get("photo")
         faqh = ('<div class="panel faq" id="faq"><h2>Questions about this</h2>' + "".join(f"<details><summary>{E(q)}</summary><p>{a}</p></details>" for q, a in faq) + '</div>') if faq else ""
         sticky = f'<div class="mbar"><div><b>{E(r["name"])}</b><span>Score {r["score"]}/100 · {B.TIER[r["tier"]]}</span></div><a class="btn btn-primary" href="{B.aff(r, "sub-" + s + "-bar")}" rel="nofollow sponsored noopener" target="_blank">Check prices</a></div>'
-        html = B.head(title, desc, path, "".join(B.ldtag(x) for x in ld), og=og) + f'''
+        words = len(re.sub(r"\s+", " ", re.sub("<[^>]+>", " ", body + faqh)).split())
+        thin = words < MIN_WORDS  # 30-nov audit: thin template pages stay out of the index until they earn it
+        STATS.append((path, words))
+        html = B.head(title, desc, path, "".join(B.ldtag(x) for x in ld), og=og, robots="noindex,follow" if thin else "index,follow,max-image-preview:large,max-snippet:-1") + f'''
 <section class="dhero shero-wrap"><div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/resorts/{r['slug']}/">{E(r['name'])}</a> / {E(lab)}</div>
 <div class="shgrid"><div><span class="pill">#{r['rank']} of {len(RESORTS)} · {E(r['atoll'])} Atoll · {r['score']}/100</span><h1 style="font-size:clamp(30px,4.6vw,52px);margin:12px 0 10px">{h1}</h1><p style="opacity:.88;max-width:640px;margin:0 0 16px">{E(desc)}</p>{cta(r, "sub-" + s + "-hero")} <a class="btn btn-ghost" href="/resorts/{r['slug']}/">Full review</a></div>
 <figure class="shfig">{hero_img(r)}<figcaption>{credit(r)}</figcaption></figure></div></div></section>
@@ -123,7 +128,7 @@ def build_all(B):
 <div class="panel scta"><h2>Ready to compare dates?</h2><p>See live prices and every villa for {E(r['name'])}. We may earn a commission — it never changes a score.</p>{cta(r, "sub-" + s + "-end")}</div>
 <p class="muted" style="font-size:13px">Last checked {B.TODAY}. Facts from official resort sources and Booking.com listing data; scores are MaldivesScore editorial ratings. Spotted an error? <a href="/corrections/">Tell us</a>.</p></div></div>{sticky}''' + B.foot()
         B.write(path, html)
-        return path
+        return None if thin else path
 
     urls = []
     for r in RESORTS:
@@ -280,7 +285,7 @@ def build_all(B):
         ]
         body = f'<div class="panel"><h2>{len(big)} answers about {n}</h2><p class="muted">Short, factual answers. Each one links to the page with the detail.</p><div class="tocs">' + " · ".join(f'<a href="/resorts/{r["slug"]}/{s}/">{e} {l}</a>' for s, l, e in PAGES if s != "faq") + '</div></div>'
         urls.append(shell(r, "faq", f"{r['name']} FAQ: {len(big)} Questions Answered ({B.YEAR})", f"Everything people ask about {r['name']}: transfer, check-in, villas, restaurants, kids' club, house reef, gym, best months and price.", f"{n}: frequently asked questions", body, big))
-    return urls
+    return [u for u in urls if u]
 
 
 TAB_CSS = '''
