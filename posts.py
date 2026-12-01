@@ -336,3 +336,6 @@ import guides24 as _G24
 POSTS.extend(_G24.POSTS)
 import guides25 as _G25
 POSTS.extend(_G25.POSTS)
+# Batch 26 — local islands island by island, budget guesthouses + cheapest resorts, surf by break (ROADMAP 37, 38, 45)
+import guides26 as _G26
+POSTS.extend(_G26.POSTS)

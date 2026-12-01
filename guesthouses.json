@@ -1,0 +1,374 @@
+{
+ "_meta": {
+  "captured": "2026-12-01",
+  "stay": "2027-02-10 to 2027-02-13 (3 nights)",
+  "guests": "2 adults, 1 room",
+  "currency": "USD",
+  "source": "Booking.com connector (accommodations_search_headless), total price shown by Booking for the stay; taxes/fees handling as displayed by Booking",
+  "rule": "Only properties with 20+ Booking reviews. Snapshot, not a quote."
+ },
+ "islands": {
+  "Maafushi": [
+   {
+    "name": "Arena Beach Hotel",
+    "url": "https://www.booking.com/hotel/mv/arena-beach.html",
+    "total": 419.78,
+    "score": 8.5,
+    "reviews": 1341
+   },
+   {
+    "name": "Kaani Palm Beach",
+    "url": "https://www.booking.com/hotel/mv/kaani-palm-beach.html",
+    "total": 509.84,
+    "score": 8.6,
+    "reviews": 2662
+   },
+   {
+    "name": "Maladiwa Beach & Spa",
+    "url": "https://www.booking.com/hotel/mv/maladiwa-beach-amp-spa.html",
+    "total": 348.74,
+    "score": 8.2,
+    "reviews": 530
+   },
+   {
+    "name": "Maamadi Boutique",
+    "url": "https://www.booking.com/hotel/mv/maamadi-boutique.html",
+    "total": 196.54,
+    "score": 8.4,
+    "reviews": 428
+   },
+   {
+    "name": "Triton Prestige Seaview and Spa",
+    "url": "https://www.booking.com/hotel/mv/triton-prestige-seaview-and-spa.html",
+    "total": 696.23,
+    "score": 8.4,
+    "reviews": 1158
+   },
+   {
+    "name": "Sunrise Beach",
+    "url": "https://www.booking.com/hotel/mv/sunrise-beach.html",
+    "total": 313.99,
+    "score": 7.5,
+    "reviews": 1035
+   },
+   {
+    "name": "Kaani Grand Seaview",
+    "url": "https://www.booking.com/hotel/mv/kaani-grand-seaview.html",
+    "total": 728.76,
+    "score": 8.5,
+    "reviews": 1006
+   },
+   {
+    "name": "Triton Exotica",
+    "url": "https://www.booking.com/hotel/mv/triton-exotica.html",
+    "total": 836.48,
+    "score": 9.0,
+    "reviews": 89
+   },
+   {
+    "name": "Kaani Beach Hotel",
+    "url": "https://www.booking.com/hotel/mv/kaani-beach.html",
+    "total": 473.84,
+    "score": 7.9,
+    "reviews": 518
+   }
+  ],
+  "Thulusdhoo": [
+   {
+    "name": "Twin Palms Beach House",
+    "url": "https://www.booking.com/hotel/mv/twin-palms-beach.html",
+    "total": 456.3,
+    "score": 9.6,
+    "reviews": 65
+   },
+   {
+    "name": "Twin Palms Surfhouse",
+    "url": "https://www.booking.com/hotel/mv/surf-yoga-maldives-thulusdhoo1.html",
+    "total": 459.34,
+    "score": 9.1,
+    "reviews": 200
+   },
+   {
+    "name": "Blissview Maldives",
+    "url": "https://www.booking.com/hotel/mv/blissview-maldives-thulusdhoo.html",
+    "total": 331.37,
+    "score": 8.5,
+    "reviews": 81
+   },
+   {
+    "name": "Iru Maldives",
+    "url": "https://www.booking.com/hotel/mv/digama-guest-house.html",
+    "total": 492.3,
+    "score": 8.3,
+    "reviews": 156
+   },
+   {
+    "name": "Aasna Inn",
+    "url": "https://www.booking.com/hotel/mv/aasna-inn.html",
+    "total": 307.81,
+    "score": 8.8,
+    "reviews": 324
+   },
+   {
+    "name": "Villa Kudì",
+    "url": "https://www.booking.com/hotel/mv/villa-kudi-maldives-guest-house-thulusdhoo.html",
+    "total": 348.86,
+    "score": 9.1,
+    "reviews": 73
+   },
+   {
+    "name": "Sun & Surf",
+    "url": "https://www.booking.com/hotel/mv/sun-amp-surf.html",
+    "total": 267.66,
+    "score": 9.2,
+    "reviews": 24
+   },
+   {
+    "name": "Season Paradise",
+    "url": "https://www.booking.com/hotel/mv/season-paradise.html",
+    "total": 640.63,
+    "score": 8.9,
+    "reviews": 361
+   },
+   {
+    "name": "Ocean Blue Lagoon",
+    "url": "https://www.booking.com/hotel/mv/ocean-blue-maldives.html",
+    "total": 376.89,
+    "score": 9.2,
+    "reviews": 21
+   }
+  ],
+  "Dhigurah": [
+   {
+    "name": "Bliss Dhigurah",
+    "url": "https://www.booking.com/hotel/mv/bliss-dhigurah.html",
+    "total": 633.3,
+    "score": 8.9,
+    "reviews": 395
+   },
+   {
+    "name": "Dhiguveli Breeze",
+    "url": "https://www.booking.com/hotel/mv/dhiguveli-breeze.html",
+    "total": 602.1,
+    "score": 8.9,
+    "reviews": 338
+   },
+   {
+    "name": "Lonuhiri at Dhigurah",
+    "url": "https://www.booking.com/hotel/mv/lonuhiri-at-dhigurah.html",
+    "total": 756.09,
+    "score": 9.1,
+    "reviews": 272
+   },
+   {
+    "name": "Sands Grand",
+    "url": "https://www.booking.com/hotel/mv/sands-grand.html",
+    "total": 663.03,
+    "score": 8.6,
+    "reviews": 206
+   },
+   {
+    "name": "Nikabliss Dhigurah",
+    "url": "https://www.booking.com/hotel/mv/nikabliss-dhigurah.html",
+    "total": 595.85,
+    "score": 9.6,
+    "reviews": 333
+   },
+   {
+    "name": "Unwind Dhigurah",
+    "url": "https://www.booking.com/hotel/mv/unwind-dhigurah-south-ari-atoll-maldives.html",
+    "total": 893.14,
+    "score": 9.1,
+    "reviews": 266
+   },
+   {
+    "name": "Beach Lily Dhigurah",
+    "url": "https://www.booking.com/hotel/mv/beach-lily-dhigurah.html",
+    "total": 576.54,
+    "score": 8.2,
+    "reviews": 158
+   },
+   {
+    "name": "Oasis Dhigurah",
+    "url": "https://www.booking.com/hotel/mv/oasis-dhigurah.html",
+    "total": 1070.75,
+    "score": 9.6,
+    "reviews": 212
+   },
+   {
+    "name": "Lagoon Dhigurah",
+    "url": "https://www.booking.com/hotel/mv/lagoon-dhigurah.html",
+    "total": 721.8,
+    "score": 10,
+    "reviews": 21
+   },
+   {
+    "name": "TME Retreats Dhigurah",
+    "url": "https://www.booking.com/hotel/mv/tme-retreats-dhigurah.html",
+    "total": 665.34,
+    "score": 8.7,
+    "reviews": 453
+   }
+  ],
+  "Ukulhas": [
+   {
+    "name": "West Sands",
+    "url": "https://www.booking.com/hotel/mv/west-sands.html",
+    "total": 386.96,
+    "score": 8.6,
+    "reviews": 271
+   },
+   {
+    "name": "Ranthari Hotel and Spa",
+    "url": "https://www.booking.com/hotel/mv/the-ranthari.html",
+    "total": 653.76,
+    "score": 9.1,
+    "reviews": 486
+   },
+   {
+    "name": "Sunway Ukulhas",
+    "url": "https://www.booking.com/hotel/mv/sunway-ukulhas.html",
+    "total": 384.84,
+    "score": 9.8,
+    "reviews": 37
+   },
+   {
+    "name": "ARIA Beach",
+    "url": "https://www.booking.com/hotel/mv/aria-beach-ukulhas.html",
+    "total": 1414.38,
+    "score": 9.8,
+    "reviews": 85
+   },
+   {
+    "name": "La Palma Suites",
+    "url": "https://www.booking.com/hotel/mv/la-palma-suites.html",
+    "total": 748.9,
+    "score": 9.6,
+    "reviews": 171
+   },
+   {
+    "name": "Ukulhas View",
+    "url": "https://www.booking.com/hotel/mv/ukulhas-view.html",
+    "total": 442.56,
+    "score": 9.3,
+    "reviews": 80
+   },
+   {
+    "name": "Ganduvaru Villa",
+    "url": "https://www.booking.com/hotel/mv/ganduvaru-villa.html",
+    "total": 479.67,
+    "score": 8.4,
+    "reviews": 50
+   },
+   {
+    "name": "Coral Queen Villa",
+    "url": "https://www.booking.com/hotel/mv/coral-queen-villa-ukulhas-maldives.html",
+    "total": 459.87,
+    "score": 8.7,
+    "reviews": 146
+   },
+   {
+    "name": "Ostrov Beach",
+    "url": "https://www.booking.com/hotel/mv/ostrov-beach.html",
+    "total": 700.09,
+    "score": 8.9,
+    "reviews": 216
+   }
+  ],
+  "Fulidhoo": [
+   {
+    "name": "Aagali Beach",
+    "url": "https://www.booking.com/hotel/mv/aagali-beach.html",
+    "total": 472.28,
+    "score": 8.6,
+    "reviews": 145
+   },
+   {
+    "name": "Rushkokaa Beach Villa",
+    "url": "https://www.booking.com/hotel/mv/rushkokaa-beach-villa-vaavu-fulidhoo.html",
+    "total": 557.24,
+    "score": 9.4,
+    "reviews": 162
+   },
+   {
+    "name": "Fulidhoo Ihaa Lodge",
+    "url": "https://www.booking.com/hotel/mv/fulidhoo-ihaa-lodge.html",
+    "total": 383.49,
+    "score": 8.2,
+    "reviews": 145
+   },
+   {
+    "name": "Atoll Retreat",
+    "url": "https://www.booking.com/hotel/mv/atoll-retreat.html",
+    "total": 451.74,
+    "score": 8.8,
+    "reviews": 69
+   },
+   {
+    "name": "Madi Grand Maldives",
+    "url": "https://www.booking.com/hotel/mv/madi-grand-maldives.html",
+    "total": 696.23,
+    "score": 9.1,
+    "reviews": 132
+   },
+   {
+    "name": "The Pearl Seaview",
+    "url": "https://www.booking.com/hotel/mv/the-pearl-seaview.html",
+    "total": 499.32,
+    "score": 8.7,
+    "reviews": 92
+   },
+   {
+    "name": "Luau Beach Inn",
+    "url": "https://www.booking.com/hotel/mv/luau-beach-inn.html",
+    "total": 769.59,
+    "score": 9.6,
+    "reviews": 104
+   }
+  ],
+  "Thoddoo": [
+   {
+    "name": "Relax Residence",
+    "url": "https://www.booking.com/hotel/mv/relax-residence-thoddoo-maldives.html",
+    "total": 418.24,
+    "score": 9.0,
+    "reviews": 175
+   },
+   {
+    "name": "Jeym Lodge",
+    "url": "https://www.booking.com/hotel/mv/jeym-lodge.html",
+    "total": 331.37,
+    "score": 8.3,
+    "reviews": 57
+   },
+   {
+    "name": "Shoreline Grand",
+    "url": "https://www.booking.com/hotel/mv/shoreline-grand.html",
+    "total": 492.48,
+    "score": 9.4,
+    "reviews": 107
+   },
+   {
+    "name": "New Breeze Thoddoo Inn",
+    "url": "https://www.booking.com/hotel/mv/new-breeze-thoddoo-inn.html",
+    "total": 380.02,
+    "score": 9.4,
+    "reviews": 161
+   },
+   {
+    "name": "Belena Maldives",
+    "url": "https://www.booking.com/hotel/mv/belena-maldives.html",
+    "total": 692.37,
+    "score": 8.4,
+    "reviews": 33
+   },
+   {
+    "name": "Thoddoo Inn",
+    "url": "https://www.booking.com/hotel/mv/thoddoo-inn.html",
+    "total": 400.86,
+    "score": 8.6,
+    "reviews": 21
+   }
+  ]
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "_meta": {
+  "captured": "2026-12-01",
+  "source": "Booking.com connector (answer_property_qa_by_ids_v2): themes summarised from the Booking.com guest reviews available to the connector, then paraphrased by MaldivesScore. Not a full review analysis; read with the Booking score and review count. Resorts where the connector had too few reviews to find themes are left out."
+ },
+ "four-seasons-landaa-giraavaru": {
+  "praise": [
+   "the island itself, its greenery and the overwater villas",
+   "friendly, well-organised service",
+   "marine life and the conservation work with turtles and coral",
+   "the range of activities and facilities (bikes get a mention)"
+  ],
+  "complaints": [
+   "the cost of rooms, restaurants and activities"
+  ]
+ },
+ "waldorf-astoria-ithaafushi": {
+  "praise": [
+   "warm, professional and personal service",
+   "the scenery, beaches and well-kept villas",
+   "the restaurants",
+   "celebration touches and in-villa details"
+  ],
+  "complaints": [
+   "high prices, including everyday items",
+   "waits for buggies (one review)",
+   "the kids' club (one family)"
+  ]
+ },
+ "gili-lankanfushi": {
+  "praise": [
+   "kind, attentive staff",
+   "spacious villas with ocean and sunset views",
+   "quality and variety of the food",
+   "the quiet island mood, snorkelling, spa, tennis and open-air cinema"
+  ],
+  "complaints": [
+   "a butler slow to respond at times (one review)",
+   "unclear before arrival where a third bed would go (one review)"
+  ]
+ },
+ "amilla-maldives": {
+  "praise": [
+   "friendly, helpful staff",
+   "the food",
+   "the setting and views",
+   "the range of activities"
+  ],
+  "complaints": []
+ },
+ "sirru-fen-fushi": {
+  "praise": [
+   "welcoming staff, from villa hosts to restaurant teams",
+   "clear water, the house reef and the marine life",
+   "plenty of food choice",
+   "spacious, clean villas and well-kept grounds"
+  ],
+  "complaints": [
+   "no changing rooms by the beach (one review)",
+   "an allergy issue at a restaurant (one review)"
+  ]
+ },
+ "kandolhu-maldives": {
+  "praise": [
+   "staff who anticipate what guests need",
+   "a small, intimate and beautiful island",
+   "snorkelling and diving on the house reef — mantas, turtles and sharks",
+   "the quality and variety of the restaurants"
+  ],
+  "complaints": [
+   "more vegetarian choice wanted (one review)"
+  ]
+ },
+ "six-senses-kanuhura": {
+  "praise": [
+   "attentive, friendly service",
+   "beaches, clear water and privacy",
+   "the food and restaurants",
+   "villas, excursions and water activities"
+  ],
+  "complaints": [
+   "too few fans in the restaurants (one review)",
+   "a smell in the showers and dusty paths (one review)",
+   "food and drink prices (one review)"
+  ]
+ },
+ "conrad-maldives-rangali": {
+  "praise": [
+   "the lagoon and beach setting",
+   "friendly, attentive staff",
+   "the range of restaurants",
+   "villas, pools and spa"
+  ],
+  "complaints": [
+   "high prices, especially drinks and bottled water, and prices shown before tax",
+   "food that some felt fell short",
+   "whether the luxury matches the reputation",
+   "Wi-Fi (one review)"
+  ]
+ },
+ "vakkaru-maldives": {
+  "praise": [
+   "friendly, attentive staff",
+   "the island, beaches and views and well-kept villas",
+   "snorkelling and diving, the spa and the kids' club",
+   "the dining and a relaxing overall stay"
+  ],
+  "complaints": [
+   "prices (one review)",
+   "food that could have been better (one review)"
+  ]
+ }
+}

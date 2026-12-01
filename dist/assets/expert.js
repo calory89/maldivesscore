@@ -1,5 +1,5 @@
 // Maldives Expert — chat UI (floating on every page + full page at /expert/).
-import { retrieve } from "/assets/retrieve.js?v=677e8f26";
+import { retrieve } from "/assets/retrieve.js?v=468dd72f";
 
 const H = [];             // conversation history sent to /api/ask
 let KB = null;

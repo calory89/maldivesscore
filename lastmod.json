@@ -1,2530 +1,2654 @@
 {
 "/": {
-"d": "2026-11-30",
-"h": "0edfebf49529"
+"d": "2026-12-01",
+"h": "5bfc66136c5b"
 },
 "/about/": {
-"d": "2026-11-30",
-"h": "3fec6af6e9a6"
+"d": "2026-12-01",
+"h": "45c3746df110"
 },
 "/accessibility/": {
-"d": "2026-11-30",
-"h": "148439083828"
+"d": "2026-12-01",
+"h": "73956d401fbb"
 },
 "/atolls/": {
-"d": "2026-11-30",
-"h": "c7d39f14c76f"
+"d": "2026-12-01",
+"h": "af572a9a1702"
 },
 "/atolls/baa/": {
-"d": "2026-11-30",
-"h": "2c85f1220b99"
+"d": "2026-12-01",
+"h": "e2955a9663e8"
 },
 "/atolls/dhaalu/": {
-"d": "2026-11-30",
-"h": "48b8ee00ca1f"
+"d": "2026-12-01",
+"h": "0bc5032697de"
 },
 "/atolls/gaafu-alifu/": {
-"d": "2026-11-30",
-"h": "5861037eea7e"
+"d": "2026-12-01",
+"h": "196d1e3b3b05"
 },
 "/atolls/laamu/": {
-"d": "2026-11-30",
-"h": "247388c89c58"
+"d": "2026-12-01",
+"h": "3eaeb04b5226"
 },
 "/atolls/lhaviyani/": {
-"d": "2026-11-30",
-"h": "99de5e9350fb"
+"d": "2026-12-01",
+"h": "eabcb67f796e"
 },
 "/atolls/noonu/": {
-"d": "2026-11-30",
-"h": "1f83fc23b1bf"
+"d": "2026-12-01",
+"h": "49ab4d53ecb9"
 },
 "/atolls/north-ari/": {
-"d": "2026-11-30",
-"h": "dfca48da3144"
+"d": "2026-12-01",
+"h": "442dd12d64cf"
 },
 "/atolls/north-male/": {
-"d": "2026-11-30",
-"h": "a309a7443337"
+"d": "2026-12-01",
+"h": "180dcca9e9ae"
 },
 "/atolls/raa/": {
-"d": "2026-11-30",
-"h": "314d11f401fa"
+"d": "2026-12-01",
+"h": "5b00976d0f7f"
 },
 "/atolls/rasdhoo/": {
-"d": "2026-11-30",
-"h": "8fb3e8de505e"
+"d": "2026-12-01",
+"h": "ea8708e1e7e3"
 },
 "/atolls/shaviyani/": {
-"d": "2026-11-30",
-"h": "59109492229a"
+"d": "2026-12-01",
+"h": "23204dc05f02"
 },
 "/atolls/south-ari/": {
-"d": "2026-11-30",
-"h": "f79de4268873"
+"d": "2026-12-01",
+"h": "8b3553d521ed"
 },
 "/atolls/south-male/": {
-"d": "2026-11-30",
-"h": "3b2f696e6271"
+"d": "2026-12-01",
+"h": "a6a3d3bfd043"
 },
 "/atolls/thaa/": {
-"d": "2026-11-30",
-"h": "5bb0d4c54a27"
+"d": "2026-12-01",
+"h": "e73d8e0d9d3a"
 },
 "/best/": {
-"d": "2026-11-30",
-"h": "db0ace951234"
+"d": "2026-12-01",
+"h": "63aee2a95e33"
 },
 "/best/all-inclusive/": {
-"d": "2026-11-30",
-"h": "ad2abf71e984"
+"d": "2026-12-01",
+"h": "686d2057b9b6"
 },
 "/best/diving/": {
-"d": "2026-11-30",
-"h": "6543e66a2520"
+"d": "2026-12-01",
+"h": "da0761d76a0d"
 },
 "/best/families/": {
-"d": "2026-11-30",
-"h": "38b454c388ff"
+"d": "2026-12-01",
+"h": "23dfa4216988"
 },
 "/best/food/": {
-"d": "2026-11-30",
-"h": "182f83bb3f8b"
+"d": "2026-12-01",
+"h": "2c1a6aae8288"
 },
 "/best/guest-favourites/": {
-"d": "2026-11-30",
-"h": "fd5c532bce95"
+"d": "2026-12-01",
+"h": "cdcaef52d8c9"
 },
 "/best/gym-wellness/": {
-"d": "2026-11-30",
-"h": "3729bd03ccf3"
+"d": "2026-12-01",
+"h": "b8d500411c5e"
 },
 "/best/honeymoon/": {
-"d": "2026-11-30",
-"h": "81ef7809b965"
+"d": "2026-12-01",
+"h": "2ad904181385"
 },
 "/best/no-seaplane/": {
-"d": "2026-11-30",
-"h": "f80a9fa816f9"
+"d": "2026-12-01",
+"h": "97f8811fba8f"
 },
 "/best/overwater/": {
-"d": "2026-11-30",
-"h": "c97d8673f7c2"
+"d": "2026-12-01",
+"h": "a5c4c2e87a0b"
 },
 "/best/snorkelling/": {
-"d": "2026-11-30",
-"h": "95642b1110d0"
+"d": "2026-12-01",
+"h": "6cf27da4ae05"
 },
 "/best/surf/": {
-"d": "2026-11-30",
-"h": "c068dc1eb2cf"
+"d": "2026-12-01",
+"h": "f3b730abb016"
 },
 "/best/ultra-luxury/": {
-"d": "2026-11-30",
-"h": "e5dce8ddc42f"
+"d": "2026-12-01",
+"h": "69f6b018bf38"
 },
 "/best/value/": {
-"d": "2026-11-30",
-"h": "030b5071ae8c"
+"d": "2026-12-01",
+"h": "a2303c1ab12e"
 },
 "/blog/": {
-"d": "2026-11-30",
-"h": "5f00814c2d8e"
+"d": "2026-12-01",
+"h": "e4928e184bff"
 },
 "/blog/adults-only-and-couples-resorts-maldives/": {
-"d": "2026-11-30",
-"h": "9e69706d161f"
+"d": "2026-12-01",
+"h": "43234aa9bda0"
 },
 "/blog/all-inclusive-maldives-resorts-guide/": {
-"d": "2026-11-30",
-"h": "e18d553c37c7"
+"d": "2026-12-01",
+"h": "820e2e4a952b"
 },
 "/blog/all-maldives-atolls/": {
-"d": "2026-11-30",
-"h": "61c243959fa3"
+"d": "2026-12-01",
+"h": "fa3da3ba540a"
 },
 "/blog/best-house-reefs-maldives/": {
-"d": "2026-11-30",
-"h": "3198fa31fa6d"
+"d": "2026-12-01",
+"h": "2ccaf123d46c"
 },
 "/blog/best-maldives-resorts-gym-wellness/": {
-"d": "2026-11-30",
-"h": "6693b0faec34"
+"d": "2026-12-01",
+"h": "33e4c11b7eb1"
 },
 "/blog/best-restaurants-maldives-resorts/": {
-"d": "2026-11-30",
-"h": "eb75fc590620"
+"d": "2026-12-01",
+"h": "912b56a7483a"
 },
 "/blog/best-time-to-visit-maldives/": {
-"d": "2026-11-30",
-"h": "ddab17305ceb"
+"d": "2026-12-01",
+"h": "8117f3282907"
 },
 "/blog/how-to-choose-a-maldives-resort/": {
-"d": "2026-11-30",
-"h": "d0d7dcacf073"
+"d": "2026-12-01",
+"h": "6bb100f954d9"
 },
 "/blog/maldives-airport-guide/": {
-"d": "2026-11-30",
-"h": "4585038c23c7"
+"d": "2026-12-01",
+"h": "e2009a233ba8"
 },
 "/blog/maldives-atolls-explained/": {
-"d": "2026-11-30",
-"h": "03ab2b7ec087"
+"d": "2026-12-01",
+"h": "276ffcf6b428"
+},
+"/blog/maldives-budget-guesthouses-cheapest-resorts/": {
+"d": "2026-12-01",
+"h": "639029142a83"
 },
 "/blog/maldives-climate-change-reef-health/": {
-"d": "2026-11-30",
-"h": "3e93d6406ca1"
+"d": "2026-12-01",
+"h": "27ff5bffae66"
 },
 "/blog/maldives-etiquette-ramadan/": {
-"d": "2026-11-30",
-"h": "2d482211fe45"
+"d": "2026-12-01",
+"h": "31b5a294a05d"
 },
 "/blog/maldives-fishing-guide/": {
-"d": "2026-11-30",
-"h": "3dcc56e1886b"
+"d": "2026-12-01",
+"h": "6baddec23c6a"
 },
 "/blog/maldives-for-solo-travellers/": {
-"d": "2026-11-30",
-"h": "e064101b2617"
+"d": "2026-12-01",
+"h": "3c62ab3415fd"
 },
 "/blog/maldives-glossary/": {
-"d": "2026-11-30",
-"h": "0d8e329ef2c9"
+"d": "2026-12-01",
+"h": "490e3dbbdded"
 },
 "/blog/maldives-health-safety/": {
-"d": "2026-11-30",
-"h": "073eb55eb5f9"
+"d": "2026-12-01",
+"h": "b9a29164b43b"
 },
 "/blog/maldives-honeymoon-guide/": {
-"d": "2026-11-30",
-"h": "1562dee459e4"
+"d": "2026-12-01",
+"h": "99b03e9a8c58"
 },
 "/blog/maldives-kids-clubs-compared/": {
-"d": "2026-11-30",
-"h": "74ca819798e3"
+"d": "2026-12-01",
+"h": "93c8eda04a57"
 },
 "/blog/maldives-liveaboard-guide/": {
-"d": "2026-11-30",
-"h": "000daccc0edb"
+"d": "2026-12-01",
+"h": "2bfb849a4f9b"
 },
 "/blog/maldives-local-islands-guesthouses/": {
-"d": "2026-11-30",
-"h": "629f6e83046c"
+"d": "2026-12-01",
+"h": "a6f748fb7e92"
+},
+"/blog/maldives-local-islands-island-by-island/": {
+"d": "2026-12-01",
+"h": "f191aee27a48"
 },
 "/blog/maldives-marine-life-calendar/": {
-"d": "2026-11-30",
-"h": "e3473ecb89f4"
+"d": "2026-12-01",
+"h": "29b9f0359ece"
 },
 "/blog/maldives-meal-plans-explained/": {
-"d": "2026-11-30",
-"h": "cf40fe2e6628"
+"d": "2026-12-01",
+"h": "51bc718f5d66"
 },
 "/blog/maldives-on-a-budget/": {
-"d": "2026-11-30",
-"h": "906dd107e490"
+"d": "2026-12-01",
+"h": "54b3c3a2bf6b"
 },
 "/blog/maldives-overwater-villa-guide/": {
-"d": "2026-11-30",
-"h": "032a8a1dbdbf"
+"d": "2026-12-01",
+"h": "1524fc293923"
 },
 "/blog/maldives-packing-list/": {
-"d": "2026-11-30",
-"h": "b72eed5b0381"
+"d": "2026-12-01",
+"h": "a0e095896583"
 },
 "/blog/maldives-resorts-near-male-airport/": {
-"d": "2026-11-30",
-"h": "c2ce31eff910"
+"d": "2026-12-01",
+"h": "0346462c7096"
 },
 "/blog/maldives-sandbank-picnic-trips/": {
-"d": "2026-11-30",
-"h": "eed619309260"
+"d": "2026-12-01",
+"h": "2cc9651ef539"
 },
 "/blog/maldives-seaplane-guide/": {
-"d": "2026-11-30",
-"h": "b0022ccfa7be"
+"d": "2026-12-01",
+"h": "f93e41ccf295"
+},
+"/blog/maldives-surf-breaks-by-break/": {
+"d": "2026-12-01",
+"h": "ff9279f986fe"
 },
 "/blog/maldives-taxes-and-fees-explained/": {
-"d": "2026-11-30",
-"h": "af60006ff0fc"
+"d": "2026-12-01",
+"h": "e9cf6d874cdd"
 },
 "/blog/maldives-trip-cost/": {
-"d": "2026-11-30",
-"h": "900158a0120a"
+"d": "2026-12-01",
+"h": "83490af83b08"
 },
 "/blog/maldives-villa-types-explained/": {
-"d": "2026-11-30",
-"h": "bf061286b0c3"
+"d": "2026-12-01",
+"h": "58948137dc11"
 },
 "/blog/maldives-visa-entry-requirements/": {
-"d": "2026-11-30",
-"h": "f768601d222c"
+"d": "2026-12-01",
+"h": "5f35bd423119"
 },
 "/blog/maldives-vs-seychelles-mauritius-bora-bora-bali/": {
-"d": "2026-11-30",
-"h": "b0a5bb57830a"
+"d": "2026-12-01",
+"h": "846d919ac54a"
 },
 "/blog/maldives-weather-by-month/": {
-"d": "2026-11-30",
-"h": "4f793d97cf73"
+"d": "2026-12-01",
+"h": "c50ae2eb5db8"
 },
 "/blog/maldives-wellness-yoga-retreats/": {
-"d": "2026-11-30",
-"h": "dbd74bfeecd7"
+"d": "2026-12-01",
+"h": "2fe726713ceb"
 },
 "/blog/maldives-with-a-baby-or-toddler/": {
-"d": "2026-11-30",
-"h": "98071c22e499"
+"d": "2026-12-01",
+"h": "833aa6bafe9b"
 },
 "/blog/maldives-with-kids/": {
-"d": "2026-11-30",
-"h": "8b44253a03a1"
+"d": "2026-12-01",
+"h": "c9b8bc1feb4a"
 },
 "/blog/manta-rays-whale-sharks-maldives/": {
-"d": "2026-11-30",
-"h": "17970257e4b3"
+"d": "2026-12-01",
+"h": "a91899f7a3e0"
 },
 "/blog/scuba-diving-maldives-guide/": {
-"d": "2026-11-30",
-"h": "bb813a524d0a"
+"d": "2026-12-01",
+"h": "34d0a4a19223"
 },
 "/blog/seaplane-vs-speedboat/": {
-"d": "2026-11-30",
-"h": "e3c5dd0d6381"
+"d": "2026-12-01",
+"h": "e65f8d5d6044"
 },
 "/blog/surfing-maldives-guide/": {
-"d": "2026-11-30",
-"h": "239b233a8771"
+"d": "2026-12-01",
+"h": "7ec98f6e525a"
 },
 "/blog/underwater-maldives-undersea-restaurants-spas/": {
-"d": "2026-11-30",
-"h": "03ae6b258a4f"
+"d": "2026-12-01",
+"h": "077fc1b66994"
 },
 "/compare/": {
-"d": "2026-11-30",
-"h": "8c05619c2e68"
+"d": "2026-12-01",
+"h": "a206114aa913"
 },
 "/corrections/": {
-"d": "2026-11-30",
-"h": "3bbb38b9410b"
+"d": "2026-12-01",
+"h": "4e2cdc27a656"
 },
 "/data/": {
-"d": "2026-11-30",
-"h": "24087e5e58ad"
+"d": "2026-12-01",
+"h": "97afb73a8ea1"
 },
 "/data/house-reef-ranking/": {
-"d": "2026-11-30",
-"h": "4a8d835cc7cb"
+"d": "2026-12-01",
+"h": "46bfa86f3554"
 },
 "/data/price-seasonality/": {
-"d": "2026-11-30",
-"h": "2ca5fae351cf"
+"d": "2026-12-01",
+"h": "b3e3d3f8fc5c"
 },
 "/data/transfer-times/": {
-"d": "2026-11-30",
-"h": "8db78f0763f2"
+"d": "2026-12-01",
+"h": "274ae87b000c"
 },
 "/editorial-standards/": {
-"d": "2026-11-30",
-"h": "fef4af49a6e2"
+"d": "2026-12-01",
+"h": "0d62f75a4f0f"
 },
 "/expert/": {
-"d": "2026-11-30",
-"h": "5e15e976f3ff"
+"d": "2026-12-01",
+"h": "b3613f00b409"
 },
 "/methodology/": {
-"d": "2026-11-30",
-"h": "384b67314908"
+"d": "2026-12-01",
+"h": "4d6c1156334c"
 },
 "/press/": {
-"d": "2026-11-30",
-"h": "327b5e44f357"
+"d": "2026-12-01",
+"h": "c051d2f3f4e5"
 },
 "/resorts/amilla-maldives/": {
-"d": "2026-11-30",
-"h": "bd28b7d1f082"
+"d": "2026-12-01",
+"h": "fd0b245c66ab"
 },
 "/resorts/amilla-maldives/faq/": {
-"d": "2026-11-30",
-"h": "69418487874b"
+"d": "2026-12-01",
+"h": "2eaab89f6d63"
 },
 "/resorts/amilla-maldives/restaurants/": {
-"d": "2026-11-30",
-"h": "3171f7ab1076"
+"d": "2026-12-01",
+"h": "3abfd94d3445"
 },
 "/resorts/amilla-maldives/villas/": {
-"d": "2026-11-30",
-"h": "4c154e7e9383"
+"d": "2026-12-01",
+"h": "753556c3719e"
 },
 "/resorts/anantara-dhigu/": {
-"d": "2026-11-30",
-"h": "2c9de4915708"
+"d": "2026-12-01",
+"h": "2bd0a766f041"
+},
+"/resorts/anantara-dhigu/faq/": {
+"d": "2026-12-01",
+"h": "7319374db7ce"
+},
+"/resorts/anantara-dhigu/restaurants/": {
+"d": "2026-12-01",
+"h": "d4fdf9732660"
+},
+"/resorts/anantara-dhigu/snorkelling-diving/": {
+"d": "2026-12-01",
+"h": "b0e575b485d7"
+},
+"/resorts/anantara-dhigu/villas/": {
+"d": "2026-12-01",
+"h": "28766295853b"
 },
 "/resorts/anantara-kihavah/": {
-"d": "2026-11-30",
-"h": "caa5b4e81b61"
+"d": "2026-12-01",
+"h": "496f4b23acf9"
 },
 "/resorts/anantara-kihavah/faq/": {
-"d": "2026-11-30",
-"h": "868bb5a327bf"
+"d": "2026-12-01",
+"h": "8710be4d4b13"
 },
 "/resorts/anantara-kihavah/villas/": {
-"d": "2026-11-30",
-"h": "2cd36bb94b60"
+"d": "2026-12-01",
+"h": "690c76b10c8c"
 },
 "/resorts/angsana-velavaru/": {
-"d": "2026-11-30",
-"h": "320beb1f3098"
+"d": "2026-12-01",
+"h": "918bdd09062f"
 },
 "/resorts/bandos-maldives/": {
-"d": "2026-11-30",
-"h": "f1d7dfb267b5"
+"d": "2026-12-01",
+"h": "5fe6448a8bd3"
 },
 "/resorts/banyan-tree-vabbinfaru/": {
-"d": "2026-11-30",
-"h": "c8f940b26755"
+"d": "2026-12-01",
+"h": "881349e019ab"
+},
+"/resorts/banyan-tree-vabbinfaru/faq/": {
+"d": "2026-12-01",
+"h": "089acaec3f07"
+},
+"/resorts/banyan-tree-vabbinfaru/restaurants/": {
+"d": "2026-12-01",
+"h": "8d19f303b8cd"
+},
+"/resorts/banyan-tree-vabbinfaru/snorkelling-diving/": {
+"d": "2026-12-01",
+"h": "f5b0d3776fe7"
 },
 "/resorts/baros-maldives/": {
-"d": "2026-11-30",
-"h": "b7ed76a7fd33"
+"d": "2026-12-01",
+"h": "0bc41bc6174c"
 },
 "/resorts/baros-maldives/faq/": {
-"d": "2026-11-30",
-"h": "655e5f0d848c"
+"d": "2026-12-01",
+"h": "a8de105946b6"
 },
 "/resorts/baros-maldives/restaurants/": {
-"d": "2026-11-30",
-"h": "ac436fdd2b3f"
+"d": "2026-12-01",
+"h": "e484063d984a"
 },
 "/resorts/baros-maldives/snorkelling-diving/": {
-"d": "2026-11-30",
-"h": "f7c5b2abd0ad"
+"d": "2026-12-01",
+"h": "6c6e2a0ea809"
 },
 "/resorts/baros-maldives/villas/": {
-"d": "2026-11-30",
-"h": "0c0d7247b556"
+"d": "2026-12-01",
+"h": "c9498c2c6ed9"
 },
 "/resorts/centara-grand-island/": {
-"d": "2026-11-30",
-"h": "628136a8497a"
+"d": "2026-12-01",
+"h": "78d402acef96"
 },
 "/resorts/cheval-blanc-randheli/": {
-"d": "2026-11-30",
-"h": "f868cb8babd3"
+"d": "2026-12-01",
+"h": "11c6678f2fad"
 },
 "/resorts/cheval-blanc-randheli/faq/": {
-"d": "2026-11-30",
-"h": "4f8b17de2c86"
+"d": "2026-12-01",
+"h": "63ee2b4f3062"
 },
 "/resorts/cheval-blanc-randheli/restaurants/": {
-"d": "2026-11-30",
-"h": "1e6f3f1fddda"
+"d": "2026-12-01",
+"h": "89756de52580"
 },
 "/resorts/cheval-blanc-randheli/villas/": {
-"d": "2026-11-30",
-"h": "5c53157eb422"
+"d": "2026-12-01",
+"h": "c18a39c6b5c1"
 },
 "/resorts/coco-bodu-hithi/": {
-"d": "2026-11-30",
-"h": "d7aaec57aeb4"
+"d": "2026-12-01",
+"h": "e8cf7f686d32"
+},
+"/resorts/coco-bodu-hithi/faq/": {
+"d": "2026-12-01",
+"h": "e67072d21cc0"
+},
+"/resorts/coco-bodu-hithi/restaurants/": {
+"d": "2026-12-01",
+"h": "5a59a30970b8"
+},
+"/resorts/coco-bodu-hithi/snorkelling-diving/": {
+"d": "2026-12-01",
+"h": "b961d4a0a7cf"
+},
+"/resorts/coco-bodu-hithi/villas/": {
+"d": "2026-12-01",
+"h": "b4790e3408d5"
 },
 "/resorts/cocoa-island-como/": {
-"d": "2026-11-30",
-"h": "187dcfc906e9"
+"d": "2026-12-01",
+"h": "f12fdb6ce766"
 },
 "/resorts/cocoa-island-como/faq/": {
-"d": "2026-11-30",
-"h": "03966fc0c145"
+"d": "2026-12-01",
+"h": "516db16efa82"
+},
+"/resorts/cocoa-island-como/restaurants/": {
+"d": "2026-12-01",
+"h": "ffb30f8ffdbb"
 },
 "/resorts/cocoa-island-como/villas/": {
-"d": "2026-11-30",
-"h": "48f9d9993697"
+"d": "2026-12-01",
+"h": "a3fbcc93bba4"
 },
 "/resorts/como-maalifushi/": {
-"d": "2026-11-30",
-"h": "26992ab37006"
+"d": "2026-12-01",
+"h": "3163384381f7"
 },
 "/resorts/como-maalifushi/faq/": {
-"d": "2026-11-30",
-"h": "bed26054c2b6"
+"d": "2026-12-01",
+"h": "402a83a1b7d7"
 },
 "/resorts/como-maalifushi/restaurants/": {
-"d": "2026-11-30",
-"h": "669d3f0469c5"
+"d": "2026-12-01",
+"h": "c3f92631c239"
 },
 "/resorts/como-maalifushi/villas/": {
-"d": "2026-11-30",
-"h": "bb39145c3e90"
+"d": "2026-12-01",
+"h": "f7ab74bb0b99"
 },
 "/resorts/conrad-maldives-rangali/": {
-"d": "2026-11-30",
-"h": "593e051e368b"
+"d": "2026-12-01",
+"h": "d1fb1160d345"
 },
 "/resorts/conrad-maldives-rangali/alternatives/": {
-"d": "2026-11-30",
-"h": "44b930c4f6cd"
+"d": "2026-12-01",
+"h": "2f739c012bb3"
 },
 "/resorts/conrad-maldives-rangali/faq/": {
-"d": "2026-11-30",
-"h": "fa43d6fb9fb4"
+"d": "2026-12-01",
+"h": "8cf15f13f5e6"
 },
 "/resorts/conrad-maldives-rangali/restaurants/": {
-"d": "2026-11-30",
-"h": "0f256754be9c"
+"d": "2026-12-01",
+"h": "530108b98e10"
 },
 "/resorts/conrad-maldives-rangali/snorkelling-diving/": {
-"d": "2026-11-30",
-"h": "b10961f1057a"
+"d": "2026-12-01",
+"h": "5ab805f2268d"
 },
 "/resorts/conrad-maldives-rangali/villas/": {
-"d": "2026-11-30",
-"h": "34cda62f3995"
+"d": "2026-12-01",
+"h": "8226f6b4c749"
 },
 "/resorts/constance-halaveli/": {
-"d": "2026-11-30",
-"h": "d8420d2be6fa"
+"d": "2026-12-01",
+"h": "2c31765d1744"
 },
 "/resorts/constance-halaveli/faq/": {
-"d": "2026-11-30",
-"h": "d4f6c641072c"
+"d": "2026-12-01",
+"h": "22496a33d110"
 },
 "/resorts/constance-halaveli/restaurants/": {
-"d": "2026-11-30",
-"h": "02f8d5739f51"
+"d": "2026-12-01",
+"h": "a3bb3bc47f86"
 },
 "/resorts/constance-halaveli/villas/": {
-"d": "2026-11-30",
-"h": "f8ae225d7d95"
+"d": "2026-12-01",
+"h": "40a994f5e8f5"
 },
 "/resorts/constance-moofushi/": {
-"d": "2026-11-30",
-"h": "cb8badceefe2"
+"d": "2026-12-01",
+"h": "c2388f9f9eca"
+},
+"/resorts/constance-moofushi/faq/": {
+"d": "2026-12-01",
+"h": "de77ee8ba8f8"
 },
 "/resorts/emerald-maldives/": {
-"d": "2026-11-30",
-"h": "c742f353240a"
+"d": "2026-12-01",
+"h": "9f3c16a35f95"
 },
 "/resorts/emerald-maldives/alternatives/": {
-"d": "2026-11-30",
-"h": "ea1c295bc872"
+"d": "2026-12-01",
+"h": "94be55c3b551"
 },
 "/resorts/emerald-maldives/faq/": {
-"d": "2026-11-30",
-"h": "f6db2800c77e"
+"d": "2026-12-01",
+"h": "3c1aa2ff4d85"
 },
 "/resorts/emerald-maldives/restaurants/": {
-"d": "2026-11-30",
-"h": "ac637aae73bb"
+"d": "2026-12-01",
+"h": "b2a94ccf5e11"
 },
 "/resorts/emerald-maldives/villas/": {
-"d": "2026-11-30",
-"h": "ce49ffbb6811"
+"d": "2026-12-01",
+"h": "fd4d1fe4d890"
 },
 "/resorts/finolhu/": {
-"d": "2026-11-30",
-"h": "d5ceecc808d5"
+"d": "2026-12-01",
+"h": "c37d2395d6fe"
+},
+"/resorts/finolhu/faq/": {
+"d": "2026-12-01",
+"h": "ad9f464e4526"
+},
+"/resorts/finolhu/restaurants/": {
+"d": "2026-12-01",
+"h": "8cfd435ebf79"
+},
+"/resorts/finolhu/villas/": {
+"d": "2026-12-01",
+"h": "05b23e0bb780"
 },
 "/resorts/four-seasons-kuda-huraa/": {
-"d": "2026-11-30",
-"h": "8e14782b666e"
+"d": "2026-12-01",
+"h": "9d0005e759ba"
 },
 "/resorts/four-seasons-kuda-huraa/alternatives/": {
-"d": "2026-11-30",
-"h": "e57e3f16cfcf"
+"d": "2026-12-01",
+"h": "b6b423bf4ede"
 },
 "/resorts/four-seasons-kuda-huraa/faq/": {
-"d": "2026-11-30",
-"h": "8666aa7babf5"
+"d": "2026-12-01",
+"h": "ce816b1bd388"
 },
 "/resorts/four-seasons-kuda-huraa/restaurants/": {
-"d": "2026-11-30",
-"h": "8c934b993f84"
+"d": "2026-12-01",
+"h": "62924d5a442f"
 },
 "/resorts/four-seasons-kuda-huraa/snorkelling-diving/": {
-"d": "2026-11-30",
-"h": "743205eae7ae"
+"d": "2026-12-01",
+"h": "45b1d5e8059a"
 },
 "/resorts/four-seasons-kuda-huraa/villas/": {
-"d": "2026-11-30",
-"h": "a21c7f12cb38"
+"d": "2026-12-01",
+"h": "cb4a41dba691"
 },
 "/resorts/four-seasons-landaa-giraavaru/": {
-"d": "2026-11-30",
-"h": "fc746793cdba"
+"d": "2026-12-01",
+"h": "aa6f58136596"
 },
 "/resorts/four-seasons-landaa-giraavaru/alternatives/": {
-"d": "2026-11-30",
-"h": "fea9009c509e"
+"d": "2026-12-01",
+"h": "418605cfa722"
 },
 "/resorts/four-seasons-landaa-giraavaru/faq/": {
-"d": "2026-11-30",
-"h": "210c94041485"
+"d": "2026-12-01",
+"h": "76bc52c70d96"
 },
 "/resorts/four-seasons-landaa-giraavaru/villas/": {
-"d": "2026-11-30",
-"h": "15b1bb421a9b"
+"d": "2026-12-01",
+"h": "93ff43250e79"
 },
 "/resorts/gili-lankanfushi/": {
-"d": "2026-11-30",
-"h": "2b0353185dd2"
+"d": "2026-12-01",
+"h": "fbeba70bf067"
 },
 "/resorts/gili-lankanfushi/faq/": {
-"d": "2026-11-30",
-"h": "23ab37acb7a4"
+"d": "2026-12-01",
+"h": "ab535e2e02e9"
 },
 "/resorts/gili-lankanfushi/snorkelling-diving/": {
-"d": "2026-11-30",
-"h": "48c7ad881e76"
+"d": "2026-12-01",
+"h": "9a47fea3b495"
 },
 "/resorts/gili-lankanfushi/villas/": {
-"d": "2026-11-30",
-"h": "563456cbf861"
+"d": "2026-12-01",
+"h": "5b039fe1ff0b"
 },
 "/resorts/heritance-aarah/": {
-"d": "2026-11-30",
-"h": "2759b8979588"
+"d": "2026-12-01",
+"h": "ee882d64c953"
 },
 "/resorts/heritance-aarah/faq/": {
-"d": "2026-11-30",
-"h": "5f6f53a19b6c"
+"d": "2026-12-01",
+"h": "77860319a824"
 },
 "/resorts/heritance-aarah/restaurants/": {
-"d": "2026-11-30",
-"h": "8d888133ce15"
+"d": "2026-12-01",
+"h": "a21381faca87"
 },
 "/resorts/heritance-aarah/villas/": {
-"d": "2026-11-30",
-"h": "d8da2aca1894"
+"d": "2026-12-01",
+"h": "7e126432535d"
 },
 "/resorts/hilton-maldives-amingiri/": {
-"d": "2026-11-30",
-"h": "4b75c886b7c6"
+"d": "2026-12-01",
+"h": "3dff01bbaf1d"
 },
 "/resorts/hilton-maldives-amingiri/alternatives/": {
-"d": "2026-11-30",
-"h": "2ee7ae82552a"
+"d": "2026-12-01",
+"h": "8e145c7a30c6"
 },
 "/resorts/hilton-maldives-amingiri/faq/": {
-"d": "2026-11-30",
-"h": "db65c741070b"
+"d": "2026-12-01",
+"h": "5e61795f7d06"
 },
 "/resorts/hilton-maldives-amingiri/restaurants/": {
-"d": "2026-11-30",
-"h": "9d406d363cc6"
+"d": "2026-12-01",
+"h": "71d842f2b337"
 },
 "/resorts/hilton-maldives-amingiri/snorkelling-diving/": {
-"d": "2026-11-30",
-"h": "8212fde3ec01"
+"d": "2026-12-01",
+"h": "84bf3ce4667d"
 },
 "/resorts/hilton-maldives-amingiri/villas/": {
-"d": "2026-11-30",
-"h": "09eb5be22041"
+"d": "2026-12-01",
+"h": "c3fd596aaeb7"
 },
 "/resorts/hurawalhi/": {
-"d": "2026-11-30",
-"h": "47ed1f2de863"
+"d": "2026-12-01",
+"h": "5ce96ed29cf1"
 },
 "/resorts/huvafen-fushi/": {
-"d": "2026-11-30",
-"h": "1036920855b3"
+"d": "2026-12-01",
+"h": "58b9165ec14e"
 },
 "/resorts/huvafen-fushi/faq/": {
-"d": "2026-11-30",
-"h": "cf10d786a934"
+"d": "2026-12-01",
+"h": "2ca2c3a9a928"
 },
 "/resorts/huvafen-fushi/restaurants/": {
-"d": "2026-11-30",
-"h": "a3a1bc48be38"
+"d": "2026-12-01",
+"h": "7056a53b5288"
 },
 "/resorts/huvafen-fushi/snorkelling-diving/": {
-"d": "2026-11-30",
-"h": "c35421854a58"
+"d": "2026-12-01",
+"h": "4e2107e1e563"
 },
 "/resorts/huvafen-fushi/villas/": {
-"d": "2026-11-30",
-"h": "39e7d55a17dd"
+"d": "2026-12-01",
+"h": "0fab49c26868"
 },
 "/resorts/intercontinental-maamunagau/": {
-"d": "2026-11-30",
-"h": "80708eb9bc9b"
+"d": "2026-12-01",
+"h": "c96ced927c14"
 },
 "/resorts/intercontinental-maamunagau/faq/": {
-"d": "2026-11-30",
-"h": "4a0004095db8"
+"d": "2026-12-01",
+"h": "67a5362927df"
 },
 "/resorts/intercontinental-maamunagau/restaurants/": {
-"d": "2026-11-30",
-"h": "d31df10f5bbc"
+"d": "2026-12-01",
+"h": "f8ffc401ca22"
 },
 "/resorts/intercontinental-maamunagau/villas/": {
-"d": "2026-11-30",
-"h": "6461fde0da9d"
+"d": "2026-12-01",
+"h": "3af6d675d835"
 },
 "/resorts/joali-being/": {
-"d": "2026-11-30",
-"h": "e37b59b17fa3"
+"d": "2026-12-01",
+"h": "0c39c541e34a"
 },
 "/resorts/joali-being/faq/": {
-"d": "2026-11-30",
-"h": "dbce12b97240"
+"d": "2026-12-01",
+"h": "3177d077e056"
 },
 "/resorts/joali-being/restaurants/": {
-"d": "2026-11-30",
-"h": "798d5366d948"
+"d": "2026-12-01",
+"h": "e68a1fdba6df"
 },
 "/resorts/joali-being/villas/": {
-"d": "2026-11-30",
-"h": "5bdac4b0ad33"
+"d": "2026-12-01",
+"h": "0b92db1a68c7"
 },
 "/resorts/joali-maldives/": {
-"d": "2026-11-30",
-"h": "e6aafea66915"
+"d": "2026-12-01",
+"h": "e8938a06e499"
 },
 "/resorts/joali-maldives/faq/": {
-"d": "2026-11-30",
-"h": "3b62cc9f2369"
+"d": "2026-12-01",
+"h": "e9631cc5fbcf"
 },
 "/resorts/joali-maldives/restaurants/": {
-"d": "2026-11-30",
-"h": "496e54894d03"
+"d": "2026-12-01",
+"h": "21bcfc436bf0"
 },
 "/resorts/joali-maldives/villas/": {
-"d": "2026-11-30",
-"h": "7b37d3765a2e"
+"d": "2026-12-01",
+"h": "ef3c31105b88"
 },
 "/resorts/jumeirah-olhahali/": {
-"d": "2026-11-30",
-"h": "8e7cfd6f417d"
+"d": "2026-12-01",
+"h": "dc8ee25ca671"
 },
 "/resorts/jumeirah-olhahali/faq/": {
-"d": "2026-11-30",
-"h": "847dea523ad7"
+"d": "2026-12-01",
+"h": "062e7ce18bf4"
 },
 "/resorts/jumeirah-olhahali/restaurants/": {
-"d": "2026-11-30",
-"h": "3dec22f90f26"
+"d": "2026-12-01",
+"h": "ddb913753ca4"
 },
 "/resorts/jumeirah-olhahali/snorkelling-diving/": {
-"d": "2026-11-30",
-"h": "44c56c15d132"
+"d": "2026-12-01",
+"h": "be77f0b8696e"
 },
 "/resorts/jumeirah-olhahali/villas/": {
-"d": "2026-11-30",
-"h": "b923d07491c1"
+"d": "2026-12-01",
+"h": "9c74f93ac4d0"
 },
 "/resorts/kandima-maldives/": {
-"d": "2026-11-30",
-"h": "a1849dffe7a1"
+"d": "2026-12-01",
+"h": "82ac2d855e78"
 },
 "/resorts/kandolhu-maldives/": {
-"d": "2026-11-30",
-"h": "8b157a3c5099"
+"d": "2026-12-01",
+"h": "b6033b5a89bc"
 },
 "/resorts/kandolhu-maldives/faq/": {
-"d": "2026-11-30",
-"h": "2864ca32dc36"
+"d": "2026-12-01",
+"h": "0cc77c136048"
 },
 "/resorts/kandolhu-maldives/restaurants/": {
-"d": "2026-11-30",
-"h": "623ac18318c3"
+"d": "2026-12-01",
+"h": "c3af9944da1f"
 },
 "/resorts/kuda-villingili/": {
-"d": "2026-11-30",
-"h": "9d73d76b76ed"
+"d": "2026-12-01",
+"h": "9eb6aaeba5e5"
 },
 "/resorts/kuda-villingili/alternatives/": {
-"d": "2026-11-30",
-"h": "15d514342d4d"
+"d": "2026-12-01",
+"h": "458bcedd4017"
 },
 "/resorts/kudadoo-private-island/": {
-"d": "2026-11-30",
-"h": "1129c67de996"
+"d": "2026-12-01",
+"h": "116b1ac13054"
 },
 "/resorts/kudadoo-private-island/faq/": {
-"d": "2026-11-30",
-"h": "17c02c571436"
+"d": "2026-12-01",
+"h": "ecf254a067b9"
 },
 "/resorts/kudadoo-private-island/restaurants/": {
-"d": "2026-11-30",
-"h": "348abd193343"
+"d": "2026-12-01",
+"h": "a3ff5d809222"
 },
 "/resorts/kuramathi/": {
-"d": "2026-11-30",
-"h": "c7cd53748b9c"
+"d": "2026-12-01",
+"h": "2524c78dc190"
 },
 "/resorts/kuramathi/faq/": {
-"d": "2026-11-30",
-"h": "b10bdee202d1"
+"d": "2026-12-01",
+"h": "f183e570ea8f"
 },
 "/resorts/kuramathi/restaurants/": {
-"d": "2026-11-30",
-"h": "28a06483046d"
+"d": "2026-12-01",
+"h": "2a5c968fe968"
 },
 "/resorts/kuramathi/villas/": {
-"d": "2026-11-30",
-"h": "9f4488dde8df"
+"d": "2026-12-01",
+"h": "79de9ce418ff"
 },
 "/resorts/le-meridien-maldives/": {
-"d": "2026-11-30",
-"h": "102d272dbd28"
+"d": "2026-12-01",
+"h": "8f08a8da5cb3"
 },
 "/resorts/le-meridien-maldives/alternatives/": {
-"d": "2026-11-30",
-"h": "93ff1ebd6ee5"
+"d": "2026-12-01",
+"h": "0a3221bcae53"
 },
 "/resorts/le-meridien-maldives/faq/": {
-"d": "2026-11-30",
-"h": "33553a0a12fb"
+"d": "2026-12-01",
+"h": "b92a63c59073"
 },
 "/resorts/le-meridien-maldives/restaurants/": {
-"d": "2026-11-30",
-"h": "aca0b6ee1e06"
+"d": "2026-12-01",
+"h": "6de43111ffc5"
 },
 "/resorts/le-meridien-maldives/villas/": {
-"d": "2026-11-30",
-"h": "d2ef9969b164"
+"d": "2026-12-01",
+"h": "28883e037431"
 },
 "/resorts/lily-beach/": {
-"d": "2026-11-30",
-"h": "a4f5e2aa93f2"
+"d": "2026-12-01",
+"h": "8fbffd6da363"
 },
 "/resorts/lily-beach/alternatives/": {
-"d": "2026-11-30",
-"h": "4c6d0119a984"
+"d": "2026-12-01",
+"h": "700a144d1696"
 },
 "/resorts/lily-beach/faq/": {
-"d": "2026-11-30",
-"h": "a1e4b8bb9c57"
+"d": "2026-12-01",
+"h": "aac23912125f"
 },
 "/resorts/lily-beach/restaurants/": {
-"d": "2026-11-30",
-"h": "2f043b3f3f72"
+"d": "2026-12-01",
+"h": "2b601774d8f7"
 },
 "/resorts/lily-beach/snorkelling-diving/": {
-"d": "2026-11-30",
-"h": "5b9f01cb6053"
+"d": "2026-12-01",
+"h": "aa9f540bd180"
 },
 "/resorts/lily-beach/villas/": {
-"d": "2026-11-30",
-"h": "59e67b3c51cd"
+"d": "2026-12-01",
+"h": "649820709807"
 },
 "/resorts/lux-south-ari-atoll/": {
-"d": "2026-11-30",
-"h": "e97ecf341769"
+"d": "2026-12-01",
+"h": "e0d50d617832"
 },
 "/resorts/lux-south-ari-atoll/alternatives/": {
-"d": "2026-11-30",
-"h": "a929ca97ef9b"
+"d": "2026-12-01",
+"h": "e85c610a0ee4"
 },
 "/resorts/lux-south-ari-atoll/facilities/": {
-"d": "2026-11-30",
-"h": "727a2389e9bc"
+"d": "2026-12-01",
+"h": "f0be238694a9"
 },
 "/resorts/lux-south-ari-atoll/faq/": {
-"d": "2026-11-30",
-"h": "18e5c262d9c2"
+"d": "2026-12-01",
+"h": "c1c4930e6ce3"
 },
 "/resorts/lux-south-ari-atoll/restaurants/": {
-"d": "2026-11-30",
-"h": "b65f53693803"
+"d": "2026-12-01",
+"h": "6dd729d11e68"
 },
 "/resorts/lux-south-ari-atoll/snorkelling-diving/": {
-"d": "2026-11-30",
-"h": "5cf3367ec3bf"
+"d": "2026-12-01",
+"h": "93ec3c58e685"
 },
 "/resorts/lux-south-ari-atoll/villas/": {
-"d": "2026-11-30",
-"h": "c9b0628b7a56"
+"d": "2026-12-01",
+"h": "7627aa2728e6"
 },
 "/resorts/milaidhoo-maldives/": {
-"d": "2026-11-30",
-"h": "035f3e70e23c"
+"d": "2026-12-01",
+"h": "25e17bfc7639"
 },
 "/resorts/milaidhoo-maldives/faq/": {
-"d": "2026-11-30",
-"h": "4b7057e5819c"
+"d": "2026-12-01",
+"h": "130aa73f4a2c"
 },
 "/resorts/milaidhoo-maldives/restaurants/": {
-"d": "2026-11-30",
-"h": "8d7ea1ddb207"
+"d": "2026-12-01",
+"h": "e382b73366a3"
 },
 "/resorts/milaidhoo-maldives/snorkelling-diving/": {
-"d": "2026-11-30",
-"h": "32ed7535c8d3"
+"d": "2026-12-01",
+"h": "3e579831969c"
 },
 "/resorts/milaidhoo-maldives/villas/": {
-"d": "2026-11-30",
-"h": "72a31ffd7c0d"
+"d": "2026-12-01",
+"h": "8f7a87cda460"
 },
 "/resorts/mirihi-island/": {
-"d": "2026-11-30",
-"h": "88169770454f"
+"d": "2026-12-01",
+"h": "d90e2ae671f4"
 },
 "/resorts/mirihi-island/faq/": {
-"d": "2026-11-30",
-"h": "91f487a1fb4f"
+"d": "2026-12-01",
+"h": "92b8c0547bf0"
 },
 "/resorts/niva-kurumba/": {
-"d": "2026-11-30",
-"h": "db0c3c39acef"
+"d": "2026-12-01",
+"h": "071f7b6fe944"
 },
 "/resorts/niva-kurumba/alternatives/": {
-"d": "2026-11-30",
-"h": "dde46aca0433"
+"d": "2026-12-01",
+"h": "ed4b4de405b4"
+},
+"/resorts/niva-kurumba/facilities/": {
+"d": "2026-12-01",
+"h": "4431cc77740f"
+},
+"/resorts/niva-kurumba/faq/": {
+"d": "2026-12-01",
+"h": "20ccab3d6e09"
+},
+"/resorts/niva-kurumba/restaurants/": {
+"d": "2026-12-01",
+"h": "3e73fcedd6ac"
+},
+"/resorts/niva-kurumba/villas/": {
+"d": "2026-12-01",
+"h": "e2f9789bf8e1"
 },
 "/resorts/niva-velassaru/": {
-"d": "2026-11-30",
-"h": "c7c87a69837a"
+"d": "2026-12-01",
+"h": "1ada504230fa"
 },
 "/resorts/nova-maldives/": {
-"d": "2026-11-30",
-"h": "94cc14c6736b"
+"d": "2026-12-01",
+"h": "f996a41f1768"
 },
 "/resorts/oblu-select-lobigili/": {
-"d": "2026-11-30",
-"h": "801b03bdf2d0"
+"d": "2026-12-01",
+"h": "f4cf854916cf"
 },
 "/resorts/one-and-only-reethi-rah/": {
-"d": "2026-11-30",
-"h": "b64a45196460"
+"d": "2026-12-01",
+"h": "64a8cdc9b789"
 },
 "/resorts/one-and-only-reethi-rah/faq/": {
-"d": "2026-11-30",
-"h": "294c610f333d"
+"d": "2026-12-01",
+"h": "57b5878fff3b"
 },
 "/resorts/one-and-only-reethi-rah/restaurants/": {
-"d": "2026-11-30",
-"h": "ed704af4718c"
+"d": "2026-12-01",
+"h": "1a30527d42ea"
 },
 "/resorts/one-and-only-reethi-rah/villas/": {
-"d": "2026-11-30",
-"h": "2018ef5fb689"
+"d": "2026-12-01",
+"h": "70b4fd84d22c"
 },
 "/resorts/ozen-reserve-bolifushi/": {
-"d": "2026-11-30",
-"h": "31f7472793da"
+"d": "2026-12-01",
+"h": "bbedddfe600e"
 },
 "/resorts/ozen-reserve-bolifushi/faq/": {
-"d": "2026-11-30",
-"h": "05667732cc11"
+"d": "2026-12-01",
+"h": "4896ab01faf4"
 },
 "/resorts/ozen-reserve-bolifushi/restaurants/": {
-"d": "2026-11-30",
-"h": "e19c636f4d9d"
+"d": "2026-12-01",
+"h": "02f0d4c5e1a7"
 },
 "/resorts/ozen-reserve-bolifushi/villas/": {
-"d": "2026-11-30",
-"h": "5542275c7a62"
+"d": "2026-12-01",
+"h": "ed00d5dd17d2"
 },
 "/resorts/park-hyatt-hadahaa/": {
-"d": "2026-11-30",
-"h": "c2d78fbfd58c"
+"d": "2026-12-01",
+"h": "fe171553d255"
+},
+"/resorts/park-hyatt-hadahaa/faq/": {
+"d": "2026-12-01",
+"h": "061dd30ac40e"
+},
+"/resorts/park-hyatt-hadahaa/restaurants/": {
+"d": "2026-12-01",
+"h": "d0a9a5eff489"
+},
+"/resorts/park-hyatt-hadahaa/villas/": {
+"d": "2026-12-01",
+"h": "62da1a7f09f6"
 },
 "/resorts/patina-maldives/": {
-"d": "2026-11-30",
-"h": "982bddd74765"
+"d": "2026-12-01",
+"h": "fbacacf34c47"
 },
 "/resorts/patina-maldives/facilities/": {
-"d": "2026-11-30",
-"h": "b6e73b1653b3"
+"d": "2026-12-01",
+"h": "41816a63be91"
 },
 "/resorts/patina-maldives/faq/": {
-"d": "2026-11-30",
-"h": "0bccbe3e42e3"
+"d": "2026-12-01",
+"h": "3778cb960624"
 },
 "/resorts/patina-maldives/restaurants/": {
-"d": "2026-11-30",
-"h": "3383ac04d6c3"
+"d": "2026-12-01",
+"h": "4b4ed0bb314f"
 },
 "/resorts/patina-maldives/villas/": {
-"d": "2026-11-30",
-"h": "23429bb5ca13"
+"d": "2026-12-01",
+"h": "339d97a649d5"
 },
 "/resorts/raffles-meradhoo/": {
-"d": "2026-11-30",
-"h": "61ec08c77867"
+"d": "2026-12-01",
+"h": "39a6591df876"
 },
 "/resorts/raffles-meradhoo/faq/": {
-"d": "2026-11-30",
-"h": "fec322b62998"
+"d": "2026-12-01",
+"h": "e81cdf8d4f8e"
 },
 "/resorts/raffles-meradhoo/restaurants/": {
-"d": "2026-11-30",
-"h": "fbb0bdb5b700"
+"d": "2026-12-01",
+"h": "01795b661a83"
 },
 "/resorts/raffles-meradhoo/villas/": {
-"d": "2026-11-30",
-"h": "9e113c7b3ab9"
+"d": "2026-12-01",
+"h": "d930f51bb4aa"
 },
 "/resorts/ritz-carlton-maldives-fari-islands/": {
-"d": "2026-11-30",
-"h": "8c822f0c186e"
+"d": "2026-12-01",
+"h": "0e2c0fa575ea"
 },
 "/resorts/ritz-carlton-maldives-fari-islands/alternatives/": {
-"d": "2026-11-30",
-"h": "170847ac9fbf"
+"d": "2026-12-01",
+"h": "63e0aca7e3bb"
 },
 "/resorts/ritz-carlton-maldives-fari-islands/facilities/": {
-"d": "2026-11-30",
-"h": "6d1aed992c2b"
+"d": "2026-12-01",
+"h": "f42da14fd2e8"
 },
 "/resorts/ritz-carlton-maldives-fari-islands/faq/": {
-"d": "2026-11-30",
-"h": "158c27935696"
+"d": "2026-12-01",
+"h": "5c8d65042dbf"
 },
 "/resorts/ritz-carlton-maldives-fari-islands/restaurants/": {
-"d": "2026-11-30",
-"h": "bd7cd79aff4d"
+"d": "2026-12-01",
+"h": "91aedad3c4b5"
 },
 "/resorts/ritz-carlton-maldives-fari-islands/snorkelling-diving/": {
-"d": "2026-11-30",
-"h": "2e4303b97534"
+"d": "2026-12-01",
+"h": "68e5dcfa7d30"
 },
 "/resorts/ritz-carlton-maldives-fari-islands/villas/": {
-"d": "2026-11-30",
-"h": "472e628f6e25"
+"d": "2026-12-01",
+"h": "eee04c14ec8a"
 },
 "/resorts/sirru-fen-fushi/": {
-"d": "2026-11-30",
-"h": "ba4b01657909"
+"d": "2026-12-01",
+"h": "11d82b6ad7b3"
 },
 "/resorts/sirru-fen-fushi/alternatives/": {
-"d": "2026-11-30",
-"h": "7420f95490b4"
+"d": "2026-12-01",
+"h": "de41d93f5eb7"
 },
 "/resorts/sirru-fen-fushi/faq/": {
-"d": "2026-11-30",
-"h": "24b45d6097bc"
+"d": "2026-12-01",
+"h": "9d04b368f48b"
 },
 "/resorts/sirru-fen-fushi/restaurants/": {
-"d": "2026-11-30",
-"h": "c874f2fe4ba1"
+"d": "2026-12-01",
+"h": "1c7383d04f79"
 },
 "/resorts/sirru-fen-fushi/villas/": {
-"d": "2026-11-30",
-"h": "afc3c47f732e"
+"d": "2026-12-01",
+"h": "ef204a686c20"
 },
 "/resorts/six-senses-kanuhura/": {
-"d": "2026-11-30",
-"h": "f15d54a7b375"
+"d": "2026-12-01",
+"h": "3a176379db27"
 },
 "/resorts/six-senses-kanuhura/faq/": {
-"d": "2026-11-30",
-"h": "c86d9db7fb36"
+"d": "2026-12-01",
+"h": "f3b1edecef5d"
 },
 "/resorts/six-senses-kanuhura/restaurants/": {
-"d": "2026-11-30",
-"h": "0af80f351dfa"
+"d": "2026-12-01",
+"h": "6c0926047917"
 },
 "/resorts/six-senses-kanuhura/villas/": {
-"d": "2026-11-30",
-"h": "24b1736ff3a1"
+"d": "2026-12-01",
+"h": "73cbda59e9a0"
 },
 "/resorts/six-senses-laamu/": {
-"d": "2026-11-30",
-"h": "062d5b6468bb"
+"d": "2026-12-01",
+"h": "f4e17e90c4c4"
 },
 "/resorts/six-senses-laamu/faq/": {
-"d": "2026-11-30",
-"h": "2017f17d963c"
+"d": "2026-12-01",
+"h": "3ad1d03d017a"
 },
 "/resorts/six-senses-laamu/villas/": {
-"d": "2026-11-30",
-"h": "f549163976be"
+"d": "2026-12-01",
+"h": "db5743e1b21a"
 },
 "/resorts/siyam-world/": {
-"d": "2026-11-30",
-"h": "6d18417174df"
+"d": "2026-12-01",
+"h": "8ccdb772b5eb"
 },
 "/resorts/siyam-world/faq/": {
-"d": "2026-11-30",
-"h": "656319397dbc"
+"d": "2026-12-01",
+"h": "2f5b432bad84"
 },
 "/resorts/siyam-world/restaurants/": {
-"d": "2026-11-30",
-"h": "1d41edad87d3"
+"d": "2026-12-01",
+"h": "1630f73ccffc"
 },
 "/resorts/siyam-world/villas/": {
-"d": "2026-11-30",
-"h": "40c47a42e44c"
+"d": "2026-12-01",
+"h": "a954d15df653"
 },
 "/resorts/soneva-fushi/": {
-"d": "2026-11-30",
-"h": "dc81bce1290b"
+"d": "2026-12-01",
+"h": "881b0bfbf398"
 },
 "/resorts/soneva-fushi/faq/": {
-"d": "2026-11-30",
-"h": "52b311468d9e"
+"d": "2026-12-01",
+"h": "6ac6c9ffc660"
 },
 "/resorts/soneva-fushi/restaurants/": {
-"d": "2026-11-30",
-"h": "1e7db17a296d"
+"d": "2026-12-01",
+"h": "f8b200021cbe"
 },
 "/resorts/soneva-fushi/villas/": {
-"d": "2026-11-30",
-"h": "bb1a0791f2b8"
+"d": "2026-12-01",
+"h": "b0dbd0a9db35"
 },
 "/resorts/soneva-jani/": {
-"d": "2026-11-30",
-"h": "4ee92230fc03"
+"d": "2026-12-01",
+"h": "e144915d3432"
 },
 "/resorts/soneva-jani/faq/": {
-"d": "2026-11-30",
-"h": "8445ca2226d5"
+"d": "2026-12-01",
+"h": "769ff4839099"
 },
 "/resorts/soneva-jani/restaurants/": {
-"d": "2026-11-30",
-"h": "7fad00323070"
+"d": "2026-12-01",
+"h": "6259439c5f78"
 },
 "/resorts/soneva-jani/villas/": {
-"d": "2026-11-30",
-"h": "7d303ce1a3af"
+"d": "2026-12-01",
+"h": "3412c484216c"
 },
 "/resorts/st-regis-vommuli/": {
-"d": "2026-11-30",
-"h": "49a4ac6c0943"
+"d": "2026-12-01",
+"h": "d309f71323da"
 },
 "/resorts/st-regis-vommuli/alternatives/": {
-"d": "2026-11-30",
-"h": "6cd391b7227e"
+"d": "2026-12-01",
+"h": "069b7805c6bd"
 },
 "/resorts/st-regis-vommuli/faq/": {
-"d": "2026-11-30",
-"h": "13e5479a4c7d"
+"d": "2026-12-01",
+"h": "f27a2ded6b6d"
 },
 "/resorts/st-regis-vommuli/restaurants/": {
-"d": "2026-11-30",
-"h": "1a655c6927ab"
+"d": "2026-12-01",
+"h": "46e1a2ccf2ae"
 },
 "/resorts/st-regis-vommuli/villas/": {
-"d": "2026-11-30",
-"h": "2e6b4c8b1005"
+"d": "2026-12-01",
+"h": "dc9ba64115de"
 },
 "/resorts/sun-siyam-iru-fushi/": {
-"d": "2026-11-30",
-"h": "3525e881a08d"
+"d": "2026-12-01",
+"h": "906880b3e2e8"
+},
+"/resorts/sun-siyam-iru-fushi/facilities/": {
+"d": "2026-12-01",
+"h": "fecfe4793d22"
 },
 "/resorts/sun-siyam-iru-fushi/faq/": {
-"d": "2026-11-30",
-"h": "58759c18b68b"
+"d": "2026-12-01",
+"h": "ee0c67601ed3"
 },
 "/resorts/sun-siyam-iru-fushi/restaurants/": {
-"d": "2026-11-30",
-"h": "ca7b4c018e37"
+"d": "2026-12-01",
+"h": "729735e8686b"
 },
 "/resorts/sun-siyam-iru-fushi/villas/": {
-"d": "2026-11-30",
-"h": "c3e489f58fdf"
+"d": "2026-12-01",
+"h": "4e1eceec7871"
 },
 "/resorts/the-nautilus/": {
-"d": "2026-11-30",
-"h": "ab29100d726f"
+"d": "2026-12-01",
+"h": "120d5897c2cb"
 },
 "/resorts/the-nautilus/faq/": {
-"d": "2026-11-30",
-"h": "c16a090ff727"
+"d": "2026-12-01",
+"h": "4168dfbf1067"
 },
 "/resorts/the-nautilus/restaurants/": {
-"d": "2026-11-30",
-"h": "8321ab96d3f1"
+"d": "2026-12-01",
+"h": "6c05bc727b24"
 },
 "/resorts/the-nautilus/villas/": {
-"d": "2026-11-30",
-"h": "95a06da31f09"
+"d": "2026-12-01",
+"h": "5e7a5d7a9499"
 },
 "/resorts/vakkaru-maldives/": {
-"d": "2026-11-30",
-"h": "b2dea852243a"
+"d": "2026-12-01",
+"h": "36aee2defcdd"
 },
 "/resorts/vakkaru-maldives/alternatives/": {
-"d": "2026-11-30",
-"h": "fab297d439e8"
+"d": "2026-12-01",
+"h": "f9e1aaea7e96"
 },
 "/resorts/vakkaru-maldives/faq/": {
-"d": "2026-11-30",
-"h": "ce08918fa568"
+"d": "2026-12-01",
+"h": "619f6bbf077b"
 },
 "/resorts/vakkaru-maldives/restaurants/": {
-"d": "2026-11-30",
-"h": "d76327534ce6"
+"d": "2026-12-01",
+"h": "c2ce6e855807"
 },
 "/resorts/vakkaru-maldives/snorkelling-diving/": {
-"d": "2026-11-30",
-"h": "2145750d66b9"
+"d": "2026-12-01",
+"h": "460fc045bd49"
 },
 "/resorts/vakkaru-maldives/villas/": {
-"d": "2026-11-30",
-"h": "3de936c267b6"
+"d": "2026-12-01",
+"h": "2a79ad5aacbc"
 },
 "/resorts/velaa-private-island/": {
-"d": "2026-11-30",
-"h": "8fc818569c20"
+"d": "2026-12-01",
+"h": "25140d733121"
 },
 "/resorts/velaa-private-island/faq/": {
-"d": "2026-11-30",
-"h": "8449b269b80d"
+"d": "2026-12-01",
+"h": "384fa510e0dc"
 },
 "/resorts/velaa-private-island/villas/": {
-"d": "2026-11-30",
-"h": "68e42adc24fc"
+"d": "2026-12-01",
+"h": "dea95d77b8f9"
 },
 "/resorts/vilamendhoo/": {
-"d": "2026-11-30",
-"h": "01b7beb263e2"
+"d": "2026-12-01",
+"h": "6b4d233484c1"
+},
+"/resorts/vilamendhoo/faq/": {
+"d": "2026-12-01",
+"h": "c0b9ddc29d43"
+},
+"/resorts/vilamendhoo/restaurants/": {
+"d": "2026-12-01",
+"h": "ec490c3f2f0d"
+},
+"/resorts/vilamendhoo/snorkelling-diving/": {
+"d": "2026-12-01",
+"h": "7aebaa40fe22"
 },
 "/resorts/w-maldives/": {
-"d": "2026-11-30",
-"h": "a250489d475e"
+"d": "2026-12-01",
+"h": "64482ed128f6"
 },
 "/resorts/w-maldives/faq/": {
-"d": "2026-11-30",
-"h": "89016b0c8059"
+"d": "2026-12-01",
+"h": "e5448de39f70"
 },
 "/resorts/waldorf-astoria-ithaafushi/": {
-"d": "2026-11-30",
-"h": "1dc9bbb2d352"
+"d": "2026-12-01",
+"h": "32339521893e"
 },
 "/resorts/waldorf-astoria-ithaafushi/faq/": {
-"d": "2026-11-30",
-"h": "d6ef1cd19b35"
+"d": "2026-12-01",
+"h": "f64023eff2ec"
 },
 "/resorts/waldorf-astoria-ithaafushi/restaurants/": {
-"d": "2026-11-30",
-"h": "629b484b22cf"
+"d": "2026-12-01",
+"h": "fc068c3ba0f0"
 },
 "/resorts/waldorf-astoria-ithaafushi/villas/": {
-"d": "2026-11-30",
-"h": "ee2077b7ca90"
+"d": "2026-12-01",
+"h": "034dac899282"
 },
 "/resorts/westin-maldives-miriandhoo/": {
-"d": "2026-11-30",
-"h": "dd9c8ee7db45"
+"d": "2026-12-01",
+"h": "384654576eea"
+},
+"/resorts/westin-maldives-miriandhoo/faq/": {
+"d": "2026-12-01",
+"h": "9bda31d82e5e"
 },
 "/updates/": {
-"d": "2026-11-30",
-"h": "018be29db9a9"
+"d": "2026-12-01",
+"h": "c007b00121f0"
 },
 "/vs/": {
-"d": "2026-11-30",
-"h": "3d967394fb0d"
+"d": "2026-12-01",
+"h": "3e7030702cba"
 },
 "/vs/amilla-maldives-vs-como-maalifushi/": {
-"d": "2026-11-30",
-"h": "435549eff8b1"
+"d": "2026-12-01",
+"h": "87efdf480e1d"
 },
 "/vs/amilla-maldives-vs-constance-halaveli/": {
-"d": "2026-11-30",
-"h": "2b5a83be8d5d"
+"d": "2026-12-01",
+"h": "d0e502265d0a"
 },
 "/vs/amilla-maldives-vs-four-seasons-kuda-huraa/": {
-"d": "2026-11-30",
-"h": "eada3c39ee58"
+"d": "2026-12-01",
+"h": "3ff6b6a88ccf"
 },
 "/vs/amilla-maldives-vs-four-seasons-landaa-giraavaru/": {
-"d": "2026-11-30",
-"h": "a2e55d1e72a5"
+"d": "2026-12-01",
+"h": "8985905ae77f"
 },
 "/vs/amilla-maldives-vs-intercontinental-maamunagau/": {
-"d": "2026-11-30",
-"h": "f76c0734950b"
+"d": "2026-12-01",
+"h": "4592954f5b4e"
 },
 "/vs/amilla-maldives-vs-soneva-fushi/": {
-"d": "2026-11-30",
-"h": "a4bfb1300b69"
+"d": "2026-12-01",
+"h": "fa46d643d744"
 },
 "/vs/amilla-maldives-vs-waldorf-astoria-ithaafushi/": {
-"d": "2026-11-30",
-"h": "07fc2db544d4"
+"d": "2026-12-01",
+"h": "6ce43a4e160b"
 },
 "/vs/anantara-dhigu-vs-four-seasons-kuda-huraa/": {
-"d": "2026-11-30",
-"h": "5afce4c61e46"
+"d": "2026-12-01",
+"h": "eb40f8572d5c"
 },
 "/vs/anantara-dhigu-vs-gili-lankanfushi/": {
-"d": "2026-11-30",
-"h": "6e7f4eb6c584"
+"d": "2026-12-01",
+"h": "6960b4637418"
 },
 "/vs/anantara-dhigu-vs-hilton-maldives-amingiri/": {
-"d": "2026-11-30",
-"h": "2658903a6b94"
+"d": "2026-12-01",
+"h": "3c7d12b3464c"
 },
 "/vs/anantara-dhigu-vs-intercontinental-maamunagau/": {
-"d": "2026-11-30",
-"h": "84ee8c3ba2ec"
+"d": "2026-12-01",
+"h": "7f3ff231ebdd"
 },
 "/vs/anantara-dhigu-vs-kuda-villingili/": {
-"d": "2026-11-30",
-"h": "3d2a5bfdb343"
+"d": "2026-12-01",
+"h": "fd0bb86e9cfa"
 },
 "/vs/anantara-dhigu-vs-niva-kurumba/": {
-"d": "2026-11-30",
-"h": "b9745e84e974"
+"d": "2026-12-01",
+"h": "08a8dcf31ce1"
 },
 "/vs/anantara-dhigu-vs-patina-maldives/": {
-"d": "2026-11-30",
-"h": "258cd2d30e7a"
+"d": "2026-12-01",
+"h": "229911e7947d"
 },
 "/vs/anantara-dhigu-vs-ritz-carlton-maldives-fari-islands/": {
-"d": "2026-11-30",
-"h": "098f07a202e1"
+"d": "2026-12-01",
+"h": "0180e3f9c678"
 },
 "/vs/anantara-kihavah-vs-conrad-maldives-rangali/": {
-"d": "2026-11-30",
-"h": "947e2841eea3"
+"d": "2026-12-01",
+"h": "4faa30ccba69"
 },
 "/vs/anantara-kihavah-vs-gili-lankanfushi/": {
-"d": "2026-11-30",
-"h": "01260bfdd977"
+"d": "2026-12-01",
+"h": "e9c5e3d30e4f"
 },
 "/vs/anantara-kihavah-vs-joali-maldives/": {
-"d": "2026-11-30",
-"h": "4ee8ae3d228d"
+"d": "2026-12-01",
+"h": "e34b39d7e56f"
 },
 "/vs/anantara-kihavah-vs-jumeirah-olhahali/": {
-"d": "2026-11-30",
-"h": "32863b83043c"
+"d": "2026-12-01",
+"h": "2b7d0f4e6308"
 },
 "/vs/anantara-kihavah-vs-milaidhoo-maldives/": {
-"d": "2026-11-30",
-"h": "9e4376877ad1"
+"d": "2026-12-01",
+"h": "fa2671d6ad75"
 },
 "/vs/anantara-kihavah-vs-six-senses-laamu/": {
-"d": "2026-11-30",
-"h": "1b2c8d19e067"
+"d": "2026-12-01",
+"h": "9ee8c3887cc3"
 },
 "/vs/anantara-kihavah-vs-soneva-jani/": {
-"d": "2026-11-30",
-"h": "e9856090e36b"
+"d": "2026-12-01",
+"h": "c12ca5aaee55"
 },
 "/vs/anantara-kihavah-vs-st-regis-vommuli/": {
-"d": "2026-11-30",
-"h": "334d31a8ac55"
+"d": "2026-12-01",
+"h": "21daac2e90b8"
 },
 "/vs/angsana-velavaru-vs-centara-grand-island/": {
-"d": "2026-11-30",
-"h": "427c07215588"
+"d": "2026-12-01",
+"h": "8e6ebbd09ddd"
 },
 "/vs/angsana-velavaru-vs-constance-halaveli/": {
-"d": "2026-11-30",
-"h": "87e5081b76c2"
+"d": "2026-12-01",
+"h": "c9972f60e41e"
 },
 "/vs/angsana-velavaru-vs-heritance-aarah/": {
-"d": "2026-11-30",
-"h": "6cd527ae230e"
+"d": "2026-12-01",
+"h": "6b8467cabbd9"
 },
 "/vs/angsana-velavaru-vs-jumeirah-olhahali/": {
-"d": "2026-11-30",
-"h": "63978918229c"
+"d": "2026-12-01",
+"h": "dbc9ef9ee0df"
 },
 "/vs/angsana-velavaru-vs-kandima-maldives/": {
-"d": "2026-11-30",
-"h": "25fc514937b9"
+"d": "2026-12-01",
+"h": "8e9984855e05"
 },
 "/vs/angsana-velavaru-vs-kudadoo-private-island/": {
-"d": "2026-11-30",
-"h": "e0de573d2539"
+"d": "2026-12-01",
+"h": "799ab6559465"
 },
 "/vs/angsana-velavaru-vs-niva-kurumba/": {
-"d": "2026-11-30",
-"h": "559be07fdc78"
+"d": "2026-12-01",
+"h": "f7b536b4878d"
 },
 "/vs/angsana-velavaru-vs-ozen-reserve-bolifushi/": {
-"d": "2026-11-30",
-"h": "e8df43f16299"
+"d": "2026-12-01",
+"h": "3b72b065447f"
 },
 "/vs/angsana-velavaru-vs-siyam-world/": {
-"d": "2026-11-30",
-"h": "844c08ebabdc"
+"d": "2026-12-01",
+"h": "339e39ece9ca"
 },
 "/vs/angsana-velavaru-vs-soneva-jani/": {
-"d": "2026-11-30",
-"h": "4bbf4060bc0a"
+"d": "2026-12-01",
+"h": "84e55c8d0540"
 },
 "/vs/angsana-velavaru-vs-st-regis-vommuli/": {
-"d": "2026-11-30",
-"h": "9030942f0923"
+"d": "2026-12-01",
+"h": "3e7e624ef324"
 },
 "/vs/angsana-velavaru-vs-sun-siyam-iru-fushi/": {
-"d": "2026-11-30",
-"h": "fc8688301372"
+"d": "2026-12-01",
+"h": "f304e1590a4d"
 },
 "/vs/bandos-maldives-vs-centara-grand-island/": {
-"d": "2026-11-30",
-"h": "6b3b737f88da"
+"d": "2026-12-01",
+"h": "9385f19aa580"
 },
 "/vs/bandos-maldives-vs-four-seasons-kuda-huraa/": {
-"d": "2026-11-30",
-"h": "f3def4f0ab50"
+"d": "2026-12-01",
+"h": "3e8a25c1a07c"
 },
 "/vs/bandos-maldives-vs-kandima-maldives/": {
-"d": "2026-11-30",
-"h": "eb1022d06a0a"
+"d": "2026-12-01",
+"h": "1f6e85db5c11"
 },
 "/vs/bandos-maldives-vs-kuramathi/": {
-"d": "2026-11-30",
-"h": "9e914ff64eb1"
+"d": "2026-12-01",
+"h": "06bb6703a1ea"
 },
 "/vs/bandos-maldives-vs-lily-beach/": {
-"d": "2026-11-30",
-"h": "8ef0fb38e43d"
+"d": "2026-12-01",
+"h": "eb58e75d0a18"
 },
 "/vs/bandos-maldives-vs-siyam-world/": {
-"d": "2026-11-30",
-"h": "a4cd51279633"
+"d": "2026-12-01",
+"h": "642b9065eafd"
 },
 "/vs/bandos-maldives-vs-vakkaru-maldives/": {
-"d": "2026-11-30",
-"h": "d076c1014902"
+"d": "2026-12-01",
+"h": "6d65687daeb6"
 },
 "/vs/banyan-tree-vabbinfaru-vs-baros-maldives/": {
-"d": "2026-11-30",
-"h": "ee17056868ae"
+"d": "2026-12-01",
+"h": "19fc25291ba8"
 },
 "/vs/banyan-tree-vabbinfaru-vs-cocoa-island-como/": {
-"d": "2026-11-30",
-"h": "2e45734551f8"
+"d": "2026-12-01",
+"h": "81f5d3dc8db8"
 },
 "/vs/banyan-tree-vabbinfaru-vs-huvafen-fushi/": {
-"d": "2026-11-30",
-"h": "5b7cf327b1bb"
+"d": "2026-12-01",
+"h": "ec16cb62ba79"
 },
 "/vs/banyan-tree-vabbinfaru-vs-kandolhu-maldives/": {
-"d": "2026-11-30",
-"h": "cae58ea0884a"
+"d": "2026-12-01",
+"h": "9af3a7764b05"
 },
 "/vs/banyan-tree-vabbinfaru-vs-milaidhoo-maldives/": {
-"d": "2026-11-30",
-"h": "59728d396140"
+"d": "2026-12-01",
+"h": "99c03d2aed0d"
 },
 "/vs/banyan-tree-vabbinfaru-vs-park-hyatt-hadahaa/": {
-"d": "2026-11-30",
-"h": "2562578001b3"
+"d": "2026-12-01",
+"h": "31cfdc326e8f"
 },
 "/vs/banyan-tree-vabbinfaru-vs-raffles-meradhoo/": {
-"d": "2026-11-30",
-"h": "3c1846957e4b"
+"d": "2026-12-01",
+"h": "2df66fe84851"
 },
 "/vs/banyan-tree-vabbinfaru-vs-the-nautilus/": {
-"d": "2026-11-30",
-"h": "63bebc2609bb"
+"d": "2026-12-01",
+"h": "87f2e0ffd3ae"
 },
 "/vs/baros-maldives-vs-gili-lankanfushi/": {
-"d": "2026-11-30",
-"h": "8f2966f9d490"
+"d": "2026-12-01",
+"h": "0999d93f0ffb"
 },
 "/vs/baros-maldives-vs-hurawalhi/": {
-"d": "2026-11-30",
-"h": "d7eea16c9d2b"
+"d": "2026-12-01",
+"h": "8bc91d397aab"
 },
 "/vs/baros-maldives-vs-huvafen-fushi/": {
-"d": "2026-11-30",
-"h": "0dba52739569"
+"d": "2026-12-01",
+"h": "1566a8fdabae"
 },
 "/vs/baros-maldives-vs-kandolhu-maldives/": {
-"d": "2026-11-30",
-"h": "d04dd927a98a"
+"d": "2026-12-01",
+"h": "659f049d95c1"
 },
 "/vs/baros-maldives-vs-milaidhoo-maldives/": {
-"d": "2026-11-30",
-"h": "a580a2307647"
+"d": "2026-12-01",
+"h": "cadeaa21c3bc"
 },
 "/vs/baros-maldives-vs-nova-maldives/": {
-"d": "2026-11-30",
-"h": "b71814f92b6f"
+"d": "2026-12-01",
+"h": "f35ddaf48f28"
 },
 "/vs/baros-maldives-vs-ozen-reserve-bolifushi/": {
-"d": "2026-11-30",
-"h": "f189308f9729"
+"d": "2026-12-01",
+"h": "bfb60dc9cc84"
 },
 "/vs/baros-maldives-vs-vakkaru-maldives/": {
-"d": "2026-11-30",
-"h": "9e8479ef2378"
+"d": "2026-12-01",
+"h": "e93c2d812fd4"
 },
 "/vs/centara-grand-island-vs-emerald-maldives/": {
-"d": "2026-11-30",
-"h": "47242df616d3"
+"d": "2026-12-01",
+"h": "cff4048f189b"
 },
 "/vs/centara-grand-island-vs-kandima-maldives/": {
-"d": "2026-11-30",
-"h": "97001fd86fe2"
+"d": "2026-12-01",
+"h": "d005998a81f4"
 },
 "/vs/centara-grand-island-vs-kuramathi/": {
-"d": "2026-11-30",
-"h": "00f167da84f4"
+"d": "2026-12-01",
+"h": "ca477a1a1696"
 },
 "/vs/centara-grand-island-vs-lily-beach/": {
-"d": "2026-11-30",
-"h": "868b35934ed1"
+"d": "2026-12-01",
+"h": "4ecb8c25e42a"
 },
 "/vs/centara-grand-island-vs-siyam-world/": {
-"d": "2026-11-30",
-"h": "1fe6c7ff0ae0"
+"d": "2026-12-01",
+"h": "b65c766cddb3"
 },
 "/vs/centara-grand-island-vs-vakkaru-maldives/": {
-"d": "2026-11-30",
-"h": "7b4462a30d86"
+"d": "2026-12-01",
+"h": "9815ceda6095"
 },
 "/vs/cheval-blanc-randheli-vs-huvafen-fushi/": {
-"d": "2026-11-30",
-"h": "d60fe065973a"
+"d": "2026-12-01",
+"h": "c595a1a6f6ab"
 },
 "/vs/cheval-blanc-randheli-vs-joali-maldives/": {
-"d": "2026-11-30",
-"h": "7379c5ab5174"
+"d": "2026-12-01",
+"h": "6292074066c5"
 },
 "/vs/cheval-blanc-randheli-vs-patina-maldives/": {
-"d": "2026-11-30",
-"h": "089f6768f92c"
+"d": "2026-12-01",
+"h": "add2c36103d9"
 },
 "/vs/cheval-blanc-randheli-vs-soneva-jani/": {
-"d": "2026-11-30",
-"h": "d215ba8ea54a"
+"d": "2026-12-01",
+"h": "ab275fb0c5fc"
 },
 "/vs/cheval-blanc-randheli-vs-the-nautilus/": {
-"d": "2026-11-30",
-"h": "e520054dd5ea"
+"d": "2026-12-01",
+"h": "8925fb96af2e"
 },
 "/vs/cheval-blanc-randheli-vs-velaa-private-island/": {
-"d": "2026-11-30",
-"h": "27359b844c2d"
+"d": "2026-12-01",
+"h": "1cdf0e049ccf"
 },
 "/vs/coco-bodu-hithi-vs-finolhu/": {
-"d": "2026-11-30",
-"h": "2679562ddd25"
+"d": "2026-12-01",
+"h": "ada0c8bf9b9c"
 },
 "/vs/coco-bodu-hithi-vs-gili-lankanfushi/": {
-"d": "2026-11-30",
-"h": "44cdf93a422b"
+"d": "2026-12-01",
+"h": "285532d6e8b2"
 },
 "/vs/coco-bodu-hithi-vs-heritance-aarah/": {
-"d": "2026-11-30",
-"h": "6ebdeec3317a"
+"d": "2026-12-01",
+"h": "0f8ada95be11"
 },
 "/vs/coco-bodu-hithi-vs-hurawalhi/": {
-"d": "2026-11-30",
-"h": "7fea5353aff3"
+"d": "2026-12-01",
+"h": "feeed8877bde"
 },
 "/vs/coco-bodu-hithi-vs-joali-maldives/": {
-"d": "2026-11-30",
-"h": "4cbfb4e4c4f8"
+"d": "2026-12-01",
+"h": "19c2f9be0678"
 },
 "/vs/coco-bodu-hithi-vs-niva-velassaru/": {
-"d": "2026-11-30",
-"h": "4a41d78685b4"
+"d": "2026-12-01",
+"h": "258ca350788f"
 },
 "/vs/coco-bodu-hithi-vs-nova-maldives/": {
-"d": "2026-11-30",
-"h": "1a8b52586e0d"
+"d": "2026-12-01",
+"h": "65ba24404305"
 },
 "/vs/coco-bodu-hithi-vs-ozen-reserve-bolifushi/": {
-"d": "2026-11-30",
-"h": "7f29fcafeb75"
+"d": "2026-12-01",
+"h": "a4b0f0e965ff"
 },
 "/vs/coco-bodu-hithi-vs-soneva-jani/": {
-"d": "2026-11-30",
-"h": "11956724ba85"
+"d": "2026-12-01",
+"h": "f7ba018c796d"
 },
 "/vs/cocoa-island-como-vs-como-maalifushi/": {
-"d": "2026-11-30",
-"h": "d7604e06d031"
+"d": "2026-12-01",
+"h": "e7b439b3c670"
 },
 "/vs/cocoa-island-como-vs-mirihi-island/": {
-"d": "2026-11-30",
-"h": "abe123aa27f3"
+"d": "2026-12-01",
+"h": "14ab5e8f803a"
 },
 "/vs/cocoa-island-como-vs-nova-maldives/": {
-"d": "2026-11-30",
-"h": "19a9e154dd8f"
+"d": "2026-12-01",
+"h": "9a1544ee3b53"
 },
 "/vs/cocoa-island-como-vs-ozen-reserve-bolifushi/": {
-"d": "2026-11-30",
-"h": "51c1e0401d9d"
+"d": "2026-12-01",
+"h": "b79ef2173abd"
 },
 "/vs/cocoa-island-como-vs-park-hyatt-hadahaa/": {
-"d": "2026-11-30",
-"h": "cd4e15f53553"
+"d": "2026-12-01",
+"h": "96c90fac4817"
 },
 "/vs/cocoa-island-como-vs-raffles-meradhoo/": {
-"d": "2026-11-30",
-"h": "f9dec216f7b4"
+"d": "2026-12-01",
+"h": "3ba6542c0f81"
 },
 "/vs/cocoa-island-como-vs-six-senses-laamu/": {
-"d": "2026-11-30",
-"h": "1caa9074abd9"
+"d": "2026-12-01",
+"h": "e0063419fdcc"
 },
 "/vs/cocoa-island-como-vs-w-maldives/": {
-"d": "2026-11-30",
-"h": "a21102547625"
+"d": "2026-12-01",
+"h": "76e3e036248f"
 },
 "/vs/cocoa-island-como-vs-waldorf-astoria-ithaafushi/": {
-"d": "2026-11-30",
-"h": "0e2dddfbf2a5"
+"d": "2026-12-01",
+"h": "0af719cf76d6"
 },
 "/vs/como-maalifushi-vs-finolhu/": {
-"d": "2026-11-30",
-"h": "861d0dfb51cf"
+"d": "2026-12-01",
+"h": "23ada5ce8bde"
 },
 "/vs/como-maalifushi-vs-four-seasons-kuda-huraa/": {
-"d": "2026-11-30",
-"h": "dadaae51cd42"
+"d": "2026-12-01",
+"h": "727c6d91c249"
 },
 "/vs/como-maalifushi-vs-joali-being/": {
-"d": "2026-11-30",
-"h": "307ebafec068"
+"d": "2026-12-01",
+"h": "6488898313b7"
 },
 "/vs/como-maalifushi-vs-ozen-reserve-bolifushi/": {
-"d": "2026-11-30",
-"h": "0c7a662943d1"
+"d": "2026-12-01",
+"h": "370398bb3c0d"
 },
 "/vs/como-maalifushi-vs-sirru-fen-fushi/": {
-"d": "2026-11-30",
-"h": "1c8dec41e237"
+"d": "2026-12-01",
+"h": "aeabb4e93b29"
 },
 "/vs/como-maalifushi-vs-six-senses-laamu/": {
-"d": "2026-11-30",
-"h": "44f5e64fc49b"
+"d": "2026-12-01",
+"h": "9acd29ffa4b6"
 },
 "/vs/como-maalifushi-vs-westin-maldives-miriandhoo/": {
-"d": "2026-11-30",
-"h": "b7298cebe279"
+"d": "2026-12-01",
+"h": "0e04d891bd34"
 },
 "/vs/conrad-maldives-rangali-vs-constance-halaveli/": {
-"d": "2026-11-30",
-"h": "6584f9e303ef"
+"d": "2026-12-01",
+"h": "062dd1a8625c"
 },
 "/vs/conrad-maldives-rangali-vs-emerald-maldives/": {
-"d": "2026-11-30",
-"h": "0ba649edf6db"
+"d": "2026-12-01",
+"h": "47eca2df989b"
 },
 "/vs/conrad-maldives-rangali-vs-four-seasons-landaa-giraavaru/": {
-"d": "2026-11-30",
-"h": "8661c33ade2d"
+"d": "2026-12-01",
+"h": "aef5a6ba5c87"
 },
 "/vs/conrad-maldives-rangali-vs-jumeirah-olhahali/": {
-"d": "2026-11-30",
-"h": "ee80c750540f"
+"d": "2026-12-01",
+"h": "5cbfa73ef6b6"
 },
 "/vs/conrad-maldives-rangali-vs-kandolhu-maldives/": {
-"d": "2026-11-30",
-"h": "38a6cc3d8011"
+"d": "2026-12-01",
+"h": "f1775e7bdc74"
 },
 "/vs/conrad-maldives-rangali-vs-kuda-villingili/": {
-"d": "2026-11-30",
-"h": "fb317f10a4a8"
+"d": "2026-12-01",
+"h": "c7b491270129"
 },
 "/vs/conrad-maldives-rangali-vs-le-meridien-maldives/": {
-"d": "2026-11-30",
-"h": "47cd98ae245c"
+"d": "2026-12-01",
+"h": "ea1e5b5afc5a"
 },
 "/vs/conrad-maldives-rangali-vs-lily-beach/": {
-"d": "2026-11-30",
-"h": "6c40a1176d35"
+"d": "2026-12-01",
+"h": "a53b65c23d78"
 },
 "/vs/conrad-maldives-rangali-vs-lux-south-ari-atoll/": {
-"d": "2026-11-30",
-"h": "bec0006fb6c1"
+"d": "2026-12-01",
+"h": "043f0a39bde5"
 },
 "/vs/conrad-maldives-rangali-vs-vakkaru-maldives/": {
-"d": "2026-11-30",
-"h": "63c581e56586"
+"d": "2026-12-01",
+"h": "f1ae9dbbb764"
 },
 "/vs/conrad-maldives-rangali-vs-waldorf-astoria-ithaafushi/": {
-"d": "2026-11-30",
-"h": "2ed58225d1e2"
+"d": "2026-12-01",
+"h": "895c478caafb"
 },
 "/vs/constance-halaveli-vs-finolhu/": {
-"d": "2026-11-30",
-"h": "37968a8de451"
+"d": "2026-12-01",
+"h": "9ffbe635aeb9"
 },
 "/vs/constance-halaveli-vs-heritance-aarah/": {
-"d": "2026-11-30",
-"h": "b5548fa8edbd"
+"d": "2026-12-01",
+"h": "744bbe2bf0ba"
 },
 "/vs/constance-halaveli-vs-hilton-maldives-amingiri/": {
-"d": "2026-11-30",
-"h": "429408664afc"
+"d": "2026-12-01",
+"h": "5235c0c551c8"
 },
 "/vs/constance-halaveli-vs-huvafen-fushi/": {
-"d": "2026-11-30",
-"h": "a76e4327a4b8"
+"d": "2026-12-01",
+"h": "7adf4b57dd26"
 },
 "/vs/constance-halaveli-vs-intercontinental-maamunagau/": {
-"d": "2026-11-30",
-"h": "6a13681df95b"
+"d": "2026-12-01",
+"h": "66efe4adf064"
 },
 "/vs/constance-halaveli-vs-jumeirah-olhahali/": {
-"d": "2026-11-30",
-"h": "11738536e6ec"
+"d": "2026-12-01",
+"h": "e693e90195a9"
 },
 "/vs/constance-halaveli-vs-kandolhu-maldives/": {
-"d": "2026-11-30",
-"h": "d45fa250239a"
+"d": "2026-12-01",
+"h": "1b2cdd8969cf"
 },
 "/vs/constance-halaveli-vs-le-meridien-maldives/": {
-"d": "2026-11-30",
-"h": "fc5a2117e336"
+"d": "2026-12-01",
+"h": "597e41c9243d"
 },
 "/vs/constance-halaveli-vs-ritz-carlton-maldives-fari-islands/": {
-"d": "2026-11-30",
-"h": "927c51b5b2b8"
+"d": "2026-12-01",
+"h": "b360c90e2f8a"
 },
 "/vs/constance-halaveli-vs-soneva-jani/": {
-"d": "2026-11-30",
-"h": "104dadf56c0b"
+"d": "2026-12-01",
+"h": "153698b6e0ac"
 },
 "/vs/constance-halaveli-vs-st-regis-vommuli/": {
-"d": "2026-11-30",
-"h": "6dfb3cd137ad"
+"d": "2026-12-01",
+"h": "1339e1a11124"
 },
 "/vs/constance-halaveli-vs-w-maldives/": {
-"d": "2026-11-30",
-"h": "386d95f4e060"
+"d": "2026-12-01",
+"h": "04e6b23d6fbe"
 },
 "/vs/constance-halaveli-vs-westin-maldives-miriandhoo/": {
-"d": "2026-11-30",
-"h": "9ff6ad36f357"
+"d": "2026-12-01",
+"h": "2e54882242de"
 },
 "/vs/constance-moofushi-vs-emerald-maldives/": {
-"d": "2026-11-30",
-"h": "9a18f0e7aea5"
+"d": "2026-12-01",
+"h": "4a917fd9f8f2"
 },
 "/vs/constance-moofushi-vs-le-meridien-maldives/": {
-"d": "2026-11-30",
-"h": "2e6599360364"
+"d": "2026-12-01",
+"h": "061eef73d859"
 },
 "/vs/constance-moofushi-vs-lily-beach/": {
-"d": "2026-11-30",
-"h": "ec0f63270b76"
+"d": "2026-12-01",
+"h": "fea735e9e6f4"
 },
 "/vs/constance-moofushi-vs-mirihi-island/": {
-"d": "2026-11-30",
-"h": "f1726f8f8c08"
+"d": "2026-12-01",
+"h": "cc9b9417a774"
 },
 "/vs/constance-moofushi-vs-nova-maldives/": {
-"d": "2026-11-30",
-"h": "eac0e1e36817"
+"d": "2026-12-01",
+"h": "d33f2a045f29"
 },
 "/vs/constance-moofushi-vs-vilamendhoo/": {
-"d": "2026-11-30",
-"h": "ebb910bf7b7a"
+"d": "2026-12-01",
+"h": "e9f7cc42923d"
 },
 "/vs/constance-moofushi-vs-w-maldives/": {
-"d": "2026-11-30",
-"h": "b332429d4aeb"
+"d": "2026-12-01",
+"h": "c364e2ccf623"
 },
 "/vs/emerald-maldives-vs-heritance-aarah/": {
-"d": "2026-11-30",
-"h": "29694d001257"
+"d": "2026-12-01",
+"h": "1276ee85a5d8"
 },
 "/vs/emerald-maldives-vs-joali-being/": {
-"d": "2026-11-30",
-"h": "d770e3bd25ee"
+"d": "2026-12-01",
+"h": "104fb9031a55"
 },
 "/vs/emerald-maldives-vs-joali-maldives/": {
-"d": "2026-11-30",
-"h": "352d9168a9d4"
+"d": "2026-12-01",
+"h": "57e2e874edd6"
 },
 "/vs/emerald-maldives-vs-le-meridien-maldives/": {
-"d": "2026-11-30",
-"h": "393887206e00"
+"d": "2026-12-01",
+"h": "5aff7790697a"
 },
 "/vs/emerald-maldives-vs-lily-beach/": {
-"d": "2026-11-30",
-"h": "e0b2af3c83b8"
+"d": "2026-12-01",
+"h": "7a09a542c4b5"
 },
 "/vs/emerald-maldives-vs-lux-south-ari-atoll/": {
-"d": "2026-11-30",
-"h": "f7519f5e58b4"
+"d": "2026-12-01",
+"h": "e10790b5b91b"
 },
 "/vs/emerald-maldives-vs-niva-kurumba/": {
-"d": "2026-11-30",
-"h": "9c3345366235"
+"d": "2026-12-01",
+"h": "5b9f48e988b0"
 },
 "/vs/emerald-maldives-vs-one-and-only-reethi-rah/": {
-"d": "2026-11-30",
-"h": "fb74a1bca00e"
+"d": "2026-12-01",
+"h": "46be443527c3"
 },
 "/vs/emerald-maldives-vs-sirru-fen-fushi/": {
-"d": "2026-11-30",
-"h": "f526ea7a6d20"
+"d": "2026-12-01",
+"h": "1661c7e6101d"
 },
 "/vs/emerald-maldives-vs-six-senses-kanuhura/": {
-"d": "2026-11-30",
-"h": "4f516e81788e"
+"d": "2026-12-01",
+"h": "971126dfe1c5"
 },
 "/vs/emerald-maldives-vs-siyam-world/": {
-"d": "2026-11-30",
-"h": "3b8d3653c303"
+"d": "2026-12-01",
+"h": "02ec4a0acd77"
 },
 "/vs/emerald-maldives-vs-sun-siyam-iru-fushi/": {
-"d": "2026-11-30",
-"h": "52b93d656fcd"
+"d": "2026-12-01",
+"h": "e66161e235df"
 },
 "/vs/emerald-maldives-vs-vakkaru-maldives/": {
-"d": "2026-11-30",
-"h": "919eb4b0a196"
+"d": "2026-12-01",
+"h": "19cfc4b26550"
 },
 "/vs/finolhu-vs-four-seasons-landaa-giraavaru/": {
-"d": "2026-11-30",
-"h": "cbe537867503"
+"d": "2026-12-01",
+"h": "cb9a803d69e8"
 },
 "/vs/finolhu-vs-kandima-maldives/": {
-"d": "2026-11-30",
-"h": "ceda55fbeb50"
+"d": "2026-12-01",
+"h": "cca6d888af1b"
 },
 "/vs/finolhu-vs-niva-velassaru/": {
-"d": "2026-11-30",
-"h": "3b4f91b2e6c6"
+"d": "2026-12-01",
+"h": "d62f920ae3d1"
 },
 "/vs/finolhu-vs-ozen-reserve-bolifushi/": {
-"d": "2026-11-30",
-"h": "723506632ee2"
+"d": "2026-12-01",
+"h": "ea63d4801871"
 },
 "/vs/finolhu-vs-patina-maldives/": {
-"d": "2026-11-30",
-"h": "c52fa6ef84c6"
+"d": "2026-12-01",
+"h": "9ad66299b55f"
 },
 "/vs/finolhu-vs-w-maldives/": {
-"d": "2026-11-30",
-"h": "1c3353512d20"
+"d": "2026-12-01",
+"h": "f03248a394d4"
 },
 "/vs/finolhu-vs-westin-maldives-miriandhoo/": {
-"d": "2026-11-30",
-"h": "898f15f0a5dd"
+"d": "2026-12-01",
+"h": "93d903a83f16"
 },
 "/vs/four-seasons-kuda-huraa-vs-hilton-maldives-amingiri/": {
-"d": "2026-11-30",
-"h": "a1cda9fe0d3f"
+"d": "2026-12-01",
+"h": "11e717d37873"
 },
 "/vs/four-seasons-kuda-huraa-vs-kuda-villingili/": {
-"d": "2026-11-30",
-"h": "9b57d2269206"
+"d": "2026-12-01",
+"h": "8baa57e12ecd"
 },
 "/vs/four-seasons-kuda-huraa-vs-niva-kurumba/": {
-"d": "2026-11-30",
-"h": "dde5f45d61ca"
+"d": "2026-12-01",
+"h": "4953b94fa82c"
 },
 "/vs/four-seasons-kuda-huraa-vs-six-senses-laamu/": {
-"d": "2026-11-30",
-"h": "421b95ef357c"
+"d": "2026-12-01",
+"h": "0108765d0d5a"
 },
 "/vs/four-seasons-kuda-huraa-vs-sun-siyam-iru-fushi/": {
-"d": "2026-11-30",
-"h": "47a752367511"
+"d": "2026-12-01",
+"h": "9530cd52e98d"
 },
 "/vs/four-seasons-landaa-giraavaru-vs-intercontinental-maamunagau/": {
-"d": "2026-11-30",
-"h": "0ea748038b3c"
+"d": "2026-12-01",
+"h": "d6473d887d1b"
 },
 "/vs/four-seasons-landaa-giraavaru-vs-lux-south-ari-atoll/": {
-"d": "2026-11-30",
-"h": "190452153fc4"
+"d": "2026-12-01",
+"h": "ce530b3daaad"
 },
 "/vs/four-seasons-landaa-giraavaru-vs-one-and-only-reethi-rah/": {
-"d": "2026-11-30",
-"h": "cdcb1fa7ec3e"
+"d": "2026-12-01",
+"h": "aa1ad0581117"
 },
 "/vs/four-seasons-landaa-giraavaru-vs-ritz-carlton-maldives-fari-islands/": {
-"d": "2026-11-30",
-"h": "43d1f8920af3"
+"d": "2026-12-01",
+"h": "f1431e73385d"
 },
 "/vs/four-seasons-landaa-giraavaru-vs-six-senses-laamu/": {
-"d": "2026-11-30",
-"h": "992fb53206ed"
+"d": "2026-12-01",
+"h": "98c0144de270"
 },
 "/vs/four-seasons-landaa-giraavaru-vs-soneva-fushi/": {
-"d": "2026-11-30",
-"h": "a9abd664089c"
+"d": "2026-12-01",
+"h": "84fe5999d671"
 },
 "/vs/four-seasons-landaa-giraavaru-vs-vakkaru-maldives/": {
-"d": "2026-11-30",
-"h": "2a0768950af6"
+"d": "2026-12-01",
+"h": "ffc2e8a4cb11"
 },
 "/vs/four-seasons-landaa-giraavaru-vs-velaa-private-island/": {
-"d": "2026-11-30",
-"h": "6c71a2c20141"
+"d": "2026-12-01",
+"h": "1abbf1f8e1f1"
 },
 "/vs/four-seasons-landaa-giraavaru-vs-waldorf-astoria-ithaafushi/": {
-"d": "2026-11-30",
-"h": "e132e229391d"
+"d": "2026-12-01",
+"h": "81228ca78eed"
 },
 "/vs/four-seasons-landaa-giraavaru-vs-westin-maldives-miriandhoo/": {
-"d": "2026-11-30",
-"h": "c04772db44be"
+"d": "2026-12-01",
+"h": "9eedcab075a9"
 },
 "/vs/gili-lankanfushi-vs-hurawalhi/": {
-"d": "2026-11-30",
-"h": "596c1498b4dd"
+"d": "2026-12-01",
+"h": "152ebb18ba57"
 },
 "/vs/gili-lankanfushi-vs-huvafen-fushi/": {
-"d": "2026-11-30",
-"h": "af0d562d53de"
+"d": "2026-12-01",
+"h": "186b6610bb26"
 },
 "/vs/gili-lankanfushi-vs-joali-maldives/": {
-"d": "2026-11-30",
-"h": "98747004c154"
+"d": "2026-12-01",
+"h": "9a00ef97dfd1"
 },
 "/vs/gili-lankanfushi-vs-niva-kurumba/": {
-"d": "2026-11-30",
-"h": "7b622aadab41"
+"d": "2026-12-01",
+"h": "c30008069edc"
 },
 "/vs/gili-lankanfushi-vs-niva-velassaru/": {
-"d": "2026-11-30",
-"h": "ed9ee130e0f6"
+"d": "2026-12-01",
+"h": "15852bcabe89"
 },
 "/vs/gili-lankanfushi-vs-oblu-select-lobigili/": {
-"d": "2026-11-30",
-"h": "7e74c4ac2b41"
+"d": "2026-12-01",
+"h": "6995037fe759"
 },
 "/vs/gili-lankanfushi-vs-one-and-only-reethi-rah/": {
-"d": "2026-11-30",
-"h": "702dae015040"
+"d": "2026-12-01",
+"h": "666ca6ff93ae"
 },
 "/vs/gili-lankanfushi-vs-ozen-reserve-bolifushi/": {
-"d": "2026-11-30",
-"h": "ac92ccb887b4"
+"d": "2026-12-01",
+"h": "ca780586f487"
 },
 "/vs/gili-lankanfushi-vs-raffles-meradhoo/": {
-"d": "2026-11-30",
-"h": "1f5eddb84b30"
+"d": "2026-12-01",
+"h": "f448b5e87944"
 },
 "/vs/gili-lankanfushi-vs-ritz-carlton-maldives-fari-islands/": {
-"d": "2026-11-30",
-"h": "0cbdd374942a"
+"d": "2026-12-01",
+"h": "48a37921fb62"
 },
 "/vs/gili-lankanfushi-vs-soneva-jani/": {
-"d": "2026-11-30",
-"h": "de23987b862b"
+"d": "2026-12-01",
+"h": "eb25ce3507ba"
 },
 "/vs/gili-lankanfushi-vs-the-nautilus/": {
-"d": "2026-11-30",
-"h": "4dd695cc18a6"
+"d": "2026-12-01",
+"h": "756bb39ce745"
 },
 "/vs/heritance-aarah-vs-le-meridien-maldives/": {
-"d": "2026-11-30",
-"h": "b5455ed36e56"
+"d": "2026-12-01",
+"h": "e87cd53635d0"
 },
 "/vs/heritance-aarah-vs-lily-beach/": {
-"d": "2026-11-30",
-"h": "ebb056fe9b5a"
+"d": "2026-12-01",
+"h": "7bd8597d47b3"
 },
 "/vs/heritance-aarah-vs-ozen-reserve-bolifushi/": {
-"d": "2026-11-30",
-"h": "3ad6180f362a"
+"d": "2026-12-01",
+"h": "47f861ad8d94"
 },
 "/vs/heritance-aarah-vs-sirru-fen-fushi/": {
-"d": "2026-11-30",
-"h": "23b8e1111dd1"
+"d": "2026-12-01",
+"h": "4aa83cabc6d0"
 },
 "/vs/heritance-aarah-vs-six-senses-kanuhura/": {
-"d": "2026-11-30",
-"h": "9d7af097a97e"
+"d": "2026-12-01",
+"h": "bafc0a793983"
 },
 "/vs/heritance-aarah-vs-siyam-world/": {
-"d": "2026-11-30",
-"h": "efd5f330c294"
+"d": "2026-12-01",
+"h": "0aa6a21b208e"
 },
 "/vs/heritance-aarah-vs-vakkaru-maldives/": {
-"d": "2026-11-30",
-"h": "19507798c09e"
+"d": "2026-12-01",
+"h": "a3a7a83e46d0"
 },
 "/vs/hilton-maldives-amingiri-vs-huvafen-fushi/": {
-"d": "2026-11-30",
-"h": "cd59c1b329c3"
+"d": "2026-12-01",
+"h": "8c3eb2f75c7c"
 },
 "/vs/hilton-maldives-amingiri-vs-jumeirah-olhahali/": {
-"d": "2026-11-30",
-"h": "391001b4f2a3"
+"d": "2026-12-01",
+"h": "63993a8ccf16"
 },
 "/vs/hilton-maldives-amingiri-vs-kuda-villingili/": {
-"d": "2026-11-30",
-"h": "bc3436be9c86"
+"d": "2026-12-01",
+"h": "327a904a0044"
 },
 "/vs/hilton-maldives-amingiri-vs-niva-kurumba/": {
-"d": "2026-11-30",
-"h": "60c96149c88e"
+"d": "2026-12-01",
+"h": "209ea047835d"
 },
 "/vs/hilton-maldives-amingiri-vs-ritz-carlton-maldives-fari-islands/": {
-"d": "2026-11-30",
-"h": "2390b0175401"
+"d": "2026-12-01",
+"h": "1ba55417b9e9"
 },
 "/vs/hilton-maldives-amingiri-vs-waldorf-astoria-ithaafushi/": {
-"d": "2026-11-30",
-"h": "747da1061f6b"
+"d": "2026-12-01",
+"h": "370b46661455"
 },
 "/vs/hurawalhi-vs-joali-maldives/": {
-"d": "2026-11-30",
-"h": "b550f6b78ac1"
+"d": "2026-12-01",
+"h": "3ff42f62d240"
 },
 "/vs/hurawalhi-vs-kudadoo-private-island/": {
-"d": "2026-11-30",
-"h": "875db53e0897"
+"d": "2026-12-01",
+"h": "49a80eaf297e"
 },
 "/vs/hurawalhi-vs-oblu-select-lobigili/": {
-"d": "2026-11-30",
-"h": "0b9a7b80d2a0"
+"d": "2026-12-01",
+"h": "817e9c4f6947"
 },
 "/vs/hurawalhi-vs-soneva-jani/": {
-"d": "2026-11-30",
-"h": "90feac5bc051"
+"d": "2026-12-01",
+"h": "5125277f1173"
 },
 "/vs/huvafen-fushi-vs-joali-being/": {
-"d": "2026-11-30",
-"h": "9bf80667bde1"
+"d": "2026-12-01",
+"h": "cdd8ce3942cf"
 },
 "/vs/huvafen-fushi-vs-jumeirah-olhahali/": {
-"d": "2026-11-30",
-"h": "7c5ff0ce77b6"
+"d": "2026-12-01",
+"h": "5e945fb3dfd8"
 },
 "/vs/huvafen-fushi-vs-kudadoo-private-island/": {
-"d": "2026-11-30",
-"h": "2931afd263fd"
+"d": "2026-12-01",
+"h": "913e093cd764"
 },
 "/vs/huvafen-fushi-vs-milaidhoo-maldives/": {
-"d": "2026-11-30",
-"h": "42733c153c84"
+"d": "2026-12-01",
+"h": "a1b7593be679"
 },
 "/vs/huvafen-fushi-vs-niva-velassaru/": {
-"d": "2026-11-30",
-"h": "dfb388fc53c9"
+"d": "2026-12-01",
+"h": "e9d792ca3849"
 },
 "/vs/huvafen-fushi-vs-raffles-meradhoo/": {
-"d": "2026-11-30",
-"h": "e65077eeb130"
+"d": "2026-12-01",
+"h": "8fc95bcf785b"
 },
 "/vs/huvafen-fushi-vs-six-senses-kanuhura/": {
-"d": "2026-11-30",
-"h": "a0804c63b593"
+"d": "2026-12-01",
+"h": "4e120f370e4b"
 },
 "/vs/huvafen-fushi-vs-w-maldives/": {
-"d": "2026-11-30",
-"h": "ef821d3e09c3"
+"d": "2026-12-01",
+"h": "3e4bd2c4fbbf"
 },
 "/vs/intercontinental-maamunagau-vs-jumeirah-olhahali/": {
-"d": "2026-11-30",
-"h": "ca65821ba50e"
+"d": "2026-12-01",
+"h": "9c836b21562f"
 },
 "/vs/intercontinental-maamunagau-vs-ritz-carlton-maldives-fari-islands/": {
-"d": "2026-11-30",
-"h": "74eff478d2cf"
+"d": "2026-12-01",
+"h": "8e1ebdd3f671"
 },
 "/vs/intercontinental-maamunagau-vs-sirru-fen-fushi/": {
-"d": "2026-11-30",
-"h": "cce98e10f3bc"
+"d": "2026-12-01",
+"h": "725cca0d0ec4"
 },
 "/vs/intercontinental-maamunagau-vs-st-regis-vommuli/": {
-"d": "2026-11-30",
-"h": "4b5f9d227926"
+"d": "2026-12-01",
+"h": "994ea2cd556d"
 },
 "/vs/intercontinental-maamunagau-vs-sun-siyam-iru-fushi/": {
-"d": "2026-11-30",
-"h": "04ed76555ded"
+"d": "2026-12-01",
+"h": "311a8fb919c4"
 },
 "/vs/intercontinental-maamunagau-vs-the-nautilus/": {
-"d": "2026-11-30",
-"h": "a1fb5927362e"
+"d": "2026-12-01",
+"h": "3d91b8e6b86f"
 },
 "/vs/intercontinental-maamunagau-vs-waldorf-astoria-ithaafushi/": {
-"d": "2026-11-30",
-"h": "e7428fa91cb5"
+"d": "2026-12-01",
+"h": "85d6d4aaa7e9"
 },
 "/vs/intercontinental-maamunagau-vs-westin-maldives-miriandhoo/": {
-"d": "2026-11-30",
-"h": "da39f7287502"
+"d": "2026-12-01",
+"h": "6c3a51a7d395"
 },
 "/vs/joali-being-vs-joali-maldives/": {
-"d": "2026-11-30",
-"h": "ab1af095651b"
+"d": "2026-12-01",
+"h": "f1710f80a9bf"
 },
 "/vs/joali-being-vs-one-and-only-reethi-rah/": {
-"d": "2026-11-30",
-"h": "4f4e6ca44d30"
+"d": "2026-12-01",
+"h": "09c42ec81121"
 },
 "/vs/joali-being-vs-raffles-meradhoo/": {
-"d": "2026-11-30",
-"h": "5fe26e2bb3e3"
+"d": "2026-12-01",
+"h": "ad283c1e9aa5"
 },
 "/vs/joali-being-vs-six-senses-laamu/": {
-"d": "2026-11-30",
-"h": "165f0322c158"
+"d": "2026-12-01",
+"h": "c6b2c4196f2b"
 },
 "/vs/joali-being-vs-soneva-jani/": {
-"d": "2026-11-30",
-"h": "3065dd428136"
+"d": "2026-12-01",
+"h": "d728695583ce"
 },
 "/vs/joali-being-vs-velaa-private-island/": {
-"d": "2026-11-30",
-"h": "224af913f4f4"
+"d": "2026-12-01",
+"h": "21fd163bbfd0"
 },
 "/vs/joali-maldives-vs-kudadoo-private-island/": {
-"d": "2026-11-30",
-"h": "20d13b7210aa"
+"d": "2026-12-01",
+"h": "9ab3d89ee99e"
 },
 "/vs/joali-maldives-vs-niva-velassaru/": {
-"d": "2026-11-30",
-"h": "36da37a6aa6d"
+"d": "2026-12-01",
+"h": "fe6ffb0020ad"
 },
 "/vs/joali-maldives-vs-patina-maldives/": {
-"d": "2026-11-30",
-"h": "0f7be8d4989d"
+"d": "2026-12-01",
+"h": "b0ac20935a24"
 },
 "/vs/joali-maldives-vs-sirru-fen-fushi/": {
-"d": "2026-11-30",
-"h": "7041c4bda026"
+"d": "2026-12-01",
+"h": "b30b19993d4b"
 },
 "/vs/joali-maldives-vs-soneva-fushi/": {
-"d": "2026-11-30",
-"h": "b9af1fff142c"
+"d": "2026-12-01",
+"h": "dbae9cbfad8a"
 },
 "/vs/joali-maldives-vs-soneva-jani/": {
-"d": "2026-11-30",
-"h": "70ce76d90ed2"
+"d": "2026-12-01",
+"h": "661d2763206c"
 },
 "/vs/joali-maldives-vs-the-nautilus/": {
-"d": "2026-11-30",
-"h": "010125526d04"
+"d": "2026-12-01",
+"h": "3eafb83a254f"
 },
 "/vs/joali-maldives-vs-velaa-private-island/": {
-"d": "2026-11-30",
-"h": "b3e7ac45caad"
+"d": "2026-12-01",
+"h": "065920dd02a6"
 },
 "/vs/jumeirah-olhahali-vs-kuda-villingili/": {
-"d": "2026-11-30",
-"h": "a59ca20c1e75"
+"d": "2026-12-01",
+"h": "76b87a6449f6"
 },
 "/vs/jumeirah-olhahali-vs-raffles-meradhoo/": {
-"d": "2026-11-30",
-"h": "9e915a22eeec"
+"d": "2026-12-01",
+"h": "137608f30a76"
 },
 "/vs/jumeirah-olhahali-vs-soneva-jani/": {
-"d": "2026-11-30",
-"h": "0b3c08cc713f"
+"d": "2026-12-01",
+"h": "fbf8a2171546"
 },
 "/vs/jumeirah-olhahali-vs-st-regis-vommuli/": {
-"d": "2026-11-30",
-"h": "9bcb4a81225a"
+"d": "2026-12-01",
+"h": "b7bf185dd0e0"
 },
 "/vs/jumeirah-olhahali-vs-waldorf-astoria-ithaafushi/": {
-"d": "2026-11-30",
-"h": "964f7922f70c"
+"d": "2026-12-01",
+"h": "5a461f33d291"
 },
 "/vs/kandima-maldives-vs-kuramathi/": {
-"d": "2026-11-30",
-"h": "bea5b0a862c4"
+"d": "2026-12-01",
+"h": "e04f6bf93122"
 },
 "/vs/kandima-maldives-vs-lily-beach/": {
-"d": "2026-11-30",
-"h": "b0939dbac5d0"
+"d": "2026-12-01",
+"h": "187574923303"
 },
 "/vs/kandima-maldives-vs-siyam-world/": {
-"d": "2026-11-30",
-"h": "225c39eda50b"
+"d": "2026-12-01",
+"h": "45d2b041164e"
 },
 "/vs/kandima-maldives-vs-st-regis-vommuli/": {
-"d": "2026-11-30",
-"h": "01cf186646e1"
+"d": "2026-12-01",
+"h": "6ecd7c404aa7"
 },
 "/vs/kandima-maldives-vs-vakkaru-maldives/": {
-"d": "2026-11-30",
-"h": "11b839a65018"
+"d": "2026-12-01",
+"h": "6e8db468c1c5"
 },
 "/vs/kandolhu-maldives-vs-lily-beach/": {
-"d": "2026-11-30",
-"h": "84e78a47fc93"
+"d": "2026-12-01",
+"h": "f7177bf0e04c"
 },
 "/vs/kandolhu-maldives-vs-milaidhoo-maldives/": {
-"d": "2026-11-30",
-"h": "de20d109b19c"
+"d": "2026-12-01",
+"h": "3e1fb64ffbf7"
 },
 "/vs/kandolhu-maldives-vs-nova-maldives/": {
-"d": "2026-11-30",
-"h": "00fde96f0afb"
+"d": "2026-12-01",
+"h": "5e2840468088"
 },
 "/vs/kandolhu-maldives-vs-park-hyatt-hadahaa/": {
-"d": "2026-11-30",
-"h": "0cd5a2bf5457"
+"d": "2026-12-01",
+"h": "d01ef4a33008"
 },
 "/vs/kandolhu-maldives-vs-vakkaru-maldives/": {
-"d": "2026-11-30",
-"h": "31c1fd37c620"
+"d": "2026-12-01",
+"h": "fbb9a36e28da"
 },
 "/vs/kandolhu-maldives-vs-w-maldives/": {
-"d": "2026-11-30",
-"h": "d9ad515c54f7"
+"d": "2026-12-01",
+"h": "8ebc97093d36"
 },
 "/vs/kuda-villingili-vs-niva-kurumba/": {
-"d": "2026-11-30",
-"h": "4089c79f024d"
+"d": "2026-12-01",
+"h": "a5bbec7cb7b1"
 },
 "/vs/kuda-villingili-vs-patina-maldives/": {
-"d": "2026-11-30",
-"h": "a16b4fc0675b"
+"d": "2026-12-01",
+"h": "398cd1f394d6"
 },
 "/vs/kuda-villingili-vs-ritz-carlton-maldives-fari-islands/": {
-"d": "2026-11-30",
-"h": "f447b2c827ab"
+"d": "2026-12-01",
+"h": "94d4c9948094"
 },
 "/vs/kuda-villingili-vs-st-regis-vommuli/": {
-"d": "2026-11-30",
-"h": "ec19c5804574"
+"d": "2026-12-01",
+"h": "64e893288c08"
 },
 "/vs/kuda-villingili-vs-waldorf-astoria-ithaafushi/": {
-"d": "2026-11-30",
-"h": "bea06fc33b07"
+"d": "2026-12-01",
+"h": "6fcce2dc34df"
 },
 "/vs/kudadoo-private-island-vs-le-meridien-maldives/": {
-"d": "2026-11-30",
-"h": "e554d478c43c"
+"d": "2026-12-01",
+"h": "bed5ce7a4ee2"
 },
 "/vs/kudadoo-private-island-vs-milaidhoo-maldives/": {
-"d": "2026-11-30",
-"h": "1dcccd7f5855"
+"d": "2026-12-01",
+"h": "94f08ed8f98d"
 },
 "/vs/kudadoo-private-island-vs-oblu-select-lobigili/": {
-"d": "2026-11-30",
-"h": "387e596ab574"
+"d": "2026-12-01",
+"h": "2df0334c51cb"
 },
 "/vs/kudadoo-private-island-vs-ozen-reserve-bolifushi/": {
-"d": "2026-11-30",
-"h": "1d916337e478"
+"d": "2026-12-01",
+"h": "86b79eb5fab1"
 },
 "/vs/kudadoo-private-island-vs-raffles-meradhoo/": {
-"d": "2026-11-30",
-"h": "681ccfdfe269"
+"d": "2026-12-01",
+"h": "742bb761a778"
 },
 "/vs/kudadoo-private-island-vs-six-senses-kanuhura/": {
-"d": "2026-11-30",
-"h": "b37e9298b8cd"
+"d": "2026-12-01",
+"h": "fd7faa0fd871"
 },
 "/vs/kudadoo-private-island-vs-soneva-jani/": {
-"d": "2026-11-30",
-"h": "2912f9c3d66f"
+"d": "2026-12-01",
+"h": "f335eb8e067a"
 },
 "/vs/kuramathi-vs-lily-beach/": {
-"d": "2026-11-30",
-"h": "167396fed216"
+"d": "2026-12-01",
+"h": "1820ab360a8c"
 },
 "/vs/kuramathi-vs-lux-south-ari-atoll/": {
-"d": "2026-11-30",
-"h": "562c755adf58"
+"d": "2026-12-01",
+"h": "07b09dd9abe2"
 },
 "/vs/kuramathi-vs-siyam-world/": {
-"d": "2026-11-30",
-"h": "d2514556f5f0"
+"d": "2026-12-01",
+"h": "75d70423a40c"
 },
 "/vs/kuramathi-vs-sun-siyam-iru-fushi/": {
-"d": "2026-11-30",
-"h": "f6d69a21c87c"
+"d": "2026-12-01",
+"h": "a40b6e2e34de"
 },
 "/vs/kuramathi-vs-vakkaru-maldives/": {
-"d": "2026-11-30",
-"h": "1ff5be0fa57c"
+"d": "2026-12-01",
+"h": "0d1306ce58a9"
 },
 "/vs/le-meridien-maldives-vs-ritz-carlton-maldives-fari-islands/": {
-"d": "2026-11-30",
-"h": "872afe951b79"
+"d": "2026-12-01",
+"h": "b69a01feb188"
 },
 "/vs/le-meridien-maldives-vs-sirru-fen-fushi/": {
-"d": "2026-11-30",
-"h": "46e2a8defabd"
+"d": "2026-12-01",
+"h": "4d01b604a5b8"
 },
 "/vs/le-meridien-maldives-vs-six-senses-kanuhura/": {
-"d": "2026-11-30",
-"h": "39db938edd2c"
+"d": "2026-12-01",
+"h": "2c2d3da6ceb6"
 },
 "/vs/le-meridien-maldives-vs-st-regis-vommuli/": {
-"d": "2026-11-30",
-"h": "5c2756c33d41"
+"d": "2026-12-01",
+"h": "562c84c55258"
 },
 "/vs/le-meridien-maldives-vs-vakkaru-maldives/": {
-"d": "2026-11-30",
-"h": "de4bab27c2d1"
+"d": "2026-12-01",
+"h": "e7df143144df"
 },
 "/vs/le-meridien-maldives-vs-w-maldives/": {
-"d": "2026-11-30",
-"h": "d9418a12991c"
+"d": "2026-12-01",
+"h": "21e507ef07b2"
 },
 "/vs/lily-beach-vs-lux-south-ari-atoll/": {
-"d": "2026-11-30",
-"h": "3889d6566d08"
+"d": "2026-12-01",
+"h": "541a566a75a7"
 },
 "/vs/lily-beach-vs-mirihi-island/": {
-"d": "2026-11-30",
-"h": "9348febf7247"
+"d": "2026-12-01",
+"h": "8864831569fc"
 },
 "/vs/lily-beach-vs-siyam-world/": {
-"d": "2026-11-30",
-"h": "230787b73336"
+"d": "2026-12-01",
+"h": "3ea0096b4952"
 },
 "/vs/lily-beach-vs-sun-siyam-iru-fushi/": {
-"d": "2026-11-30",
-"h": "1826d0bdc9c9"
+"d": "2026-12-01",
+"h": "9709e9b18ec1"
 },
 "/vs/lily-beach-vs-vakkaru-maldives/": {
-"d": "2026-11-30",
-"h": "6f305cb4c64a"
+"d": "2026-12-01",
+"h": "b787235e74fd"
 },
 "/vs/lily-beach-vs-vilamendhoo/": {
-"d": "2026-11-30",
-"h": "5ba18e560f84"
+"d": "2026-12-01",
+"h": "7dadb5b541af"
 },
 "/vs/lux-south-ari-atoll-vs-niva-kurumba/": {
-"d": "2026-11-30",
-"h": "66eaafd94b14"
+"d": "2026-12-01",
+"h": "f74532ca90f4"
 },
 "/vs/lux-south-ari-atoll-vs-one-and-only-reethi-rah/": {
-"d": "2026-11-30",
-"h": "e9d7ddb68e2d"
+"d": "2026-12-01",
+"h": "510bd5d462ed"
 },
 "/vs/lux-south-ari-atoll-vs-six-senses-kanuhura/": {
-"d": "2026-11-30",
-"h": "91ba8b26d1f5"
+"d": "2026-12-01",
+"h": "13283affcc55"
 },
 "/vs/lux-south-ari-atoll-vs-sun-siyam-iru-fushi/": {
-"d": "2026-11-30",
-"h": "c071508d209c"
+"d": "2026-12-01",
+"h": "27ed1cd242a6"
 },
 "/vs/lux-south-ari-atoll-vs-vakkaru-maldives/": {
-"d": "2026-11-30",
-"h": "23a7f1a1681d"
+"d": "2026-12-01",
+"h": "7463be73fa56"
 },
 "/vs/milaidhoo-maldives-vs-park-hyatt-hadahaa/": {
-"d": "2026-11-30",
-"h": "9aac211ad814"
+"d": "2026-12-01",
+"h": "ff0a019e0e9f"
 },
 "/vs/milaidhoo-maldives-vs-w-maldives/": {
-"d": "2026-11-30",
-"h": "eef9cb970f02"
+"d": "2026-12-01",
+"h": "a25b8aa536d9"
 },
 "/vs/mirihi-island-vs-park-hyatt-hadahaa/": {
-"d": "2026-11-30",
-"h": "b2470ca11dd7"
+"d": "2026-12-01",
+"h": "18b0cc0103f3"
 },
 "/vs/mirihi-island-vs-vilamendhoo/": {
-"d": "2026-11-30",
-"h": "d5e7b2ef454b"
+"d": "2026-12-01",
+"h": "90d3d404a842"
 },
 "/vs/niva-kurumba-vs-sun-siyam-iru-fushi/": {
-"d": "2026-11-30",
-"h": "c7e12ed72bc0"
+"d": "2026-12-01",
+"h": "1e295e018b18"
 },
 "/vs/niva-velassaru-vs-oblu-select-lobigili/": {
-"d": "2026-11-30",
-"h": "55919f4a2c29"
+"d": "2026-12-01",
+"h": "df342a0b569c"
 },
 "/vs/niva-velassaru-vs-ozen-reserve-bolifushi/": {
-"d": "2026-11-30",
-"h": "844bda5fee6d"
+"d": "2026-12-01",
+"h": "d74a51c2e613"
 },
 "/vs/niva-velassaru-vs-soneva-jani/": {
-"d": "2026-11-30",
-"h": "89d6c54b10a1"
+"d": "2026-12-01",
+"h": "b34a46f284da"
 },
 "/vs/nova-maldives-vs-oblu-select-lobigili/": {
-"d": "2026-11-30",
-"h": "928bf60dbdfd"
+"d": "2026-12-01",
+"h": "3d37db304895"
 },
 "/vs/nova-maldives-vs-park-hyatt-hadahaa/": {
-"d": "2026-11-30",
-"h": "bc425a524e5b"
+"d": "2026-12-01",
+"h": "81962ed77221"
 },
 "/vs/nova-maldives-vs-vilamendhoo/": {
-"d": "2026-11-30",
-"h": "e5a4880cc570"
+"d": "2026-12-01",
+"h": "6fd711b9f4d9"
 },
 "/vs/oblu-select-lobigili-vs-ozen-reserve-bolifushi/": {
-"d": "2026-11-30",
-"h": "3b9b3e84c68d"
+"d": "2026-12-01",
+"h": "3b957da6fc58"
 },
 "/vs/one-and-only-reethi-rah-vs-ritz-carlton-maldives-fari-islands/": {
-"d": "2026-11-30",
-"h": "477592f143f2"
+"d": "2026-12-01",
+"h": "db116ffd51d4"
 },
 "/vs/one-and-only-reethi-rah-vs-sirru-fen-fushi/": {
-"d": "2026-11-30",
-"h": "7997dbeb2d83"
+"d": "2026-12-01",
+"h": "eea93e694d15"
 },
 "/vs/one-and-only-reethi-rah-vs-six-senses-kanuhura/": {
-"d": "2026-11-30",
-"h": "c769c6f81274"
+"d": "2026-12-01",
+"h": "981eaa4fbaea"
 },
 "/vs/one-and-only-reethi-rah-vs-six-senses-laamu/": {
-"d": "2026-11-30",
-"h": "1059766d51c3"
+"d": "2026-12-01",
+"h": "f3a5710521aa"
 },
 "/vs/one-and-only-reethi-rah-vs-waldorf-astoria-ithaafushi/": {
-"d": "2026-11-30",
-"h": "0791326d050b"
+"d": "2026-12-01",
+"h": "dd097cfc17a3"
 },
 "/vs/ozen-reserve-bolifushi-vs-vakkaru-maldives/": {
-"d": "2026-11-30",
-"h": "1e55626bd5e5"
+"d": "2026-12-01",
+"h": "2fb608ac5142"
 },
 "/vs/ozen-reserve-bolifushi-vs-waldorf-astoria-ithaafushi/": {
-"d": "2026-11-30",
-"h": "c79775589c91"
+"d": "2026-12-01",
+"h": "5258a4c0bd47"
 },
 "/vs/park-hyatt-hadahaa-vs-raffles-meradhoo/": {
-"d": "2026-11-30",
-"h": "8830ad57603d"
+"d": "2026-12-01",
+"h": "31ca0148eab1"
 },
 "/vs/patina-maldives-vs-ritz-carlton-maldives-fari-islands/": {
-"d": "2026-11-30",
-"h": "0cdb6cf7ea01"
+"d": "2026-12-01",
+"h": "4809503b1aa9"
 },
 "/vs/patina-maldives-vs-sirru-fen-fushi/": {
-"d": "2026-11-30",
-"h": "94372462295e"
+"d": "2026-12-01",
+"h": "4d3cc047f169"
 },
 "/vs/patina-maldives-vs-six-senses-laamu/": {
-"d": "2026-11-30",
-"h": "fdf4c11f251b"
+"d": "2026-12-01",
+"h": "3e035c48f728"
 },
 "/vs/patina-maldives-vs-st-regis-vommuli/": {
-"d": "2026-11-30",
-"h": "5282c08a66a5"
+"d": "2026-12-01",
+"h": "fcd0f920c2fa"
 },
 "/vs/raffles-meradhoo-vs-sirru-fen-fushi/": {
-"d": "2026-11-30",
-"h": "fc3a6d78856e"
+"d": "2026-12-01",
+"h": "19dbbbc37eb1"
 },
 "/vs/raffles-meradhoo-vs-the-nautilus/": {
-"d": "2026-11-30",
-"h": "807db725dbf4"
+"d": "2026-12-01",
+"h": "8aeefecdc52a"
 },
 "/vs/raffles-meradhoo-vs-w-maldives/": {
-"d": "2026-11-30",
-"h": "60f85c08c0e1"
+"d": "2026-12-01",
+"h": "c07e04ee3ea5"
 },
 "/vs/ritz-carlton-maldives-fari-islands-vs-sirru-fen-fushi/": {
-"d": "2026-11-30",
-"h": "1a7e92f605c6"
+"d": "2026-12-01",
+"h": "056510c16175"
 },
 "/vs/ritz-carlton-maldives-fari-islands-vs-st-regis-vommuli/": {
-"d": "2026-11-30",
-"h": "321271c1507e"
+"d": "2026-12-01",
+"h": "f6199e38a906"
 },
 "/vs/ritz-carlton-maldives-fari-islands-vs-waldorf-astoria-ithaafushi/": {
-"d": "2026-11-30",
-"h": "d4d363508fb7"
+"d": "2026-12-01",
+"h": "1a416d715047"
 },
 "/vs/sirru-fen-fushi-vs-six-senses-kanuhura/": {
-"d": "2026-11-30",
-"h": "ecf6cdee6fba"
+"d": "2026-12-01",
+"h": "18b80450bb49"
 },
 "/vs/sirru-fen-fushi-vs-six-senses-laamu/": {
-"d": "2026-11-30",
-"h": "563e603e28b7"
+"d": "2026-12-01",
+"h": "19a9717fb276"
 },
 "/vs/sirru-fen-fushi-vs-st-regis-vommuli/": {
-"d": "2026-11-30",
-"h": "ddb865c1cb7f"
+"d": "2026-12-01",
+"h": "cb8ace5b0bb6"
 },
 "/vs/sirru-fen-fushi-vs-w-maldives/": {
-"d": "2026-11-30",
-"h": "f8451bc60cbb"
+"d": "2026-12-01",
+"h": "9bcc326f7b5c"
 },
 "/vs/six-senses-kanuhura-vs-six-senses-laamu/": {
-"d": "2026-11-30",
-"h": "8b97052ab37f"
+"d": "2026-12-01",
+"h": "ea2af50d1c0a"
 },
 "/vs/six-senses-kanuhura-vs-soneva-fushi/": {
-"d": "2026-11-30",
-"h": "324ab4ff29a2"
+"d": "2026-12-01",
+"h": "95065dc9f4da"
 },
 "/vs/six-senses-kanuhura-vs-waldorf-astoria-ithaafushi/": {
-"d": "2026-11-30",
-"h": "9c22e13c2222"
+"d": "2026-12-01",
+"h": "beab97f3a75b"
 },
 "/vs/six-senses-kanuhura-vs-westin-maldives-miriandhoo/": {
-"d": "2026-11-30",
-"h": "7dd6d15d4e0b"
+"d": "2026-12-01",
+"h": "7a2b19bea57f"
 },
 "/vs/six-senses-laamu-vs-soneva-fushi/": {
-"d": "2026-11-30",
-"h": "5c3992b720f6"
+"d": "2026-12-01",
+"h": "b364cc8e0be2"
 },
 "/vs/six-senses-laamu-vs-st-regis-vommuli/": {
-"d": "2026-11-30",
-"h": "f70bbbf0292d"
+"d": "2026-12-01",
+"h": "46d91c42c071"
 },
 "/vs/soneva-fushi-vs-soneva-jani/": {
-"d": "2026-11-30",
-"h": "65137d0db2ee"
+"d": "2026-12-01",
+"h": "adb02f899985"
 },
 "/vs/soneva-fushi-vs-waldorf-astoria-ithaafushi/": {
-"d": "2026-11-30",
-"h": "27fa23f6aaca"
+"d": "2026-12-01",
+"h": "0746691b05ad"
 },
 "/vs/soneva-jani-vs-the-nautilus/": {
-"d": "2026-11-30",
-"h": "90c09b503a61"
+"d": "2026-12-01",
+"h": "f92fab446cd3"
 },
 "/vs/soneva-jani-vs-velaa-private-island/": {
-"d": "2026-11-30",
-"h": "f2d00f952f0b"
+"d": "2026-12-01",
+"h": "1753dbcdd732"
 },
 "/vs/st-regis-vommuli-vs-waldorf-astoria-ithaafushi/": {
-"d": "2026-11-30",
-"h": "f0725f841485"
+"d": "2026-12-01",
+"h": "080ffa364af7"
 },
 "/vs/sun-siyam-iru-fushi-vs-vakkaru-maldives/": {
-"d": "2026-11-30",
-"h": "f2e461b254c8"
+"d": "2026-12-01",
+"h": "d54eb6bcb876"
 },
 "/vs/the-nautilus-vs-velaa-private-island/": {
-"d": "2026-11-30",
-"h": "ddc6f6bf9d8a"
+"d": "2026-12-01",
+"h": "d2282c064563"
 },
 "/when-to-go/": {
-"d": "2026-11-30",
-"h": "dd30d793d4c4"
+"d": "2026-12-01",
+"h": "216d62986a23"
 },
 "/when-to-go/april/": {
-"d": "2026-11-30",
-"h": "bfff4cc53efc"
+"d": "2026-12-01",
+"h": "b034ace2960f"
 },
 "/when-to-go/august/": {
-"d": "2026-11-30",
-"h": "a864ca24d350"
+"d": "2026-12-01",
+"h": "af5583262cca"
 },
 "/when-to-go/december/": {
-"d": "2026-11-30",
-"h": "0f7e9ce3b968"
+"d": "2026-12-01",
+"h": "af98d983f384"
 },
 "/when-to-go/february/": {
-"d": "2026-11-30",
-"h": "d833e4470b51"
+"d": "2026-12-01",
+"h": "486fe4569457"
 },
 "/when-to-go/january/": {
-"d": "2026-11-30",
-"h": "bd72a8cad734"
+"d": "2026-12-01",
+"h": "6ac6d7ff2181"
 },
 "/when-to-go/july/": {
-"d": "2026-11-30",
-"h": "ae540b38bf33"
+"d": "2026-12-01",
+"h": "7295276d349b"
 },
 "/when-to-go/june/": {
-"d": "2026-11-30",
-"h": "024aab9a5e4b"
+"d": "2026-12-01",
+"h": "16d88c5f586d"
 },
 "/when-to-go/march/": {
-"d": "2026-11-30",
-"h": "ae8eff0782b5"
+"d": "2026-12-01",
+"h": "6787cda28fb7"
 },
 "/when-to-go/may/": {
-"d": "2026-11-30",
-"h": "60bb8adca310"
+"d": "2026-12-01",
+"h": "71e872e38fb5"
 },
 "/when-to-go/november/": {
-"d": "2026-11-30",
-"h": "2d976fda15bf"
+"d": "2026-12-01",
+"h": "14bf7f487da1"
 },
 "/when-to-go/october/": {
-"d": "2026-11-30",
-"h": "8ee18e422fdf"
+"d": "2026-12-01",
+"h": "29fb57068227"
 },
 "/when-to-go/september/": {
-"d": "2026-11-30",
-"h": "5bec67225a06"
+"d": "2026-12-01",
+"h": "c3572f31287f"
 }
 }

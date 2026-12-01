@@ -12,6 +12,8 @@ SUGGEST = [
     "Where can I see manta rays, and when?",
     "How much does it rain in the Maldives in July?",
     "Maldives or Seychelles for a honeymoon?",
+    "Cheapest guesthouse on Maafushi?",
+    "Which surf break suits a beginner?",
     "Best family resort with a kids' club and a short transfer?",
     "Is November a good month to go?",
     "Soneva Jani or Gili Lankanfushi?",
@@ -47,7 +49,7 @@ def build(B):
             kc=d.get("kids_club"), reef=d.get("house_reef"), spa=d.get("spa_gym"), pros=d.get("pros") or [], cons=d.get("cons") or [],
             gs=bk.get("score") or tv.get("score"), gr=bk.get("reviews") or tv.get("reviews"),
             bm=B.best_months(r), ci=pol["ci"], co=pol["co"], kids=pol["beds"], age=pol["age"],
-            km=round(HP.km(c, (4.1918, 73.5291))) if c else None, of=" | ".join(f"{t}: {x}" for t, u, x in FP.kb_chunks(r)), px=(__import__("prices").kb(r) or (None, None, None))[2], ai=(B.AI_PLANS.get(r["slug"]) or {}).get("plan"),
+            km=round(HP.km(c, (4.1918, 73.5291))) if c else None, of=" | ".join([f"{t}: {x}" for t, u, x in FP.kb_chunks(r)] + ([__import__("reviewthemes").kb(r["slug"])] if __import__("reviewthemes").kb(r["slug"]) else []) + [f'What is new: {x["date"] or "undated"} {x["title"]} - {x["text"]}' for x in __import__("reviewthemes").WN.get(r["slug"], [])]), px=(__import__("prices").kb(r) or (None, None, None))[2], ai=(B.AI_PLANS.get(r["slug"]) or {}).get("plan"),
         ))
     guides = [dict(k="g", n=p["title"], u=f"/blog/{p['slug']}/", d=p["desc"],
                    t=p["takeaways"] if isinstance(p.get("takeaways"), list) else []) for p in B.POSTS]
@@ -69,6 +71,10 @@ def build(B):
     _g25 = _G25.kb_map()
     for g in guides:
         if g["u"] in _g25: g["t"] = g["t"] + _g25[g["u"]]
+    import guides26 as _G26  # Batch 26: local islands, guesthouse price snapshots, surf breaks
+    _g26 = _G26.kb_map()
+    for g in guides:
+        if g["u"] in _g26: g["t"] = g["t"] + _g26[g["u"]]
     kb = dict(v=B.TODAY, resorts=docs, guides=guides + bests, months=months, atolls=atolls)
     import os
     os.makedirs(f"{B.OUT}/expert", exist_ok=True)

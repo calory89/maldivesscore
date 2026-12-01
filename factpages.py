@@ -12,6 +12,22 @@ E = lambda s: html.escape(str(s), quote=True)
 SKIPK = re.compile(r"^(src.*|name|description)$")
 
 
+import datetime as _dt
+def _hdate(iso): d = _dt.date.fromisoformat(iso); return f"{d.day} {d.strftime('%B %Y')}"
+_OBJDATE = {}  # Batch 26 (ROADMAP 97): per-resort "last verified" date on every fact block
+for _s, _f in F.items():
+    _d = _hdate(_f["checked"]) if isinstance(_f.get("checked"), str) else CHECKED
+    for _v0 in _f.values():
+        _OBJDATE[id(_v0)] = _d
+        if isinstance(_v0, list):
+            for _y in _v0: _OBJDATE[id(_y)] = _d
+
+
+def checked(slug):
+    f = F.get(slug) or {}
+    return _hdate(f["checked"]) if isinstance(f.get("checked"), str) else CHECKED
+
+
 def get(slug): return F.get(slug) or {}
 
 
@@ -41,7 +57,8 @@ def srcs(*objs):
 def srcline(*objs):
     u = srcs(*objs)
     if not u: return ""
-    return '<p class="muted fsrc">Official sources (checked ' + CHECKED + '): ' + " · ".join(f'<a href="{E(x)}" rel="nofollow noopener" target="_blank">{E(urlparse(x).netloc.replace("www.", "") + (urlparse(x).path.rstrip("/")[-38:] or "/"))}</a>' for x in u[:8]) + "</p>"
+    dt = next((_OBJDATE[id(o)] for o in objs if id(o) in _OBJDATE), CHECKED)
+    return '<p class="muted fsrc">Official sources (last verified ' + dt + '): ' + " · ".join(f'<a href="{E(x)}" rel="nofollow noopener" target="_blank">{E(urlparse(x).netloc.replace("www.", "") + (urlparse(x).path.rstrip("/")[-38:] or "/"))}</a>' for x in u[:8]) + "</p>"
 
 
 def kv(o):
@@ -231,7 +248,7 @@ def glance(r):
     import guides25 as _G25; _x = _G25.atoll_rec(r["atoll"])  # Batch 25
     if _x: li.append(f'<li><a href="{base}location/#aoff"><b>Atoll:</b></a> {E(r["atoll"])} — officially {E(_x["name"])} ({E(_x.get("code_letter") or "")}), the code on addresses and transfer tickets.</li>')
     li.append(f'<li><a href="{base}getting-there/#timeline"><b>Arrival:</b></a> step by step from Velana airport to the jetty ({E(r["transfer"].lower())}, ~{r["mins"]} min).</li>')
-    return f'<div class="panel" id="official"><h2>📋 Official facts at a glance</h2><ul class="ticks">{"".join(li)}</ul><p class="muted fsrc">From the resort&#39;s own website, checked {CHECKED}. Each line links to the page with the full detail and sources.</p></div>'
+    return f'<div class="panel" id="official"><h2>📋 Official facts at a glance</h2><ul class="ticks">{"".join(li)}</ul><p class="muted fsrc">From the resort&#39;s own website, last verified {checked(r["slug"])}. Each line links to the page with the full detail and sources.</p></div>'
 
 
 def vs_rows(a, b):

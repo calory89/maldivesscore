@@ -1,0 +1,1548 @@
+{
+ "local_islands": [
+  {
+   "island": "Maafushi",
+   "topic": "population",
+   "fact": "Resident population (Census 2022, final Table P3): 4,471 (3,195 Maldivian, 1,276 foreign); 2014 census: 3,025.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf",
+   "note": "Provisional census table (Mar 2023, statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/03/Table-P3.pdf) gave 4,499; final figure used."
+  },
+  {
+   "island": "Maafushi",
+   "topic": "atoll",
+   "fact": "Kaafu (Malé) Atoll — listed under atoll code 'K' in the Census 2022 island table.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Thulusdhoo",
+   "topic": "population",
+   "fact": "Resident population (Census 2022, final Table P3): 1,801 (1,188 Maldivian, 613 foreign); 2014 census: 1,408.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf",
+   "note": "Provisional census table (Mar 2023, statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/03/Table-P3.pdf) gave 1,818; final figure used."
+  },
+  {
+   "island": "Thulusdhoo",
+   "topic": "atoll",
+   "fact": "Kaafu (Malé) Atoll — listed under atoll code 'K' in the Census 2022 island table.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Huraa",
+   "topic": "population",
+   "fact": "Resident population (Census 2022, final Table P3): 1,654 (1,207 Maldivian, 447 foreign); 2014 census: 1,300.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Huraa",
+   "topic": "atoll",
+   "fact": "Kaafu (Malé) Atoll — listed under atoll code 'K' in the Census 2022 island table.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Himmafushi",
+   "topic": "population",
+   "fact": "Resident population (Census 2022, final Table P3): 2,012 (1,492 Maldivian, 520 foreign); 2014 census: 1,725.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf",
+   "note": "Provisional census table (Mar 2023, statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/03/Table-P3.pdf) gave 2,015; final figure used."
+  },
+  {
+   "island": "Himmafushi",
+   "topic": "atoll",
+   "fact": "Kaafu (Malé) Atoll — listed under atoll code 'K' in the Census 2022 island table.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Gulhi",
+   "topic": "population",
+   "fact": "Resident population (Census 2022, final Table P3): 976 (812 Maldivian, 164 foreign); 2014 census: 912.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Gulhi",
+   "topic": "atoll",
+   "fact": "Kaafu (Malé) Atoll — listed under atoll code 'K' in the Census 2022 island table.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Guraidhoo",
+   "topic": "population",
+   "fact": "Resident population (Census 2022, final Table P3): 1,743 (1,568 Maldivian, 175 foreign); 2014 census: 1,738.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf",
+   "note": "Provisional census table (Mar 2023, statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/03/Table-P3.pdf) gave 1,739; final figure used."
+  },
+  {
+   "island": "Guraidhoo",
+   "topic": "atoll",
+   "fact": "Kaafu (Malé) Atoll — listed under atoll code 'K' in the Census 2022 island table.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Dhiffushi",
+   "topic": "population",
+   "fact": "Resident population (Census 2022, final Table P3): 1,270 (1,021 Maldivian, 249 foreign); 2014 census: 1,053.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf",
+   "note": "Provisional census table (Mar 2023, statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/03/Table-P3.pdf) gave 1,274; final figure used."
+  },
+  {
+   "island": "Dhiffushi",
+   "topic": "atoll",
+   "fact": "Kaafu (Malé) Atoll — listed under atoll code 'K' in the Census 2022 island table.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Fulidhoo",
+   "topic": "population",
+   "fact": "Resident population (Census 2022, final Table P3): 400 (294 Maldivian, 106 foreign); 2014 census: 372.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf",
+   "note": "Provisional census table (Mar 2023, statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/03/Table-P3.pdf) gave 399; final figure used."
+  },
+  {
+   "island": "Fulidhoo",
+   "topic": "atoll",
+   "fact": "Vaavu (Felidhoo) Atoll — listed under atoll code 'V' in the Census 2022 island table.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Thoddoo",
+   "topic": "population",
+   "fact": "Resident population (Census 2022, final Table P3): 1,924 (1,529 Maldivian, 395 foreign); 2014 census: 1,534.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf",
+   "note": "Provisional census table (Mar 2023, statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/03/Table-P3.pdf) gave 1,923; final figure used."
+  },
+  {
+   "island": "Thoddoo",
+   "topic": "atoll",
+   "fact": "Alifu Alifu (North Ari) Atoll — listed under atoll code 'AA' in the Census 2022 island table.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Ukulhas",
+   "topic": "population",
+   "fact": "Resident population (Census 2022, final Table P3): 1,284 (1,053 Maldivian, 231 foreign); 2014 census: 1,005.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf",
+   "note": "Provisional census table (Mar 2023, statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/03/Table-P3.pdf) gave 1,274; final figure used."
+  },
+  {
+   "island": "Ukulhas",
+   "topic": "atoll",
+   "fact": "Alifu Alifu (North Ari) Atoll — listed under atoll code 'AA' in the Census 2022 island table.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Rasdhoo",
+   "topic": "population",
+   "fact": "Resident population (Census 2022, final Table P3): 1,282 (1,078 Maldivian, 204 foreign); 2014 census: 1,067.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf",
+   "note": "Provisional census table (Mar 2023, statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/03/Table-P3.pdf) gave 1,286; final figure used."
+  },
+  {
+   "island": "Rasdhoo",
+   "topic": "atoll",
+   "fact": "Alifu Alifu (North Ari) Atoll — listed under atoll code 'AA' in the Census 2022 island table.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Mathiveri",
+   "topic": "population",
+   "fact": "Resident population (Census 2022, final Table P3): 878 (788 Maldivian, 90 foreign); 2014 census: 662.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf",
+   "note": "Provisional census table (Mar 2023, statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/03/Table-P3.pdf) gave 874; final figure used."
+  },
+  {
+   "island": "Mathiveri",
+   "topic": "atoll",
+   "fact": "Alifu Alifu (North Ari) Atoll — listed under atoll code 'AA' in the Census 2022 island table.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Dhigurah",
+   "topic": "population",
+   "fact": "Resident population (Census 2022, final Table P3): 761 (538 Maldivian, 223 foreign); 2014 census: 610.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf",
+   "note": "Provisional census table (Mar 2023, statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/03/Table-P3.pdf) gave 765; final figure used."
+  },
+  {
+   "island": "Dhigurah",
+   "topic": "atoll",
+   "fact": "Alifu Dhaalu (South Ari) Atoll — listed under atoll code 'Adh' in the Census 2022 island table.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Dhangethi",
+   "topic": "population",
+   "fact": "Resident population (Census 2022, final Table P3): 936 (718 Maldivian, 218 foreign); 2014 census: 824.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf",
+   "note": "Census table spells it 'Dhagethi'."
+  },
+  {
+   "island": "Dhangethi",
+   "topic": "atoll",
+   "fact": "Alifu Dhaalu (South Ari) Atoll — listed under atoll code 'Adh' in the Census 2022 island table.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Fenfushi",
+   "topic": "population",
+   "fact": "Resident population (Census 2022, final Table P3): 1,000 (811 Maldivian, 189 foreign); 2014 census: 837.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf",
+   "note": "Provisional census table (Mar 2023, statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/03/Table-P3.pdf) gave 994; final figure used."
+  },
+  {
+   "island": "Fenfushi",
+   "topic": "atoll",
+   "fact": "Alifu Dhaalu (South Ari) Atoll — listed under atoll code 'Adh' in the Census 2022 island table.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Hangnaameedhoo",
+   "topic": "population",
+   "fact": "Resident population (Census 2022, final Table P3): 484 (413 Maldivian, 71 foreign); 2014 census: 517.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf",
+   "note": "Census table spells it 'Hangnameedhoo'."
+  },
+  {
+   "island": "Hangnaameedhoo",
+   "topic": "atoll",
+   "fact": "Alifu Dhaalu (South Ari) Atoll — listed under atoll code 'Adh' in the Census 2022 island table.",
+   "src": "https://statisticsmaldives.gov.mv/mbs/wp-content/uploads/2023/07/P3.pdf"
+  },
+  {
+   "island": "Thulusdhoo",
+   "topic": "known for",
+   "fact": "Named by Visit Maldives as one of the islands that are 'favourites amongst surfers' (with Thulusdhoo, Gulhi, Himmafushi and Maafushi).",
+   "src": "https://visitmaldives.com/en/experience/pick-a-direction-in-maldives-and-lets-go"
+  },
+  {
+   "island": "Gulhi",
+   "topic": "known for",
+   "fact": "Named by Visit Maldives as one of the islands that are 'favourites amongst surfers' (with Thulusdhoo, Gulhi, Himmafushi and Maafushi).",
+   "src": "https://visitmaldives.com/en/experience/pick-a-direction-in-maldives-and-lets-go"
+  },
+  {
+   "island": "Himmafushi",
+   "topic": "known for",
+   "fact": "Named by Visit Maldives as one of the islands that are 'favourites amongst surfers' (with Thulusdhoo, Gulhi, Himmafushi and Maafushi).",
+   "src": "https://visitmaldives.com/en/experience/pick-a-direction-in-maldives-and-lets-go"
+  },
+  {
+   "island": "Maafushi",
+   "topic": "known for",
+   "fact": "Named by Visit Maldives as one of the islands that are 'favourites amongst surfers' (with Thulusdhoo, Gulhi, Himmafushi and Maafushi).",
+   "src": "https://visitmaldives.com/en/experience/pick-a-direction-in-maldives-and-lets-go"
+  },
+  {
+   "island": "Dhiffushi",
+   "topic": "getting there",
+   "fact": "Listed by Visit Maldives among local islands to visit from Malé; it says some such islands have daily ferries or transfers every other day, but the easiest way is to book a guesthouse and have it arrange the transfer.",
+   "src": "https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives"
+  },
+  {
+   "island": "Himmafushi",
+   "topic": "getting there",
+   "fact": "Listed by Visit Maldives among local islands to visit from Malé; it says some such islands have daily ferries or transfers every other day, but the easiest way is to book a guesthouse and have it arrange the transfer.",
+   "src": "https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives"
+  },
+  {
+   "island": "Huraa",
+   "topic": "getting there",
+   "fact": "Listed by Visit Maldives among local islands to visit from Malé; it says some such islands have daily ferries or transfers every other day, but the easiest way is to book a guesthouse and have it arrange the transfer.",
+   "src": "https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives"
+  },
+  {
+   "island": "Thulusdhoo",
+   "topic": "getting there",
+   "fact": "Listed by Visit Maldives among local islands to visit from Malé; it says some such islands have daily ferries or transfers every other day, but the easiest way is to book a guesthouse and have it arrange the transfer.",
+   "src": "https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives"
+  },
+  {
+   "island": "Maafushi",
+   "topic": "getting there",
+   "fact": "Listed by Visit Maldives among local islands to visit from Malé; it says some such islands have daily ferries or transfers every other day, but the easiest way is to book a guesthouse and have it arrange the transfer.",
+   "src": "https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives"
+  },
+  {
+   "island": "Gulhi",
+   "topic": "getting there",
+   "fact": "Listed by Visit Maldives among local islands to visit from Malé; it says some such islands have daily ferries or transfers every other day, but the easiest way is to book a guesthouse and have it arrange the transfer.",
+   "src": "https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives"
+  },
+  {
+   "island": "Guraidhoo",
+   "topic": "getting there",
+   "fact": "Listed by Visit Maldives among local islands to visit from Malé; it says some such islands have daily ferries or transfers every other day, but the easiest way is to book a guesthouse and have it arrange the transfer.",
+   "src": "https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives"
+  },
+  {
+   "island": "Thoddoo",
+   "topic": "getting there",
+   "fact": "Listed by Visit Maldives among local islands to visit from Malé; it says some such islands have daily ferries or transfers every other day, but the easiest way is to book a guesthouse and have it arrange the transfer.",
+   "src": "https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives"
+  },
+  {
+   "island": "Rasdhoo",
+   "topic": "getting there",
+   "fact": "Listed by Visit Maldives among local islands to visit from Malé; it says some such islands have daily ferries or transfers every other day, but the easiest way is to book a guesthouse and have it arrange the transfer.",
+   "src": "https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives"
+  },
+  {
+   "island": "Ukulhas",
+   "topic": "getting there",
+   "fact": "Listed by Visit Maldives among local islands to visit from Malé; it says some such islands have daily ferries or transfers every other day, but the easiest way is to book a guesthouse and have it arrange the transfer.",
+   "src": "https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives"
+  },
+  {
+   "island": "Mathiveri",
+   "topic": "getting there",
+   "fact": "Listed by Visit Maldives among local islands to visit from Malé; it says some such islands have daily ferries or transfers every other day, but the easiest way is to book a guesthouse and have it arrange the transfer.",
+   "src": "https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives"
+  },
+  {
+   "island": "Thulusdhoo",
+   "topic": "surf",
+   "fact": "Cokes surf break is at Thulusdhoo ('Cokes at Thulusdhoo'), on the eastern rim of North Malé Atoll.",
+   "src": "https://visitmaldives.com/en/places/surfing-in-maldives"
+  },
+  {
+   "island": "Thulusdhoo",
+   "topic": "surf",
+   "fact": "Visit Maldives: Thulusdhoo is ideal for surfers with many surfing spots nearby — Chicken's, Coke's and Ninja's among them; snorkelling, diving and nearby sandbanks are also offered.",
+   "src": "https://visitmaldives.com/en/news/thulusdhoo-has-welcomed-back-its-first-guests-after-the-reopening"
+  },
+  {
+   "island": "Thulusdhoo",
+   "topic": "known for",
+   "fact": "Visit Maldives (Nov 2020) says Thulusdhoo has been rated one of the best islands to visit and is ideal for tourists wanting a less crowded vacation; Kaafu Atoll is described as one of the main hubs for local-island tourism.",
+   "src": "https://visitmaldives.com/en/news/thulusdhoo-has-welcomed-back-its-first-guests-after-the-reopening"
+  },
+  {
+   "island": "Thulusdhoo",
+   "topic": "surf",
+   "fact": "Peak surf seasons bring more travellers to Thulusdhoo because of its proximity to Cokes; Chickens, Ninjas and Sultans are also accessible from the island.",
+   "src": "https://visitmaldives.com/en/experience/wave-crest-retreat-awaits-marchs-fourth-winner-of-the-worlds-biggest-giveaway"
+  },
+  {
+   "island": "Thulusdhoo",
+   "topic": "getting there",
+   "fact": "Thulusdhoo is in Malé Atoll, 'quick and easy to reach from the main airport'; guesthouses can be reached directly by speedboat.",
+   "src": "https://visitmaldives.com/en/experience/wave-crest-retreat-awaits-marchs-fourth-winner-of-the-worlds-biggest-giveaway"
+  },
+  {
+   "island": "Thulusdhoo",
+   "topic": "getting there",
+   "fact": "A Thulusdhoo hotel profiled by Visit Maldives is stated to be 20–25 minutes by speedboat from Velana International Airport (property's own transfer time).",
+   "src": "https://visitmaldives.com/en/experience/season-paradise-awaits-octobers-first-winner-of-the-worlds-biggest-giveaway"
+  },
+  {
+   "island": "Thulusdhoo",
+   "topic": "known for",
+   "fact": "Visit Maldives (Nov 2025) describes Thulusdhoo as a small community of under 2,000 residents.",
+   "src": "https://visitmaldives.com/en/experience/season-paradise-awaits-octobers-first-winner-of-the-worlds-biggest-giveaway",
+   "note": "Consistent with census 2022 figure of 1,801."
+  },
+  {
+   "island": "Thulusdhoo",
+   "topic": "surf events",
+   "fact": "Maldives Surfing Association: in Thulusdhoo the Surfing Association and island council are involved in organising surfing events; the MSA's 7th International competition concluded in Thulusdhoo (interview published Jan 2024).",
+   "src": "https://visitmaldives.com/en/experience/maldives-surfing-association-advocates-for-a-sustainable-unified-maldives-surfing-community"
+  },
+  {
+   "island": "Thulusdhoo",
+   "topic": "history",
+   "fact": "Guesthouse operations resumed on 15 October 2020 after the COVID closure; a reopening ceremony with the Minister of Tourism was held at Thulusdhoo on 7 November 2020.",
+   "src": "https://visitmaldives.com/en/news/thulusdhoo-has-welcomed-back-its-first-guests-after-the-reopening"
+  },
+  {
+   "island": "Himmafushi",
+   "topic": "surf",
+   "fact": "Jailbreaks (also known as Prison Point) is located right opposite the public jail on Himafushi (Himmafushi): a reasonably fast right-hander that builds in size and speed.",
+   "src": "https://visitmaldives.com/en/experience/surfs-up-five-of-the-best-breaks-in-the-maldives"
+  },
+  {
+   "island": "Himmafushi",
+   "topic": "surf",
+   "fact": "A Himmafushi guesthouse profiled by Visit Maldives says it sits close to Jailbreaks (a short paddle from the island), Sultans and Honkys.",
+   "src": "https://visitmaldives.com/en/experience/moro-himmafushi-awaits-novembers-first-winner-of-the-worlds-biggest-giveaway"
+  },
+  {
+   "island": "Himmafushi",
+   "topic": "getting there",
+   "fact": "A Himmafushi guesthouse profiled by Visit Maldives is stated to be 20 minutes by speedboat from Velana International Airport, in North Malé Atoll (property's own transfer time).",
+   "src": "https://visitmaldives.com/en/experience/moro-himmafushi-awaits-novembers-first-winner-of-the-worlds-biggest-giveaway"
+  },
+  {
+   "island": "Himmafushi",
+   "topic": "rules",
+   "fact": "Visit Maldives (Nov 2025) notes a bikini beach on Himmafushi, a one-minute walk from the profiled guesthouse.",
+   "src": "https://visitmaldives.com/en/experience/moro-himmafushi-awaits-novembers-first-winner-of-the-worlds-biggest-giveaway"
+  },
+  {
+   "island": "Himmafushi",
+   "topic": "surf events",
+   "fact": "Maldives Surfing Association: in Himmafushi the Minivanfaru NGO is actively involved in organising surfing events.",
+   "src": "https://visitmaldives.com/en/experience/maldives-surfing-association-advocates-for-a-sustainable-unified-maldives-surfing-community"
+  },
+  {
+   "island": "Huraa",
+   "topic": "known for",
+   "fact": "The Huraa Mangrove Nature Reserve in North Malé Atoll is a favoured site for nature enthusiasts, particularly bird watchers, with protected birds and mangrove species.",
+   "src": "https://visitmaldives.com/en/experience/culture-rich-kaafu-ancient-sites-teeming-with-heritage-and-stories-untold"
+  },
+  {
+   "island": "Huraa",
+   "topic": "history",
+   "fact": "Huraa is linked to 'Huravee Day', honouring the first Sultan of the Huraa dynasty, Sultan al-Ghazi al-Hassan Izzudin (Dhonbandaarain); visitors can tour the Dhonbandaara Miskiy, the preserved home of the revered figure.",
+   "src": "https://visitmaldives.com/en/experience/culture-rich-kaafu-ancient-sites-teeming-with-heritage-and-stories-untold"
+  },
+  {
+   "island": "Huraa",
+   "topic": "known for",
+   "fact": "Island-hopping tours from Himmafushi go to Huraa and Thulusdhoo.",
+   "src": "https://visitmaldives.com/en/experience/moro-himmafushi-awaits-novembers-first-winner-of-the-worlds-biggest-giveaway"
+  },
+  {
+   "island": "Maafushi",
+   "topic": "known for",
+   "fact": "Visit Maldives (Dec 2020): Maafushi in Kaafu Atoll is the main hub for tourist guesthouses, with over 50 guest houses, and rose from a small fishing island to a major contributor to tourism within about 10 years of guest houses being introduced.",
+   "src": "https://visitmaldives.com/en/news/kaani-palm-beach-largest-guesthouse-in-the-maldives"
+  },
+  {
+   "island": "Maafushi",
+   "topic": "rules",
+   "fact": "Maafushi has a designated 'Bikini Beach' (Visit Maldives news on a hotel located directly on it; the VMC destination guide also refers to the Tourist / Bikini beach of Maafushi).",
+   "src": "https://visitmaldives.com/en/news/kaani-palm-beach-largest-guesthouse-in-the-maldives"
+  },
+  {
+   "island": "Maafushi",
+   "topic": "known for",
+   "fact": "Snorkelling sites named by Visit Maldives for Maafushi: Maavelaathu, Banana Reef, Vilivaru Corner and Maafushi Corner; watersports include jet skiing, kite surfing, windsurfing, parasailing and flyboarding.",
+   "src": "https://visitmaldives.com/en/news/kaani-palm-beach-largest-guesthouse-in-the-maldives"
+  },
+  {
+   "island": "Maafushi",
+   "topic": "getting there",
+   "fact": "A Maafushi hotel group's listing in the VMC Destination Guide 2025 states Maafushi is 35 minutes by speedboat from the airport (operator's own transfer time).",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Guraidhoo",
+   "topic": "known for",
+   "fact": "Guraidhoo (K) was the 'low road' local-island location for the Season 4 finale of RTÉ One's High Road, Low Road, in collaboration with Visit Maldives (news Feb 2025).",
+   "src": "https://visitmaldives.com/en/news/sun-siyam-olhuveli-and-guraidhoo-featured-in-high-road-low-road-finale"
+  },
+  {
+   "island": "Guraidhoo",
+   "topic": "official",
+   "fact": "K. Guraidhoo Council lists its official website as guraidhoo.gov.mv and email info@guraidhoo.gov.mv in the VMC Destination Guide 2025 directory.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf",
+   "note": "guraidhoo.gov.mv did not resolve when checked (Dec 2026)."
+  },
+  {
+   "island": "Dhiffushi",
+   "topic": "known for",
+   "fact": "Visit Maldives describes Dhiffushi as a vibrant local island where visitors can stroll the beaches, visit local markets and learn about local crafts and dishes (Mar 2025).",
+   "src": "https://visitmaldives.com/en/experience/navaya-dhiffushi-awaits-februarys-fourth-winner-of-the-worlds-biggest-giveaway"
+  },
+  {
+   "island": "Dhiffushi",
+   "topic": "known for",
+   "fact": "Dhiffushi is in Kaafu Atoll and hosts hotels listed in the VMC Destination Guide 2025 (e.g. a property describing itself as a 4-star hotel on a local island).",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Dhiffushi",
+   "topic": "getting there",
+   "fact": "Visit Maldives groups Dhiffushi with Himmafushi, Huraa and Thulusdhoo as islands 'in the north of Malé'.",
+   "src": "https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives"
+  },
+  {
+   "island": "Fulidhoo",
+   "topic": "known for",
+   "fact": "Visit Maldives: Thinadhoo, Keyodhoo and Fulidhoo have a bustling guesthouse scene in Vaavu Atoll.",
+   "src": "https://visitmaldives.com/en/experience/keyodhoo-shipwreck-the-sunken-treasure-at-vaavu"
+  },
+  {
+   "island": "Fulidhoo",
+   "topic": "atoll context",
+   "fact": "Vaavu (Felidhoo) Atoll has 19 islands, only five inhabited; Felidhoo is the capital; known for diving (incl. Keyodhoo Shipwreck), sport fishing, nurse sharks and dolphins; reached by seaplane or speedboat.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Fulidhoo",
+   "topic": "atoll context",
+   "fact": "Visit Maldives: Vaavu is the smallest administrative atoll in the Maldives by population and is considered one of the best atolls for fishing.",
+   "src": "https://visitmaldives.com/en/experience/wow-its-vaavu-glorious-untouched-islands-ancient-melodies-fishing-cruises"
+  },
+  {
+   "island": "Thoddoo",
+   "topic": "known for",
+   "fact": "Thoddoo is well known among Maldivians for its watermelons; farms also grow eggplant, papaya, chilli, drumsticks and tropical herbs, and the island is known for its special curry paste (Fundi Havaadhu).",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/gastronomy/"
+  },
+  {
+   "island": "Thoddoo",
+   "topic": "known for",
+   "fact": "Visit Maldives suggests Thoddoo for travellers who want to walk through winding farmlands and greenery.",
+   "src": "https://visitmaldives.com/en/experience/pick-a-direction-in-maldives-and-lets-go"
+  },
+  {
+   "island": "Thoddoo",
+   "topic": "known for",
+   "fact": "Ari Atoll resorts source ingredients directly from Thoddoo's farms (farm-to-table).",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/gastronomy/"
+  },
+  {
+   "island": "Thoddoo",
+   "topic": "known for",
+   "fact": "Thoddoo Beach is mentioned by Visit Maldives in a Thoddoo guesthouse profile (May 2025).",
+   "src": "https://visitmaldives.com/en/experience/hakuna-maldives-awaits-mays-second-winner-of-the-worlds-biggest-giveaway"
+  },
+  {
+   "island": "Ukulhas",
+   "topic": "official",
+   "fact": "Ukulhas Council website describes Ukulhas as an inhabited local island in Alif Alif Atoll; it runs council services and a business directory of guesthouses, cafés and shops.",
+   "src": "https://ukulhas.gov.mv/"
+  },
+  {
+   "island": "Ukulhas",
+   "topic": "getting there",
+   "fact": "A hotel group's listing in the VMC Destination Guide 2025 states Ukulhas is 15 minutes by seaplane or 75 minutes by speedboat from the airport (operator's own transfer times).",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Rasdhoo",
+   "topic": "official",
+   "fact": "Rasdhoo is the administrative centre of Alifu Alifu Atoll (Ari Atholhu Uthuruburi), which has eight inhabited islands among its 33.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Rasdhoo",
+   "topic": "known for",
+   "fact": "Visit Maldives: areas around Rasdhoo, Vaavu and Malé Atoll are known among divers for reef shark and pelagic encounters.",
+   "src": "https://visitmaldives.com/en/experience/diving-in-the-maldives-a-guide-to-sharks-mantas-reefs-and-underwater-adventures-1"
+  },
+  {
+   "island": "Rasdhoo",
+   "topic": "known for",
+   "fact": "Visit Maldives' Ari liveaboard itinerary includes 'Adventures at Rasdhoo' with diving, a sandbank picnic near Rasdhoo and a night dive.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/stay/"
+  },
+  {
+   "island": "Mathiveri",
+   "topic": "known for",
+   "fact": "Mathiveri Finolhu, a 450 m long, 50 m wide sandbank/island separated from Mathiveri by a lagoon (Fungandu), is used as a picnic island; the 'Boanbe' folk tale explains its formation.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/nature-culture/"
+  },
+  {
+   "island": "Mathiveri",
+   "topic": "history",
+   "fact": "Mathiveri's Aasaaree Miskiy (ancient mosque) was built on 15 Jumaadhul-akhir 1146 (21 November 1733) according to a bronze plate in the mosque.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/nature-culture/"
+  },
+  {
+   "island": "Mathiveri",
+   "topic": "known for",
+   "fact": "A giant Nikagas (banyan tree) stands at Mathiveri; residents claim it is over 200 years old.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/nature-culture/"
+  },
+  {
+   "island": "Mathiveri",
+   "topic": "known for",
+   "fact": "Mathiveri is described by Visit Maldives as a thriving guesthouse island with several places to stay and eat.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/nature-culture/"
+  },
+  {
+   "island": "Mathiveri",
+   "topic": "getting there",
+   "fact": "Mathiveri is about five minutes from Bodufolhudhoo; activities include night and deep-sea fishing, BBQ picnics on Mathiveri Finolhu, dolphin encounters and snorkelling.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/activity/"
+  },
+  {
+   "island": "Dhigurah",
+   "topic": "known for",
+   "fact": "Dhigurah is one of four local islands facing the South Ari Marine Protected Area (with Dhidhdhoo, Maamigili and Fenfushi), where whale sharks are seen year-round; highest congregations August–November.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/nature-culture/"
+  },
+  {
+   "island": "Dhigurah",
+   "topic": "known for",
+   "fact": "Visit Maldives lists Dhigurah among local islands (with Dhidhdhoo, Maamigili and Dhangethi) offering easy access to whale shark encounters in South Ari.",
+   "src": "https://visitmaldives.com/en/experience/swim-with-whale-sharks-during-your-local-island-stay-in-the-maldives"
+  },
+  {
+   "island": "Dhigurah",
+   "topic": "known for",
+   "fact": "Dhigurah Thundi is a sandbank at Dhigurah promoted by Visit Maldives for picnics and sunsets.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/activity/"
+  },
+  {
+   "island": "Dhigurah",
+   "topic": "official",
+   "fact": "Dhigurah Council held a public forum on its draft Land Use Plan (2026) covering residential plots, industrial zones and tourist beach allocation.",
+   "src": "https://www.dhigurah.gov.mv/en"
+  },
+  {
+   "island": "Dhangethi",
+   "topic": "known for",
+   "fact": "Visit Maldives (Dec 2020): Dhangethi is in Alif Dhaal (South Ari) Atoll, has a population of a little over a thousand, offers snorkelling, diving, kite and wind surfing, sandbank trips and island hopping, and is near a famous whale shark point by Maamigili.",
+   "src": "https://visitmaldives.com/en/news/dhangethi-is-now-open-for-tourists",
+   "conflict": "Census 2022 final count is 936 residents (Table P3), below VM's 'a little over thousand'."
+  },
+  {
+   "island": "Dhangethi",
+   "topic": "getting there",
+   "fact": "A Dhangethi hotel profiled by Visit Maldives lists scheduled speedboats, seaplanes, domestic flights or private speedboat hire as transfer options (Mar 2025).",
+   "src": "https://visitmaldives.com/en/experience/ari-grand-hotel-awaits-marchs-second-winner-of-the-worlds-biggest-giveaway"
+  },
+  {
+   "island": "Dhangethi",
+   "topic": "history",
+   "fact": "Dhangethi reopened to tourists of all nationalities in December 2020 after the COVID closure.",
+   "src": "https://visitmaldives.com/en/news/dhangethi-is-now-open-for-tourists"
+  },
+  {
+   "island": "Fenfushi",
+   "topic": "known for",
+   "fact": "Alifu Dhaalu Atoll's ancient treasures include 'the intricately carved mosque in Fenfushi'.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Fenfushi",
+   "topic": "known for",
+   "fact": "Fenfushi is one of four local islands facing the South Ari Marine Park (with Dhigurah, Dhidhdhoo and Maamigili).",
+   "src": "https://visitmaldives.com/en/experience/fantastic-gentle-giants-and-where-to-find-them"
+  },
+  {
+   "island": "Dhigurah",
+   "topic": "atoll context",
+   "fact": "Alifu Dhaalu (Ari Atholhu Dhekunuburi) has ten inhabited islands among its 49; Mahibadhoo is the administrative centre; home to South Ari Marine Park, with year-round whale shark sightings; accessible by flight to Maamigili Airport.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Dhangethi",
+   "topic": "atoll context",
+   "fact": "Alifu Dhaalu (Ari Atholhu Dhekunuburi) has ten inhabited islands among its 49; Mahibadhoo is the administrative centre; home to South Ari Marine Park, with year-round whale shark sightings; accessible by flight to Maamigili Airport.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Fenfushi",
+   "topic": "atoll context",
+   "fact": "Alifu Dhaalu (Ari Atholhu Dhekunuburi) has ten inhabited islands among its 49; Mahibadhoo is the administrative centre; home to South Ari Marine Park, with year-round whale shark sightings; accessible by flight to Maamigili Airport.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Hangnaameedhoo",
+   "topic": "atoll context",
+   "fact": "Alifu Dhaalu (Ari Atholhu Dhekunuburi) has ten inhabited islands among its 49; Mahibadhoo is the administrative centre; home to South Ari Marine Park, with year-round whale shark sightings; accessible by flight to Maamigili Airport.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Thoddoo",
+   "topic": "atoll context",
+   "fact": "Alifu Alifu Atoll is accessible by speedboat from Malé, though most resort transfers are by seaplane.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Ukulhas",
+   "topic": "atoll context",
+   "fact": "Alifu Alifu Atoll is accessible by speedboat from Malé, though most resort transfers are by seaplane.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Rasdhoo",
+   "topic": "atoll context",
+   "fact": "Alifu Alifu Atoll is accessible by speedboat from Malé, though most resort transfers are by seaplane.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Mathiveri",
+   "topic": "atoll context",
+   "fact": "Alifu Alifu Atoll is accessible by speedboat from Malé, though most resort transfers are by seaplane.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Dhigurah",
+   "topic": "getting there",
+   "fact": "Visit Maldives: MTCC public ferry boats run from Malé City to islands in Ari atoll throughout the week at different times; speedboats, domestic flights (to Maamigili) and seaplanes are the other options.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/connectivity/"
+  },
+  {
+   "island": "Dhangethi",
+   "topic": "getting there",
+   "fact": "Visit Maldives: MTCC public ferry boats run from Malé City to islands in Ari atoll throughout the week at different times; speedboats, domestic flights (to Maamigili) and seaplanes are the other options.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/connectivity/"
+  },
+  {
+   "island": "Fenfushi",
+   "topic": "getting there",
+   "fact": "Visit Maldives: MTCC public ferry boats run from Malé City to islands in Ari atoll throughout the week at different times; speedboats, domestic flights (to Maamigili) and seaplanes are the other options.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/connectivity/"
+  },
+  {
+   "island": "Hangnaameedhoo",
+   "topic": "getting there",
+   "fact": "Visit Maldives: MTCC public ferry boats run from Malé City to islands in Ari atoll throughout the week at different times; speedboats, domestic flights (to Maamigili) and seaplanes are the other options.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/connectivity/"
+  },
+  {
+   "island": "Thoddoo",
+   "topic": "getting there",
+   "fact": "Visit Maldives: MTCC public ferry boats run from Malé City to islands in Ari atoll throughout the week at different times; speedboats, domestic flights (to Maamigili) and seaplanes are the other options.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/connectivity/"
+  },
+  {
+   "island": "Ukulhas",
+   "topic": "getting there",
+   "fact": "Visit Maldives: MTCC public ferry boats run from Malé City to islands in Ari atoll throughout the week at different times; speedboats, domestic flights (to Maamigili) and seaplanes are the other options.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/connectivity/"
+  },
+  {
+   "island": "Rasdhoo",
+   "topic": "getting there",
+   "fact": "Visit Maldives: MTCC public ferry boats run from Malé City to islands in Ari atoll throughout the week at different times; speedboats, domestic flights (to Maamigili) and seaplanes are the other options.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/connectivity/"
+  },
+  {
+   "island": "Mathiveri",
+   "topic": "getting there",
+   "fact": "Visit Maldives: MTCC public ferry boats run from Malé City to islands in Ari atoll throughout the week at different times; speedboats, domestic flights (to Maamigili) and seaplanes are the other options.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/connectivity/"
+  },
+  {
+   "island": "Maafushi",
+   "topic": "atoll context",
+   "fact": "Kaafu (Malé) Atoll contains Malé, Hulhumalé and Velana International Airport; Visit Maldives says Kaafu has the largest number of residents and guest house accommodations.",
+   "src": "https://visitmaldives.com/en/experience/culture-rich-kaafu-ancient-sites-teeming-with-heritage-and-stories-untold"
+  },
+  {
+   "island": "Thulusdhoo",
+   "topic": "atoll context",
+   "fact": "Kaafu (Malé) Atoll contains Malé, Hulhumalé and Velana International Airport; Visit Maldives says Kaafu has the largest number of residents and guest house accommodations.",
+   "src": "https://visitmaldives.com/en/experience/culture-rich-kaafu-ancient-sites-teeming-with-heritage-and-stories-untold"
+  },
+  {
+   "island": "Huraa",
+   "topic": "atoll context",
+   "fact": "Kaafu (Malé) Atoll contains Malé, Hulhumalé and Velana International Airport; Visit Maldives says Kaafu has the largest number of residents and guest house accommodations.",
+   "src": "https://visitmaldives.com/en/experience/culture-rich-kaafu-ancient-sites-teeming-with-heritage-and-stories-untold"
+  },
+  {
+   "island": "Himmafushi",
+   "topic": "atoll context",
+   "fact": "Kaafu (Malé) Atoll contains Malé, Hulhumalé and Velana International Airport; Visit Maldives says Kaafu has the largest number of residents and guest house accommodations.",
+   "src": "https://visitmaldives.com/en/experience/culture-rich-kaafu-ancient-sites-teeming-with-heritage-and-stories-untold"
+  },
+  {
+   "island": "Gulhi",
+   "topic": "atoll context",
+   "fact": "Kaafu (Malé) Atoll contains Malé, Hulhumalé and Velana International Airport; Visit Maldives says Kaafu has the largest number of residents and guest house accommodations.",
+   "src": "https://visitmaldives.com/en/experience/culture-rich-kaafu-ancient-sites-teeming-with-heritage-and-stories-untold"
+  },
+  {
+   "island": "Guraidhoo",
+   "topic": "atoll context",
+   "fact": "Kaafu (Malé) Atoll contains Malé, Hulhumalé and Velana International Airport; Visit Maldives says Kaafu has the largest number of residents and guest house accommodations.",
+   "src": "https://visitmaldives.com/en/experience/culture-rich-kaafu-ancient-sites-teeming-with-heritage-and-stories-untold"
+  },
+  {
+   "island": "Dhiffushi",
+   "topic": "atoll context",
+   "fact": "Kaafu (Malé) Atoll contains Malé, Hulhumalé and Velana International Airport; Visit Maldives says Kaafu has the largest number of residents and guest house accommodations.",
+   "src": "https://visitmaldives.com/en/experience/culture-rich-kaafu-ancient-sites-teeming-with-heritage-and-stories-untold"
+  },
+  {
+   "island": "Maafushi",
+   "topic": "rules",
+   "fact": "Alcohol and pork are served at resorts and liveaboards but are prohibited on local islands; you can't purchase or bring alcohol to the capital or residential islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "Visit Maldives' 'Guest House Culture' article says consumption of alcohol and pork on islands is 'not forbidden for tourists' but 'usually frowned upon' (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives); the bleisure article (https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives) says alcohol can't be purchased or brought to residential islands."
+  },
+  {
+   "island": "Maafushi",
+   "topic": "rules",
+   "fact": "Dress code on residential islands: women cover shoulders and knees (no headscarf required); bikinis permitted only on designated Bikini Beaches — ask your property where they are; men in shorts and t-shirts generally acceptable.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Thulusdhoo",
+   "topic": "rules",
+   "fact": "Alcohol and pork are served at resorts and liveaboards but are prohibited on local islands; you can't purchase or bring alcohol to the capital or residential islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "Visit Maldives' 'Guest House Culture' article says consumption of alcohol and pork on islands is 'not forbidden for tourists' but 'usually frowned upon' (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives); the bleisure article (https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives) says alcohol can't be purchased or brought to residential islands."
+  },
+  {
+   "island": "Thulusdhoo",
+   "topic": "rules",
+   "fact": "Dress code on residential islands: women cover shoulders and knees (no headscarf required); bikinis permitted only on designated Bikini Beaches — ask your property where they are; men in shorts and t-shirts generally acceptable.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Huraa",
+   "topic": "rules",
+   "fact": "Alcohol and pork are served at resorts and liveaboards but are prohibited on local islands; you can't purchase or bring alcohol to the capital or residential islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "Visit Maldives' 'Guest House Culture' article says consumption of alcohol and pork on islands is 'not forbidden for tourists' but 'usually frowned upon' (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives); the bleisure article (https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives) says alcohol can't be purchased or brought to residential islands."
+  },
+  {
+   "island": "Huraa",
+   "topic": "rules",
+   "fact": "Dress code on residential islands: women cover shoulders and knees (no headscarf required); bikinis permitted only on designated Bikini Beaches — ask your property where they are; men in shorts and t-shirts generally acceptable.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Himmafushi",
+   "topic": "rules",
+   "fact": "Alcohol and pork are served at resorts and liveaboards but are prohibited on local islands; you can't purchase or bring alcohol to the capital or residential islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "Visit Maldives' 'Guest House Culture' article says consumption of alcohol and pork on islands is 'not forbidden for tourists' but 'usually frowned upon' (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives); the bleisure article (https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives) says alcohol can't be purchased or brought to residential islands."
+  },
+  {
+   "island": "Himmafushi",
+   "topic": "rules",
+   "fact": "Dress code on residential islands: women cover shoulders and knees (no headscarf required); bikinis permitted only on designated Bikini Beaches — ask your property where they are; men in shorts and t-shirts generally acceptable.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Gulhi",
+   "topic": "rules",
+   "fact": "Alcohol and pork are served at resorts and liveaboards but are prohibited on local islands; you can't purchase or bring alcohol to the capital or residential islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "Visit Maldives' 'Guest House Culture' article says consumption of alcohol and pork on islands is 'not forbidden for tourists' but 'usually frowned upon' (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives); the bleisure article (https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives) says alcohol can't be purchased or brought to residential islands."
+  },
+  {
+   "island": "Gulhi",
+   "topic": "rules",
+   "fact": "Dress code on residential islands: women cover shoulders and knees (no headscarf required); bikinis permitted only on designated Bikini Beaches — ask your property where they are; men in shorts and t-shirts generally acceptable.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Guraidhoo",
+   "topic": "rules",
+   "fact": "Alcohol and pork are served at resorts and liveaboards but are prohibited on local islands; you can't purchase or bring alcohol to the capital or residential islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "Visit Maldives' 'Guest House Culture' article says consumption of alcohol and pork on islands is 'not forbidden for tourists' but 'usually frowned upon' (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives); the bleisure article (https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives) says alcohol can't be purchased or brought to residential islands."
+  },
+  {
+   "island": "Guraidhoo",
+   "topic": "rules",
+   "fact": "Dress code on residential islands: women cover shoulders and knees (no headscarf required); bikinis permitted only on designated Bikini Beaches — ask your property where they are; men in shorts and t-shirts generally acceptable.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Dhiffushi",
+   "topic": "rules",
+   "fact": "Alcohol and pork are served at resorts and liveaboards but are prohibited on local islands; you can't purchase or bring alcohol to the capital or residential islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "Visit Maldives' 'Guest House Culture' article says consumption of alcohol and pork on islands is 'not forbidden for tourists' but 'usually frowned upon' (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives); the bleisure article (https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives) says alcohol can't be purchased or brought to residential islands."
+  },
+  {
+   "island": "Dhiffushi",
+   "topic": "rules",
+   "fact": "Dress code on residential islands: women cover shoulders and knees (no headscarf required); bikinis permitted only on designated Bikini Beaches — ask your property where they are; men in shorts and t-shirts generally acceptable.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Fulidhoo",
+   "topic": "rules",
+   "fact": "Alcohol and pork are served at resorts and liveaboards but are prohibited on local islands; you can't purchase or bring alcohol to the capital or residential islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "Visit Maldives' 'Guest House Culture' article says consumption of alcohol and pork on islands is 'not forbidden for tourists' but 'usually frowned upon' (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives); the bleisure article (https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives) says alcohol can't be purchased or brought to residential islands."
+  },
+  {
+   "island": "Fulidhoo",
+   "topic": "rules",
+   "fact": "Dress code on residential islands: women cover shoulders and knees (no headscarf required); bikinis permitted only on designated Bikini Beaches — ask your property where they are; men in shorts and t-shirts generally acceptable.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Thoddoo",
+   "topic": "rules",
+   "fact": "Alcohol and pork are served at resorts and liveaboards but are prohibited on local islands; you can't purchase or bring alcohol to the capital or residential islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "Visit Maldives' 'Guest House Culture' article says consumption of alcohol and pork on islands is 'not forbidden for tourists' but 'usually frowned upon' (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives); the bleisure article (https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives) says alcohol can't be purchased or brought to residential islands."
+  },
+  {
+   "island": "Thoddoo",
+   "topic": "rules",
+   "fact": "Dress code on residential islands: women cover shoulders and knees (no headscarf required); bikinis permitted only on designated Bikini Beaches — ask your property where they are; men in shorts and t-shirts generally acceptable.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Ukulhas",
+   "topic": "rules",
+   "fact": "Alcohol and pork are served at resorts and liveaboards but are prohibited on local islands; you can't purchase or bring alcohol to the capital or residential islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "Visit Maldives' 'Guest House Culture' article says consumption of alcohol and pork on islands is 'not forbidden for tourists' but 'usually frowned upon' (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives); the bleisure article (https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives) says alcohol can't be purchased or brought to residential islands."
+  },
+  {
+   "island": "Ukulhas",
+   "topic": "rules",
+   "fact": "Dress code on residential islands: women cover shoulders and knees (no headscarf required); bikinis permitted only on designated Bikini Beaches — ask your property where they are; men in shorts and t-shirts generally acceptable.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Rasdhoo",
+   "topic": "rules",
+   "fact": "Alcohol and pork are served at resorts and liveaboards but are prohibited on local islands; you can't purchase or bring alcohol to the capital or residential islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "Visit Maldives' 'Guest House Culture' article says consumption of alcohol and pork on islands is 'not forbidden for tourists' but 'usually frowned upon' (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives); the bleisure article (https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives) says alcohol can't be purchased or brought to residential islands."
+  },
+  {
+   "island": "Rasdhoo",
+   "topic": "rules",
+   "fact": "Dress code on residential islands: women cover shoulders and knees (no headscarf required); bikinis permitted only on designated Bikini Beaches — ask your property where they are; men in shorts and t-shirts generally acceptable.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Mathiveri",
+   "topic": "rules",
+   "fact": "Alcohol and pork are served at resorts and liveaboards but are prohibited on local islands; you can't purchase or bring alcohol to the capital or residential islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "Visit Maldives' 'Guest House Culture' article says consumption of alcohol and pork on islands is 'not forbidden for tourists' but 'usually frowned upon' (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives); the bleisure article (https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives) says alcohol can't be purchased or brought to residential islands."
+  },
+  {
+   "island": "Mathiveri",
+   "topic": "rules",
+   "fact": "Dress code on residential islands: women cover shoulders and knees (no headscarf required); bikinis permitted only on designated Bikini Beaches — ask your property where they are; men in shorts and t-shirts generally acceptable.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Dhigurah",
+   "topic": "rules",
+   "fact": "Alcohol and pork are served at resorts and liveaboards but are prohibited on local islands; you can't purchase or bring alcohol to the capital or residential islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "Visit Maldives' 'Guest House Culture' article says consumption of alcohol and pork on islands is 'not forbidden for tourists' but 'usually frowned upon' (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives); the bleisure article (https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives) says alcohol can't be purchased or brought to residential islands."
+  },
+  {
+   "island": "Dhigurah",
+   "topic": "rules",
+   "fact": "Dress code on residential islands: women cover shoulders and knees (no headscarf required); bikinis permitted only on designated Bikini Beaches — ask your property where they are; men in shorts and t-shirts generally acceptable.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Dhangethi",
+   "topic": "rules",
+   "fact": "Alcohol and pork are served at resorts and liveaboards but are prohibited on local islands; you can't purchase or bring alcohol to the capital or residential islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "Visit Maldives' 'Guest House Culture' article says consumption of alcohol and pork on islands is 'not forbidden for tourists' but 'usually frowned upon' (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives); the bleisure article (https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives) says alcohol can't be purchased or brought to residential islands."
+  },
+  {
+   "island": "Dhangethi",
+   "topic": "rules",
+   "fact": "Dress code on residential islands: women cover shoulders and knees (no headscarf required); bikinis permitted only on designated Bikini Beaches — ask your property where they are; men in shorts and t-shirts generally acceptable.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Fenfushi",
+   "topic": "rules",
+   "fact": "Alcohol and pork are served at resorts and liveaboards but are prohibited on local islands; you can't purchase or bring alcohol to the capital or residential islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "Visit Maldives' 'Guest House Culture' article says consumption of alcohol and pork on islands is 'not forbidden for tourists' but 'usually frowned upon' (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives); the bleisure article (https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives) says alcohol can't be purchased or brought to residential islands."
+  },
+  {
+   "island": "Fenfushi",
+   "topic": "rules",
+   "fact": "Dress code on residential islands: women cover shoulders and knees (no headscarf required); bikinis permitted only on designated Bikini Beaches — ask your property where they are; men in shorts and t-shirts generally acceptable.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "island": "Hangnaameedhoo",
+   "topic": "rules",
+   "fact": "Alcohol and pork are served at resorts and liveaboards but are prohibited on local islands; you can't purchase or bring alcohol to the capital or residential islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "Visit Maldives' 'Guest House Culture' article says consumption of alcohol and pork on islands is 'not forbidden for tourists' but 'usually frowned upon' (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives); the bleisure article (https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives) says alcohol can't be purchased or brought to residential islands."
+  },
+  {
+   "island": "Hangnaameedhoo",
+   "topic": "rules",
+   "fact": "Dress code on residential islands: women cover shoulders and knees (no headscarf required); bikinis permitted only on designated Bikini Beaches — ask your property where they are; men in shorts and t-shirts generally acceptable.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  }
+ ],
+ "surf": [
+  {
+   "break": "Chickens",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "direction",
+   "fact": "Left-hander; best for intermediate to advanced surfers; two sections, the last offering barrels.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Chickens",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "location",
+   "fact": "North Malé Atoll's most northern break; holds swell from 3 ft to well over 10 ft; named after the wild chickens on the island it breaks off.",
+   "src": "https://visitmaldives.com/en/experience/surfs-up-five-of-the-best-breaks-in-the-maldives"
+  },
+  {
+   "break": "Chickens",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "nearest resort",
+   "fact": "Kuda Villingili Resort's home break: Chicken's Break is accessible offshore from the island; the resort is 20–25 minutes by speedboat from Sultans, Cokes, Ninjas, Honkys and Jailbreaks.",
+   "src": "https://corporate.visitmaldives.com/news/surf-in-style-at-kuda-villingili-resort-maldives/"
+  },
+  {
+   "break": "Chickens",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "claim",
+   "fact": "Kuda Villingili describes Chicken's Break as the Maldives' longest left-hand barrel wave.",
+   "src": "https://corporate.visitmaldives.com/news/sun-surf-and-serenity-kuda-villingili-resort-maldives-unveils-exclusive-surf-offer/",
+   "conflict": "Visit Maldives' Surfer's Haven says of Lohis that 'advanced surfers can experience the longest barrelling wave ever ridden' (https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities)."
+  },
+  {
+   "break": "Chickens",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "nearest island",
+   "fact": "Visit Maldives lists Chicken's among the surf spots near Thulusdhoo.",
+   "src": "https://visitmaldives.com/en/news/thulusdhoo-has-welcomed-back-its-first-guests-after-the-reopening"
+  },
+  {
+   "break": "Cokes",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "location",
+   "fact": "Cokes is at Thulusdhoo, on the eastern rim of North Malé Atoll.",
+   "src": "https://visitmaldives.com/en/places/surfing-in-maldives"
+  },
+  {
+   "break": "Cokes",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "direction",
+   "fact": "Right-hander with hollow, barrelling sections; large waves; best for intermediate to advanced surfers.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Cokes",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "nearest island",
+   "fact": "Thulusdhoo guesthouses overlook the Cokes break; peak surf season brings more travellers to Thulusdhoo because of it.",
+   "src": "https://visitmaldives.com/en/experience/wave-crest-retreat-awaits-marchs-fourth-winner-of-the-worlds-biggest-giveaway"
+  },
+  {
+   "break": "Lohis",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "location",
+   "fact": "Lhohis is at Lhohifushi island, eastern rim of North Malé Atoll.",
+   "src": "https://visitmaldives.com/en/places/surfing-in-maldives",
+   "note": "Lhohifushi is the island of Adaaran Select Hudhuranfushi."
+  },
+  {
+   "break": "Lohis",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "direction",
+   "fact": "Left-hander with two sections; one of North Malé's most consistent spots; for advanced surfers.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Lohis",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "nearest resort",
+   "fact": "Adaaran Select Hudhuranfushi has a surf school at the Lohis break, with 'the perfect left breaking down on one side of the island' and six other waves a short boat ride away; 30 minutes by speedboat from Velana airport.",
+   "src": "https://www.adaaran.com/blog/discover-the-ultimate-surfing-haven-at-adaaran-select-hudhuran-fushi/"
+  },
+  {
+   "break": "Lohis",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "direction",
+   "fact": "Adaaran describes Lohis as 'a perfect left-hand break'.",
+   "src": "https://www.adaaran.com/selecthudhuranfushi/experiences/surf/"
+  },
+  {
+   "break": "Pasta Point",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "direction",
+   "fact": "Left-hander for experienced surfers; Visit Maldives says it offers the most consistent waves in the Maldives.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Pasta Point",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "exclusive access",
+   "fact": "Cinnamon Dhonveli Maldives has exclusive access to Pasta Point and permits only a few people there at a time.",
+   "src": "https://blog.cinnamonhotels.com/surfing-at-pasta-point-in-the-maldives/"
+  },
+  {
+   "break": "Pasta Point",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "reef/sections",
+   "fact": "Reef break, typically 4–6 ft; three areas — take-off, the 'Macaroni Bowl' and the fast, shallow 'Lockjaws' end; less affected by wind than other spots; named after an Italian resort that once stood there.",
+   "src": "https://blog.cinnamonhotels.com/surfing-at-pasta-point-in-the-maldives/"
+  },
+  {
+   "break": "Pasta Point",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "season",
+   "fact": "Cinnamon says the best time to surf Pasta Point is May–August, when S–SW trade winds blow offshore.",
+   "src": "https://blog.cinnamonhotels.com/surfing-at-pasta-point-in-the-maldives/",
+   "conflict": "Visit Maldives gives best conditions nationally as March–May and September–end November (https://visitmaldives.com/en/places/surfing-in-maldives)."
+  },
+  {
+   "break": "Sultans",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "direction",
+   "fact": "Right-hander with easy take-off and a wrapping end section; good for beginners when the swell is small.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Sultans",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "location",
+   "fact": "Listed among North Malé's eastern-rim breaks.",
+   "src": "https://visitmaldives.com/en/places/surfing-in-maldives"
+  },
+  {
+   "break": "Sultans",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "nearest island",
+   "fact": "Visit Maldives names Sultans as accessible near Thulusdhoo.",
+   "src": "https://visitmaldives.com/en/experience/wave-crest-retreat-awaits-marchs-fourth-winner-of-the-worlds-biggest-giveaway"
+  },
+  {
+   "break": "Sultans",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "nearest island",
+   "fact": "A Himmafushi guesthouse profiled by Visit Maldives says it sits close to Sultans, which it calls consistent right-hand breaks.",
+   "src": "https://visitmaldives.com/en/experience/moro-himmafushi-awaits-novembers-first-winner-of-the-worlds-biggest-giveaway"
+  },
+  {
+   "break": "Honky's",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "direction",
+   "fact": "Left-hander with mellow take-off, best at low tide; beginners can enjoy it.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Honky's",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "location",
+   "fact": "Listed among North Malé's eastern-rim breaks; a Himmafushi guesthouse calls it Sultans' 'playful left-hander neighbour'.",
+   "src": "https://visitmaldives.com/en/experience/moro-himmafushi-awaits-novembers-first-winner-of-the-worlds-biggest-giveaway"
+  },
+  {
+   "break": "Jailbreaks",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "location",
+   "fact": "Right opposite the public jail on Himmafushi; also known as Prison Point.",
+   "src": "https://visitmaldives.com/en/experience/surfs-up-five-of-the-best-breaks-in-the-maldives"
+  },
+  {
+   "break": "Jailbreaks",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "direction",
+   "fact": "Right-hander; Visit Maldives calls it the fastest wave in the Maldives, with three distinct sections, for advanced surfers.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Jailbreaks",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "nearest island",
+   "fact": "A short paddle from Himmafushi (per a Himmafushi guesthouse profiled by Visit Maldives).",
+   "src": "https://visitmaldives.com/en/experience/moro-himmafushi-awaits-novembers-first-winner-of-the-worlds-biggest-giveaway"
+  },
+  {
+   "break": "Ninjas",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "direction",
+   "fact": "Slow, mellow right-hander, smaller swell than other spots; Visit Maldives' top pick for beginners.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Ninjas",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "location",
+   "fact": "Listed among North Malé's eastern-rim breaks.",
+   "src": "https://visitmaldives.com/en/places/surfing-in-maldives"
+  },
+  {
+   "break": "Ninjas",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "nearest island",
+   "fact": "Named by Visit Maldives among surf spots near Thulusdhoo.",
+   "src": "https://visitmaldives.com/en/news/thulusdhoo-has-welcomed-back-its-first-guests-after-the-reopening"
+  },
+  {
+   "break": "Malé Point (Raalhugandu)",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "location",
+   "fact": "Varunulaa Raalhugandu area in Malé is a surf hotspot with a viewing platform for watching surfers.",
+   "src": "https://visitmaldives.com/en/experience/how-to-turn-your-business-trip-into-a-bleisure-dream-in-the-maldives"
+  },
+  {
+   "break": "Malé Point (Raalhugandu)",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "location",
+   "fact": "'Malé Island Point' is listed among North Malé's eastern-rim surf locations.",
+   "src": "https://visitmaldives.com/en/places/surfing-in-maldives"
+  },
+  {
+   "break": "LUX* Break",
+   "atoll": "North Malé (Kaafu)",
+   "topic": "location",
+   "fact": "LUX* North Malé Atoll's seasonal summer wave, five minutes by jet ski from the resort; gentle swells of 1–2 m, suited to beginners.",
+   "src": "https://visitmaldives.com/en/experience/surfs-up-five-of-the-best-breaks-in-the-maldives"
+  },
+  {
+   "break": "Twin Peaks",
+   "atoll": "South Malé (Kaafu)",
+   "topic": "direction",
+   "fact": "Breaks in two directions; one of South Malé's best waves, picks up more swell than other breaks.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Natives",
+   "atoll": "South Malé (Kaafu)",
+   "topic": "direction",
+   "fact": "Fast, hollow right-hander on the eastern reef of South Malé Atoll with many barrelled sections; waves up to about 5 ft; for experienced surfers.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Riptides",
+   "atoll": "South Malé (Kaafu)",
+   "topic": "direction",
+   "fact": "Speedy right-hander; intermediate to experienced due to strong currents.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Riptides",
+   "atoll": "South Malé (Kaafu)",
+   "topic": "nearest resort",
+   "fact": "Named as a 'fun right' reached by dhoni trips from Holiday Inn Resort Kandooma Maldives (South Malé).",
+   "src": "https://visitmaldives.com/en/news/learn-from-the-greatest-surfers-of-all-time-at-kandooma"
+  },
+  {
+   "break": "Quarters",
+   "atoll": "South Malé (Kaafu)",
+   "topic": "direction",
+   "fact": "A 'fun right' reached by dhoni trips from Holiday Inn Resort Kandooma Maldives.",
+   "src": "https://visitmaldives.com/en/news/learn-from-the-greatest-surfers-of-all-time-at-kandooma"
+  },
+  {
+   "break": "Tucky Joes",
+   "atoll": "South Malé (Kaafu)",
+   "topic": "direction",
+   "fact": "A left reached by dhoni trips from Holiday Inn Resort Kandooma Maldives.",
+   "src": "https://visitmaldives.com/en/news/learn-from-the-greatest-surfers-of-all-time-at-kandooma"
+  },
+  {
+   "break": "Kandooma Right",
+   "atoll": "South Malé (Kaafu)",
+   "topic": "direction",
+   "fact": "Right-hand point break in front of Holiday Inn Resort Kandooma Maldives, which calls it 'private' and 'world-class'; surf partner The Perfect Wave.",
+   "src": "https://visitmaldives.com/en/news/learn-from-the-greatest-surfers-of-all-time-at-kandooma"
+  },
+  {
+   "break": "Kandooma Right",
+   "atoll": "South Malé (Kaafu)",
+   "topic": "nearest resort",
+   "fact": "Holiday Inn Resort Kandooma Maldives (South Malé Atoll); its Beach Houses have front-row seats to Kandooma Right.",
+   "src": "https://visitmaldives.com/en/news/holiday-inn-resort-kandooma-maldives-wins-best-surf-resort-award-2024"
+  },
+  {
+   "break": "Gurus",
+   "atoll": "South Maldives (VM grouping)",
+   "topic": "direction",
+   "fact": "Fast left-hander with a wall for aerials; for advanced surfers.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Antiques",
+   "atoll": "Huvadhoo (Gaafu Alifu/Gaafu Dhaalu)",
+   "topic": "direction",
+   "fact": "Smaller, friendlier right-hander, perfect for beginners.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Antiques",
+   "atoll": "Huvadhoo (Gaafu Alifu/Gaafu Dhaalu)",
+   "topic": "location",
+   "fact": "Listed among Huvadhoo Atoll's well-known surf points.",
+   "src": "https://visitmaldives.com/en/places/surfing-in-maldives"
+  },
+  {
+   "break": "Two Ways",
+   "atoll": "Huvadhoo (Gaafu Alifu/Gaafu Dhaalu)",
+   "topic": "direction",
+   "fact": "Both right- and left-hand waves peeling slowly in deep water; beginner to intermediate.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Two Ways",
+   "atoll": "Huvadhoo (Gaafu Alifu/Gaafu Dhaalu)",
+   "topic": "nearest resort",
+   "fact": "Within boat reach of Ayada Maldives (Gaafu Dhaalu).",
+   "src": "https://www.ayadamaldives.com/new-blog/2026/9/11/riding-the-perfect-waves-of-the-southern-maldives-surfing-at-ayada-maldives"
+  },
+  {
+   "break": "Beacons",
+   "atoll": "Huvadhoo (Gaafu Alifu/Gaafu Dhaalu)",
+   "topic": "location",
+   "fact": "Listed by Visit Maldives as a well-known surf point in Huvadhoo Atoll, most of whose waves are on the southern rim.",
+   "src": "https://visitmaldives.com/en/places/surfing-in-maldives"
+  },
+  {
+   "break": "Tiger Stripes",
+   "atoll": "Huvadhoo (Gaafu Alifu/Gaafu Dhaalu)",
+   "topic": "location",
+   "fact": "Listed by Visit Maldives as a well-known surf point in Huvadhoo Atoll, most of whose waves are on the southern rim.",
+   "src": "https://visitmaldives.com/en/places/surfing-in-maldives"
+  },
+  {
+   "break": "Castaways",
+   "atoll": "Huvadhoo (Gaafu Alifu/Gaafu Dhaalu)",
+   "topic": "location",
+   "fact": "Listed by Visit Maldives as a well-known surf point in Huvadhoo Atoll, most of whose waves are on the southern rim.",
+   "src": "https://visitmaldives.com/en/places/surfing-in-maldives"
+  },
+  {
+   "break": "Blue Bowls",
+   "atoll": "Huvadhoo (Gaafu Alifu/Gaafu Dhaalu)",
+   "topic": "location",
+   "fact": "Listed by Visit Maldives as a well-known surf point in Huvadhoo Atoll, most of whose waves are on the southern rim.",
+   "src": "https://visitmaldives.com/en/places/surfing-in-maldives"
+  },
+  {
+   "break": "Airports",
+   "atoll": "Huvadhoo (Gaafu Alifu/Gaafu Dhaalu)",
+   "topic": "location",
+   "fact": "Listed by Visit Maldives as a well-known surf point in Huvadhoo Atoll, most of whose waves are on the southern rim.",
+   "src": "https://visitmaldives.com/en/places/surfing-in-maldives"
+  },
+  {
+   "break": "Love Charms",
+   "atoll": "Huvadhoo (Gaafu Alifu/Gaafu Dhaalu)",
+   "topic": "location",
+   "fact": "Listed by Visit Maldives as a well-known surf point in Huvadhoo Atoll, most of whose waves are on the southern rim.",
+   "src": "https://visitmaldives.com/en/places/surfing-in-maldives"
+  },
+  {
+   "break": "Love Charms",
+   "atoll": "Huvadhoo (Gaafu Alifu/Gaafu Dhaalu)",
+   "topic": "nearest resort",
+   "fact": "Named by Ayada Maldives (Gaafu Dhaalu) among breaks within reach of the resort by boat.",
+   "src": "https://www.ayadamaldives.com/new-blog/2026/9/11/riding-the-perfect-waves-of-the-southern-maldives-surfing-at-ayada-maldives"
+  },
+  {
+   "break": "Tiger Stripes",
+   "atoll": "Huvadhoo (Gaafu Alifu/Gaafu Dhaalu)",
+   "topic": "nearest resort",
+   "fact": "Named by Ayada Maldives (Gaafu Dhaalu) among breaks within reach of the resort by boat.",
+   "src": "https://www.ayadamaldives.com/new-blog/2026/9/11/riding-the-perfect-waves-of-the-southern-maldives-surfing-at-ayada-maldives"
+  },
+  {
+   "break": "Blue Bowls",
+   "atoll": "Huvadhoo (Gaafu Alifu/Gaafu Dhaalu)",
+   "topic": "nearest resort",
+   "fact": "Named by Ayada Maldives (Gaafu Dhaalu) among breaks within reach of the resort by boat.",
+   "src": "https://www.ayadamaldives.com/new-blog/2026/9/11/riding-the-perfect-waves-of-the-southern-maldives-surfing-at-ayada-maldives"
+  },
+  {
+   "break": "Five Islands (Gani Point)",
+   "atoll": "Huvadhoo (Gaafu Alifu/Gaafu Dhaalu)",
+   "topic": "nearest resort",
+   "fact": "Named by Ayada Maldives (Gaafu Dhaalu) among breaks within reach of the resort by boat.",
+   "src": "https://www.ayadamaldives.com/new-blog/2026/9/11/riding-the-perfect-waves-of-the-southern-maldives-surfing-at-ayada-maldives"
+  },
+  {
+   "break": "Five Islands (Gani Point)",
+   "atoll": "Huvadhoo (Gaafu Alifu/Gaafu Dhaalu)",
+   "topic": "location",
+   "fact": "Listed by Visit Maldives ('Five Islands') among Huvadhoo Atoll's well-known surf points.",
+   "src": "https://visitmaldives.com/en/places/surfing-in-maldives"
+  },
+  {
+   "break": "Five Islands (Gani Point)",
+   "atoll": "Huvadhoo (Gaafu Alifu/Gaafu Dhaalu)",
+   "topic": "direction",
+   "fact": "Right-hander protected from S–SW winds; hollow, breaks hard on a shallow inside reef, best mid–high tide; handles the biggest swells at all tides.",
+   "src": "https://visitmaldives.com/en/experience/surfs-up-five-of-the-best-breaks-in-the-maldives"
+  },
+  {
+   "break": "Yin Yang",
+   "atoll": "Laamu",
+   "topic": "direction",
+   "fact": "Right-hander; Laamu's most consistent wave with thick barrels; works best in strong SE swell; for advanced surfers (VM spells it 'Ying Yang' in one article).",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Yin Yang",
+   "atoll": "Laamu",
+   "topic": "nearest resort",
+   "fact": "Breaks off Six Senses Laamu.",
+   "src": "https://visitmaldives.com/en/experience/surfs-up-five-of-the-best-breaks-in-the-maldives"
+  },
+  {
+   "break": "Yin Yang",
+   "atoll": "Laamu",
+   "topic": "nearest resort",
+   "fact": "Visit Maldives' Six Senses Laamu page calls Yin Yang a world-class surf break near the resort.",
+   "src": "https://visitmaldives.com/en/resorts/six-senses-laamu"
+  },
+  {
+   "break": "Outside Mikado",
+   "atoll": "Thaa",
+   "topic": "direction",
+   "fact": "Most consistent break in Thaa Atoll: fast, hollow right-hander, one of the most powerful waves in the Maldives; advanced.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Inside Mikado",
+   "atoll": "Central Maldives",
+   "topic": "direction",
+   "fact": "Right-hander, inconsistent at low tide; beginner–intermediate.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Muli Inside",
+   "atoll": "Central Maldives",
+   "topic": "direction",
+   "fact": "Fast right-hander with long hollow walls over a shallow reef; needs bigger swell; intermediate.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Muli Inside",
+   "atoll": "Central Maldives",
+   "topic": "alias",
+   "fact": "Also known as 'F1' (surfer Kyllian Guerin quoted by Visit Maldives), described as wild with few surfers.",
+   "src": "https://visitmaldives.com/en/experience/making-waves-in-the-sunny-side"
+  },
+  {
+   "break": "Muli Outside",
+   "atoll": "Central Maldives",
+   "topic": "direction",
+   "fact": "Right-hander with more swell and long walls; intermediate.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Mulhaku",
+   "atoll": "Central Maldives",
+   "topic": "direction",
+   "fact": "Two-way wave, the right holding bigger swell; good for novices.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Veivah",
+   "atoll": "Central Maldives",
+   "topic": "direction",
+   "fact": "Left-hand point break; easy take-off, long wall; popular with beginners.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Refugee's Right",
+   "atoll": "Central Maldives",
+   "topic": "direction",
+   "fact": "Right-hander over an extremely shallow, uneven reef; advanced.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  },
+  {
+   "break": "Refugee's Left",
+   "atoll": "Central Maldives",
+   "topic": "direction",
+   "fact": "Heavy left-hander that often closes out; advanced.",
+   "src": "https://visitmaldives.com/en/experience/surfers-haven-your-dream-spots-for-all-surfing-abilities"
+  }
+ ],
+ "general": [
+  {
+   "topic": "surf season",
+   "fact": "Surf season runs from mid-February to November; best conditions March–May and September to end of November; average water temperature around 28°C.",
+   "src": "https://visitmaldives.com/en/places/surfing-in-maldives",
+   "conflict": "Cinnamon (Pasta Point) says May–August is best there (https://blog.cinnamonhotels.com/surfing-at-pasta-point-in-the-maldives/); Ayada (Huvadhoo) splits the year into four windows, calling mid-Nov to mid-Feb the low season, when the southern atolls get the best surf (https://www.ayadamaldives.com/surf)."
+  },
+  {
+   "topic": "surf season (southern atolls)",
+   "fact": "Ayada Maldives (Huvadhoo): Feb–mid-June clean head-high days, higher-intermediate/advanced; mid-June–August bigger swells, strong winds, rain; September–mid-November cleaner again; mid-November–mid-February low season, chest-high waves, good for beginners–intermediates.",
+   "src": "https://www.ayadamaldives.com/new-blog/2026/9/11/riding-the-perfect-waves-of-the-southern-maldives-surfing-at-ayada-maldives",
+   "note": "Ayada's /surf page says 'mid February' where the blog says 'February'."
+  },
+  {
+   "topic": "surf geography",
+   "fact": "North Malé was the first atoll discovered for its waves and is the most accessible thanks to resorts and the nearby airport; Huvadhoo has 'the coolest waves', mostly on its southern rim.",
+   "src": "https://visitmaldives.com/en/places/surfing-in-maldives"
+  },
+  {
+   "topic": "surf governing body",
+   "fact": "The Maldives Surfing Association (MSA), founded around 2000, is the national governing body for surfing; it co-organised the Asian Surfing Championship 2023.",
+   "src": "https://visitmaldives.com/en/experience/maldives-surfing-association-advocates-for-a-sustainable-unified-maldives-surfing-community"
+  },
+  {
+   "topic": "surf etiquette",
+   "fact": "MSA guidance: don't crowd surf spots; each wave should be ridden by only one person.",
+   "src": "https://visitmaldives.com/en/experience/maldives-surfing-association-advocates-for-a-sustainable-unified-maldives-surfing-community"
+  },
+  {
+   "topic": "surf boards on flights",
+   "fact": "Ayada notes boards over 7 ft are not allowed on domestic flights, and Maldivian charges extra for surfboards.",
+   "src": "https://www.ayadamaldives.com/surf"
+  },
+  {
+   "topic": "ferries",
+   "fact": "Most speedboats to local islands leave from the jetty near Republic Square in Malé; MTCC runs public ferries (schedule on MTCC), which don't serve every island; atoll ferry trips usually cost under $10.",
+   "src": "https://visitmaldives.com/en/experience/pick-a-direction-in-maldives-and-lets-go",
+   "note": "MTCC timetables (mtcc.mv) could not be retrieved (Cloudflare block), so no ferry times recorded."
+  },
+  {
+   "topic": "ferries",
+   "fact": "Scheduled ferries operate from Malé to many of the atolls; speedboats serve resorts near the airport, seaplanes or domestic flights the rest.",
+   "src": "https://visitmaldives.com/en/maldives/travel-information"
+  },
+  {
+   "topic": "bikini beaches",
+   "fact": "Most local islands have a designated 'bikini beach' where tourists can wear swimwear; modest clothing is expected elsewhere in public.",
+   "src": "https://visitmaldives.com/en/experience/pick-a-direction-in-maldives-and-lets-go"
+  },
+  {
+   "topic": "bikini beaches",
+   "fact": "Bikinis and bathing suits are allowed at resorts but not on local islands unless there is a designated 'Bikini Beach'; keep public displays of affection to a minimum.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers"
+  },
+  {
+   "topic": "alcohol",
+   "fact": "Individuals may not import alcohol; alcohol is available at all resorts.",
+   "src": "https://visitmaldives.com/en/maldives/travel-information"
+  },
+  {
+   "topic": "alcohol",
+   "fact": "Alcohol and pork are served at resorts and liveaboards and prohibited on local islands.",
+   "src": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+   "conflict": "The 'Guest House Culture' article says they are 'not forbidden for tourists' but 'usually frowned upon' on islands (https://visitmaldives.com/en/experience/the-guest-house-culture-in-maldives)."
+  },
+  {
+   "topic": "booking",
+   "fact": "Book a guesthouse before arriving on a local island, since on-arrival accommodation may not be available; homestay tourism has recently been introduced.",
+   "src": "https://visitmaldives.com/en/experience/pick-a-direction-in-maldives-and-lets-go"
+  },
+  {
+   "topic": "climate",
+   "fact": "Average high is 31.5°C, average low 26.4°C; the Southwest monsoon (May–October) brings rain, the Northeast monsoon (November–April) is generally sunny.",
+   "src": "https://visitmaldives.com/en/maldives/travel-information"
+  },
+  {
+   "topic": "geography",
+   "fact": "1,192 islands across 26 atolls; about 200 are inhabited.",
+   "src": "https://visitmaldives.com/en/maldives/geography"
+  },
+  {
+   "topic": "whale sharks",
+   "fact": "South Ari Marine Protected Area, established in 2009, is a year-round whale shark aggregation site; most sightings are August–November; code of conduct: don't touch, keep 3–4 m away, don't block their path or swim above them.",
+   "src": "https://atolls.visitmaldives.com/islands/ari-atoll/nature-culture/"
+  },
+  {
+   "topic": "whale sharks",
+   "fact": "SAMPA has the highest whale-shark re-sighting rate of any hotspot in the world.",
+   "src": "https://visitmaldives.com/en/places/whale-sharks-south-ari-atoll"
+  },
+  {
+   "topic": "whale sharks",
+   "fact": "Whale shark fishing was banned in the Maldives in June 1995.",
+   "src": "https://visitmaldives.com/en/experience/fantastic-gentle-giants-and-where-to-find-them"
+  },
+  {
+   "topic": "shop hours",
+   "fact": "Shops are generally open 8:30am–10pm and close for 15–20 minutes at prayer times; on Fridays most places close for prayers between 11am and 2pm.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  },
+  {
+   "topic": "currency",
+   "fact": "The fixed exchange rate quoted by VMC is USD 1 = MVR 15.42; USD is widely accepted.",
+   "src": "https://jp.mdvmission.gov.mv/images/Visit-Maldives/destination-guide-2025-english.pdf"
+  }
+ ]
+}

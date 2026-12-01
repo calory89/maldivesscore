@@ -1,0 +1,76 @@
+{
+ "_meta": {
+  "checked": "2026-12-01",
+  "note": "Dated changes taken only from official resort / operator pages in facts.json. No date = the official page gives none."
+ },
+ "conrad-maldives-rangali": [
+  {
+   "date": "2026-12-15",
+   "title": "Villa under renovation",
+   "text": "The Muraka (the undersea residence) is under renovation; the resort says it will be available again from 15 December 2026.",
+   "src": "https://www.conradmaldives.com/villa/the-muraka/"
+  },
+  {
+   "date": "2022",
+   "title": "Relaunch",
+   "text": "Relaunched in 2022 after a renovation (opened 1992, rebranded Conrad in 2007).",
+   "src": "https://www.conradmaldives.com/our-story/"
+  }
+ ],
+ "constance-halaveli": [
+  {
+   "date": null,
+   "title": "Renovation",
+   "text": "A recent renovation redesigned the overwater fusion restaurant, added a beach hut for lunch and sunsets, and introduced Royal Villas (named in the renovation release).",
+   "src": "https://www.constancehotels.com/en/news/constance-halaveli-maldives-unveils-a-renewed-island-experience/"
+  }
+ ],
+ "w-maldives": [
+  {
+   "date": "2025",
+   "title": "Reopened after full renovation",
+   "text": "Reopened in 2025 with 77 'reimagined' villas, per Marriott News.",
+   "src": "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/rooms/overview/"
+  }
+ ],
+ "jumeirah-olhahali": [
+  {
+   "date": "2026",
+   "title": "Refurbishment under way",
+   "text": "A full refurbishment was under way per the resort's 17 September 2026 release; breakfast has moved to other venues and the spa operates temporarily from a two-bedroom residence.",
+   "src": "https://mediahub.jumeirah.com/jumeiraholhahaliisland/?lang=eng"
+  }
+ ],
+ "kuramathi": [
+  {
+   "date": null,
+   "title": "Rebrand",
+   "text": "Now trades as Niva Kuramathi Maldives (NIVA brand, Versa Hospitality); kuramathi.com redirects to nivakuramathi.com.",
+   "src": "https://www.nivakuramathi.com/rooms-villas/"
+  }
+ ],
+ "mirihi-island": [
+  {
+   "date": null,
+   "title": "Rebrand",
+   "text": "Now trades as V Villas Maldives at Mirihi – MGallery Collection (Accor).",
+   "src": "https://mgallery.accor.com/en/hotels/C4Z3/rooms.html"
+  }
+ ],
+ "coco-bodu-hithi": [
+  {
+   "date": "2026-08-01",
+   "title": "Restaurant closed for maintenance",
+   "text": "The resort's FAQ says one restaurant has been closed for urgent maintenance since 1 August 2026, with its menu served at Stars meanwhile.",
+   "src": "https://www.cococollection.com/bodu-hithi/wine-dine"
+  }
+ ],
+ "four-seasons-kuda-huraa": [
+  {
+   "date": "2006",
+   "title": "Reopened",
+   "text": "Opened 1998, reopened 2006.",
+   "src": "https://press.fourseasons.com/maldiveskh/hotel-facts/"
+  }
+ ]
+}

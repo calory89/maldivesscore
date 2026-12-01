@@ -259,7 +259,7 @@ def build_all(B):
 
         # 10 reviews
         body = (f'<div class="panel"><h2>MaldivesScore: {r["score"]}/100</h2>{B.bars(r, True)}<p>Rank <b>#{r["rank"]}</b> of {len(RESORTS)}. <a href="/methodology/">How we score</a>.</p></div>'
-                + B.guest_panel(r).replace(' id="guests"', "")
+                + B.guest_panel(r).replace(' id="guests"', "") + __import__("reviewthemes").panel(r, B.bkd(r))
                 + (f'<div class="panel"><h2>trivago guest rating</h2><p><b>{TV[r["slug"]]["score"]}/10</b> from {TV[r["slug"]]["reviews"]:,} reviews aggregated by trivago.</p></div>' if TV.get(r["slug"]) and not B.bkd(r) else "")
                 + f'<div class="panel"><h2>Pros & cons</h2><div class="pc"><div><h3>👍 Pros</h3>{ul(d.get("pros") or [r["best"]])}</div><div><h3>👎 Cons</h3>{ul(d.get("cons") or [r["notfor"]])}</div></div></div>')
         urls.append(shell(r, "reviews", f"{r['name']} Review Scores: Our Rating vs Guest Reviews", f"Our {r['score']}/100 score broken down, guest review scores and the pros and cons of {r['name']}.", f"{n}: scores &amp; reviews", body))

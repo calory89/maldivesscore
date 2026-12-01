@@ -181,8 +181,9 @@ def head(title, desc, path, extra="", og=None, robots="index,follow,max-image-pr
 <nav id="mainnav"><a href="/#resorts">Rankings</a><a href="/best/">Best for…</a><a href="/atolls/">Atolls</a><a href="/compare/">Compare</a><a href="/when-to-go/">When to go</a><a href="/blog/">Guides</a><a href="/expert/">Expert</a><a href="/methodology/">How we score</a></nav>
 <a class="nsrch" href="/search/" data-search aria-label="Search MaldivesScore (Ctrl+K)" title="Search — press / or Ctrl+K"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Search</span></a><a class="navsl" href="/shortlist/" aria-label="Your shortlist">♥<span data-slc></span></a><a class="btn btn-primary" href="/#quiz" data-quiz>Find my resort</a><a class="mquiz" href="/#quiz" data-quiz aria-label="Find my resort quiz">✨<span> Quiz</span></a><button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mainnav">☰</button></div></header><main id="main" tabindex="-1">'''
 
+BNAV = '<nav class="bnav" aria-label="Quick links"><a href="/search/" data-search><span aria-hidden="true">🔍</span>Search</a><a href="/expert/"><span aria-hidden="true">🏝️</span>Expert</a><a href="/shortlist/"><span aria-hidden="true">♥</span>Shortlist <i data-slc></i></a><a href="/data/price-seasonality/"><span aria-hidden="true">💲</span>Prices</a></nav>'  # Batch 26: ROADMAP 73
 def foot():
-    return f'''</main><footer><div class="wrap"><div class="cols"><div><a class="logo" href="/" style="color:#fff;opacity:1"><span class="dot"><i style="background:var(--navy);color:#fff">92</i></span><span>Maldives<b>Score</b></span></a><p style="max-width:340px;opacity:.75">The independent, data-driven ranking of Maldives resorts. One score. No fluff. Pick the right island in minutes.</p>
+    return BNAV + f'''</main><footer><div class="wrap"><div class="cols"><div><a class="logo" href="/" style="color:#fff;opacity:1"><span class="dot"><i style="background:var(--navy);color:#fff">92</i></span><span>Maldives<b>Score</b></span></a><p style="max-width:340px;opacity:.75">The independent, data-driven ranking of Maldives resorts. One score. No fluff. Pick the right island in minutes.</p>
 <p class="follow"><a href="/blog/feed.xml">📰 RSS feed of new guides</a><a href="/updates/">🛠 Public update log</a><a href="/updates/feed.xml">🔔 Updates feed</a><a href="/accessibility/">♿ Accessibility</a></p></div>
 <div><h2 class="fh">Rankings</h2><a href="/#resorts">All resorts</a><a href="/best/honeymoon/">Honeymoon</a><a href="/best/families/">Families</a><a href="/best/snorkelling/">Snorkelling</a><a href="/best/diving/">Diving & marine life</a><a href="/best/overwater/">Overwater villas</a><a href="/best/value/">Best value</a><a href="/best/">All rankings →</a></div>
 <div><h2 class="fh">Plan</h2><a href="/expert/">🏝️ Ask the Maldives Expert (free)</a><a href="/when-to-go/">Month-by-month planner</a><a href="/atolls/">Atoll map</a><a href="/vs/">Resort vs resort</a><a href="/blog/seaplane-vs-speedboat/">Seaplane vs speedboat</a><a href="/blog/maldives-on-a-budget/">Maldives on a budget</a><a href="/compare/">Compare resorts</a><a href="/data/">📊 Open data (CSV)</a></div>
@@ -201,7 +202,7 @@ def atoll_data(a):
     rs = sorted([r for r in RESORTS if r["atoll"] == a], key=lambda r: (-r["s"]["reef"], r["mins"]))
     if not rs: return ""
     import guides25 as _G25  # Batch 25: administrative atoll facts (census 2022)
-    _off = _G25.atoll_panel(a)
+    _off = _G25.atoll_panel(a) + __import__("guides26").atoll_panel(a)  # Batch 26: local islands + surf breaks
     rows = "".join(f'<tr><th scope="row"><a href="/resorts/{r["slug"]}/">{E(r["name"])}</a></th><td>{E(r["transfer"])}, ~{r["mins"]} min</td><td>{r["s"]["reef"]}/10</td></tr>' for r in rs)
     return f'<div class="panel" id="adata"><h2>📊 {E(a)} resorts: transfer and house reef</h2><table class="cmptable"><thead><tr><th scope="col">Resort</th><th scope="col">From Malé</th><th scope="col">Reef score</th></tr></thead><tbody>{rows}</tbody></table><p class="muted">All {len(RESORTS)} resorts: <a href="/data/transfer-times/">transfer-time table</a> · <a href="/data/house-reef-ranking/">house reef ranking</a> (free CSV).</p></div>' + _off
 def _vsprice(a, b):  # Batch 21: same-day Booking.com price snapshot for both resorts
@@ -226,19 +227,31 @@ def month_data(i):
         else: _snap = ""
     else: _snap = ""
     import guides25 as _G25  # Batch 25: WMO climate normals + sea temperature for this month
-    return _G25.month_panel(i) + _snap + _month_data0(i, m)
+    return _G25.month_panel(i) + _snap + __import__("guides26").month_panel(i) + _month_data0(i, m)
 def _month_data0(i, m):
     return f'<div class="wrap"><div class="panel" style="margin:0 0 28px"><h2>Plan {E(m)} with our data</h2><p>Seaplanes fly in daylight only, so check your landing time against the <a href="/data/transfer-times/">transfer-time table</a>; for snorkelling, start with the <a href="/data/house-reef-ranking/">house reef ranking</a>; read the <a href="/blog/maldives-seaplane-guide/">seaplane rules</a>, the <a href="/blog/maldives-airport-guide/">Velana airport guide</a> and the <a href="/blog/maldives-packing-list/">packing list</a>. Travelling alone? See <a href="/blog/maldives-for-solo-travellers/">the Maldives for solo travellers</a>. What you will see underwater: the <a href="/blog/maldives-marine-life-calendar/">marine-life calendar</a>; local customs and Ramadan dates: <a href="/blog/maldives-etiquette-ramadan/">etiquette guide</a>. Or ask the <a href="/expert/?q={_q("Is " + m + " a good month to go?")}">Maldives Expert about {E(m)}</a>.</p></div></div>'
 GUIDE_DATA = {"best-time-to-visit-maldives": "price-seasonality", "maldives-on-a-budget": "price-seasonality", "maldives-meal-plans-explained": "price-seasonality", "seaplane-vs-speedboat": "transfer-times", "maldives-resorts-near-male-airport": "transfer-times", "best-house-reefs-maldives": "house-reef-ranking", "scuba-diving-maldives-guide": "house-reef-ranking", "how-to-choose-a-maldives-resort": "transfer-times", "maldives-villa-types-explained": None, "maldives-overwater-villa-guide": None, "maldives-seaplane-guide": "transfer-times", "maldives-trip-cost": "price-seasonality", "maldives-with-a-baby-or-toddler": "transfer-times"}
+DEEPER = {  # Batch 26: older overview guides point to the new deep guides
+    "maldives-local-islands-guesthouses": [("maldives-local-islands-island-by-island", "16 local islands, island by island"), ("maldives-budget-guesthouses-cheapest-resorts", "real guesthouse prices on 6 islands")],
+    "surfing-maldives-guide": [("maldives-surf-breaks-by-break", "35 surf breaks, break by break")],
+    "maldives-on-a-budget": [("maldives-budget-guesthouses-cheapest-resorts", "dated guesthouse and cheapest-resort prices")],
+    "maldives-trip-cost": [("maldives-budget-guesthouses-cheapest-resorts", "guesthouse prices vs the cheapest resorts")],
+    "maldives-for-solo-travellers": [("maldives-local-islands-island-by-island", "local islands, island by island")],
+    "manta-rays-whale-sharks-maldives": [("maldives-local-islands-island-by-island", "Dhigurah, Dhangethi and Fenfushi: the whale-shark islands")],
+}
+def deeper(p):
+    L = DEEPER.get(p["slug"])
+    if not L: return ""
+    return '<div class="wrap"><div class="panel" style="margin:0 0 28px"><h2>🔎 Go deeper</h2><ul class="ticks">' + "".join(f'<li><a href="/blog/{s}/">{E(t)} →</a></li>' for s, t in L) + '</ul></div></div>'
 def guide_data(p):
-    if p["slug"] not in GUIDE_DATA: return ""
+    if p["slug"] not in GUIDE_DATA: return deeper(p)
     k = GUIDE_DATA[p["slug"]]
     if k is None:
         import factpages as _FP
         ls = [r for r in RESORTS if _FP.get(r["slug"]).get("villas")]
         return '<div class="wrap"><div class="panel" style="margin:0 0 28px"><h2>Villa sizes from official sources</h2><p>Every villa category with its size, pool and occupancy: ' + " · ".join(f'<a href="/resorts/{r["slug"]}/villas/">{E(r["name"])}</a>' for r in ls) + '.</p></div></div>'
     lab = {"transfer-times": "Maldives resort transfer-time table", "house-reef-ranking": "Maldives house reef ranking", "price-seasonality": "Maldives resort prices by season"}[k]
-    return f'<div class="wrap"><div class="panel" style="margin:0 0 28px"><h2>📊 Open data: {lab}</h2><p>All {len(RESORTS)} resorts in one table, free to download and cite (CSV, CC BY 4.0): <a href="/data/{k}/">{lab} →</a></p></div></div>'
+    return f'<div class="wrap"><div class="panel" style="margin:0 0 28px"><h2>📊 Open data: {lab}</h2><p>All {len(RESORTS)} resorts in one table, free to download and cite (CSV, CC BY 4.0): <a href="/data/{k}/">{lab} →</a></p></div></div>' + deeper(p)
 import underwater as UWG
 UNDER = {r["slug"] for r, _ in UWG.undersea_restaurants(RESORTS)} | {"huvafen-fushi", "kudadoo-private-island"}  # Batch 15
 # ===== Batch 16: the ocean series — diving, snorkelling, surf, local islands, mantas & whale sharks =====
@@ -394,6 +407,7 @@ def home_faq():
      ("When can I see mantas and whale sharks?", 'Mantas are seen all year but move with the monsoon: west sides of the atolls December–April, east sides May–November, when Hanifaru Bay in Baa hosts mass feeding (snorkelling only). Whale sharks stay in South Ari all year, most numerous August–November. See the <a href="/blog/maldives-marine-life-calendar/">marine-life calendar</a>.'),
      ("When is the best time to visit the Maldives?", 'December to April is the dry season; May to November is wetter but cheaper, with manta season in Baa. See the <a href="/when-to-go/">month-by-month planner</a> and the official <a href="/blog/maldives-weather-by-month/">temperature, rain and sea-temperature normals by month</a>.'),
      ("Maldives or Seychelles, Mauritius, Bora Bora or Bali?", 'The Maldives is the pick for one-island resorts, overwater villas and reefs; the Seychelles and Mauritius suit island-hopping and road trips, Bora Bora is the long-haul overwater classic and Bali is about culture and food. Islands, entry rules, taxes and seasons side by side: <a href="/blog/maldives-vs-seychelles-mauritius-bora-bora-bali/">Maldives vs the rest</a>.'),
+     ("Can I stay on a local island instead of a resort?", 'Yes. Guesthouses on inhabited islands such as Maafushi, Thulusdhoo, Ukulhas and Dhigurah cost far less than resorts, but alcohol is not sold and modest dress is expected away from the bikini beach. Sixteen islands compared, with dated prices: <a href="/blog/maldives-local-islands-island-by-island/">local islands, island by island</a> and <a href="/blog/maldives-budget-guesthouses-cheapest-resorts/">guesthouse prices</a>.'),
      ("Are the Maldives reefs still healthy?", 'Reefs bleached in 1998, 2016 and 2024; damage in 2024 varied a lot by atoll and reefs have recovered before. Read our sourced <a href="/blog/maldives-climate-change-reef-health/">climate change and reef health guide</a>.'),
      ("Which Maldives resorts do guests rate highest?", f'See our <a href="/best/guest-favourites/">guest favourites ranking</a>: Booking.com guest scores for the resorts we cover, with at least 30 reviews each. Right now the top one is <a href="/resorts/{best_lists()["guest-favourites"][0]["slug"]}/">{E(best_lists()["guest-favourites"][0]["name"])}</a> ({bkline_txt(best_lists()["guest-favourites"][0])}).'),
      ("Why is your score different from the Booking.com score?", 'Booking.com guest scores show how happy past guests were. The MaldivesScore compares resorts on seven fixed criteria — villas, house reef, dining, gym, service, value and families. We show both, side by side, and explain the gap on our <a href="/methodology/#guest-vs-ours">methodology page</a>.'),
@@ -686,7 +700,7 @@ def best_page(b):
     rel = [x for x in BESTS if x is not b]
     others = '<h2 class="h2" style="margin-top:50px">Other rankings</h2><div class="bmore">' + "".join(f'<a href="/best/{x["slug"]}/"><span>{x["emoji"]}</span><b>{E(x["title"])}</b><small>#1 {E(best_top(x)["name"])}</small></a>' for x in rel) + '</div>'
     if gp: others = f'<a class="readnext" href="/blog/{gp["slug"]}/"><span class="kicker">📖 Read next</span><b>{E(gp["title"])}</b><small>{E(gp["desc"])}</small></a>' + others
-    _g2 = {"snorkelling": "maldives-climate-change-reef-health", "diving": "maldives-climate-change-reef-health", "overwater": "maldives-vs-seychelles-mauritius-bora-bora-bali", "honeymoon": "maldives-vs-seychelles-mauritius-bora-bora-bali", "surf": "maldives-weather-by-month", "value": "maldives-weather-by-month", "families": "maldives-weather-by-month", "no-seaplane": "all-maldives-atolls"}.get(sl)  # Batch 25
+    _g2 = {"snorkelling": "maldives-climate-change-reef-health", "diving": "maldives-climate-change-reef-health", "overwater": "maldives-vs-seychelles-mauritius-bora-bora-bali", "honeymoon": "maldives-vs-seychelles-mauritius-bora-bora-bali", "surf": "maldives-surf-breaks-by-break", "value": "maldives-budget-guesthouses-cheapest-resorts", "families": "maldives-weather-by-month", "no-seaplane": "all-maldives-atolls"}.get(sl)  # Batch 25
     gp2 = next((p for p in POSTS if p["slug"] == _g2), None)
     if gp2: others = f'<a class="readnext" href="/blog/{gp2["slug"]}/"><span class="kicker">📖 Also useful</span><b>{E(gp2["title"])}</b><small>{E(gp2["desc"])}</small></a>' + others
     nw = [(full.index(r) + 1, r) for r in full if is_new(r) and full.index(r) < 15]
@@ -2021,7 +2035,7 @@ def build():
         tabs = '<nav class="rtabs" aria-label="' + E(r["name"]) + ' pages"><a href="/resorts/' + r["slug"] + '/" aria-current=page>Overview</a>' + "".join(f'<a href="/resorts/{r["slug"]}/{s_}/">{e_} {l_}</a>' for s_, l_, e_ in hotelpages.PAGES) + '</nav>'
         page = detail(r)
         page = page.replace('<div class="wrap"><div class="dgrid">', '<div class="wrap">' + tabs + '<div class="dgrid">', 1)
-        import factpages as _FP; page = page.replace('<div class="panel" id="villas">', _FP.glance(r) + __import__("prices").table(r, aff) + '<div class="panel" id="villas">', 1)  # Batch 20; prices: Batch 21
+        import factpages as _FP; page = page.replace('<div class="panel" id="villas">', _FP.glance(r) + __import__("prices").table(r, aff) + __import__("reviewthemes").panel(r, bkd(r)) + __import__("reviewthemes").whatsnew(r) + '<div class="panel" id="villas">', 1)  # Batch 20; prices: Batch 21
         write(f"/resorts/{r['slug']}/", page)
     SUBURLS = hotelpages.build_all(sys.modules[__name__])
     for b in BESTS: write(f"/best/{b['slug']}/", best_page(b))

@@ -74,10 +74,10 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 20. "Best room to book" verdict per resort (which category is the sweet spot and why) ✅ (partly done batch 20: rule-based verdict from official sizes for top 8)
 21. Real price ranges per season from Booking/trivago snapshots (dated, "from $X/night", never invented) ✅ (done batch 21: dated Booking.com from-prices, Feb/May/Aug 2027 stays, 52 of 54 Booking resorts, prices.json)
 22. Price calendar per resort: cheapest months (dated snapshots) ✅ (partly done batch 21: 3-season snapshot per resort on best-time page, resort page, vs, atoll, month pages, /data/price-seasonality/)
-23. Guest-review summary: what Booking guests praise/complain about (paraphrased themes, with score and count)
+23. Guest-review summary: what Booking guests praise/complain about (paraphrased themes, with score and count) ✅ (Batch 26: 9 resorts with enough Booking reviews; more as the connector finds themes)
 24. Getting-there timeline graphic: landing → transfer lounge → seaplane → arrival ✅ (Batch 23: step-by-step arrival timeline on all 63 getting-there pages, from MACL/Immigration/TMA rules)
 25. Map per resort with nearby dive sites, sandbanks, local islands
-26. "What's new" per resort: renovations, openings (dated, sourced)
+26. "What's new" per resort: renovations, openings (dated, sourced) ✅ (Batch 26: 7 resorts with dated official changes)
 27. Accessibility info per resort (step-free villas, buggies)
 28. Sustainability facts per resort (solar, plastic-free, marine programmes) — sourced ✅ (partly done batch 20: 106 sourced programmes for the top 31 (batches 20–23))
 29. Photo page with 15+ photos grouped (villas, food, beach, underwater) — only Booking/trivago licensed
@@ -90,15 +90,15 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 34. Alcohol rules (resorts yes, local islands no) ✅ (done batch 21: alcohol section in the entry guide (airport rules, resorts licensed, local islands dry))
 35. Seaplane guide: how it works, weight limits, schedules, no night flights ✅ (Batch 22: /blog/maldives-seaplane-guide/ — TMA + Manta Air official rules, every resort's own transfer rules, all seaplane resorts)
 36. Malé & Velana airport guide: terminals, lounges, transit hotels ✅ (Batch 23: /blog/maldives-airport-guide/ — 44 sourced facts from MACL, Immigration, President's Office, Visit Maldives)
-37. Local islands guide expanded per island (Maafushi, Thulusdhoo, Dhigurah, Ukulhas, Fulidhoo…)
-38. Budget Maldives: guesthouses + cheapest resorts, real numbers
+37. Local islands guide expanded per island (Maafushi, Thulusdhoo, Dhigurah, Ukulhas, Fulidhoo…) ✅ (Batch 26)
+38. Budget Maldives: guesthouses + cheapest resorts, real numbers ✅ (Batch 26)
 39. Maldives with a baby/toddler guide ✅ (Batch 22: /blog/maldives-with-a-baby-or-toddler/ — kids' club ages/hours/babysitting from official pages, minimum ages)
 40. Maldives for solo travellers ✅ (Batch 23: /blog/maldives-for-solo-travellers/)
 41. Maldives in each month (12 deep pages) — already exist, deepen with sea temperature, rain days, visibility ✅ (Batch 25: WMO 1991–2020 normals for 3 stations + sea temperature on every month page, new weather-by-month guide)
 42. Marine life calendar: mantas, whale sharks, turtles, dolphins, bioluminescence by atoll and month ✅ (done Batch 24: marine-life calendar guide with month table, 40 sourced facts; Hanifaru/South Ari notes on every reef sub-page)
 43. Sandbank & picnic island trips guide ✅ (done Batch 24: sandbank & picnic-island guide (EPA protected areas, sand movement))
 44. Fishing (sunset, big-game) guide ✅ (done Batch 24: fishing guide (pole-and-line, protected species))
-45. Surf season by break, boat-trip vs resort
+45. Surf season by break, boat-trip vs resort ✅ (Batch 26)
 46. Liveaboard guide (Maldives diving safaris) ✅ (done Batch 24: liveaboard guide (Tourism Act, 2003 diving regulation))
 47. Wellness/yoga retreats guide ✅ (done Batch 24: wellness & yoga guide: spa/yoga table for 38 resorts from official pages)
 48. Overwater villa guide: what to check (privacy, steps to the lagoon, sunset vs sunrise side) ✅ (Batch 22: /blog/maldives-overwater-villa-guide/ — every overwater category at 24 resorts from official pages)
@@ -130,7 +130,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 70. Interactive map with all resorts, filter on map
 71. Quiz → shareable result card
 72. Price-drop alerts by email (opt-in)
-73. Mobile bottom nav (Search · Expert · Shortlist · Deals)
+73. Mobile bottom nav (Search · Expert · Shortlist · Deals) ✅ (Batch 26: Search · Expert · Shortlist · Prices; hidden where a page has its own sticky price bar)
 74. Dark mode
 75. Breadcrumbs everywhere + "next best page" at the end of every page
 76. Table of contents with scroll spy on long pages ✅ (partly: guides have a sticky TOC with scroll spy; resort pages to do)
@@ -160,7 +160,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 ### H. Trust & E-E-A-T
 95. Author page with real person (Carlos) and editorial team, photo, credentials ⏸ (needs Carlos)
 96. "How we score" with worked example per sub-score ✅ (done Batch 24: worked example table with official evidence per sub-score on /methodology/)
-97. Last-verified date on every fact block + source link
+97. Last-verified date on every fact block + source link ✅ (Batch 26: per-resort date)
 98. Corrections log public ✅ (already live: /corrections/ — fact fixes, open questions, rebrands, audits)
 99. Contact + press page ✅ (Batch 25: /press/ page with datasets, citation and logo; public contact address ⏸ needs Carlos (arrives with the domain))
 100. Reader submissions: "I stayed here" tips (moderated) → real first-hand experience signal

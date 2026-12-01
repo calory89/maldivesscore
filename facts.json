@@ -14203,5 +14203,2656 @@
    "src": "https://www.sunsiyam.com/siyam-world/accommodation/",
    "src_2": "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf"
   }
+ },
+ "coco-bodu-hithi": {
+  "villas": [
+   {
+    "name": "Island Villa with Pool",
+    "size_m2": 188,
+    "size_note": "188 sqm on villa page and factsheet; 18 units per factsheet",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Villa tucked into tropical greenery with a garden-courtyard pool, sunken living area, courtyard daybed and a beachside sundeck.",
+    "src": "https://www.cococollection.com/bodu-hithi/villa/island-villa",
+    "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf",
+    "occupancy_note": "factsheet: 2 adults + 2 children, or 3 adults (base 2 adults; rollaway on request); 1 king bed; bedroom count not stated (one king bed)"
+   },
+   {
+    "name": "Beach Villa with Pool",
+    "size_m2": 188,
+    "size_note": "188 sqm on villa page and factsheet; 23 units per factsheet",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront villa stepping from greenery onto the sand, with private pool and deck, sunken living area, courtyard daybed and indoor/outdoor showers.",
+    "src": "https://www.cococollection.com/bodu-hithi/villa/cbh-beach-villa",
+    "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf",
+    "occupancy_note": "factsheet: 2 adults + 2 children, or 3 adults (base 2 adults; rollaway on request); 1 king bed; bedroom count not stated (one king bed)"
+   },
+   {
+    "name": "Grand Premier Beach Villa with Pool",
+    "size_m2": 198,
+    "size_note": "198 sqm on villa page and factsheet; 1 unit ('the only one of its kind on the island')",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "The island's single largest and most secluded beach villa, with pool, open-air lounge and bathtub, courtyard daybed and an outdoor gazebo.",
+    "src": "https://www.cococollection.com/en/bodu-hithi/villa/grand-premier-beach-villa-with-pool",
+    "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf",
+    "occupancy_note": "factsheet: 2 adults + 2 children, or 3 adults (base 2 adults; rollaway on request); 1 king bed; bedroom count not stated (one king bed)"
+   },
+   {
+    "name": "Water Villa with Pool",
+    "size_m2": 109,
+    "size_note": "109 sqm on villa page and factsheet; 16 units (villa page and factsheet agree)",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa on stilts above the lagoon with an infinity pool on the deck, daybed and direct steps into the lagoon and house reef.",
+    "src": "https://www.cococollection.com/bodu-hithi/villa/water-villa",
+    "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf",
+    "occupancy_note": "factsheet: 2 adults, or 2 adults + 1 infant (baby cot only); one king bed"
+   },
+   {
+    "name": "Ocean Villa with Pool",
+    "size_m2": 109,
+    "size_note": "109 sqm on villa page; category not listed separately in the factsheet, unit count not stated",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa facing the open Indian Ocean with an infinity pool, sundeck with daybed and direct lagoon and reef access.",
+    "src": "https://www.cococollection.com/bodu-hithi/villa/ocean-villa-with-pool",
+    "occupancy_note": "occupancy not stated; one king bed"
+   },
+   {
+    "name": "Escape Water Villa with Pool",
+    "size_m2": 144,
+    "size_note": "144 sqm on villa page and factsheet; 16 units per factsheet",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Larger lagoon-side overwater villa with floor-to-ceiling windows, sliding partitions, a bathtub for two facing the infinity pool and direct lagoon access.",
+    "src": "https://www.cococollection.com/en/bodu-hithi/villa/escape-water-villa",
+    "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf",
+    "occupancy_note": "factsheet: 2 adults + 2 children, or 3 adults (base 2 adults; rollaway on request); 1 king bed; bedroom count not stated (one king bed)"
+   },
+   {
+    "name": "Escape Ocean Villa with Pool",
+    "size_m2": 144,
+    "size_note": "144 sqm on villa page; not listed separately in the factsheet, unit count not stated",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Open-ocean-facing version of the Escape villa, with a screen-separated living area, infinity pool and private sundeck.",
+    "src": "https://www.cococollection.com/bodu-hithi/villa/escape-ocean-villa-with-pool",
+    "occupancy_note": "occupancy not stated; one king bed"
+   },
+   {
+    "name": "Coco Residence with Pool",
+    "size_m2": 184,
+    "size_note": "184 sqm on villa page and factsheet; 24 units per factsheet (unclear whether this includes the Sunset variant)",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Villa in the separate overwater residence wing with infinity pool, split-level sundeck with four-poster daybed, separate living area and a Lifestyle Host.",
+    "src": "https://www.cococollection.com/en/bodu-hithi/villa/coco-residence",
+    "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf",
+    "occupancy_note": "factsheet: 2 adults + 2 children, or 3 adults (base 2 adults; rollaway on request); 1 king bed; bedroom count not stated (one king bed)"
+   },
+   {
+    "name": "Sunset Coco Residence with Pool",
+    "size_m2": 184,
+    "size_note": "184 sqm on villa page; not listed separately in the factsheet, unit count not stated",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Sunset-facing Coco Residence in the overwater wing, with infinity pool, split-level deck, wine rack and Lifestyle Host service.",
+    "src": "https://www.cococollection.com/bodu-hithi/villa/sunset-coco-residence-with-pool",
+    "occupancy_note": "occupancy not stated; one king bed"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Air",
+    "cuisine": "Breakfast buffets and themed dinners",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "not stated on the dining page; factsheet lists a 'Main Restaurant' (international buffet, indoor and al fresco): breakfast 07:30-10:30, lunch 12:30-14:30, dinner 19:00-21:30",
+    "setting": "not stated",
+    "description": "Main restaurant for the breakfast buffet and themed dinners; the FAQ says meal plans are mainly buffet at Air.",
+    "src": "https://www.cococollection.com/bodu-hithi/wine-dine",
+    "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf",
+    "meals_note": "Dining page names it 'Air'; the factsheet names the buffet venue 'Main Restaurant'. Probably the same venue but not stated; meals/hours taken from the factsheet's Main Restaurant entry."
+   },
+   {
+    "name": "Aqua",
+    "cuisine": "Seafood, fine dining, a la carte",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 19:00-21:30 (factsheet); FAQ: closed for urgent maintenance as of 1 August 2026, menu served at Stars meanwhile",
+    "setting": "over the water (factsheet)",
+    "description": "Overwater seafood restaurant; temporarily closed per the FAQ.",
+    "src": "https://www.cococollection.com/bodu-hithi/wine-dine",
+    "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf"
+   },
+   {
+    "name": "Stars",
+    "cuisine": "Mediterranean fused with Western flavours; a la carte",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast 07:30-10:30 (Coco Residence guests only), lunch 12:30-14:30, dinner 19:00-21:30 (factsheet)",
+    "setting": "restaurant and bar at the Coco Residence wing",
+    "description": "A la carte restaurant and bar serving the Coco Residences; Residence guests on meal plans can order here.",
+    "src": "https://www.cococollection.com/bodu-hithi/wine-dine",
+    "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf"
+   },
+   {
+    "name": "Tsuki",
+    "cuisine": "Japanese",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 19:00-21:30 (factsheet)",
+    "setting": "not stated",
+    "description": "Japanese a la carte dinner restaurant.",
+    "src": "https://www.cococollection.com/bodu-hithi/wine-dine",
+    "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf"
+   },
+   {
+    "name": "Latitude",
+    "cuisine": "Cocktail bar with snacks",
+    "meals": [
+     "drinks",
+     "snacks"
+    ],
+    "hours": "beverages 10:00-00:00, snacks 12:00-17:30 (factsheet)",
+    "setting": "by the main infinity pool",
+    "description": "Pool bar for cocktails; All-Inclusive guests take a three-course lunch here (FAQ).",
+    "src": "https://www.cococollection.com/bodu-hithi/wine-dine",
+    "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf"
+   },
+   {
+    "name": "Wine Loft",
+    "cuisine": "Wine bar",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "not stated",
+    "setting": "not stated",
+    "description": "Wine-focused bar aimed at enthusiasts.",
+    "src": "https://www.cococollection.com/bodu-hithi/wine-dine",
+    "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf"
+   }
+  ],
+  "dress_code": {
+   "note": "not stated on the FAQ, dining page or factsheet",
+   "src": "https://www.cococollection.com/bodu-hithi/cbh_frequently_asked_questions"
+  },
+  "meal_plans": {
+   "offered": [
+    "Bed & Breakfast",
+    "Half Board",
+    "Full Board",
+    "All-Inclusive"
+   ],
+   "notes": "Meals mainly buffet at Air; Coco Residence guests may also order a la carte at Stars; All-Inclusive includes a three-course lunch at Latitude. Same four plans on the factsheet.",
+   "src": "https://www.cococollection.com/bodu-hithi/cbh_frequently_asked_questions",
+   "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf"
+  },
+  "transfer": {
+   "types": [
+    "speedboat"
+   ],
+   "duration_min": 35,
+   "duration_note": "FAQ: 'approximately 35 minutes from Male' Airport by speedboat'; factsheet and villas page also say 35 minutes",
+   "notes": "Speedboat from Velana International Airport, North Malé Atoll. Distance not stated.",
+   "src": "https://www.cococollection.com/bodu-hithi/cbh_frequently_asked_questions",
+   "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf"
+  },
+  "house_reef": {
+   "description": "House reef around the island; water and residence villas have direct access to the lagoon and house reef. Marine life named on the factsheet: hawksbill turtles at Turtle Point (15 minutes away), seasonal reef mantas, eagle rays and nurse sharks. Distance from beach not stated.",
+   "src": "https://www.cococollection.com/en/bodu_hithi/villas",
+   "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf"
+  },
+  "dive_centre": {
+   "operator": "Coco Dive (Coco Collection's own centre); factsheet: PADI 5-Star Dive Centre; dive factsheet only says 'PADI-certified'",
+   "courses": [
+    "Bubblemaker (8+)",
+    "Free Introduction Dive (8+)",
+    "Discover Scuba Diving (10+)",
+    "Scuba Diver (10+)",
+    "Open Water Diver (10+)",
+    "Scuba Review",
+    "Adventure Dives / Adventure Diver (12+)",
+    "Advanced Open Water Diver (12+)",
+    "Specialty courses",
+    "PADI eLearning",
+    "night dives on request"
+   ],
+   "sites": [
+    "26 named sites incl. Bodu Hithi Thila, Bodu Hithi Caves, Hithi Corner, Manta Point, Shark Point, Nakatcha Thila, Kurumba Thila, Hembadhoo Wreck",
+    "nearest 2.5 km (about 5 min), furthest 11.6 km (about 40 min)"
+   ],
+   "hours": "morning dives 08:30-13:00, afternoon dives 15:00-17:00, night dives on request",
+   "src": "https://www.cococollection.com/images/uploads/downloads/Coco_Dive_Factsheet.pdf",
+   "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf"
+  },
+  "kids_club": {
+   "name": "Kids' Corner",
+   "ages": "not stated",
+   "hours": "not stated",
+   "teen_club": "not stated",
+   "babysitting": "not stated",
+   "features": [
+    "Kids' Corner and kid-friendly activities (FAQ)",
+    "children allowed in most villa types (2 adults + 2 children); Water Villa takes infants only",
+    "in-villa menu includes children's dishes"
+   ],
+   "src": "https://www.cococollection.com/bodu-hithi/cbh_frequently_asked_questions",
+   "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf"
+  },
+  "spa_gym": {
+   "spa_name": "Coco Spa",
+   "facilities": [
+    "overwater spa with eight treatment rooms (spa page), each named after a part of the coconut palm",
+    "jacuzzi, cold plunge pool, sauna, steam room, boutique",
+    "products 'inspired by the healing properties of tea'; brands not stated"
+   ],
+   "gym": true,
+   "gym_note": "overwater gym (factsheet) / fitness centre with panoramic lagoon views (spa page); hours not stated",
+   "gym_src": "https://www.cococollection.com/bodu-hithi/coco-spa",
+   "yoga": "yoga pavilion with two huts and a large deck; resident yogi; Yoga Nidra, Hatha, Pranayama, Sivananda styles listed",
+   "src": "https://www.cococollection.com/bodu-hithi/coco-spa",
+   "src_2": "https://www.cococollection.com/bodu-hithi/cbh_frequently_asked_questions"
+  },
+  "sustainability": [
+   {
+    "programme": "Coral nurseries led by the resort Marine Biologist; marine biology centre on island",
+    "src": "https://www.cococollection.com/images/uploads/downloads/CBH-Introduction_to_Sustainability.pdf",
+    "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf"
+   },
+   {
+    "programme": "Drinking water produced and bottled in-house",
+    "src": "https://www.cococollection.com/images/uploads/downloads/CBH-Introduction_to_Sustainability.pdf"
+   },
+   {
+    "programme": "Removal of all single-use plastics in favour of eco-friendly alternatives",
+    "src": "https://www.cococollection.com/images/uploads/downloads/CBH-Introduction_to_Sustainability.pdf"
+   },
+   {
+    "programme": "Move to smart systems and energy-saving appliances",
+    "src": "https://www.cococollection.com/images/uploads/downloads/CBH-Introduction_to_Sustainability.pdf"
+   },
+   {
+    "programme": "Weekly talks, marine experiences, island clean-ups with guest involvement; 'Go Eco' marine-life experience",
+    "src": "https://www.cococollection.com/images/uploads/downloads/CBH-Introduction_to_Sustainability.pdf"
+   },
+   {
+    "programme": "'Nurturing Minds' staff wellbeing campaign and support for local island health organisations",
+    "src": "https://www.cococollection.com/images/uploads/downloads/CBH-Introduction_to_Sustainability.pdf"
+   }
+  ],
+  "totals": {
+   "villas": 98,
+   "villa_categories": 9,
+   "island": "Bodu Hithi, North Malé Atoll; 410 m long and 140 m wide (FAQ)",
+   "note": "FAQ: 98 villas in five types. Factsheet: 6 categories summing to 98 (Island 18, Water 16, Beach 23, Escape Water 16, Coco Residence 24, Grand Premier 1). Villas page lists 9 categories (adds Ocean Villa, Escape Ocean Villa and Sunset Coco Residence, likely sub-variants with the same sizes; split of units not stated). Conflict kept: 5 vs 6 vs 9 categories.",
+   "src": "https://www.cococollection.com/en/bodu_hithi/villas",
+   "src_2": "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf"
+  },
+  "checked": "2026-12-01"
+ },
+ "niva-kurumba": {
+  "villas": [
+   {
+    "name": "Superior Room",
+    "size_m2": 74,
+    "size_note": "74 sqm; 38 units",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": 1,
+    "setting": "island",
+    "description": "Room steps from the ocean with a balcony over tropical gardens, open-air bathroom with soaking tub and outdoor rain shower.",
+    "src": "https://www.nivakurumba.com/rooms-villas/superior-room/",
+    "occupancy_note": "sleeps three adults or two adults + one child under 12; one queen bed + day bed; bedroom count not stated"
+   },
+   {
+    "name": "Deluxe Bungalow",
+    "size_m2": 74,
+    "size_note": "74 sqm; 72 units",
+    "private_pool": false,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "garden",
+    "description": "Bungalow in the coconut grove a few steps from the beach, with open-air terrace, outdoor rain shower and open-air bathroom with deep tub.",
+    "src": "https://www.nivakurumba.com/rooms-villas/deluxe-bungalow/",
+    "occupancy_note": "sleeps three adults or two adults + two children; one king bed + day bed"
+   },
+   {
+    "name": "Beachfront Deluxe Bungalow",
+    "size_m2": 74,
+    "size_note": "74 sqm; 34 units",
+    "private_pool": false,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Open-plan bungalow in a shaded grove on the beach, terrace leading straight to the water, soaking tub and outdoor rain shower.",
+    "src": "https://www.nivakurumba.com/rooms-villas/beachfront-deluxe-bungalow/",
+    "occupancy_note": "sleeps three adults or two adults + two children; one king bed + day bed"
+   },
+   {
+    "name": "Garden Pool Villa",
+    "size_m2": 124,
+    "size_note": "124 sqm; 8 units",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "garden",
+    "description": "Villa enclosed by tropical gardens with a private plunge pool, two decks, an outdoor courtyard and rain shower.",
+    "src": "https://www.nivakurumba.com/rooms-villas/garden-pool-villa/",
+    "occupancy_note": "sleeps three adults or two adults + two children under 12; one king bed + two day beds"
+   },
+   {
+    "name": "Beach Villa",
+    "size_m2": 103,
+    "size_note": "103 sqm; 6 units",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront villa with terrace steps from the sea, a private garden, living room with U-shaped sofa and outdoor rain shower.",
+    "src": "https://www.nivakurumba.com/rooms-villas/beach-villa/",
+    "occupancy_note": "three adults or two adults + two children; one king bed + day bed",
+    "pool_note": "page conflict: body text says a secluded plunge pool in the private garden, highlights say 'Secluded Jacuzzi'"
+   },
+   {
+    "name": "Two Bedroom Superior Room",
+    "size_m2": 148,
+    "size_note": "148 sqm; 7 units",
+    "private_pool": false,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "island",
+    "description": "Two interconnecting bedrooms for families, with a balcony day bed, soaking tub and outdoor shower.",
+    "src": "https://www.nivakurumba.com/rooms-villas/two-bedroom-superior-room/",
+    "occupancy_note": "sleeps six adults or four adults + two children; two queen beds + day bed"
+   },
+   {
+    "name": "Deluxe Pool Villa",
+    "size_m2": 200,
+    "size_note": "200 sqm; 17 units",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Open-plan villa with private pool, shaded garden terrace with loungers and daybed, and direct access to the beach.",
+    "src": "https://www.nivakurumba.com/rooms-villas/deluxe-pool-villa/",
+    "occupancy_note": "sleeps 3 adults or 2 adults + 2 children; one king bed"
+   },
+   {
+    "name": "Family Villa",
+    "size_m2": 306,
+    "size_note": "306 sqm; 4 units",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": "not stated",
+    "setting": "beach",
+    "description": "Two-storey beachfront villa with a pool under a thatched veranda, downstairs living room and upstairs king bedroom over the lagoon.",
+    "src": "https://www.nivakurumba.com/rooms-villas/family-villa/",
+    "occupancy_note": "sleeps 5 adults or 4 adults + 2 children; one king bed + day bed listed; bedroom count not stated"
+   },
+   {
+    "name": "Two Bedroom Kurumba Residence",
+    "size_m2": 768,
+    "size_note": "768 sqm; 1 unit",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Single beachfront residence with a wrap-around deck, two garden salas with plunge pools, living and dining area, kitchenette and wine cellar.",
+    "src": "https://www.nivakurumba.com/rooms-villas/two-bedroom-kurumba-residence/",
+    "occupancy_note": "sleeps six adults or four adults + two children; two king beds + two day beds"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Vihamanaa",
+    "cuisine": "International buffet with live stations and themed nights",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast 07:00-10:00, lunch 12:30-14:30, dinner 18:30-21:30 (dining overview: 7.00-21.30)",
+    "setting": "main island restaurant",
+    "description": "Daily buffet restaurant with live cooking and themed evenings, including Maldivian dishes; dress code casual.",
+    "src": "https://www.nivakurumba.com/dining/vihamanaa/"
+   },
+   {
+    "name": "Thila",
+    "cuisine": "Contemporary, chef-led, seafood focus",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "breakfast 08:00-10:30, dinner 19:00-21:30",
+    "setting": "overwater, with dinner on the deck",
+    "description": "Signature overwater restaurant with lobster from its own aquarium; 'resort chic' at dinner.",
+    "src": "https://www.nivakurumba.com/dining/thila/"
+   },
+   {
+    "name": "Hamakaze",
+    "cuisine": "Japanese: sushi, sashimi, teppanyaki",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "18:30-21:30, two seatings; closed Wednesday",
+    "setting": "overwater on the pier, teppanyaki counter under thatch",
+    "description": "Overwater Japanese restaurant with sushi bar and teppanyaki counter; smart casual.",
+    "src": "https://www.nivakurumba.com/dining/hamakaze/"
+   },
+   {
+    "name": "Mahal",
+    "cuisine": "Indian",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-21:30; closed Sunday and Thursday",
+    "setting": "indoor tables or outdoors under the trees",
+    "description": "Indian restaurant for tandoor dishes, curries, biryanis and thalis; resort casual.",
+    "src": "https://www.nivakurumba.com/dining/mahal/"
+   },
+   {
+    "name": "Khing Thai",
+    "cuisine": "Thai",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-21:30; closed Tuesday and Saturday",
+    "setting": "indoor, dark teak and silk interior",
+    "description": "Thai restaurant using island-grown herbs, with wine pairings; elegant resort wear.",
+    "src": "https://www.nivakurumba.com/dining/khing-thai/"
+   },
+   {
+    "name": "Al Qasr",
+    "cuisine": "Middle Eastern (Maghreb and Levant)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-21:30; closed Monday and Friday",
+    "setting": "indoor",
+    "description": "Middle Eastern restaurant with mezze and mixed grills for sharing; smart casual.",
+    "src": "https://www.nivakurumba.com/dining/al-qasr/"
+   },
+   {
+    "name": "Café",
+    "cuisine": "International comfort food",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "11:30-22:30",
+    "setting": "open-air, shaded, near the sea by the pool",
+    "description": "Relaxed poolside café with comfort dishes, cocktails and wine.",
+    "src": "https://www.nivakurumba.com/dining/cafe/"
+   },
+   {
+    "name": "Kandu",
+    "cuisine": "Bar: light snacks, coffee, cocktails, craft beer",
+    "meals": [
+     "drinks",
+     "snacks"
+    ],
+    "hours": "10:30-00:00",
+    "setting": "overwater deck and open-air pavilion",
+    "description": "Day-to-night bar with an overwater sun deck; live bands and DJs in the evening.",
+    "src": "https://www.nivakurumba.com/dining/kandu/"
+   },
+   {
+    "name": "Athiri",
+    "cuisine": "Beach bar: cocktails, wine, light bites",
+    "meals": [
+     "drinks",
+     "snacks"
+    ],
+    "hours": "11:00-18:30",
+    "setting": "beach bar on the island's western edge",
+    "description": "Sunset-facing beach bar with bean bags, tropical cocktails and sharing plates.",
+    "src": "https://www.nivakurumba.com/dining/athiri/"
+   },
+   {
+    "name": "Fez",
+    "cuisine": "Shisha lounge and cocktails",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "18:30-23:00",
+    "setting": "indoor lounge",
+    "description": "Arabic-style hookah lounge for after-dinner drinks; resort chic.",
+    "src": "https://www.nivakurumba.com/dining/fez/"
+   },
+   {
+    "name": "Private Dining (Sounds of the Sea)",
+    "cuisine": "Bespoke multi-course menu",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "by special booking",
+    "setting": "single table on a quiet beach",
+    "description": "Private candlelit beach dinner for two with a personal butler.",
+    "src": "https://www.nivakurumba.com/dining/private-dining/"
+   }
+  ],
+  "dress_code": {
+   "note": "FAQ: casual during the day, smart casual in the evening. Venue pages vary: 'resort chic at dinner' (Thila, Fez), smart casual (Hamakaze, Al Qasr), 'elegant resort-wear' (Khing Thai), casual (Vihamanaa).",
+   "src": "https://www.nivakurumba.com/faq/",
+   "src_2": "https://www.nivakurumba.com/dining/thila/"
+  },
+  "meal_plans": {
+   "offered": [
+    "Bed & Breakfast",
+    "Half Board",
+    "Full Board",
+    "Premium All Inclusive"
+   ],
+   "notes": "Dining page lists Premium All Inclusive, Full Board, Half Board (breakfast + dinner) and Bed & Breakfast. Conflict: the FAQ lists 'bed and breakfast, half board, full board all-inclusive, and dine-around all-inclusive'.",
+   "src": "https://www.nivakurumba.com/dining/",
+   "src_2": "https://www.nivakurumba.com/faq/"
+  },
+  "transfer": {
+   "types": [
+    "speedboat"
+   ],
+   "duration_min": 10,
+   "duration_note": "FAQ: 'Quick 10-minute speedboat transfers are arranged from the airport'",
+   "notes": "Speedboat from Velana International Airport; flight details requested 72 hours ahead. Distance not stated.",
+   "src": "https://www.nivakurumba.com/faq/"
+  },
+  "house_reef": {
+   "description": "House reef reachable for lagoon snorkelling; FAQ mentions blacktip reef sharks, turtles and reef fish. Shark Point snorkelling with nurse sharks offered. Distance not stated.",
+   "src": "https://www.nivakurumba.com/faq/",
+   "src_2": "https://www.nivakurumba.com/experiences/"
+  },
+  "dive_centre": {
+   "operator": "Euro Divers (PADI-certified instructors; centre rating not stated)",
+   "courses": [
+    "PADI scuba courses for all levels (not itemised)",
+    "daily dives",
+    "wreck diving (for PADI Advanced Open Water divers)"
+   ],
+   "sites": [
+    "not named"
+   ],
+   "src": "https://www.nivakurumba.com/experience-category/diving/",
+   "src_2": "https://www.nivakurumba.com/faq/"
+  },
+  "kids_club": {
+   "name": "Kids Club (Kurumba Kids Club)",
+   "ages": "4 to 12, in two groups (4-6 and 7-12)",
+   "hours": "open daily; times not stated",
+   "teen_club": "no teen club; teen activities such as reef snorkelling and coral gardening mentioned",
+   "babysitting": "not stated",
+   "features": [
+    "World Wide Kids accredited facility and team",
+    "snorkelling lessons and kayaking in the lagoon",
+    "reef-inspired art, treasure hunts, Maldivian dance, jungle yoga",
+    "Junior Spa treatments on the spa menu"
+   ],
+   "src": "https://www.nivakurumba.com/experience/kids-club/",
+   "src_2": "https://www.nivakurumba.com/faq/"
+  },
+  "spa_gym": {
+   "spa_name": "LIME Wellbeing",
+   "facilities": [
+    "treatment menu: massage, facials, body, couples, hands & feet, men's, signature and junior treatments",
+    "product brands: Aromatherapy Associates, Obsidian (men's), Margaret Dabbs London (hands and feet)",
+    "number of treatment rooms not stated"
+   ],
+   "gym": "not stated",
+   "gym_note": "no gym found on the spa, FAQ or home pages",
+   "yoga": "yoga referenced ('Mind & Movement' category); schedule not stated",
+   "src": "https://www.nivakurumba.com/spa-wellness/"
+  },
+  "sustainability": [
+   {
+    "programme": "Coral restoration on frames led by a resident marine biologist; free guest coral sessions on Thursdays 14:00-15:00 ('Ocean Keepers'). Page states 50 frames with 3,500 fragments (Nov 2026) but gives conflicting survival rates (25% and about 60%).",
+    "src": "https://www.nivakurumba.com/sustainability/"
+   },
+   {
+    "programme": "Turtle monitoring: six resident hawksbill turtles and one green turtle identified",
+    "src": "https://www.nivakurumba.com/sustainability/"
+   },
+   {
+    "programme": "Reef walls built in 2020 against shoreline erosion; snorkelling code of conduct and sunscreen guidance",
+    "src": "https://www.nivakurumba.com/sustainability/"
+   },
+   {
+    "programme": "Own desalination (page conflicts: 3 plants vs 2 operational + 1 reserve); treated wastewater used for garden irrigation",
+    "src": "https://www.nivakurumba.com/sustainability/"
+   },
+   {
+    "programme": "Solar water heaters on 48 villas and 2 other buildings; page notes power is still almost entirely diesel",
+    "src": "https://www.nivakurumba.com/sustainability/"
+   },
+   {
+    "programme": "Composting kitchen and garden waste; plastic bottles to Maldives Ocean Plastics Alliance; glass crushed for construction; 24% of waste diverted from landfill in 2025",
+    "src": "https://www.nivakurumba.com/sustainability/"
+   },
+   {
+    "programme": "Chef's garden; 82.51% of 2025 purchasing spend with Maldivian suppliers; 168 of 376 team members from Malé and other islands",
+    "src": "https://www.nivakurumba.com/sustainability/"
+   },
+   {
+    "programme": "Travelife Gold accreditation (listed under policies and certification)",
+    "src": "https://www.nivakurumba.com/sustainability/"
+   }
+  ],
+  "totals": {
+   "villas": "not stated",
+   "villa_categories": 9,
+   "island": "North Malé Atoll; island name and size not stated on pages read",
+   "note": "No total stated. Unit counts on the category pages sum to 187 (38+72+34+8+6+7+17+4+1). The rooms overview heading says 'Eight ways to frame your view' but lists nine categories. Dining page conflict: 'seven restaurants and two bars' vs 'seven restaurants and three bars' (three bars listed: Kandu, Athiri, Fez). Home and experiences pages refer to 'Niva Velassaru' in the sustainability section, an apparent copy error.",
+   "src": "https://www.nivakurumba.com/rooms-villas/",
+   "src_2": "https://www.nivakurumba.com/dining/"
+  },
+  "checked": "2026-12-01"
+ },
+ "park-hyatt-hadahaa": {
+  "villas": [
+   {
+    "name": "Beach Villa",
+    "size_m2": 165,
+    "size_note": "165 sq m (rooms page). Factsheet (undated, older category names) lists 'Park Villa': 10 units, 165 sq m; name mapping by size is not confirmed by Hyatt.",
+    "private_pool": false,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront villa with a deck and sunbeds, direct beach and house-reef access and an indoor/outdoor shower area.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/rooms",
+    "src_2": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf",
+    "occupancy_note": "occupancy not stated; one king bed"
+   },
+   {
+    "name": "Beach Pool Villa",
+    "size_m2": 180,
+    "size_note": "180 sq m (rooms page). Factsheet (undated, older category names) lists 'Park Pool Villa': 20 units, 180 sq m; name mapping by size is not confirmed by Hyatt.",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beachfront villa with a private plunge pool and chaise lounge overlooking it, steps from the sand.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/rooms",
+    "src_2": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf",
+    "occupancy_note": "occupancy not stated; one king bed"
+   },
+   {
+    "name": "Deluxe Beach Pool Villa",
+    "size_m2": 265,
+    "size_note": "265 sq m incl. a 55 sq m plunge pool (rooms page). Factsheet (undated, older category names) lists 'Deluxe Park Pool Villa': 3 units, 265 sq m; name mapping by size is not confirmed by Hyatt.",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Large beach villa with a 55 sq m pool with semi-submerged loungers, outdoor cabana and outdoor bathtub.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/rooms",
+    "src_2": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf",
+    "occupancy_note": "occupancy not stated; one king bed"
+   },
+   {
+    "name": "2 Bedroom Beach Pool Villa",
+    "size_m2": 300,
+    "size_note": "300 sq m with a 44 sq m second bedroom and a 55 sq m plunge pool (rooms page). Factsheet (undated, older category names) lists 'Two Bedroom Park Pool Villa': 3 units, 300 sq m; name mapping by size is not confirmed by Hyatt.",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beach villa (king plus twin room, both en suite) with a 55 sq m pool, cabana and outdoor bathtub.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/rooms",
+    "src_2": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf",
+    "occupancy_note": "occupancy not stated; king bed + two single beds"
+   },
+   {
+    "name": "Overwater Sunset Villa",
+    "size_m2": 115,
+    "size_note": "115 sq m (rooms page). Factsheet (undated, older category names) lists 'Park Water Villa': 7 units, 115 sq m; name mapping by size is not confirmed by Hyatt.",
+    "private_pool": false,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with a sun deck and daybed, indoor bathtub and direct access to the house reef.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/rooms",
+    "src_2": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf",
+    "occupancy_note": "occupancy not stated; one king bed"
+   },
+   {
+    "name": "Overwater Sunset Pool Villa",
+    "size_m2": 115,
+    "size_note": "115 sq m (rooms page). Factsheet (undated, older category names) lists 'Park Sunset Ocean Pool Villa': 7 units, 115 sq m; name mapping by size is not confirmed by Hyatt.",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Overwater villa with floor-to-ceiling windows and a deck with a freshwater plunge pool facing the sunset.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/rooms",
+    "src_2": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf",
+    "occupancy_note": "occupancy not stated; one king bed"
+   },
+   {
+    "name": "Kiaali Residence",
+    "size_m2": 895,
+    "size_note": "895 sq m (rooms page); 1 residence (home page); not on the older factsheet",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 3,
+    "setting": "overwater",
+    "description": "Three-bedroom overwater residence with a personal butler, 16 m freshwater infinity pool, terrace hot tub and direct reef access.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/rooms",
+    "src_2": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa",
+    "occupancy_note": "up to six guests"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "The Dining Room",
+    "cuisine": "International, contemporary a la carte",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daily: breakfast 07:30-10:30, lunch 12:00-15:00, dinner 19:00-21:30 (website). Factsheet conflict: 07:00-10:30, 12:00-15:30, 19:00-22:30",
+    "setting": "beside the infinity pool, ocean views",
+    "description": "Main all-day restaurant with a large wine list; also supplies in-villa dining.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/dining",
+    "src_2": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf"
+   },
+   {
+    "name": "The Island Grill",
+    "cuisine": "Grill and wood-fired oven: seafood and prime cuts (factsheet: regional dishes)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-21:30 Mon, Wed-Fri and Sun (website; Tue and Sat not listed). Factsheet: 19:00-22:30",
+    "setting": "tables and swing chairs on the sand, open kitchen",
+    "description": "Barefoot beach grill for seafood and meat.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/dining",
+    "src_2": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf"
+   },
+   {
+    "name": "KOI",
+    "cuisine": "Japanese: sushi and sashimi, sake list",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:00-21:30 Mon, Wed, Fri, Sun",
+    "setting": "small overwater restaurant with open kitchen",
+    "description": "Intimate overwater Japanese restaurant.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/dining"
+   },
+   {
+    "name": "Treehouse Dining",
+    "cuisine": "Seasonal chef's menu using garden and local produce",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "daily 19:00-22:30",
+    "setting": "open-air platform 5 m above the shoreline",
+    "description": "Elevated dinner venue with ocean and sunset views.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/dining"
+   },
+   {
+    "name": "Beach Dining Under the Stars",
+    "cuisine": "Asian street food (Tuesdays), seafood barbecue (Saturdays)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "Tue and Sat 19:30-21:30",
+    "setting": "on the beach; Boduberu drumming and storytelling on Tuesdays",
+    "description": "Weekly live-cooking beach dinners; resort casual.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/dining"
+   },
+   {
+    "name": "The Bar",
+    "cuisine": "Bar with food and local-inspired signature drinks",
+    "meals": [
+     "lunch",
+     "dinner",
+     "drinks"
+    ],
+    "hours": "bar daily 11:30-23:30, kitchen 12:00-22:00 (website). Factsheet: from 10:00 until late",
+    "setting": "poolside, with beach cabanas over the water",
+    "description": "Sunset bar with cabanas, wine list and all-day food.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/dining",
+    "src_2": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf"
+   },
+   {
+    "name": "The Dive Bar and Snorkelers Lounge",
+    "cuisine": "Bar (drinks)",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "daily 11:00-20:00",
+    "setting": "end of the Sunset Pier Sala",
+    "description": "Casual hangout for divers and snorkellers after time on the reef.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/dining"
+   },
+   {
+    "name": "Celestial Journey",
+    "cuisine": "Stargazing with night-sky cocktails",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "Wed 21:00-22:30",
+    "setting": "on the shoreline",
+    "description": "Weekly guided stargazing session paired with cocktails; beach casual.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/dining"
+   },
+   {
+    "name": "Private Dining on the Beach",
+    "cuisine": "Themed private menus",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "on request",
+    "setting": "beach and other island spots (themes incl. sunset and blind dining)",
+    "description": "Private themed dinners for couples.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/dining",
+    "src_2": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf"
+   },
+   {
+    "name": "In-Villa Dining",
+    "cuisine": "All-day menu from The Dining Room",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "24 hours",
+    "setting": "in villa",
+    "description": "Round-the-clock room service.",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/dining",
+    "src_2": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf"
+   },
+   {
+    "name": "The Dhoni",
+    "cuisine": "Lounge",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "not stated",
+    "setting": "not stated",
+    "description": "Lounge area listed only on the older factsheet; not on the current dining page.",
+    "src": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf"
+   }
+  ],
+  "dress_code": {
+   "note": "No resort-wide dress code stated. Venue notes on dining page: Beach Casual (Celestial Journey, Private Dining), Resort Casual (Beach Dining Under the Stars), none (Dive Bar). Factsheet: conservative dress when visiting local islands.",
+   "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/dining",
+   "src_2": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf"
+  },
+  "meal_plans": {
+   "offered": [
+    "not clearly stated"
+   ],
+   "notes": "Dining page mentions 'Hadahaa Meal Plans' as optional add-ons to an all-inclusive package, without listing plans. The linked meal-plan PDF could not be read. Policies page: mandatory festive-season dinners (Christmas Eve, New Year's Eve) for in-house guests.",
+   "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/dining",
+   "src_2": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/policies"
+  },
+  "transfer": {
+   "types": [
+    "domestic flight",
+    "speedboat"
+   ],
+   "duration_note": "Factsheet: 60-105 minute domestic flight (Maldivian) to Kooddoo, then 30-minute speedboat; 90 is the computed minimum (60+30), excluding connection time Total not stated as one figure by the resort (factsheet: about 60-min domestic flight plus about 30-min boat).",
+   "notes": "Conflict: website meta text says the resort is close to 'Kaadedhdhoo' domestic airport, while the factsheet says Kooddoo. Transportation page body did not load. Distance not stated.",
+   "src": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf",
+   "src_2": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/parking-and-transportation"
+  },
+  "house_reef": {
+   "description": "A 360° house reef rings the island and is reachable straight from the villas; self-guided snorkelling at any time, plus guided day and night snorkels. Coral gardens, reef fish and turtles mentioned. Distance not stated.",
+   "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/dive-snorkel-freedive",
+   "src_2": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa"
+  },
+  "dive_centre": {
+   "operator": "Blue Journeys (resort Marine Experience Center); factsheet: PADI 5-star dive and activity centre, open 08:00-19:30; website does not state PADI level",
+   "courses": [
+    "diving courses for all levels (not itemised); PADI courses (factsheet)",
+    "junior diving for kids and teens",
+    "Discover Freediving (half day)",
+    "Freediver certification (two days, 10-16 m)",
+    "Advanced Freediver (three days, 20-24 m)"
+   ],
+   "sites": [
+    "Villingili Kandu",
+    "Kooddoo Wall",
+    "'more than a dozen' wall and pinnacle sites by speedboat",
+    "house reef"
+   ],
+   "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/dive-snorkel-freedive",
+   "src_2": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf"
+  },
+  "kids_club": {
+   "name": "no indoor kids club",
+   "ages": "not stated",
+   "hours": "not applicable",
+   "teen_club": "not stated",
+   "babysitting": "not stated",
+   "features": [
+    "outdoor learning and adventure activities instead of a kids club",
+    "marine lab with a resident marine biologist",
+    "no screens or gaming consoles",
+    "junior diving courses"
+   ],
+   "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa",
+   "src_2": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/dive-snorkel-freedive"
+  },
+  "spa_gym": {
+   "spa_name": "The Vidhun Spa",
+   "facilities": [
+    "five treatment villas (home page; factsheet: five couples' treatment villas)",
+    "Tranquility Pool (factsheet: 30 m spa pool with bubble pond)",
+    "in-villa spa for Kiaali Residence guests",
+    "own signature oils (HOONU, FINI, HIKI Evvaru); no third-party brands named",
+    "open daily 09:00-21:00"
+   ],
+   "gym": true,
+   "gym_note": "24-hour fitness centre near the pool with two gyms, one cardio and one strength",
+   "gym_src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/spa-and-wellness",
+   "yoga": "weekly beachfront yoga and aqua yoga, breathwork and sound healing; sunrise and sunset yoga listed on home page; factsheet mentions a yoga studio",
+   "pools_note": "factsheet: 44 m main infinity pool; pools open 07:00-19:00",
+   "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/spa-and-wellness",
+   "src_2": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf"
+  },
+  "sustainability": [
+   {
+    "programme": "EarthCheck Silver certified and ISO 14001:2015 (home page)",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa"
+   },
+   {
+    "programme": "EarthCheck certification for design and construction; Green Globe Gold (factsheet, undated)",
+    "src": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf"
+   },
+   {
+    "programme": "Marine lab with a resident marine biologist",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa"
+   },
+   {
+    "programme": "Some in-room amenities discontinued or available only on request",
+    "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa"
+   }
+  ],
+  "totals": {
+   "villas": 51,
+   "villa_categories": 7,
+   "island": "Hadahaa, North Huvadhu (Gaafu Alifu) Atoll; island size not stated",
+   "note": "Home page: 51 villas (36 beach, 14 over the lagoon, plus the three-bedroom Kiaali Residence). Older factsheet: 50 villas in 6 categories (36 land, 14 water) under former names (Park Villa etc.), without the Kiaali Residence. Category name mapping between the two is by matching size only.",
+   "src": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa",
+   "src_2": "https://www.hyatt.com/content/dam/hotel/propertysites/assets/park/mldph/documents/en_us/home/MLDPHFactSheet.pdf"
+  },
+  "checked": "2026-12-01"
+ },
+ "anantara-dhigu": {
+  "villas": [
+   {
+    "name": "Sunrise Beach Villa",
+    "size_m2": 125,
+    "size_note": "Factsheet: 70 sqm indoor (incl. bathroom) + 55 sqm outdoor deck/garden = 125 sqm; 29 units per factsheet. Website gives only category ranges (beach 125-321 sqm, over water 119-129 sqm), consistent with these totals.",
+    "private_pool": false,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa on the island's sunrise side with a sundeck and an outdoor bathroom with terrazzo tub.",
+    "src": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf",
+    "occupancy_note": "2 adults + 2 children or 3 adults; king bed"
+   },
+   {
+    "name": "Sunset Beach Villa",
+    "size_m2": 125,
+    "size_note": "Factsheet: 70 sqm indoor (incl. bathroom) + 55 sqm outdoor deck/garden = 125 sqm; 15 units per factsheet. Website gives only category ranges (beach 125-321 sqm, over water 119-129 sqm), consistent with these totals. The villa page itself gives no size.",
+    "private_pool": false,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa opening onto the sand on the sunset side, with a private dining deck and a terrazzo tub set in foliage.",
+    "src": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf",
+    "occupancy_note": "2 adults + 2 children or 3 adults; king bed",
+    "src_2": "https://www.anantara.com/en/dhigu-maldives/rooms/sunset-beach-villa"
+   },
+   {
+    "name": "Sunrise Over Water Villa",
+    "size_m2": 119,
+    "size_note": "Factsheet: 70 sqm indoor (incl. bathroom) + 49 sqm outdoor deck/garden = 119 sqm; 19 units per factsheet. Website gives only category ranges (beach 125-321 sqm, over water 119-129 sqm), consistent with these totals.",
+    "private_pool": false,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Over-water villa on a boardwalk facing the sunrise, with a sundeck over the lagoon.",
+    "src": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf",
+    "occupancy_note": "2 adults + 2 children or 3 adults; king bed"
+   },
+   {
+    "name": "Sunset Over Water Villa",
+    "size_m2": 119,
+    "size_note": "Factsheet: 70 sqm indoor (incl. bathroom) + 49 sqm outdoor deck/garden = 119 sqm; 11 units per factsheet. Website gives only category ranges (beach 125-321 sqm, over water 119-129 sqm), consistent with these totals.",
+    "private_pool": false,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Over-water villa on a boardwalk facing the sunset, with a sundeck over the lagoon.",
+    "src": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf",
+    "occupancy_note": "2 adults + 2 children or 3 adults; king bed"
+   },
+   {
+    "name": "Sunrise Beach Pool Villa",
+    "size_m2": 180,
+    "size_note": "Factsheet: 70 sqm indoor (incl. bathroom) + 110 sqm outdoor deck/garden = 180 sqm; 7 units per factsheet. Website gives only category ranges (beach 125-321 sqm, over water 119-129 sqm), consistent with these totals.",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa on the sunrise side with a 5.8 m private pool and a Villa Host.",
+    "src": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf",
+    "occupancy_note": "2 adults + 2 children or 3 adults; king bed"
+   },
+   {
+    "name": "Sunset Beach Pool Villa",
+    "size_m2": 150,
+    "size_note": "Factsheet: 70 sqm indoor (incl. bathroom) + 80 sqm outdoor deck/garden = 150 sqm; 16 units per factsheet. Website gives only category ranges (beach 125-321 sqm, over water 119-129 sqm), consistent with these totals.",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Sunset-side beach villa with a private pool and a Villa Host.",
+    "src": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf",
+    "occupancy_note": "2 adults + 2 children or 3 adults; king bed"
+   },
+   {
+    "name": "Sunset Over Water Pool Villa",
+    "size_m2": 129,
+    "size_note": "Factsheet: 70 sqm indoor (incl. bathroom) + 59 sqm outdoor deck/garden = 129 sqm; 6 units per factsheet. Website gives only category ranges (beach 125-321 sqm, over water 119-129 sqm), consistent with these totals.",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Over-water villa facing the sunset with its own infinity pool.",
+    "src": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf",
+    "occupancy_note": "2 adults + 2 children or 3 adults; king bed"
+   },
+   {
+    "name": "Deluxe Sunset Over Water Pool Villa",
+    "size_m2": 129,
+    "size_note": "Factsheet: 70 sqm indoor (incl. bathroom) + 59 sqm outdoor deck/garden = 129 sqm; 4 units per factsheet. Website gives only category ranges (beach 125-321 sqm, over water 119-129 sqm), consistent with these totals.",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Larger-pool version of the sunset over-water villa: an 18 sqm infinity pool over the lagoon and a Villa Host.",
+    "src": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf",
+    "occupancy_note": "2 adults + 2 children or 3 adults; king bed"
+   },
+   {
+    "name": "Two-Bedroom Family Beach Pool Villa",
+    "size_m2": 237,
+    "size_note": "Factsheet: 145 sqm indoor (incl. bathroom) + 92 sqm outdoor deck/garden = 237 sqm; 3 units per factsheet. Website gives only category ranges (beach 125-321 sqm, over water 119-129 sqm), consistent with these totals. Villa page: '237 sqm / 2,550 sqft' (matches 145+92); pool 9 m.",
+    "private_pool": true,
+    "max_occupancy": 5,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Family villa a few steps from the beach with a private garden, a 9 m pool on a shaded terrace, hammock, children's play area and a terrazzo tub for kids.",
+    "src": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf",
+    "occupancy_note": "4 adults + 1 child; 1 king + 2 twin beds; each bedroom has a semi-outdoor ensuite",
+    "src_2": "https://www.anantara.com/en/dhigu-maldives/rooms/two-bedroom-family-beach-pool-villa"
+   },
+   {
+    "name": "Two-Bedroom Anantara Beach Pool Villa",
+    "size_m2": 321,
+    "size_note": "Factsheet: 145 sqm indoor (incl. bathroom) + 176 sqm outdoor deck/garden = 321 sqm; 5 units per factsheet. Website gives only category ranges (beach 125-321 sqm, over water 119-129 sqm), consistent with these totals.",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "The largest villa: two bedrooms and a private pool on the sunset side, steps from the ocean.",
+    "src": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf",
+    "occupancy_note": "4 adults + 2 children or 6 adults; 2 king beds"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Fushi Café",
+    "cuisine": "International buffet with Maldivian highlights; live cooking stations at breakfast, rotating global themes at dinner",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "daily: breakfast 07:00-11:00, dinner 18:30-22:00 (times subject to weather and season)",
+    "setting": "main restaurant at Anantara Dhigu",
+    "description": "The resort's main buffet restaurant for breakfast and themed dinners.",
+    "src": "https://www.anantara.com/en/dhigu-maldives/restaurants/fushi-cafe",
+    "src_2": "https://www.anantara.com/en/dhigu-maldives/restaurants"
+   },
+   {
+    "name": "Aqua",
+    "cuisine": "Italian: pizza and Italian dishes, drinks by the pool",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "drinks 10:00-24:00, lunch 12:00-16:00, dinner 19:00-22:00",
+    "setting": "poolside at Dhigu",
+    "description": "Pool bar and Italian restaurant for pizza, lunch and evening drinks.",
+    "src": "https://www.anantara.com/en/dhigu-maldives/restaurants"
+   },
+   {
+    "name": "Sea.Fire.Salt.",
+    "cuisine": "Grill: seafood and meats (reef fish, tuna, lobster, imported Australian cuts; vegetarian options per factsheet)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 18:30-22:00",
+    "setting": "over-water grill",
+    "description": "Over-water grill restaurant for steaks and seafood.",
+    "src": "https://www.anantara.com/en/dhigu-maldives/restaurants",
+    "src_2": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf"
+   },
+   {
+    "name": "Dhoni Bar",
+    "cuisine": "Tapas, drinks and light bites",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "bar 10:00-24:00, light lunch 12:00-16:00, dinner 18:30-22:00",
+    "setting": "poolside bar; adults only (18+)",
+    "description": "Adults-only poolside bar for cocktails and small plates.",
+    "src": "https://www.anantara.com/en/dhigu-maldives/restaurants",
+    "src_2": "https://www.anantara.com/en/dhigu-maldives",
+    "location_note": "Overview page places Dhoni Bar at sister resort Anantara Veli; the 2024 factsheet lists it among Dhigu outlets."
+   },
+   {
+    "name": "The Yellow Fin Club",
+    "cuisine": "Crafted drinks",
+    "meals": [],
+    "hours": "not stated",
+    "setting": "overlooking the water; adults only (18+)",
+    "description": "Adults-only cocktail bar; the restaurants page lists it as 'opening this August' without a year.",
+    "src": "https://www.anantara.com/en/dhigu-maldives/restaurants"
+   },
+   {
+    "name": "Baan Huraa",
+    "cuisine": "Thai (shared plates per factsheet)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 18:30-22:00",
+    "setting": "traditional teak house on stilts over the lagoon",
+    "description": "Signature Thai restaurant over the lagoon, located at Anantara Veli.",
+    "src": "https://www.anantara.com/en/dhigu-maldives/restaurants",
+    "src_2": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf",
+    "location_note": "Website: at Anantara Veli (dinner with reservation); factsheet lists it among Dhigu outlets."
+   },
+   {
+    "name": "Origami",
+    "cuisine": "Modern Japanese: sushi, sashimi, robatayaki, teppanyaki",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 18:30-22:00; teppanyaki at 18:30 and 20:30; advance reservation required",
+    "setting": "at Anantara Veli",
+    "description": "Japanese restaurant and teppanyaki at the sister resort; family bookings from Dhigu allowed 18:30-21:30.",
+    "src": "https://www.anantara.com/en/dhigu-maldives/restaurants",
+    "src_2": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf",
+    "location_note": "Website: at Anantara Veli; factsheet lists it among Dhigu outlets."
+   },
+   {
+    "name": "Cumin",
+    "cuisine": "South Asian (Indian, Maldivian, Sri Lankan per factsheet)",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "breakfast 07:00-11:00, dinner 18:30-22:00",
+    "setting": "by the beach, at Anantara Veli",
+    "description": "South Asian restaurant at the sister resort; family bookings from Dhigu allowed 18:30-21:30.",
+    "src": "https://www.anantara.com/en/dhigu-maldives/restaurants",
+    "src_2": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf",
+    "location_note": "Website: at Anantara Veli; factsheet lists it among Dhigu outlets."
+   },
+   {
+    "name": "Spice Spoons",
+    "cuisine": "International, specialising in Maldivian and Thai dishes",
+    "meals": [],
+    "hours": "not stated; 24-hour advance reservation required",
+    "setting": "not stated (listed under Designer Dining)",
+    "description": "Bookable private dining experience under the Designer Dining banner.",
+    "src": "https://www.anantara.com/en/dhigu-maldives/restaurants"
+   },
+   {
+    "name": "In-Villa Dining",
+    "cuisine": "International",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "24 hours",
+    "setting": "in villa",
+    "description": "Round-the-clock room service.",
+    "src": "https://www.anantara.com/en/dhigu-maldives/restaurants"
+   },
+   {
+    "name": "Tiki Bar (Gulhifushi Picnic and Snorkelling Island)",
+    "cuisine": "Drinks and snacks; grilled dishes, salads, catch of the day",
+    "meals": [
+     "lunch"
+    ],
+    "hours": "not stated",
+    "setting": "recreation island within the lagoon",
+    "description": "Bar on the resort's picnic island; the website overview mentions a family picnic lunch on Gulhifushi.",
+    "src": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf",
+    "src_2": "https://www.anantara.com/en/dhigu-maldives",
+    "meals_note": "lunch inferred from the website's 'family lunch' picnic mention"
+   }
+  ],
+  "dress_code": {
+   "note": "not stated on the official pages read",
+   "src": "https://www.anantara.com/en/dhigu-maldives/restaurants"
+  },
+  "meal_plans": {
+   "offered": [
+    "not stated"
+   ],
+   "notes": "No meal-plan page found on the official site; the restaurants page and 2024 factsheet do not describe plans (an all-inclusive offer page exists but offers are excluded).",
+   "src": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf"
+  },
+  "transfer": {
+   "types": [
+    "speedboat",
+    "seaplane (mentioned in factsheet)"
+   ],
+   "duration_min": 30,
+   "duration_note": "Factsheet: 'a 30-minute speedboat journey'; website: about 30 minutes by speedboat, 21 km from Velana International Airport, subject to weather",
+   "notes": "Guests are met after customs and taken to a lounge before the speedboat. Seaplane duration not stated.",
+   "src": "https://www.anantara.com/en/dhigu-maldives",
+   "src_2": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf"
+  },
+  "house_reef": {
+   "description": "The website lists the House Reef (and Kuda Giri) among nearby dive/snorkel sites; the factsheet does not mention a house reef. Distance and access not stated. Snorkelling gear and kayaks are free at Aquafanatics.",
+   "src": "https://www.anantara.com/en/dhigu-maldives"
+  },
+  "dive_centre": {
+   "operator": "Aquafanatics (diving and water sports); PADI status of the scuba centre not stated",
+   "courses": [
+    "PADI certified freediving",
+    "other courses not listed"
+   ],
+   "sites": [
+    "House Reef",
+    "Kuda Giri Dive Site"
+   ],
+   "src": "https://www.anantara.com/en/dhigu-maldives",
+   "src_2": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf",
+   "note": "Also manta/whale shark snorkelling Aug-Dec and year-round surf lessons with Tropicsurf (surf season Apr-Oct) per factsheet"
+  },
+  "kids_club": {
+   "name": "Dhoni Club (Dhoni Kids' Club)",
+   "ages": "not stated",
+   "hours": "not stated",
+   "teen_club": "not stated",
+   "babysitting": "available for a fee with advance reservation",
+   "features": [
+    "indoor and outdoor play space",
+    "daily/weekly activity programme",
+    "children 12 and under dine free with family (villa page)"
+   ],
+   "src": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/leisure/anantara_dhigu_maldives_resort_brochure_leisure_activities_english.pdf",
+   "src_2": "https://www.anantara.com/en/dhigu-maldives"
+  },
+  "spa_gym": {
+   "spa_name": "Anantara Spa (over-water spa)",
+   "facilities": [
+    "six over-water treatment suites",
+    "two open-air over-water salas for Thai massage",
+    "facial room, beauty salon and hair salon",
+    "over-water relaxation deck with hot and cold plunge pool, steam room and sauna (factsheet)",
+    "Elemis products (Biotec facial)"
+   ],
+   "gym": true,
+   "gym_note": "air-conditioned fitness centre; hours and size not stated",
+   "gym_src": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/leisure/anantara_dhigu_maldives_resort_brochure_leisure_activities_english.pdf",
+   "yoga": "group or private yoga and meditation with instructors in an ocean-side pavilion; yoga mats in villas (factsheet)",
+   "src": "https://www.anantara.com/en/dhigu-maldives/spa",
+   "src_2": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf",
+   "note": "Spa page guest testimonial mentions 'nine treatment suites' vs six suites + two salas listed"
+  },
+  "sustainability": [
+   {
+    "programme": "Holistic Approach to Reef Protection (HARP) programme, including coral adoption",
+    "src": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf"
+   }
+  ],
+  "totals": {
+   "villas": 110,
+   "villa_categories": 10,
+   "island": "Dhigufinolhu island, South Malé Atoll; island size not stated; sister resort Anantara Veli is a one-minute pontoon ride away",
+   "note": "Website and factsheet both say 110 villas, but the factsheet's per-category unit counts add up to 115 (29+15+19+11+7+16+6+4+3+5). Opened 2006 (factsheet).",
+   "src": "https://www.anantara.com/en/dhigu-maldives",
+   "src_2": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf"
+  },
+  "checked": "2026-12-01"
+ },
+ "westin-maldives-miriandhoo": {
+  "villas": [
+   {
+    "name": "Beach Villa with Pool",
+    "size_note": "size not stated on the rooms page",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": "not stated",
+    "setting": "beach",
+    "description": "Beachfront villa with direct beach access, a private terrace and an infinity pool.",
+    "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/rooms",
+    "occupancy_note": "booking widget shows a generic 'maximum 8 guests per room', not tied to a category"
+   },
+   {
+    "name": "Overwater Villa with Pool",
+    "size_note": "size not stated on the rooms page; the 2018 opening release says the 29 overwater suites are about 200 sqm each",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": "not stated",
+    "setting": "overwater",
+    "description": "Villa on stilts over the lagoon with a pool; some villas are said to have glass-bottom floors.",
+    "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/rooms",
+    "src_2": "https://www.prnewswire.com/news-releases/westin-hotels-amp-resorts-debuts-in-maldives-841377602.html",
+    "note": "may be the same product as the Heavenly Overwater Villa below; official pages do not say"
+   },
+   {
+    "name": "Heavenly Overwater Villa",
+    "size_m2": 194,
+    "size_note": "194 square meters (premium accommodations page)",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Over-water villa with infinity pool, large deck, living room and a bathroom with glass-framed tub; direct ocean access.",
+    "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/rooms/premium-accommodations"
+   },
+   {
+    "name": "Two-Bedroom Villa with Pool",
+    "size_m2": 297,
+    "size_note": "297 square meters (premium accommodations page and overview)",
+    "private_pool": true,
+    "max_occupancy": "not stated",
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Family villa with two bedrooms (separate entrances and keys), two bathrooms, living room and private pool.",
+    "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/rooms/premium-accommodations",
+    "src_2": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/rooms",
+    "setting_note": "Premium page: 'direct access to the pristine beach'; rooms page calls it a 'two-bedroom Maldives water villa'"
+   },
+   {
+    "name": "Heavenly Beach Residence",
+    "size_m2": 508,
+    "size_note": "508 square meters; described as the largest villa on the property",
+    "private_pool": true,
+    "max_occupancy": 6,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Largest villa: two en-suite bedrooms, kitchen, living and dining areas, and a long lap pool on a private beach.",
+    "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/rooms/premium-accommodations",
+    "src_2": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/overview/",
+    "occupancy_note": "up to six adults"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "The Pearl",
+    "cuisine": "Japanese with a seafood focus; kaiseki multi-course menu",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "daily 18:00-22:30",
+    "setting": "over the water",
+    "description": "Signature Japanese restaurant over the water.",
+    "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/dining/",
+    "dress_code": "casual"
+   },
+   {
+    "name": "Island Kitchen",
+    "cuisine": "International all-day dining (2018 release: Chinese, Indian and Maldivian fare)",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daily 07:00-10:30, 11:30-17:00, 19:00-22:30",
+    "setting": "beachfront, overlooking the pool, open-air kitchen",
+    "description": "Main all-day restaurant by the beach and pool.",
+    "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/dining/",
+    "src_2": "https://www.prnewswire.com/news-releases/westin-hotels-amp-resorts-debuts-in-maldives-841377602.html",
+    "dress_code": "casual"
+   },
+   {
+    "name": "Hawker",
+    "cuisine": "Asian street food / Asian fusion",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "daily 12:00-15:00, 19:00-22:30",
+    "setting": "beachfront with live open kitchen",
+    "description": "Casual, colourful street-food restaurant on the beach.",
+    "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/dining/",
+    "dress_code": "casual"
+   },
+   {
+    "name": "Sunset Bar",
+    "cuisine": "Cocktails and tapas",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "daily 17:30-24:00",
+    "setting": "lounge bar overlooking the ocean, next to the library",
+    "description": "Evening lounge for cocktails and tapas at sunset.",
+    "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/dining/",
+    "src_2": "https://www.prnewswire.com/news-releases/westin-hotels-amp-resorts-debuts-in-maldives-841377602.html",
+    "dress_code": "casual"
+   },
+   {
+    "name": "Beach Bar",
+    "cuisine": "Drinks",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "daily 11:00-22:30",
+    "setting": "on the beach",
+    "description": "Daytime beachside bar.",
+    "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/dining/"
+   }
+  ],
+  "dress_code": {
+   "note": "Dining page lists 'Casual' for The Pearl, Island Kitchen, Hawker and Sunset Bar; Beach Bar not stated. No resort-wide code stated.",
+   "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/dining/"
+  },
+  "meal_plans": {
+   "offered": [
+    "not stated"
+   ],
+   "notes": "No half/full board or all-inclusive plans described. Dining FAQ says breakfast at Island Kitchen is available for a fee; a limited-time promotion on the same page says 'breakfast included' (offer, not a plan). Room service available 24 hours (rooms page).",
+   "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/dining/"
+  },
+  "transfer": {
+   "types": [
+    "seaplane (shared, Trans Maldivian Airways)"
+   ],
+   "duration_min": 30,
+   "duration_note": "Overview: about 30 minutes from Malé by seaplane",
+   "notes": "Seaplanes fly in daylight only; international arrival in Malé by 15:25 to make the last seaplane, and departures after 09:00 for the return. Distance not stated.",
+   "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/overview/"
+  },
+  "house_reef": {
+   "description": "2018 opening release: house reef accessible directly from the beach. Current Marriott pages do not describe it. Distance not stated.",
+   "src": "https://www.prnewswire.com/news-releases/westin-hotels-amp-resorts-debuts-in-maldives-841377602.html"
+  },
+  "dive_centre": {
+   "operator": "'Aqua' diving, watersports and excursion centre (experiences page); 2018 release: PADI dive centre on site; operator name not stated",
+   "courses": [
+    "not listed"
+   ],
+   "sites": [
+    "not named; Hanifaru Bay (manta snorkelling Jun-Oct per overview) is 18 km from the resort"
+   ],
+   "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/experiences/",
+   "src_2": "https://www.prnewswire.com/news-releases/westin-hotels-amp-resorts-debuts-in-maldives-841377602.html"
+  },
+  "kids_club": {
+   "name": "Westin Family Kids Club",
+   "ages": "4-12 (2018 opening release); overview: children under 4 need adult supervision",
+   "hours": "not stated",
+   "teen_club": "not stated",
+   "babysitting": "not stated",
+   "features": [
+    "complimentary",
+    "indoor air-conditioned play space and outdoor playground with pirate ship and pool",
+    "educational workshops, guided beach explorations, cultural storytelling"
+   ],
+   "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/overview/",
+   "src_2": "https://www.prnewswire.com/news-releases/westin-hotels-amp-resorts-debuts-in-maldives-841377602.html"
+  },
+  "spa_gym": {
+   "spa_name": "Heavenly Spa by Westin",
+   "facilities": [
+    "treatment suite for two with Jacuzzi and ocean views",
+    "total number of treatment rooms not stated",
+    "steam room and sauna at WestinWORKOUT"
+   ],
+   "gym": true,
+   "gym_note": "WestinWORKOUT Fitness Studio, 24/7, complimentary; two levels per the 2018 release; children under 15 need supervision; also tennis, volleyball and basketball (2018 release)",
+   "gym_src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/experiences/",
+   "yoga": "yoga with an in-house instructor, beach night guided meditation, Zumba",
+   "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/experiences/",
+   "src_2": "https://www.prnewswire.com/news-releases/westin-hotels-amp-resorts-debuts-in-maldives-841377602.html"
+  },
+  "sustainability": [
+   {
+    "programme": "Green Globe certified",
+    "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/overview/"
+   },
+   {
+    "programme": "650 solar panels (overview states 129,000 kg CO2 saved by February 2025)",
+    "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/overview/"
+   },
+   {
+    "programme": "Organic farming at Green Delight",
+    "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/overview/"
+   },
+   {
+    "programme": "Coral planting on frames with the resident marine biologist; ocean-conservation talks",
+    "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/experiences/"
+   },
+   {
+    "programme": "Weekly Liyelaa Jehun traditional lacquer-art workshops",
+    "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/overview/"
+   },
+   {
+    "programme": "Guest-room recycling; published per-room-night carbon and water footprint",
+    "src": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/overview/"
+   },
+   {
+    "programme": "Turtle nesting on Miriandhoo's beaches; double roofs for natural ventilation (2018 release)",
+    "src": "https://www.prnewswire.com/news-releases/westin-hotels-amp-resorts-debuts-in-maldives-841377602.html"
+   }
+  ],
+  "totals": {
+   "villas": 70,
+   "villa_categories": 5,
+   "island": "Miriandhoo island, Baa Atoll (UNESCO Biosphere Reserve); island size not stated",
+   "note": "2018 opening release: 70 villas and suites, 41 on the island and 29 over water. Current Marriott pages give no total. Category sizes are only published for three categories; Overwater Villa with Pool and Heavenly Overwater Villa may overlap.",
+   "src": "https://www.prnewswire.com/news-releases/westin-hotels-amp-resorts-debuts-in-maldives-841377602.html",
+   "src_2": "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/rooms"
+  },
+  "checked": "2026-12-01"
+ },
+ "finolhu": {
+  "villas": [
+   {
+    "name": "Beach Villa",
+    "size_m2": 205,
+    "size_note": "205 m² on the villa page (interior/total not specified)",
+    "private_pool": false,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Beach villa set in island greenery with a terrace, private garden, outdoor bathroom and direct beach access.",
+    "src": "https://www.finolhu.com/villas/beach-villa/",
+    "occupancy_note": "2 adults + max. 2 children or 3 adults (with extra bed/sofa bed); king bed 2.1 x 2.1 m"
+   },
+   {
+    "name": "Beach Pool Villa",
+    "size_m2": 205,
+    "size_note": "205 m² on the villa page (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Garden-wrapped beach villa facing the lagoon with its own pool, terrace and outdoor bathroom.",
+    "src": "https://www.finolhu.com/villas/beach-pool-villa/",
+    "occupancy_note": "2 adults + max. 2 children or 3 adults (with extra bed/sofa bed); king bed 2.1 x 2.1 m"
+   },
+   {
+    "name": "Private Pool Villa",
+    "size_m2": 205,
+    "size_note": "205 m² on the villa page (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "beach",
+    "description": "Villa on the sunset side of the island with a pool in its garden and steps to the beach; close to the house reef.",
+    "src": "https://www.finolhu.com/villas/private-pool-villa/",
+    "occupancy_note": "2 adults + max. 2 children or 3 adults (with extra bed/sofa bed); king bed 2.1 x 2.1 m"
+   },
+   {
+    "name": "Lagoon Villa",
+    "size_m2": 145,
+    "size_note": "145 m² on the villa page (interior/total not specified)",
+    "private_pool": false,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "overwater",
+    "description": "Villa above the lagoon with a wooden sundeck, sunrise views and steps into the water.",
+    "src": "https://www.finolhu.com/villas/lagoon-villa/",
+    "occupancy_note": "2 adults + max. 2 children or 3 adults (with extra bed/sofa bed); king bed 2.1 x 2.1 m",
+    "src_2": "https://www.marriott.com/en-gb/hotels/mlefb-seaside-finolhu-baa-atoll-maldives-a-member-of-design-hotels/rooms"
+   },
+   {
+    "name": "Ocean Pool Villa",
+    "size_m2": 180,
+    "size_note": "180 m² on the villa page (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": 4,
+    "bedrooms": 1,
+    "setting": "not stated",
+    "description": "Villa with a freshwater infinity pool that seems to merge with the sea, direct ocean access and views over the house reef.",
+    "src": "https://www.finolhu.com/villas/ocean-pool-villa/",
+    "occupancy_note": "2 adults + max. 2 children or 3 adults (with extra bed/sofa bed); king bed 2.1 x 2.1 m",
+    "src_2": "https://www.marriott.com/en-gb/hotels/mlefb-seaside-finolhu-baa-atoll-maldives-a-member-of-design-hotels/rooms",
+    "setting_note": "Neither finolhu.com nor Marriott says whether it is overwater or beachfront ('direct ocean access'). View conflict: villas overview mentions the rising sun, villa page says sunset view."
+   },
+   {
+    "name": "Two Bedroom Interconnecting Beach Villa",
+    "size_m2": 410,
+    "size_note": "410 m² on the villa page (interior/total not specified)",
+    "private_pool": false,
+    "max_occupancy": 8,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two beach villas joined by a garden door, with terrace and tropical garden; suited to multi-generation families.",
+    "src": "https://www.finolhu.com/villas/two-bedroom-interconnecting-beach-villa/",
+    "occupancy_note": "4 adults + max. 4 children or 6 adults (sofa bed)",
+    "pool_note": "villa description mentions a 'private pool' but the amenities list and overview do not; treat as unconfirmed"
+   },
+   {
+    "name": "Two Bedroom Beach Villa with Pool",
+    "size_m2": 530,
+    "size_note": "530 m² on the villa page; description text (8 m pool) is identical to the Two Bedroom Water Villa page",
+    "private_pool": true,
+    "max_occupancy": 8,
+    "bedrooms": 2,
+    "setting": "beach",
+    "description": "Two-bedroom beach villa with a large sundeck, 8 m pool and guest experience host.",
+    "src": "https://www.finolhu.com/villas/two-bedroom-beach-pool-villa/",
+    "occupancy_note": "4 adults + 4 children or 6 adults; two king bedrooms with own bathrooms"
+   },
+   {
+    "name": "Two Bedroom Water Villa with Pool",
+    "size_m2": 460,
+    "size_note": "460 m² on the villa page (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": 8,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Over-water family villa with two bedrooms, living area, terrace, 8 m pool and cabana swing.",
+    "src": "https://www.finolhu.com/villas/two-bedroom-water-villa-with-pool/",
+    "occupancy_note": "4 adults + 4 children or 6 adults; two king bedrooms with own bathrooms"
+   },
+   {
+    "name": "Two Bedroom Rockstar Villa",
+    "size_m2": 460,
+    "size_note": "460 m² on the villa page (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": 8,
+    "bedrooms": 2,
+    "setting": "overwater",
+    "description": "Villa at the end of the jetty with a big lounge and bar, two en-suite bedrooms, infinity pool, own buggy and host.",
+    "src": "https://www.finolhu.com/villas/two-bedroom-rockstar-villa/",
+    "occupancy_note": "4 adults + 4 children or 6 adults; two king bedrooms",
+    "src_2": "https://www.marriott.com/en-gb/hotels/mlefb-seaside-finolhu-baa-atoll-maldives-a-member-of-design-hotels/rooms",
+    "setting_note": "'located at the end of the jetty', 'direct ocean access'"
+   },
+   {
+    "name": "Three Bedroom Interconnecting Beach Pool Villa",
+    "size_m2": 735,
+    "size_note": "735 m² on the villa page (interior/total not specified)",
+    "private_pool": true,
+    "max_occupancy": 10,
+    "bedrooms": 3,
+    "setting": "beach",
+    "description": "Two connected beach villas with three bedrooms, two pools, garden and terrace; built for big families or groups.",
+    "src": "https://www.finolhu.com/villas/three-bedroom-interconnecting-beach-pool-villa/",
+    "occupancy_note": "6 adults + max. 4 children or 9 adults (sofa bed)"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Beach Kitchen",
+    "cuisine": "International buffets and live cooking stations; themed nights (Maldivian, Asian, Italian, seafood)",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast 07:30-10:30, lunch 13:00-15:00, dinner 19:00-22:00",
+    "setting": "beachfront main restaurant with sea view",
+    "description": "Main restaurant serving all three meals, with themed evening buffets.",
+    "src": "https://www.finolhu.com/dine/beach-kitchen/"
+   },
+   {
+    "name": "Kanusan",
+    "cuisine": "Japanese fine dining: sashimi, sushi bar, omakase, lobster, black cod",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 19:00-22:30",
+    "setting": "over the water, air-conditioned dining room and sea-view terrace; separate aperitif bar",
+    "description": "Japanese fine-dining restaurant over the water with a sushi and sashimi bar.",
+    "src": "https://www.finolhu.com/dine/kanusan/"
+   },
+   {
+    "name": "Arabian Grill",
+    "cuisine": "North African / Arabian: mezze, tagines, grills",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 19:00-22:30",
+    "setting": "open-air kitchen under a wooden roof or the stars, sea view",
+    "description": "Grill restaurant for mezze, tagines and spiced seafood and meat.",
+    "src": "https://www.finolhu.com/dine/arabian-grill/"
+   },
+   {
+    "name": "Crab Shack",
+    "cuisine": "Seafood from a Josper grill: crab, lobster rolls, catch of the day",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch 13:00-16:00, dinner 18:30-21:30, bar 12:30-17:00",
+    "setting": "fisherman's-cottage style on the sandbank, toes in the sand; 15-minute walk from the main island or a short boat ride",
+    "description": "Barefoot seafood shack on the sandbank with a weekly White Night.",
+    "src": "https://www.finolhu.com/dine/crab-shack/"
+   },
+   {
+    "name": "Beach Club (with Beach Bar)",
+    "cuisine": "Snacks, pizza, poke bowls and sandwiches; cocktails",
+    "meals": [
+     "lunch",
+     "snacks",
+     "drinks"
+    ],
+    "hours": "Beach Club 10:00-18:00; Beach Bar 10:00-01:00",
+    "setting": "pool bar on the beach; DJs in the evening",
+    "description": "Pool-and-beach club by day that turns into a DJ bar at night.",
+    "src": "https://www.finolhu.com/dine/beach-club/"
+   },
+   {
+    "name": "Milk Lab",
+    "cuisine": "Café: frozen custard, smoothies, protein shakes, pastries, coffee",
+    "meals": [
+     "snacks"
+    ],
+    "hours": "11:00-18:00, closed Thursdays",
+    "setting": "café in the middle of the island",
+    "description": "Casual café for coffee, shakes and homemade treats.",
+    "src": "https://www.finolhu.com/dine/milk-lab/"
+   },
+   {
+    "name": "5° North",
+    "cuisine": "Private dining and seafood experiences; sunset cocktails",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "not stated (by arrangement)",
+    "setting": "platform four metres above the water",
+    "description": "Raised over-water platform for private dinners, champagne breakfasts and sunset drinks.",
+    "src": "https://www.finolhu.com/dine/5o-north/",
+    "meals_note": "page mentions champagne breakfast and private dinners"
+   },
+   {
+    "name": "Destination Dining",
+    "cuisine": "Bespoke menus incl. Maldivian beach barbecue and a vegan option",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "not stated (on request)",
+    "setting": "beach, sandbank or floating breakfast in villa pool",
+    "description": "Private dining experiences set up around the island.",
+    "src": "https://www.finolhu.com/dine/destination-dining/"
+   },
+   {
+    "name": "Pizza Counter",
+    "cuisine": "Pizza",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "13:00-22:00 (per meal-plans page)",
+    "setting": "not stated; pizza also served at the Beach Club",
+    "description": "Pizza station named only on the meal-plans page.",
+    "src": "https://www.finolhu.com/dine/meal-plans/"
+   }
+  ],
+  "dress_code": {
+   "note": "not stated on the official pages read",
+   "src": "https://www.finolhu.com/dine/"
+  },
+  "meal_plans": {
+   "offered": [
+    "Bed & Breakfast",
+    "Half Board",
+    "All Inclusive",
+    "All Inclusive Premium"
+   ],
+   "notes": "B&B: breakfast at Beach Kitchen. Half Board: breakfast + dinner at Beach Kitchen or Pizza Counter, drinks excluded; dining credits at Crab Shack, Kanusan or Arabian Grill for 5+ night stays. All Inclusive: three meals at Beach Kitchen, pizza, standard drinks menu, one specialty-restaurant meal on 5+ nights; Milk Lab, Beach Club à la carte, destination and in-villa dining excluded. AI Premium adds Milk Lab, minibar and premium-drinks discounts. Plan must cover the whole stay and all villa occupants. Conflict: FAQ also lists 'full board', which the meal-plans page does not offer.",
+   "src": "https://www.finolhu.com/dine/meal-plans/",
+   "src_2": "https://www.finolhu.com/faq/"
+  },
+  "transfer": {
+   "types": [
+    "seaplane (Trans Maldivian Airways)",
+    "luxury yacht",
+    "private VIP transfer"
+   ],
+   "duration_min": 30,
+   "duration_note": "Island page and FAQ: seaplane flight about 30 minutes from Malé",
+   "notes": "Guests are met at Malé airport and taken to the seaplane's private lounge. Yacht transfer duration not stated. Marriott overview gives 121 km from the airport.",
+   "src": "https://www.finolhu.com/island/",
+   "src_2": "https://www.finolhu.com/faq/"
+  },
+  "house_reef": {
+   "description": "House reef reachable by swimming from the overwater villas (for confident swimmers); beaches have calm, shallow water for beginners. Private Pool Villas are a few steps from the house reef. Guided house-reef snorkel tours; snorkel gear free for the whole stay. Distance not stated.",
+   "src": "https://www.finolhu.com/island/",
+   "src_2": "https://www.finolhu.com/activities/activities-dive-butler/"
+  },
+  "dive_centre": {
+   "operator": "Dive Butler International (PADI-certified team); Nitrox available",
+   "courses": [
+    "Discover Scuba Diving (max 2 guests per instructor)",
+    "PADI certification courses incl. advanced and rescue",
+    "PADI specialty courses",
+    "PADI Mermaid"
+   ],
+   "sites": [
+    "around 30 dive sites reachable by speedboat (not named)",
+    "Hanifaru Bay excursions (mantas)"
+   ],
+   "src": "https://www.finolhu.com/activities/activities-dive-butler/",
+   "note": "Same page gives two manta/whale shark seasons for Hanifaru: 'March and November' and 'May and November'"
+  },
+  "kids_club": {
+   "name": "Oceaneers Club",
+   "ages": "4-11",
+   "hours": "not stated",
+   "teen_club": "Teens Hut, ages 12-17: bamboo building with consoles, mocktail bar, film lounge and music studio with instruments, stage and karaoke",
+   "babysitting": "available on request",
+   "features": [
+    "daily programme: treasure hunts, baking, crafts, face painting",
+    "Art Lab",
+    "birthday parties"
+   ],
+   "src": "https://www.finolhu.com/kids/oceaneers-club/",
+   "src_2": "https://www.finolhu.com/kids/teens-hut/"
+  },
+  "spa_gym": {
+   "spa_name": "Fehi Spa",
+   "facilities": [
+    "ten standalone cottage-style treatment rooms in tropical gardens with direct ocean access",
+    "double treatment room for couples",
+    "in-house beauty salon (manicure, pedicure, hair, facials, make-up)",
+    "organic products and Maldivian ingredients (brands not named)"
+   ],
+   "spa_hours": "10:00-20:00",
+   "gym": true,
+   "gym_note": "equipped fitness studio plus outdoor training area; personal trainer available; hours and size not stated",
+   "gym_src": "https://www.finolhu.com/activities/fitness/",
+   "yoga": "yoga pavilion: sunrise/sunset and private classes, aerial yoga, meditation",
+   "src": "https://www.finolhu.com/spa/"
+  },
+  "sustainability": [
+   {
+    "programme": "Coral restoration with a marine biologist: nursery-grown fragments moved to coral trees 15 m deep at the house-reef edge; guests can sponsor a tree (57 placed since 2022)",
+    "src": "https://www.finolhu.com/island/"
+   },
+   {
+    "programme": "Biocomposting, with the fertiliser used in kitchen gardens and landscaping; waste separation and recycling",
+    "src": "https://www.finolhu.com/island/"
+   },
+   {
+    "programme": "Solar panels supplying all staff areas (stated ~30% energy reduction)",
+    "src": "https://www.finolhu.com/island/"
+   },
+   {
+    "programme": "Seawater desalination and in-house glass-bottling plant; no single-use plastic; stray plastic bottles sent to Parley",
+    "src": "https://www.finolhu.com/island/"
+   },
+   {
+    "programme": "Heat exchanger for water heating (up to 12% energy saving); treated wastewater reused for irrigation",
+    "src": "https://www.finolhu.com/island/"
+   },
+   {
+    "programme": "Teens Hut built from Balinese bamboo",
+    "src": "https://www.finolhu.com/kids/teens-hut/"
+   }
+  ],
+  "totals": {
+   "villas": 125,
+   "villa_categories": 10,
+   "island": "Kanufushi island, Baa Atoll (UNESCO Biosphere Reserve); island size not stated; sandbank with Crab Shack",
+   "note": "Marriott overview: '125 private villas, half with their own pool'; finolhu.com does not state a total. Marriott lists '4 restaurants' and '2 bars'. Beach Bubble Tent (sleep-out) is offered but is not a villa category. Part of the Seaside Collection; Design Hotels member.",
+   "src": "https://www.marriott.com/en-us/hotels/mlefb-finolhu-a-seaside-collection-resort-a-member-of-design-hotels/overview/",
+   "src_2": "https://www.finolhu.com/villas/"
+  },
+  "checked": "2026-12-01"
+ },
+ "constance-moofushi": {
+  "villas": [
+   {
+    "name": "Beach Villa",
+    "size_m2": 57,
+    "size_note": "57 sqm (interior/total not specified); 24 beach villas per the resort home page; no private pool listed among features",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": "not stated",
+    "setting": "beach",
+    "description": "Villa on the sand facing the lagoon, with wooden terrace, sitting area, air-con, ceiling fan, Nespresso machine and minibar.",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/moofushi/accommodation",
+    "src_2": "https://constancehotels.com/en/hotels-resorts/moofushi",
+    "occupancy_note": "max 3: 2 adults + 1 child"
+   },
+   {
+    "name": "Sand Villa",
+    "size_m2": 66,
+    "size_note": "66 sqm (interior/total not specified); 17 sand villas per the home page; setting described as 'a perfect blend of Beach & Water Villa', exact position not stated; no private pool listed",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": "not stated",
+    "setting": "beach",
+    "description": "Described by the resort as a blend of beach and water villa with easy ocean access; wooden terrace, air-con, Nespresso machine and minibar.",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/moofushi/accommodation",
+    "src_2": "https://constancehotels.com/en/hotels-resorts/moofushi",
+    "occupancy_note": "max 3: 2 adults + 1 child"
+   },
+   {
+    "name": "Water Villa",
+    "size_m2": 66,
+    "size_note": "66 sqm (interior/total not specified); 39 water villas per the home page; no private pool listed",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": "not stated",
+    "setting": "overwater",
+    "description": "Overwater villa with a large furnished terrace above the lagoon, air-con, ceiling fan, Nespresso machine and minibar.",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/moofushi/accommodation",
+    "src_2": "https://constancehotels.com/en/hotels-resorts/moofushi",
+    "occupancy_note": "max 3: 2 adults + 1 child"
+   },
+   {
+    "name": "Senior Water Villa",
+    "size_m2": 94,
+    "size_note": "94 sqm (interior/total not specified); 30 senior water villas per the home page; no private pool listed",
+    "private_pool": false,
+    "max_occupancy": 4,
+    "bedrooms": "not stated",
+    "setting": "overwater",
+    "description": "Larger overwater villa with ocean-view terrace, sitting area, outdoor bathtub and double vanities.",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/moofushi/accommodation",
+    "src_2": "https://constancehotels.com/en/hotels-resorts/moofushi",
+    "occupancy_note": "max 4: 2 adults + 2 children"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Manta Restaurant",
+    "cuisine": "Buffet with international and Maldivian/local dishes, live cooking, menu changes daily",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "not stated",
+    "setting": "ocean views, barefoot dining",
+    "description": "Main buffet restaurant with live cooking stations, from pizza to Maldivian dishes.",
+    "src": "https://constancehotels.com/en/hotels-resorts/moofushi",
+    "src_2": "https://www.constancehotels.com/en/hotels-resorts/moofushi/restaurants-bars/",
+    "meals_note": "meals from the home page; the Manta Restaurant venue page could not be fetched (site error), so hours are not stated"
+   },
+   {
+    "name": "Alizée Restaurant",
+    "cuisine": "A la carte beach grill: seafood, grilled fish and meats; page highlights Japanese beef, tuna and caviar",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "19:30-22:00",
+    "setting": "beachside under palm trees",
+    "description": "A la carte grill on the sand for relaxed seafood and grill dinners.",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/moofushi/restaurants-bars/alizee-restaurant/",
+    "dress_code": "island chic; no sleeveless t-shirts for men",
+    "meals_note": "meals not stated explicitly; dinner inferred from the only listed hours (7:30 PM - 10:00 PM)"
+   },
+   {
+    "name": "Manta Bar",
+    "cuisine": "Signature cocktails and mocktails",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "10:30-00:30",
+    "setting": "beside Manta Restaurant, sand floors, open-air",
+    "description": "Toes-in-the-sand bar with a DJ in the evenings after dinner.",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/moofushi/restaurants-bars/manta-bar/",
+    "dress_code": "island chic; no sleeveless t-shirts for men"
+   },
+   {
+    "name": "Totem Bar",
+    "cuisine": "Smoothies, iced teas and cocktails; burgers, sandwiches, salads and fries at lunch",
+    "meals": [
+     "lunch",
+     "drinks"
+    ],
+    "hours": "10:30-23:30",
+    "setting": "by the ocean and the pool, driftwood decor",
+    "description": "Pool-side bar for midday bites and sundowners.",
+    "src": "https://www.constancehotels.com/en/hotels-resorts/moofushi/restaurants-bars/totem-bar/",
+    "dress_code": "island chic; no sleeveless t-shirts for men"
+   }
+  ],
+  "dress_code": {
+   "note": "No resort-wide dress code page found; Alizée, Manta Bar and Totem Bar pages each state 'island chic attire', no sleeveless t-shirts for men, no nudity.",
+   "src": "https://www.constancehotels.com/en/hotels-resorts/moofushi/restaurants-bars/manta-bar/"
+  },
+  "meal_plans": {
+   "offered": [
+    "All-Inclusive"
+   ],
+   "notes": "Home page: '2 restaurants and guests enjoy the All-inclusive package during their stay'. Restaurants page mentions a 'generous all-inclusive package' covering dining and cocktails but does not itemise inclusions or restrictions. Home page also names a 'Chic All Inclusive Package' (champagne, signature dinners, excursions) without details. No other board basis listed.",
+   "src": "https://constancehotels.com/en/hotels-resorts/moofushi",
+   "src_2": "https://www.constancehotels.com/en/hotels-resorts/moofushi/restaurants-bars/"
+  },
+  "transfer": {
+   "types": [
+    "seaplane (Trans Maldivian Airways)"
+   ],
+   "duration_min": 25,
+   "duration_note": "CONFLICT: home page says 'a 25-minute seaplane ride from Malé International Airport'; Contact & Arrival page says 'approximately 35 minutes'.",
+   "notes": "Met by the airport team; TMA operates 06:00-17:00; guests arriving after 15:30 may need an overnight in Malé with transfer next day. Seaplane baggage allowance 20 kg checked + 5 kg hand. Distance not stated.",
+   "src": "https://constancehotels.com/en/hotels-resorts/moofushi",
+   "src_2": "https://www.constancehotels.com/en/hotels-resorts/moofushi/contact-and-arrival/"
+  },
+  "house_reef": {
+   "description": "Diving page: 'the vibrant house reef just meters from the beach', with stingrays, lionfish, snappers and eels. Home page also mentions lagoons with coral gardens and a 30-40 minute trip to a nearby snorkelling spot. Exact distance not stated.",
+   "src": "https://www.constancehotels.com/en/hotels-resorts/moofushi/experiences/diving/",
+   "src_2": "https://constancehotels.com/en/hotels-resorts/moofushi"
+  },
+  "dive_centre": {
+   "operator": "BlueTribe (PADI rating not stated)",
+   "courses": [
+    "PADI certification courses",
+    "snorkelling and diving courses with gear"
+   ],
+   "sites": [
+    "house reef",
+    "dive sites not named; page says 32 sites within half an hour of the resort and also 'over 20 dive sites' for expert divers"
+   ],
+   "src": "https://www.constancehotels.com/en/hotels-resorts/moofushi/experiences/diving/",
+   "src_2": "https://constancehotels.com/en/hotels-resorts/moofushi"
+  },
+  "kids_club": {
+   "name": "no kids club",
+   "ages": "children welcome (villas take 1-2 children); age policy not stated",
+   "hours": "not applicable",
+   "teen_club": "not stated",
+   "babysitting": "not stated",
+   "features": [
+    "no kids club, but described as kids-friendly",
+    "children's food options in all restaurants",
+    "resort points families to Constance Halaveli (about 30 minutes away) for a kids club"
+   ],
+   "src": "https://constancehotels.com/en/hotels-resorts/moofushi"
+  },
+  "spa_gym": {
+   "spa_name": "Constance Spa",
+   "facilities": [
+    "over the water on a wooden jetty",
+    "shaded relaxation area",
+    "number of treatment rooms, products and hours not stated"
+   ],
+   "gym": true,
+   "gym_note": "'fully equipped gym' open to all guests; hours and size not stated",
+   "gym_src": "https://constancehotels.com/en/hotels-resorts/moofushi",
+   "yoga": "not stated",
+   "src": "https://constancehotels.com/en/hotels-resorts/moofushi"
+  },
+  "sustainability": [
+   {
+    "programme": "Coral plantation project guests can join; coral planting and sea creature rescue activities",
+    "src": "https://constancehotels.com/en/hotels-resorts/moofushi"
+   },
+   {
+    "programme": "Resident marine biologist gives weekly talks at Manta Bar: whale sharks (Mondays 19:00), sea turtles (Wednesdays 19:00), coral reefs (listed as Friday 19:00 but body text says Saturday)",
+    "src": "https://www.constancehotels.com/en/news/marine-wonders-sustainability-at-constance-moofushi/"
+   }
+  ],
+  "totals": {
+   "villas": 110,
+   "villa_categories": 4,
+   "island": "Moofushi, South Ari Atoll; island size not stated",
+   "note": "Total not stated as a single number; derived from home-page counts: 24 Beach, 17 Sand, 39 Water, 30 Senior Water Villas (sum 110). Two restaurants plus two bars.",
+   "src": "https://constancehotels.com/en/hotels-resorts/moofushi",
+   "src_2": "https://www.constancehotels.com/en/hotels-resorts/moofushi/accommodation"
+  },
+  "checked": "2026-12-01"
+ },
+ "banyan-tree-vabbinfaru": {
+  "villas": [
+   {
+    "name": "Oceanview Pool Villa",
+    "size_m2": 110,
+    "size_note": "110 sqm / 1,184 sqft (interior/total not specified); unit count not stated; set back in a garden rather than on the beachfront",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": "not stated",
+    "setting": "garden",
+    "description": "Villa set back in its own secluded garden, with private pool and jet pool and ocean views from the pool deck; handwoven Thundu Kunaa artworks.",
+    "src": "https://www.banyantree.com/maldives/vabbinfaru/accommodation/oceanview-pool-villa",
+    "src_2": "https://www.banyantree.com/maldives/vabbinfaru/accommodation",
+    "occupancy_note": "sleeps 3; king bed; indoor and outdoor showers"
+   },
+   {
+    "name": "Beachfront Pool Villa",
+    "size_m2": 110,
+    "size_note": "110 sqm / 1,184 sqft; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": "not stated",
+    "setting": "beach",
+    "description": "Private pool at the front door and the beach out the back, with a swim across the lagoon to the outer-reef coral garden.",
+    "src": "https://www.banyantree.com/maldives/vabbinfaru/accommodation/beachfront-pool-villa",
+    "src_2": "https://www.banyantree.com/maldives/vabbinfaru/accommodation",
+    "occupancy_note": "sleeps 3; king bed; private pool and jet pool"
+   },
+   {
+    "name": "Beachfront Sunset View Pool Villa",
+    "size_m2": 110,
+    "size_note": "110 sqm / 1,184 sqft; unit count not stated",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": "not stated",
+    "setting": "beach",
+    "description": "Sunset-facing beach villa with private pool, jet pool and direct ocean access, handwoven decor.",
+    "src": "https://www.banyantree.com/maldives/vabbinfaru/accommodation/beachfront-sunset-view-pool-villa",
+    "src_2": "https://www.banyantree.com/maldives/vabbinfaru/accommodation",
+    "occupancy_note": "sleeps 3; king bed"
+   },
+   {
+    "name": "Wellbeing Sanctuary Pool Villa",
+    "size_m2": 120,
+    "size_note": "120 sqm / 1,291 sqft; unit count not stated; direct beach access per the accommodation overview",
+    "private_pool": true,
+    "max_occupancy": 3,
+    "bedrooms": "not stated",
+    "setting": "beach",
+    "description": "Wellness-focused villa with private pool and jet pool, sleep-focused design and in-villa wellbeing rituals and amenities.",
+    "src": "https://www.banyantree.com/maldives/vabbinfaru/accommodation/wellbeing-sanctuary-pool-villa",
+    "src_2": "https://www.banyantree.com/maldives/vabbinfaru/accommodation",
+    "occupancy_note": "sleeps 3; king bed; includes daily balanced breakfast, nightly rest ritual and 24-hour check-in/out per villa page"
+   },
+   {
+    "name": "Grand Beachfront Pool Villa",
+    "size_m2": 132,
+    "size_note": "132 sqm / 1,420 sqft; unit count not stated; the old 'spa-sanctuary-pool-villa' URL now shows this villa",
+    "private_pool": true,
+    "max_occupancy": 5,
+    "bedrooms": "not stated",
+    "setting": "beach",
+    "description": "Largest villa type and the only one with a separate living room; private pool, beach access and a Thai sala on the deck.",
+    "src": "https://www.banyantree.com/maldives/vabbinfaru/accommodation/grand-beachfront-pool-villa",
+    "src_2": "https://www.banyantree.com/maldives/vabbinfaru/accommodation",
+    "occupancy_note": "sleeps 5; king bed + sofa bed; separate living area"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Saffron",
+    "cuisine": "Thai; international buffet breakfast (meal-plan page)",
+    "meals": [
+     "breakfast",
+     "dinner"
+    ],
+    "hours": "breakfast 07:00-10:00, dinner 18:30-22:00",
+    "setting": "not stated",
+    "description": "Signature Thai restaurant sourcing local, seasonal produce; also hosts the breakfast buffet.",
+    "src": "https://www.banyantree.com/maldives/vabbinfaru/dining/saffron",
+    "src_2": "https://www.banyantree.com/maldives/vabbinfaru/experiences/dine-around",
+    "dress_code": "Resort Casual"
+   },
+   {
+    "name": "Madi Hiyaa",
+    "cuisine": "Japanese with a Maldivian twist",
+    "meals": [
+     "lunch",
+     "dinner",
+     "drinks"
+    ],
+    "hours": "lunch 12:30-14:30, dinner 18:30-21:30, bar 11:30-22:00",
+    "setting": "overwater on the jetty, bamboo-built, beside the saltwater infinity pool",
+    "description": "Overwater Japanese restaurant and bar built from bamboo, facing the sunset.",
+    "src": "https://www.banyantree.com/maldives/vabbinfaru/dining/madi-hiyaa",
+    "src_2": "https://www.banyantree.com/maldives/vabbinfaru/facilities",
+    "dress_code": "Smart Casual"
+   },
+   {
+    "name": "Sangu Garden",
+    "cuisine": "Local and international: grills, buffet and live cooking stations; meal-plan page calls it Maldivian-inspired and the FAQ beachfront charcoal grill",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch 12:30-14:30 daily; dinner 18:30-22:00 Tuesday, Friday and Sunday only (dining overview)",
+    "setting": "bamboo and palm-leaf building; FAQ says beachfront",
+    "description": "Sustainability-themed restaurant with buffets, grills and live stations using local produce.",
+    "src": "https://www.banyantree.com/maldives/vabbinfaru/dining/sangu-garden",
+    "src_2": "https://www.banyantree.com/maldives/vabbinfaru/dining",
+    "dress_code": "Resort Casual",
+    "hours_note": "hours only on the dining overview page; venue page gives none"
+   },
+   {
+    "name": "Naiboli Bar",
+    "cuisine": "Craft cocktails, appetisers, light meals; also an international Western menu (dining overview)",
+    "meals": [
+     "lunch",
+     "snacks",
+     "drinks"
+    ],
+    "hours": "10:00-23:00",
+    "setting": "open-air, on the sandy beachfront",
+    "description": "Beach bar serving all-day snacks and cocktails; Bodu Beru drumming on Fridays.",
+    "src": "https://www.banyantree.com/maldives/vabbinfaru/dining/naiboli-bar",
+    "src_2": "https://www.banyantree.com/maldives/vabbinfaru/dining",
+    "dress_code": "Smart Casual"
+   }
+  ],
+  "dress_code": {
+   "note": "No resort-wide dress code stated; venue codes: Madi Hiyaa and Naiboli Bar 'Smart Casual', Saffron and Sangu Garden 'Resort Casual'.",
+   "src": "https://www.banyantree.com/maldives/vabbinfaru/dining"
+  },
+  "meal_plans": {
+   "offered": [
+    "Bed & Breakfast",
+    "Half Board",
+    "Full Board",
+    "All Inclusive"
+   ],
+   "notes": "Dine-Around programme: breakfast is an international buffet at Saffron; HB adds lunch or dinner, FB adds lunch and dinner, at Sangu Garden, Madi Hiyaa or (dinner) Saffron. All Inclusive adds unlimited soft drinks, juices, tea, coffee, water, selected beers, cocktails and wines, afternoon tea, a daily-replenished minibar (soft drinks and beer; spirits and wine periodically) and discounts on destination dining, diving/water sports and spa massages. Lunch/dinner need advance reservation; all three courses in the same restaurant. Private Destination Dining (beach barbecue, floating breakfast, sala dinner, beach dinner) is separate.",
+   "src": "https://www.banyantree.com/maldives/vabbinfaru/experiences/dine-around",
+   "src_2": "https://www.banyantree.com/maldives/vabbinfaru/experiences/destination-dining"
+  },
+  "transfer": {
+   "types": [
+    "speedboat"
+   ],
+   "duration_min": 25,
+   "duration_note": "CONFLICT: home page and FAQ say 'a 25-minute speedboat ride'; Location page says '20 to 30 minutes by speedboat'.",
+   "notes": "From Velana International Airport; distance 18 km (Location page). Check-in 14:00, check-out 12:00.",
+   "src": "https://www.banyantree.com/maldives/vabbinfaru",
+   "src_2": "https://www.banyantree.com/maldives/vabbinfaru/location"
+  },
+  "house_reef": {
+   "description": "House reef 'at the shoreline', encircling the island 'just steps from the shore'; guests snorkel straight from the beach. Third electric reef in the Maldives built on this house reef in 2001. Marine Lab offers complimentary marine biology classes and guided educational snorkelling; night snorkelling offered.",
+   "src": "https://www.banyantree.com/maldives/vabbinfaru",
+   "src_2": "https://www.banyantree.com/maldives/vabbinfaru/sustainability"
+  },
+  "dive_centre": {
+   "operator": "In-resort PADI Gold Palm 5-Star dive centre (operator name not stated); open 08:00-17:00",
+   "courses": [
+    "full range of PADI courses from Basic to Professional",
+    "PADI Bubblemaker for children aged 8 and 9"
+   ],
+   "sites": [
+    "house reef",
+    "Rannamaari shipwreck (sunk 1999)",
+    "more than 40 dive sites nearby",
+    "Kuda Haa (35 km, 45 min by speedboat, per Location page)"
+   ],
+   "src": "https://www.banyantree.com/maldives/vabbinfaru/facilities",
+   "src_2": "https://www.banyantree.com/maldives/vabbinfaru"
+  },
+  "kids_club": {
+   "name": "no kids club stated",
+   "ages": "Bubblemaker diving for ages 8-9; general age policy not stated",
+   "hours": "not applicable",
+   "teen_club": "not stated",
+   "babysitting": "not stated",
+   "features": [
+    "Family Vacations page lists kids' diving, night fishing, marine conservation programme and Maldivian cooking class",
+    "Grand Beachfront Pool Villa sleeps 5 and is pitched at families"
+   ],
+   "src": "https://www.banyantree.com/maldives/vabbinfaru/experiences/family-vacations",
+   "src_2": "https://www.banyantree.com/maldives/vabbinfaru/facilities"
+  },
+  "spa_gym": {
+   "spa_name": "Banyan Tree Spa Vabbinfaru",
+   "facilities": [
+    "holistic Asian-style treatments by therapists trained 600+ hours at the Banyan Tree academy in Phuket",
+    "Wellbeing Studio; daily calendar with sunrise yoga, breathwork, Lagoon Floating Therapy",
+    "spa hours 11:00-20:00",
+    "number of treatment rooms not stated"
+   ],
+   "gym": true,
+   "gym_note": "Health & Fitness Centre with ocean views, open 24 hours; size not stated",
+   "gym_src": "https://www.banyantree.com/maldives/vabbinfaru/facilities",
+   "yoga": "sunrise yoga and partner yoga at the Wellbeing Studio; Resident Wellbeing Practitioner on site",
+   "src": "https://www.banyantree.com/maldives/vabbinfaru/spa/banyan-tree-spa-vabbinfaru"
+  },
+  "sustainability": [
+   {
+    "programme": "Marine Lab established 2004 (described as the first resort-based marine lab in the Maldives): coral planting, reef cleaning and coral research with resident marine biologists; open 08:00-17:00",
+    "src": "https://www.banyantree.com/maldives/vabbinfaru/facilities"
+   },
+   {
+    "programme": "Reef restoration: coral fragments transplanted onto rope nurseries (1,000 per nursery in 2016) and an electric reef on the house reef since 2001",
+    "src": "https://www.banyantree.com/maldives/vabbinfaru/sustainability"
+   },
+   {
+    "programme": "EarthCheck certification held continuously since 2012 (Gold level in 2022)",
+    "src": "https://www.banyantree.com/maldives/vabbinfaru/sustainability"
+   },
+   {
+    "programme": "Single-use plastic reduced by 75% under the group's plastic-free programme started Earth Day 2018",
+    "src": "https://www.banyantree.com/maldives/vabbinfaru/sustainability"
+   },
+   {
+    "programme": "Save the Reef snorkels removing crown-of-thorns and pin-cushion starfish and collecting plastics",
+    "src": "https://www.banyantree.com/maldives/vabbinfaru/experiences/into-the-blue"
+   },
+   {
+    "programme": "Weekly Maldivian culture day: staff in traditional dress, local themed dinners, Bodu Beru performances",
+    "src": "https://www.banyantree.com/maldives/vabbinfaru/sustainability"
+   }
+  ],
+  "totals": {
+   "villas": 48,
+   "villa_categories": 5,
+   "island": "Vabbinfaru, North Malé (Kaafu) Atoll; island size not stated",
+   "note": "Home page and FAQ: '48 private all-pool beach villas'; accommodation overview: five villa types. Per-category counts not stated. Resort opened 1995 (FAQ).",
+   "src": "https://www.banyantree.com/maldives/vabbinfaru",
+   "src_2": "https://www.banyantree.com/maldives/vabbinfaru/accommodation"
+  },
+  "checked": "2026-12-01"
+ },
+ "vilamendhoo": {
+  "villas": [
+   {
+    "name": "Tropical Villa",
+    "size_m2": 55,
+    "size_note": "55 sqm on villa page and factsheet; 13 units per factsheet",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": "not stated",
+    "setting": "garden",
+    "description": "Garden villa tucked among tropical foliage, with private porch, partly open-air bathroom and rain shower.",
+    "src": "https://www.vilamendhoo.com/rooms/tropical-villas.html",
+    "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf",
+    "occupancy_note": "max 2 adults + 1 child or 3 adults; king bed; family-friendly area (Funama buffet)"
+   },
+   {
+    "name": "Adjacent Beachfront Villa",
+    "size_m2": 55,
+    "size_note": "55 sqm on villa page and factsheet; 58 units per factsheet",
+    "private_pool": false,
+    "max_occupancy": 4,
+    "bedrooms": "not stated",
+    "setting": "beach",
+    "description": "Two side-by-side beach villas under one roof with separate entrances, each sold separately; suits families or groups.",
+    "src": "https://www.vilamendhoo.com/rooms/adjacent-beachfront-villas.html",
+    "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf",
+    "occupancy_note": "max 2 adults + 2 children or 3 adults; king bed; family-friendly area (Funama buffet)"
+   },
+   {
+    "name": "Beachfront Villa",
+    "size_m2": 55,
+    "size_note": "55 sqm on villa page and factsheet; 53 units per factsheet",
+    "private_pool": false,
+    "max_occupancy": 4,
+    "bedrooms": "not stated",
+    "setting": "beach",
+    "description": "Shoreline villa with wooden interiors, lagoon views and the beach at the door.",
+    "src": "https://www.vilamendhoo.com/rooms/beachfront-villas.html",
+    "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf",
+    "occupancy_note": "max 2 adults + 2 children or 3 adults; king bed; family-friendly area (Funama buffet)"
+   },
+   {
+    "name": "Romantic Beachfront Villa",
+    "size_m2": 65,
+    "size_note": "65 sqm on villa page and factsheet; 30 units per factsheet",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": "not stated",
+    "setting": "beach",
+    "description": "Adults-only beach villa with private bathtub, Nespresso machine and lagoon steps from the door.",
+    "src": "https://www.vilamendhoo.com/rooms/romantic-beachfront-villas.html",
+    "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf",
+    "occupancy_note": "adults 18+ only, max 3 adults; king bed; Ahima adults-only buffet; FAQ still calls these 'Jacuzzi Beach Villas'"
+   },
+   {
+    "name": "Romantic Ocean Villa",
+    "size_m2": 85,
+    "size_note": "85 sqm on villa page and factsheet; 30 units per factsheet",
+    "private_pool": false,
+    "max_occupancy": 3,
+    "bedrooms": "not stated",
+    "setting": "overwater",
+    "description": "Adults-only overwater villa in natural wood with private bathtub and steps straight into the lagoon.",
+    "src": "https://www.vilamendhoo.com/rooms/romantic-ocean-villas.html",
+    "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf",
+    "occupancy_note": "adults 18+ only, max 3 adults; king bed; Ahima adults-only buffet; FAQ still calls these 'Jacuzzi Water Villas'"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Funama Restaurant",
+    "cuisine": "Buffet, international with live cooking stations and theme nights (Maldivian Night on Fridays)",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast 07:30-10:00, lunch 12:30-14:00, dinner 19:00-21:00",
+    "setting": "open-air with sand floors, two dining areas plus an overwater wooden deck",
+    "description": "Family-friendly main buffet for Tropical, Beachfront and Adjacent Beachfront Villa guests.",
+    "src": "https://www.vilamendhoo.com/dining/buffet-restaurants.html",
+    "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf"
+   },
+   {
+    "name": "Ahima Restaurant",
+    "cuisine": "Buffet, international with live cooking stations and theme nights",
+    "meals": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "hours": "breakfast 07:30-10:00, lunch 12:30-14:00, dinner 19:00-21:00",
+    "setting": "modern take on traditional Maldivian architecture, open-air",
+    "description": "Adults-only buffet for Romantic Beachfront and Romantic Ocean Villa guests.",
+    "src": "https://www.vilamendhoo.com/dining/buffet-restaurants.html",
+    "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf",
+    "note": "adults only (18+); FAQ: upgrade from Funama possible on availability at extra charge"
+   },
+   {
+    "name": "Asian Wok Restaurant",
+    "cuisine": "Asian with live Japanese teppanyaki station and wok kitchen",
+    "meals": [
+     "lunch",
+     "dinner"
+    ],
+    "hours": "lunch 12:30-14:00 (13:00-14:30 on Friday), dinner 18:30-22:00",
+    "setting": "eastern end of the island; dining overview calls it overwater",
+    "description": "A la carte Asian restaurant with teppanyaki and wok cooking.",
+    "src": "https://www.vilamendhoo.com/dining/a-la-carte-restaurants.html",
+    "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf"
+   },
+   {
+    "name": "Faru Restaurant",
+    "cuisine": "Seafood a la carte (grilled lobster, reef fish)",
+    "meals": [
+     "dinner"
+    ],
+    "hours": "dinner 19:00-21:30",
+    "setting": "beach-side (dining overview)",
+    "description": "Signature seafood restaurant named after the Dhivehi word for reef.",
+    "src": "https://www.vilamendhoo.com/dining/a-la-carte-restaurants.html",
+    "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf"
+   },
+   {
+    "name": "Boashi Café",
+    "cuisine": "Coffee, smoothies and savoury bites",
+    "meals": [
+     "snacks",
+     "drinks"
+    ],
+    "hours": "not stated",
+    "setting": "beside the Boashi Pool",
+    "description": "Small café by the family pool for coffee and light bites.",
+    "src": "https://www.vilamendhoo.com/dining/a-la-carte-restaurants.html",
+    "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf"
+   },
+   {
+    "name": "Bonthi Bar",
+    "cuisine": "Cocktails and drinks; snack menu",
+    "meals": [
+     "snacks",
+     "drinks"
+    ],
+    "hours": "06:00-00:00",
+    "setting": "overwater wooden deck with outdoor seating",
+    "description": "Main evening bar with nightly entertainment, sports TV and the games room inside.",
+    "src": "https://www.vilamendhoo.com/dining/bars.html",
+    "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf"
+   },
+   {
+    "name": "Boashi Bar",
+    "cuisine": "Ice cream, soft drinks, smoothies",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "10:00-20:00",
+    "setting": "by the family Boashi Pool, eastern end of the island",
+    "description": "Pool bar for drinks and ice cream during the day.",
+    "src": "https://www.vilamendhoo.com/dining/bars.html",
+    "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf"
+   },
+   {
+    "name": "Sunset Bar",
+    "cuisine": "Cocktails and drinks; snack menu",
+    "meals": [
+     "snacks",
+     "drinks"
+    ],
+    "hours": "10:00-00:00",
+    "setting": "deck overlooking the adults-only infinity pool and the ocean",
+    "description": "Adults-only (18+) sundowner bar beside the infinity pool, near Ahima.",
+    "src": "https://www.vilamendhoo.com/dining/bars.html",
+    "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf"
+   },
+   {
+    "name": "Asian Wok Bar",
+    "cuisine": "Alcoholic and non-alcoholic drinks; shisha lounge (factsheet)",
+    "meals": [
+     "drinks"
+    ],
+    "hours": "10:00-22:00",
+    "setting": "inside the Asian Wok restaurant, eastern end, over the water per bars page",
+    "description": "Bar within the Asian Wok restaurant with a shisha lounge.",
+    "src": "https://www.vilamendhoo.com/dining/bars.html",
+    "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf"
+   }
+  ],
+  "dress_code": {
+   "note": "Casual 'no shoes, no news' island, but more moderate dress in bars, restaurants and reception: men must cover upper body and shoulders and wear shorts at meals; women non-transparent clothing; no swimwear in restaurants or reception. Gym needs sports clothes and rubber-soled shoes.",
+   "src": "https://www.vilamendhoo.com/overview/faq.html"
+  },
+  "meal_plans": {
+   "offered": [
+    "Full Board (included in room rate)",
+    "All-Inclusive Dine Around (optional upgrade)"
+   ],
+   "notes": "Room rates on villa pages include Full Board buffet meals at Funama or Ahima, depending on villa type. Optional All-Inclusive Dine Around adds unlimited house-brand drinks all day, snacks at Bonthi and Sunset Bar (11:00-12:30 and 14:30-19:00), a daily minibar refill, a dine-around option of a 3-course set menu for lunch and dinner at Asian Wok or Faru (frequency not stated; pre-booking, child restriction applies), one sunset cruise, one Dhangethi local-island trip, short group lessons (snorkelling, windsurf, tennis on factsheet), daily kayak and court time, and yoga sessions. Premium drinks, fresh juice and room service are excluded. The FAQ and package terms also call it 'All Inclusive Plus'.",
+   "src": "https://www.vilamendhoo.com/dining/all-inclusive-package.html",
+   "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf"
+  },
+  "transfer": {
+   "types": [
+    "seaplane (Trans Maldivian Airways)"
+   ],
+   "duration_min": 25,
+   "duration_note": "25-minute seaplane flight on the factsheet, arrival page and FAQ (all consistent)",
+   "notes": "88 km from Velana International Airport (FAQ). Seaplanes fly daylight only (about 06:00-18:00); last flight to the resort usually leaves by about 16:00, otherwise an overnight in Malé. Wait of 1-2 hours after immigration is normal. Baggage 20 kg checked + 5 kg carry-on. Check-in 14:00, check-out 12:00.",
+   "src": "https://www.vilamendhoo.com/facilities/arrival-and-transfer.html",
+   "src_2": "https://www.vilamendhoo.com/overview/faq.html"
+  },
+  "house_reef": {
+   "description": "House reef a short swim from the beach on both sides of the island; turtles, jacks, napoleons, blacktip reef sharks and eagle rays. Divers can dive it any time of day after an orientation, including at night; guided night snorkelling (unguided night snorkelling is banned). Exact distance not stated.",
+   "src": "https://www.vilamendhoo.com/things-to-do/snorkelling.html",
+   "src_2": "https://www.vilamendhoo.com/overview.html"
+  },
+  "dive_centre": {
+   "operator": "Euro-Divers (founded 1972); PADI 5-Star instructional centre per factsheet",
+   "courses": [
+    "PADI courses for beginners",
+    "PADI Advanced Open Water up to Divemaster, plus specialties",
+    "guided fun dives (single, two-tank, full-day)",
+    "night snorkelling trips"
+   ],
+   "sites": [
+    "house reef",
+    "50+ dive sites (overview page); manta ray and whale shark diving year-round in South Ari Atoll; names not listed"
+   ],
+   "src": "https://www.vilamendhoo.com/things-to-do/scuba-diving.html",
+   "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf"
+  },
+  "kids_club": {
+   "name": "Heron Kids Club",
+   "ages": "not stated (resort child category 2-11.99 years per FAQ)",
+   "hours": "not stated",
+   "teen_club": "not stated",
+   "babysitting": "available on request at extra charge, 24 hours' notice",
+   "features": [
+    "supervised kids club near the family Boashi Pool",
+    "shaded outdoor play area with climbing frames, slides and swings",
+    "air-conditioned indoor play area with games, arts and crafts and a story corner",
+    "children's wading area at the Boashi Pool",
+    "games room in Bonthi Bar"
+   ],
+   "src": "https://www.vilamendhoo.com/facilities/children-facilities.html",
+   "src_2": "https://www.vilamendhoo.com/overview/faq.html"
+  },
+  "spa_gym": {
+   "spa_name": "Duniye Spa",
+   "facilities": [
+    "overwater spa for women and men",
+    "Asian and African-inspired treatments",
+    "Healing Earth and PURE organic products",
+    "number of treatment rooms and hours not stated"
+   ],
+   "gym": true,
+   "gym_note": "air-conditioned Fitness Centre with treadmills, bikes, weights; open 06:00-12:30 and 14:00-20:00 daily; sports shoes required",
+   "gym_src": "https://www.vilamendhoo.com/facilities/fitness-centre.html",
+   "yoga": "yoga classes by Duniye Spa therapists; free group sessions on schedule for All-Inclusive guests",
+   "src": "https://www.vilamendhoo.com/spa.html",
+   "src_2": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf"
+  },
+  "sustainability": [
+   {
+    "programme": "Follows the Crown & Champa Resorts group sustainability guidelines; publishes a Vilamendhoo Island Sustainability Report 2024 (contents not reviewed)",
+    "src": "https://www.vilamendhoo.com/overview/sustainability-report.html"
+   },
+   {
+    "programme": "Manta Trust Marine Biology Centre listed in site navigation (its page returned 404, details not stated)",
+    "src": "https://www.vilamendhoo.com/"
+   }
+  ],
+  "totals": {
+   "villas": 184,
+   "villa_categories": 5,
+   "island": "Vilamendhoo, South Ari Atoll; 900 m long x 250 m wide, about 55 acres (excluding the water-villa jetty); 1.5 km beach",
+   "note": "Factsheet: 184 rooms = 30 Romantic Ocean, 30 Romantic Beachfront, 53 Beachfront, 58 Adjacent Beachfront, 13 Tropical Villas (sum 184); The Island page also says 184. Pool count conflict: The Island page says three pools including a children's wading pool; factsheet says two freshwater pools (family Boashi Pool with kids' wading area, adults-only Sunset Infinity Pool). Buffet-restaurant page and FAQ still use old category names (Garden Rooms, Beach Villas, Jacuzzi Beach/Water Villas).",
+   "src": "https://img.crownandchamparesorts.com/vlm/VilamendhooFactsheet151126103127Rev050626.pdf",
+   "src_2": "https://www.vilamendhoo.com/overview/the-island.html"
+  },
+  "checked": "2026-12-01"
  }
 }
