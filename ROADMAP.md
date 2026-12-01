@@ -123,28 +123,28 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 65. Voice input on mobile ✅ (done 30-nov: mic button (Web Speech API))
 
 ### E. UX & functionality
-66. Real date-based price search (dates + guests → Booking deep link with dates via CJ)
+66. Real date-based price search (dates + guests → Booking deep link with dates via CJ) ✅ (Batch 27)
 67. Filters that combine: budget, transfer type, transfer time, adults-only, kids club, house reef, all-inclusive
-68. Shortlist sync across devices (link)
-69. Compare up to 4 resorts with every attribute
+68. Shortlist sync across devices (link) ✅ (Batch 27)
+69. Compare up to 4 resorts with every attribute ✅ (Batch 27)
 70. Interactive map with all resorts, filter on map
-71. Quiz → shareable result card
+71. Quiz → shareable result card ✅ (Batch 27)
 72. Price-drop alerts by email (opt-in)
 73. Mobile bottom nav (Search · Expert · Shortlist · Deals) ✅ (Batch 26: Search · Expert · Shortlist · Prices; hidden where a page has its own sticky price bar)
-74. Dark mode
-75. Breadcrumbs everywhere + "next best page" at the end of every page
+74. Dark mode ✅ (Batch 27)
+75. Breadcrumbs everywhere + "next best page" at the end of every page ✅ (Batch 27)
 76. Table of contents with scroll spy on long pages ✅ (partly: guides have a sticky TOC with scroll spy; resort pages to do)
-77. Instant search includes sub-pages and FAQ answers
+77. Instant search includes sub-pages and FAQ answers ✅ (Batch 27)
 78. 404 with search + Expert ✅ (done 30-nov)
-79. Print/PDF trip plan
-80. Offline/PWA install
+79. Print/PDF trip plan ✅ (Batch 27)
+80. Offline/PWA install ✅ (Batch 27)
 
 ### F. Technical SEO & performance
 81. Lighthouse 95+ mobile on every template (LCP < 2.0s; responsive images srcset)
 82. Self-hosted fonts (remove Google Fonts request) ✅ (done 30-nov: Inter + Fraunces self-hosted (OFL))
 83. hreflang once ES/DE exist
 84. Unique title + meta per page with the search intent ("X review 2026: villas, food, transfer") ✅ (partly done 30-nov: resort titles carry intent; check other templates)
-85. FAQ schema only where visible; Review/AggregateRating only for real Booking data with source
+85. FAQ schema only where visible; Review/AggregateRating only for real Booking data with source ✅ (Batch 27)
 86. ImageObject schema with licence/credit ✅ (Batch 25: ImageObject with Booking.com credit on resort and photo pages)
 87. Internal linking: every resort links to its atoll, month pages, best-for lists and 5 rivals; guides link to 10+ resorts
 88. Orphan-page check in the build ✅ (done 30-nov: build fails on orphans)

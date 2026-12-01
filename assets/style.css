@@ -870,3 +870,44 @@ tr.tfhit th,tr.tfhit td{background:#e9faf7!important}
 .bnav a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11.5px;font-weight:600;color:var(--navy);text-decoration:none;padding:4px 0;min-height:44px;justify-content:center}.bnav a span{font-size:18px;line-height:1}.bnav i{font-style:normal;color:var(--coral,#e5604d)}
 body:not(:has(.mbar,.gpbar)) footer{padding-bottom:84px}body:not(:has(.mbar,.gpbar)) .totop{bottom:76px}body:not(:has(.mbar,.gpbar)) .tray{bottom:76px}}
 @media print{.bnav{display:none!important}}
+
+/* ===== Batch 27: dark mode (ROADMAP 74) — follows the system setting, toggle in the header (🌙/☀️) ===== */
+html[data-theme=dark]{color-scheme:dark;--sand:#0b1a22;--card:#12252f;--ink:#e3ecf0;--muted:#9fb3bd;--line:#26414e;--lagoon-t:#5fd8cb;--shadow:0 10px 30px -12px rgba(0,0,0,.6)}
+html[data-theme=dark] body{background:var(--sand);color:var(--ink)}
+html[data-theme=dark] .nav{background:rgba(11,26,34,.88);border-bottom-color:var(--line)}
+html[data-theme=dark] .logo .dot i{background:var(--sand);color:var(--ink)}
+html[data-theme=dark] :is(.achip,.amapinfo,.article .tscroll,.astats div,.avf input,.avf select,.bkscore,.bmore a,.bstrip,.bstrip span,.btn-ghost,.card,.cbar,.chip,.cmptable,.cradar,.dialog,.factsbox,.feat,.gal-wrap.nobk .nobkn,.gall,.gfc,.gs,.gsearch input,.hcard,.hl,.how div,.ifilt input,.mbar,.mcard,.mdates,.mfind button,.mfout a,.mini,.mout,.mpick button,.mpk,.mpn a,.nfsug .sres,.nobkn,.oc,.opt,.oqr,.panel,.pcall,.pcard,.pod,.post,.prevnext a,.rin,.rpick input,.rtabs a,.sdlg,.secnav a,.series,.slc,.steps li,.sugg,.t3,.tcard,.tfind input,.toc,.toolbar select,.trip,.tsel,.tstats>div,.tstrip span,.ubatch,.uchip,.utl a,.vscard,.vsp,.vspc>div,.vspick,.vtog,.xcard,.xchip,.xmic,.xpanel,/* ===== Batch 17: site-wide search ===== */
+.nsrch,/* batch 2 */
+.wpanel,/* search */
+.searchbar,kbd){background:var(--card)!important;color:var(--ink);border-color:var(--line)}
+html[data-theme=dark] [style*="background:#fff"],html[data-theme=dark] [style*="background: #fff"],html[data-theme=dark] [style*="background:white"]{background:var(--card)!important;color:var(--ink)}
+html[data-theme=dark] :is(input,select,textarea){background:#0f2029;color:var(--ink);border-color:var(--line)}
+html[data-theme=dark] .btn-primary{background:var(--lagoon);color:#06222f}html[data-theme=dark] .btn-primary:hover{background:#3fd6c6}
+html[data-theme=dark] :is(table,th,td){border-color:var(--line)}html[data-theme=dark] :is(.cmptable,.rankt) th{background:#0f2029;color:var(--ink)}
+html[data-theme=dark] :is(.muted,.sub,small){color:var(--muted)}
+html[data-theme=dark] a:not(.btn){color:inherit}html[data-theme=dark] .article a,html[data-theme=dark] .panel p a,html[data-theme=dark] .panel li a{color:var(--lagoon-t)}
+html[data-theme=dark] :is(.chip.on,.chip[aria-pressed=true]){background:var(--lagoon)!important;color:#06222f}
+html[data-theme=dark] img{filter:brightness(.92)}html[data-theme=dark] .dhero img,html[data-theme=dark] .lb img{filter:none}
+html[data-theme=dark] mark{background:#2c6f68;color:#fff}
+html[data-theme=dark] footer{background:#061218}
+html[data-theme=dark] svg text{fill:var(--muted)}
+.thbtn{background:none;border:1px solid var(--line);border-radius:999px;width:36px;height:36px;display:inline-grid;place-items:center;cursor:pointer;font-size:16px;flex:none;color:inherit}
+.thbtn:hover{border-color:var(--lagoon)}
+@media(max-width:900px){.thbtn{width:34px;height:34px;font-size:15px}}
+/* Batch 27: "next best page" at the end of every page (ROADMAP 75) */
+.nbp{padding:34px 0 40px;border-top:1px solid var(--line)}.nbp h2{font-size:24px;margin:0 0 14px}
+.nbpg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.nbpg a{position:relative;display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 40px 14px 16px;text-decoration:none;box-shadow:var(--shadow);transition:.2s}
+.nbpg a:hover{border-color:var(--lagoon);transform:translateY(-1px)}.nbpg b{display:block;font-size:15.5px;line-height:1.3}.nbpg small{display:block;color:var(--muted);margin-top:3px;font-size:13px}
+.nbpg span{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--lagoon-t);font-weight:700}
+.dhero .crumbs a{color:inherit}
+@media print{.nbp,.thbtn{display:none!important}}
+/* Batch 27: printable trip plan from the shortlist (ROADMAP 79) */
+.tplan{display:none}
+@media print{body.tpmode main>*:not(.tplanwrap),body.tpmode .bnav{display:none!important}body.tpmode .tplan{display:block}.tplan h1{font-size:28px;margin:0 0 4px}.tplan h2{font-size:19px;margin:18px 0 6px;break-after:avoid}.tplan table{width:100%;border-collapse:collapse;font-size:12.5px}.tplan th,.tplan td{border:1px solid #bbb;padding:5px 7px;text-align:left;vertical-align:top}.tplan .tpr{break-inside:avoid;border:1px solid #ccc;border-radius:8px;padding:10px 12px;margin:10px 0}.tplan ul{margin:4px 0 0;padding-left:18px}html[data-theme=dark] body{background:#fff;color:#000}}
+@media print{html[data-theme=dark]{--sand:#fff;--card:#fff;--ink:#13232d;--muted:#5d707b;--line:#ddd}}
+html[data-theme=dark] .bnav{background:rgba(11,26,34,.97)}html[data-theme=dark] :is(.am,.astats b,.avf input,.avf select,.bfa,.bigscore .ring .val,.bmore a,.bnav a,.btn-ghost,.feat,.gfc,.gst a,.hcard,.hl,.mcard,.mev li b,.mfout a,.mnav a,.mpick.yr button,.ms,.nav nav a:hover,.nextstep .mini,.nfsug .sres,.nobkn b,.oc,.pband b,.pband.on,.pband.on b,.pcall,.pcard,.podb p,.rankt .rk,.rin,.sdlg,.searchbar input,.secnav a,.sform input,.steps b,.sugg,.t3,.tb a,.tcard,.tcard b,.tcf .tck,.tcf input[type=number],.top3l,.tripchip,.tsel label,.tstats b,.ubt,.uchip,.utl a,.wgrid output,/* ===== Batch 17: site-wide search ===== */
+.nsrch,kbd){color:var(--ink)}
+/* Batch 27 dark: light tinted boxes keep their tint and get dark text */html[data-theme=dark] :is(.achoose div,.afacts div,.agrid12 td.dry,.agrid12 td.tr,.agrid12 td.wet,.aiplan,.am,.am.dry,.am.tr,.am.wet,.apill,.apill:hover,.apos span,.atollbox,.bfa,.bfa:hover,.fit .n,.fit .y,.gsr li>a:hover,.gsr li[aria-selected=true]>a,.gtable td.win,.howrank div,.late.no,.late.ok,.mchip,.mcmp td.on,.mcmp th.on,.mleg i.dry,.mleg i.tr,.mleg i.wet,.mnav a.dry,.mnav a.tr,.mnav a.wet,.mout .tag,.mpick.yr button.dry,.mpick.yr button.tr,.mpick.yr button.wet,.ms.dry,.ms.tr,.ms.wet,.mv.no,.mv.up,.nbt tr.cur td,.nbt tr.cur th,.ocrule,.ocwater,.opt:hover,.pa,.pband.on,.pc>div:first-child,.pc>div:last-child,.podi,.qbanner,.repbox,.shint,.sres li>a:hover,.sugg li a:hover,.sugg li[aria-selected=true] a,.trip.top,.tripchip,.tselh .x,.tv.f,.tv.g,.tv.o,.tv.p,.uaud,.vsi,.vsm.va,.vsm.vb,.vsqg div,.vstag,.vstag.close,.vstag.near,.vtags span,.warn,.wcal td.w4,.wcal td.w5,.wgrid>div,.xbot,.xmic.on,tr.tfhit td,tr.tfhit th),html[data-theme=dark] :is(.achoose div,.afacts div,.agrid12 td.dry,.agrid12 td.tr,.agrid12 td.wet,.aiplan,.am,.am.dry,.am.tr,.am.wet,.apill,.apill:hover,.apos span,.atollbox,.bfa,.bfa:hover,.fit .n,.fit .y,.gsr li>a:hover,.gsr li[aria-selected=true]>a,.gtable td.win,.howrank div,.late.no,.late.ok,.mchip,.mcmp td.on,.mcmp th.on,.mleg i.dry,.mleg i.tr,.mleg i.wet,.mnav a.dry,.mnav a.tr,.mnav a.wet,.mout .tag,.mpick.yr button.dry,.mpick.yr button.tr,.mpick.yr button.wet,.ms.dry,.ms.tr,.ms.wet,.mv.no,.mv.up,.nbt tr.cur td,.nbt tr.cur th,.ocrule,.ocwater,.opt:hover,.pa,.pband.on,.pc>div:first-child,.pc>div:last-child,.podi,.qbanner,.repbox,.shint,.sres li>a:hover,.sugg li a:hover,.sugg li[aria-selected=true] a,.trip.top,.tripchip,.tselh .x,.tv.f,.tv.g,.tv.o,.tv.p,.uaud,.vsi,.vsm.va,.vsm.vb,.vsqg div,.vstag,.vstag.close,.vstag.near,.vtags span,.warn,.wcal td.w4,.wcal td.w5,.wgrid>div,.xbot,.xmic.on,tr.tfhit td,tr.tfhit th) :not(.btn){color:#13232d}html[data-theme=dark] [style*="background:#f"]:not([style*="background:#fff"]),html[data-theme=dark] [style*="background:#f"]:not([style*="background:#fff"]) *{color:#13232d}
+html[data-theme=dark] .btn-primary,html[data-theme=dark] .btn-lagoon{color:#06222f!important}html[data-theme=dark] .tcnote{color:var(--ink)}html[data-theme=dark] .trip.top,html[data-theme=dark] .trip.top :not(.btn){color:var(--ink)!important}
+html[data-theme=dark] .why{color:var(--muted)}html[data-theme=dark] .trustband{background:linear-gradient(180deg,#0f2a2c,var(--sand))}

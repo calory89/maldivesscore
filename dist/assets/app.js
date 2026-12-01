@@ -24,14 +24,15 @@ luxurious:'lux',luxury:'lux',splurge:'lux',
 male:'male',vs:'vs',versus:'vs'};
 const ALT={kids:['kid','children','famil'],value:['value','budget','affordable','cheap'],snorkel:['snorkel','house reef'],reef:['reef'],diving:['diving','dive'],romance:['romance','honeymoon','couples','adults'],adults:['adult'],allinc:['all inclusive'],airport:['airport','short transfer','speedboat'],speedboat:['speedboat','yacht'],seaplane:['seaplane'],under:['underwater','undersea'],gym:['gym','fitness','wellness'],spa:['spa','wellness'],dining:['dining','restaurant'],surf:['surf'],water:['overwater','water villa'],dec:['december'],apr:['april'],summer:['june','july','august'],winter:['december','january','february'],whale:['whale'],manta:['manta'],turtle:['turtle'],shark:['shark'],lux:['luxury'],male:['male'],vs:['vs']};
 const osa=(a,b)=>{const m=a.length,n=b.length;if(!m)return n;if(!n)return m;let p2=null,p=[...Array(n+1).keys()],c;for(let i=1;i<=m;i++){c=[i];for(let j=1;j<=n;j++){const k=a[i-1]===b[j-1]?0:1;c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+k);if(p2&&i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])c[j]=Math.min(c[j],p2[j-2]+1)}p2=p;p=c}return p[n]};
-const prep=d=>{d.forEach(x=>{x.tn=norm(x.t);x.n=x.tn+' '+norm(x.s)+' '+norm(x.m);x.w=[...new Set(x.n.split(/\s+/).filter(w=>w.length>2))]});return d};
+const prep=d=>{d.forEach(x=>{x.tn=norm(x.t);x.n=x.tn+' '+norm(x.s)+' '+norm(x.m)+(x.x?' '+norm(x.x):'');x.w=[...new Set(x.n.split(/\s+/).filter(w=>w.length>2))]});return d};
 const ver=document.documentElement.dataset.idx;
-const load=()=>IDX?Promise.resolve(IDX):(PR||(PR=fetch(ver?`/assets/search.${ver}.json`:'/assets/search.json').then(r=>r.json()).then(d=>IDX=prep(d)).catch(()=>IDX=[])));
+const deep=()=>fetch('/assets/search-deep.json').then(r=>r.json()).catch(()=>[]);// Batch 27: resort sub-pages + FAQ answers, merged in
+const load=()=>IDX?Promise.resolve(IDX):(PR||(PR=fetch(ver?`/assets/search.${ver}.json`:'/assets/search.json').then(r=>r.json()).then(d=>{IDX=prep(d);deep().then(x=>{if(x.length){IDX.push(...prep(x));document.dispatchEvent(new Event('ms-deep'))}});return IDX}).catch(()=>IDX=[])));
 const toks=q=>{const all=norm(q).split(/\s+/).filter(Boolean);const t=all.filter(w=>!STOP.has(w));return(t.length?t:all).map(w=>({w,alts:SYN[w]?[...new Set([w,...ALT[SYN[w]]])]:[w]}))};
 function tscore(tk,x){let best=0;for(const a of tk.alts){if(x.n.includes(a)){best=Math.max(best,x.tn.includes(a)?1.5:1);if(best>1)return best;continue}
 if(a.length>=4&&!a.includes(' ')){const tol=a.length>=7?2:1;for(const w of x.w){if(w[0]!==a[0]&&w[1]!==a[1])continue;if(w.length<a.length-tol)continue;const d=Math.min(osa(a,w.slice(0,a.length)),w.length<=a.length+tol?osa(a,w):9);if(d<=tol){best=Math.max(best,x.tn.split(' ').includes(w)?.9:.55);break}}}}
 return best}
-const KW={Resort:1.2,'New review':1.2,Atoll:1,Ranking:.9,Month:.8,Guide:.7,Planner:.6,Tool:.5,Site:.3,Restaurant:.4,"Kids' club":.3,'Dive site':.4,'Surf break':.4,'Head-to-head':.1,'Guide section':.15,'Guide FAQ':0};
+const KW={Resort:1.2,'New review':1.2,Atoll:1,Ranking:.9,Month:.8,Guide:.7,Planner:.6,Tool:.5,Site:.3,Restaurant:.4,"Kids' club":.3,'Dive site':.4,'Surf break':.4,'Head-to-head':.1,'Guide section':.15,'Guide FAQ':0,'Resort page':.35,FAQ:.05};
 function search(q,lim){if(!IDX)return[];const tk=toks(q);if(!tk.length)return[];const tq=tk.map(t=>t.w).join(' ');const vs=tk.some(t=>t.alts.includes('vs'));const out=[];
 for(const x of IDX){let s=0,ok=true;for(const t of tk){const v=tscore(t,x);if(!v){ok=false;break}s+=v}if(!ok)continue;s=s/tk.length;
 if(x.tn===tq)s+=6;else if(x.tn.startsWith(tq))s+=4;else if(x.tn.includes(tq))s+=2.5;
@@ -43,10 +44,10 @@ return bd<=Math.max(2,Math.floor(nq.length/3))?best:null}
 const esc=t=>(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function hl(t,q){const h=hnorm(t),R=[];toks(q).forEach(tk=>tk.alts.forEach(a=>{if(a.length<2)return;const i=h.indexOf(a);if(i>=0)R.push([i,i+a.length])}));if(!R.length||h.length!==t.length)return esc(t);
 R.sort((a,b)=>a[0]-b[0]);const M=[];R.forEach(r=>{const l=M[M.length-1];if(l&&r[0]<=l[1])l[1]=Math.max(l[1],r[1]);else M.push([...r])});let o='',p=0;M.forEach(([a,b])=>{o+=esc(t.slice(p,a))+'<mark>'+esc(t.slice(a,b))+'</mark>';p=b});return o+esc(t.slice(p))}
-const ICON={Atoll:'📍',Ranking:'🏆',Guide:'📖','Guide section':'📖','Guide FAQ':'❓',Planner:'🗓️',Month:'🗓️',Tool:'🧮','Dive site':'🤿','Surf break':'🏄',Restaurant:'🍽️',"Kids' club":'🧒','Head-to-head':'⚖️',Site:'ℹ️'};
-const GROUP=k=>({'New review':'Resort',"Kids' club":'Resort','Guide section':'Guide','Guide FAQ':'Guide',Planner:'Guide',Tool:'Guide',Site:'Guide','Dive site':'Water','Surf break':'Water'}[k]||k);
+const ICON={Atoll:'📍',Ranking:'🏆',Guide:'📖','Guide section':'📖','Guide FAQ':'❓',Planner:'🗓️',Month:'🗓️',Tool:'🧮','Dive site':'🤿','Surf break':'🏄',Restaurant:'🍽️',"Kids' club":'🧒','Head-to-head':'⚖️',Site:'ℹ️','Resort page':'🏝️',FAQ:'💬'};
+const GROUP=k=>({'New review':'Resort',"Kids' club":'Resort','Resort page':'Resort',FAQ:'Answer','Guide section':'Guide','Guide FAQ':'Guide',Planner:'Guide',Tool:'Guide',Site:'Guide','Dive site':'Water','Surf break':'Water'}[k]||k);
 function li(x,i,pre,q,qa){const pic=x.p?`<img src="${x.p}" alt="" width="${qa?96:44}" height="${qa?72:34}" referrerpolicy="no-referrer" loading="lazy">`:`<i>${ICON[x.k]||'🏝️'}</i>`;
-return `<li id="${pre}${i}" role="option" aria-selected="false"${qa?' class="qa"':''}><a href="${x.u}" tabindex="-1" data-rec="${esc(x.t)}">${pic}<span><b>${hl(x.t,q)}</b><small>${x.k} · ${esc(x.m)}</small>${qa&&x.x?`<small class="qx">${esc(x.x)}</small>`:''}</span></a>${qa&&x.a?`<a class="btn btn-primary sm qcp" href="${x.a}" target="_blank" rel="nofollow sponsored noopener" tabindex="-1">Check prices</a>`:''}</li>`}
+return `<li id="${pre}${i}" role="option" aria-selected="false"${qa?' class="qa"':''}><a href="${x.u}" tabindex="-1" data-rec="${esc(x.t)}">${pic}<span><b>${hl(x.t,q)}</b><small>${x.k} · ${esc(x.m)}</small>${(qa||x.k==='FAQ')&&x.x?`<small class="qx">${esc(x.x)}</small>`:''}</span></a>${qa&&x.a?`<a class="btn btn-primary sm qcp" href="${x.a}" target="_blank" rel="nofollow sponsored noopener" tabindex="-1">Check prices</a>`:''}</li>`}
 const isQA=(x,q)=>x&&/Resort|New review/.test(x.k)&&x.tn.includes(toks(q).map(t=>t.w).join(' '));
 const REC='ms_rs';const recent=()=>{try{return JSON.parse(localStorage.getItem(REC)||'[]')}catch(e){return[]}};
 const remember=t=>{t=(t||'').trim();if(t.length<2)return;try{localStorage.setItem(REC,JSON.stringify([t,...recent().filter(x=>x.toLowerCase()!==t.toLowerCase())].slice(0,6)))}catch(e){}};
@@ -144,7 +145,15 @@ if(p.get('q')){state.q=p.get('q').toLowerCase();qs.forEach(q=>q.value=state.q)}
 if(p.get('w')){const W=p.get('w').split(',');if(W.length===ws.length){ws.forEach((i,k)=>i.value=W[k]);weigh();const wp=$('#wpanel');if(wp)wp.open=true}}
 if(p.get('sort')){state.sort=p.get('sort');$('#sort').value=state.sort}
 apply();apply.ready=true;
-window.__applyQuiz=(fs,sort)=>{state.f=new Set(fs);syncChips();state.sort=sort||'score';$('#sort').value=state.sort;apply();const vis=cards.filter(c=>c.style.display!=='none');if(qb){qb.hidden=false;qb.innerHTML=vis.length?`<b>✨ Your quiz matches:</b> ${vis.length} resort${vis.length===1?'':'s'} — top pick <a href="/resorts/${vis[0].dataset.slug}/">${vis[0].dataset.name}</a> (${vis[0].dataset.score}/100).<button type="button" class="btn btn-ghost clearf" id="qreset">Start over</button>`:'No exact match — showing everything.';const r=$('#qreset');if(r)r.onclick=reset}location.hash='resorts'};
+window.__applyQuiz=(fs,sort)=>{state.f=new Set(fs);syncChips();state.sort=sort||'score';$('#sort').value=state.sort;apply();const vis=cards.filter(c=>c.style.display!=='none');if(qb){qb.hidden=false;qb.innerHTML=vis.length?`<b>✨ Your quiz matches:</b> ${vis.length} resort${vis.length===1?'':'s'} — top pick <a href="/resorts/${vis[0].dataset.slug}/">${vis[0].dataset.name}</a> (${vis[0].dataset.score}/100).<button type="button" class="btn btn-ghost clearf" id="qreset">Start over</button>`:'No exact match — showing everything.';const r=$('#qreset');if(r)r.onclick=reset;if(vis.length)qcard(vis.slice(0,3).map(c=>({n:c.dataset.name,s:c.dataset.score,a:c.dataset.atoll,u:'/resorts/'+c.dataset.slug+'/'})),fs)}location.hash='resorts'};
+function qcard(top,fs){const u=location.origin+'/?f='+fs.join(',')+'#resorts';const b=document.createElement('button');b.type='button';b.className='btn btn-primary sm';b.id='qshare';b.textContent='📤 Share my result';qb.appendChild(b);
+b.onclick=async()=>{const cv=document.createElement('canvas');cv.width=1200;cv.height=630;const x=cv.getContext('2d');const g=x.createLinearGradient(0,0,1200,630);g.addColorStop(0,'#062a3d');g.addColorStop(1,'#0a6b73');x.fillStyle=g;x.fillRect(0,0,1200,630);
+x.fillStyle='#9be7df';x.font='600 30px Inter,sans-serif';x.fillText('MY MALDIVES MATCHES · MaldivesScore quiz',70,90);x.fillStyle='#fff';x.font='700 58px Fraunces,Georgia,serif';x.fillText('My top '+top.length+' resort'+(top.length>1?'s':''),70,170);
+top.forEach((t,k)=>{const y=260+k*110;x.fillStyle='rgba(255,255,255,.1)';x.fillRect(70,y-62,1060,92);x.fillStyle='#17c3b2';x.font='800 44px Inter,sans-serif';x.fillText(t.s,100,y);x.fillStyle='#fff';x.font='700 38px Fraunces,Georgia,serif';x.fillText((k+1)+'. '+t.n,220,y-6);x.fillStyle='#cfe6ea';x.font='500 24px Inter,sans-serif';x.fillText((t.a?t.a+' Atoll · ':'')+'score out of 100',220,y+22)});
+x.fillStyle='#9be7df';x.font='600 26px Inter,sans-serif';x.fillText('Take the 60-second quiz → '+location.host,70,590);
+const blob=await new Promise(r=>cv.toBlob(r,'image/png'));const file=blob&&new File([blob],'my-maldives-matches.png',{type:'image/png'});const txt='My Maldives resort matches: '+top.map(t=>t.n+' ('+t.s+')').join(', ');
+try{if(file&&navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:'My Maldives matches',text:txt,url:u});return}if(navigator.share){await navigator.share({title:'My Maldives matches',text:txt,url:u});return}}catch(e){return}
+const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='my-maldives-matches.png';a.click();try{await navigator.clipboard.writeText(u);alertMini('Card saved · link copied ✓')}catch(e){alertMini('Card saved ✓')}}}
 }
 const sq=$('#heroQ'),sl=$('#sugg');
 if(sq&&sl){
@@ -166,12 +175,12 @@ if(srm){const q=$('#gsq'),R=$('#gsr'),dlg=$('.sdlg',srm);let opener=null,tm=0;co
 const POP=['Overwater villa','Honeymoon','Kids club','All inclusive','Baa Atoll','Whale sharks','Speedboat','December'];
 const chips=(l,t)=>l.length?`<li class="sgh" role="presentation">${t}</li>`+l.map((x,i)=>`<li role="option" id="gr${t[0]}${i}" aria-selected="false"><a href="/search/?q=${encodeURIComponent(x)}" tabindex="-1" data-rec="${MS.esc(x)}"><i>${t[0]==='R'?'🕘':'🔥'}</i><span><b>${MS.esc(x)}</b></span></a></li>`).join(''):'';
 function empty(){R.innerHTML=`<ul role="presentation">${chips(MS.recent(),'Recent searches')}${chips(POP,'Popular searches')}</ul>`;nav.reset()}
-async function draw(){const v=q.value.trim();if(v.length<2){empty();return}await MS.load();const all=MS.search(v);const cap={'Head-to-head':3,'Guide section':3,'Guide FAQ':2,Restaurant:4,'Dive site':3,'Surf break':3},seen={};const top=all.filter(x=>{seen[x.k]=(seen[x.k]||0)+1;return seen[x.k]<=(cap[x.k]||9)}).slice(0,9);
+async function draw(){const v=q.value.trim();if(v.length<2){empty();return}await MS.load();const all=MS.search(v);const cap={'Head-to-head':3,'Guide section':3,'Guide FAQ':2,'Resort page':3,FAQ:2,Restaurant:4,'Dive site':3,'Surf break':3},seen={};const top=all.filter(x=>{seen[x.k]=(seen[x.k]||0)+1;return seen[x.k]<=(cap[x.k]||9)}).slice(0,9);
 if(!top.length){const d=MS.suggest(v);R.innerHTML=`<ul role="presentation">${d?`<li class="sgh" role="presentation">No exact match</li><li role="option" id="gr0" aria-selected="false"><a href="${d.u}" tabindex="-1" data-rec="${MS.esc(d.t)}"><i>💡</i><span><b>Did you mean ${MS.esc(d.t)}?</b><small>${d.k} · ${MS.esc(d.m)}</small></span></a></li>`:`<li class="none">Nothing found for “${MS.esc(v)}”. Try an atoll, a month, “kids club” or “overwater”.</li>`}${chips(POP.slice(0,5),'Popular searches')}</ul>`;nav.reset();return}
 let last='';R.innerHTML='<ul role="presentation">'+top.map((x,i)=>{const g=MS.GROUP(x.k);const hd=g!==last&&i>0&&g!==MS.GROUP(top[i-1].k)?'':'';last=g;return hd+MS.li(x,i,'gr',v,i===0&&MS.isQA(x,v))}).join('')+`<li class="all" role="option" id="gr${top.length}" aria-selected="false"><a href="/search/?q=${encodeURIComponent(v)}" tabindex="-1" data-rec="${MS.esc(v)}">See all ${all.length} result${all.length===1?'':'s'} for “${MS.esc(v)}” →</a></li></ul>`;nav.reset()}
 const open=e=>{if(e){if(e.ctrlKey||e.metaKey||e.shiftKey||e.button===1)return;e.preventDefault()}opener=document.activeElement;srm.classList.add('show');document.documentElement.classList.add('noscroll');MS.load().then(()=>{if(q.value.trim().length>1)draw()});q.focus();q.select();draw()};
 const close=()=>{srm.classList.remove('show');document.documentElement.classList.remove('noscroll');if(opener&&opener.focus)opener.focus()};
-window.__openSearch=open;
+window.__openSearch=open;document.addEventListener('ms-deep',()=>{if(srm.classList.contains('show')&&q.value.trim().length>1)draw()});
 $$('[data-search]').forEach(b=>{b.addEventListener('click',open);['pointerenter','focus','touchstart'].forEach(ev=>b.addEventListener(ev,MS.load,{once:true,passive:true}))});
 $('.sx',srm).onclick=close;srm.addEventListener('mousedown',e=>{if(e.target===srm)close()});
 q.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(draw,60)});
@@ -188,7 +197,7 @@ p0.hidden=true;await MS.load();res=MS.search(v);const cnt={};res.forEach(x=>{con
 tabs.forEach(t=>{const k=t.dataset.st;const n=k?cnt[k]||0:res.length;$('small',t).textContent=n;t.disabled=!!k&&!n;if(k===kind&&!n){kind='';tabs.forEach(x=>{x.classList.toggle('on',!x.dataset.st);x.setAttribute('aria-pressed',!x.dataset.st)})}});
 const list=kind?res.filter(x=>MS.GROUP(x.k)===kind):res;
 if(!list.length){const d=MS.suggest(v);spr.innerHTML=`<div class="panel"><h2>No results for “${MS.esc(v)}”</h2>${d?`<p>💡 Did you mean <a href="${d.u}"><b>${MS.esc(d.t)}</b></a>? <a class="chip" href="/search/?q=${encodeURIComponent(d.t)}">Search “${MS.esc(d.t)}”</a></p>`:''}<p class="muted">Try fewer words, an atoll (“Baa”), a month (“March”) or a feature (“kids club”, “overwater”, “undersea”). Or take the <a href="/#quiz" data-quiz>60-second quiz</a>.</p></div>`;p0.hidden=false;return}
-const G=[['Resort','🏝️ Resorts'],['Atoll','📍 Atolls'],['Ranking','🏆 Rankings'],['Month','🗓️ Months'],['Guide','📖 Guides & tools'],['Restaurant','🍽️ Restaurants & bars'],['Water','🤿 Dive sites & surf breaks'],['Head-to-head','⚖️ Head-to-heads']];
+const G=[['Resort','🏝️ Resorts'],['Atoll','📍 Atolls'],['Ranking','🏆 Rankings'],['Month','🗓️ Months'],['Guide','📖 Guides & tools'],['Restaurant','🍽️ Restaurants & bars'],['Water','🤿 Dive sites & surf breaks'],['Head-to-head','⚖️ Head-to-heads'],['Answer','💬 Answers from our FAQs']];
 let i=0,h=`<p class="spc"><b>${list.length}</b> result${list.length===1?'':'s'} for “${MS.esc(v)}”${kind?' in '+G.find(g=>g[0]===kind)[1].slice(3):''}</p>`;
 for(const [g,t] of G){const L=list.filter(x=>MS.GROUP(x.k)===g);if(!L.length)continue;const cap=kind?200:(g==='Resort'?12:6);
 h+=`<section class="spg"><h2>${t} <small>${L.length}</small></h2><ul class="sugg sres">${L.slice(0,cap).map(x=>MS.li(x,i++,'sp',v,g==='Resort'&&L.length<=3||(i===1&&MS.isQA(x,v)))).join('')}</ul>${L.length>cap?`<button type="button" class="btn btn-ghost sm" data-more="${g}">Show all ${L.length} ${t.slice(3).toLowerCase()} →</button>`:''}</section>`}
@@ -199,7 +208,7 @@ tabs.forEach(t=>t.onclick=()=>{kind=t.dataset.st;tabs.forEach(x=>{x.classList.to
 let tm=0;spq.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(run,80)});
 $('#spf').addEventListener('submit',e=>{e.preventDefault();MS.remember(spq.value);run()});
 spr.addEventListener('mousedown',e=>{const a=e.target.closest('a[data-rec]');if(a)MS.remember(spq.value)});
-spq.value=new URLSearchParams(location.search).get('q')||'';if(!spq.value)spq.focus();run(false);
+spq.value=new URLSearchParams(location.search).get('q')||'';if(!spq.value)spq.focus();run(false);document.addEventListener('ms-deep',()=>{if(spq.value.trim().length>1)run(false)});
 }
 const nfs=$('#nfsug');
 if(nfs){const seg=decodeURIComponent(location.pathname).split('/').filter(Boolean).pop()||'';const g=seg.replace(/\.html?$/,'').replace(/[-_+]+/g,' ').replace(/\bvs\b/,' vs ').trim();
@@ -223,12 +232,12 @@ function syncTray(){
 if(!tray)return;
 $$('.cmp input').forEach(i=>i.checked=picks.includes(i.value));
 tray.classList.toggle('show',picks.length>0);
-$('.names',tray).textContent=picks.length+'/3 selected';
+$('.names',tray).textContent=picks.length+'/4 selected';
 $('#cmpGo').href='/compare/?r='+picks.join(',');
 try{localStorage.setItem('ms_cmp',JSON.stringify(picks))}catch(e){}
 }
-$$('.cmp input').forEach(i=>i.onchange=()=>{if(i.checked){if(picks.length>=3){i.checked=false;alertMini('Compare up to 3 resorts');return}picks.push(i.value)}else picks=picks.filter(x=>x!==i.value);syncTray()});
-$$('[data-addcmp]').forEach(b=>b.onclick=()=>{const k=b.dataset.addcmp;if(!picks.includes(k)){if(picks.length>=3)picks.shift();picks.push(k)}syncTray();alertMini('Added to compare — pick up to 3')});
+$$('.cmp input').forEach(i=>i.onchange=()=>{if(i.checked){if(picks.length>=4){i.checked=false;alertMini('Compare up to 4 resorts');return}picks.push(i.value)}else picks=picks.filter(x=>x!==i.value);syncTray()});
+$$('[data-addcmp]').forEach(b=>b.onclick=()=>{const k=b.dataset.addcmp;if(!picks.includes(k)){if(picks.length>=4)picks.shift();picks.push(k)}syncTray();alertMini('Added to compare — pick up to 4')});
 const clr=$('#cmpClear');if(clr)clr.onclick=()=>{picks=[];syncTray()};
 syncTray();
 function alertMini(t){const d=document.createElement('div');d.textContent=t;d.style.cssText='position:fixed;top:80px;left:50%;transform:translateX(-50%);background:#062a3d;color:#fff;padding:10px 18px;border-radius:999px;z-index:200;font-size:14px';document.body.appendChild(d);setTimeout(()=>d.remove(),1800)}
@@ -334,6 +343,8 @@ const bar=document.querySelector('.gpbar'),ar=document.querySelector('.article,[
 const add=(d,n)=>{const x=new Date(d+'T00:00');x.setDate(x.getDate()+n);return ymd(x)};
 let T=null;try{T=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}
 const ok=t=>t&&t.ci&&t.co&&t.ci>=td&&t.co>t.ci;if(T&&!ok(T))T=null;
+{const q=new URLSearchParams(location.search),U={ci:q.get('ci'),co:q.get('co'),ad:q.get('ad')||'2',ch:q.get('ch')||'0'};if(/^\d{4}-\d\d-\d\d$/.test(U.ci||'')&&/^\d{4}-\d\d-\d\d$/.test(U.co||'')&&ok(U)){T=U;try{localStorage.setItem(K,JSON.stringify(T))}catch(e){}}}
+window.__trip=()=>T;
 const nights=t=>Math.round((new Date(t.co+'T00:00')-new Date(t.ci+'T00:00'))/864e5);
 const fmt=d=>new Date(d+'T00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'});
 const pl=(n,w,s='s')=>n+' '+w+(n==1?'':s);
@@ -377,3 +388,6 @@ document.querySelectorAll('.article h2[id]').forEach(h=>{const a=document.create
 document.querySelectorAll('table.rankt:not(.mtab):not(.atable)').forEach((t,ti)=>{const rows=[...t.tBodies[0].rows];if(rows.length<8)return;const host=t.parentElement.style.overflowX?t.parentElement:t;
 const w=document.createElement('div');w.className='tfind';w.innerHTML=`<input type="search" id="tf${ti}" placeholder="Find a resort in this table…" aria-label="Find a resort in this table"><span aria-live="polite">${rows.length} resorts</span>`;host.parentNode.insertBefore(w,host);
 const i=w.querySelector('input'),n=w.querySelector('span');i.addEventListener('input',()=>{const v=i.value.trim();let c=0;rows.forEach(r=>{const ok=!v||(window.MS?MS.qmatch(r._n||(r._n=MS.norm(r.cells[0].textContent)),v):r.cells[0].textContent.toLowerCase().includes(v.toLowerCase()));r.style.display=ok?'':'none';r.classList.toggle('tfhit',!!v&&ok);c+=ok});n.textContent=v?`${c} of ${rows.length} match`:`${rows.length} resorts`})});
+(()=>{const r=document.documentElement;const lab=()=>{const d=r.dataset.theme==='dark';document.querySelectorAll('[data-theme-toggle]').forEach(b=>{b.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');b.setAttribute('aria-pressed',d);b.firstChild.textContent=d?'☀️':'🌙'});const m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?'#081820':'#062a3d'};
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-theme-toggle]');if(!b)return;r.dataset.theme=r.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('ms_theme',r.dataset.theme)}catch(x){}lab()});lab();
+if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}))})();

@@ -24,6 +24,7 @@ SUGGEST = [
     "I land at 17:00 — can I still take a seaplane?",
     "Mejor resort todo incluido para ir con niños",
     "All-inclusive resorts with overwater villas",
+    "Can I print my shortlist as a trip plan?",
 ]
 
 
@@ -75,6 +76,14 @@ def build(B):
     _g26 = _G26.kb_map()
     for g in guides:
         if g["u"] in _g26: g["t"] = g["t"] + _g26[g["u"]]
+    guides.append(dict(k="g", n="MaldivesScore tools: shortlist, trip plan, compare, dark mode, offline", u="/shortlist/", d="How to save resorts, share a shortlist with your dates, print a trip plan, compare up to four resorts and use the site offline.", t=[  # Batch 27
+        "Tap the heart on any resort to save it to your shortlist at /shortlist/; the list stays on your device.",
+        "The shortlist share link carries the resorts and your trip dates (check-in, check-out, adults, children), so it opens the same plan on another phone or laptop.",
+        "On the shortlist, 'Print my trip plan' prints one page with your dates, each resort's score, transfer, late-arrival rule, best months, house reef, kids' club, dated Booking.com price snapshot and the Maldives taxes (10% service charge, 17% T-GST, US$12 green tax per guest per night).",
+        "The compare tool at /compare/ puts up to four resorts side by side, with official villa sizes, villa categories, private-pool categories, restaurant counts and a verdict.",
+        "Dark mode follows your phone or computer setting; switch it with the moon/sun button in the header.",
+        "Pages you have opened keep working offline (for example on the seaplane); live prices need a connection.",
+        "Site search (press / or Ctrl+K) also finds every resort sub-page and answers from our FAQs."]))
     kb = dict(v=B.TODAY, resorts=docs, guides=guides + bests, months=months, atolls=atolls)
     import os
     os.makedirs(f"{B.OUT}/expert", exist_ok=True)
