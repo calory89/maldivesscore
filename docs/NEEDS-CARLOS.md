@@ -76,3 +76,10 @@ In Cloudflare dashboard → Workers & Pages → maldivesscore → Settings → B
 1. Add KV namespace binding **QLOG** (create namespace "maldivesscore-qlog") and an environment secret **QLOG_KEY** (any long random string). The Expert then logs anonymous questions (no IP, emails/numbers stripped, kept 120 days) and `GET /api/questions` with header `x-key: <QLOG_KEY>` lists the most-asked ones → ROADMAP 62.
 2. Add KV namespace binding **TIPS** (namespace "maldivesscore-tips"). The "Stayed here? Share one tip" form on every resort reviews page appears automatically; tips are stored as pending and nothing is published until reviewed → ROADMAP 100.
 Redeploy (or push any commit) after adding bindings.
+
+## Batch 31 (1-dec): price-drop alerts (ROADMAP 72) — optional, free tier is enough
+The opt-in form ("🔔 Price alert") is already on every resort page and best-time sub-page, hidden until switched on.
+1. Cloudflare → Workers & Pages → maldivesscore → Settings → Bindings: add KV namespace binding **ALERTS** (namespace "maldivesscore-alerts").
+2. Create a free Resend account (resend.com), verify a sending domain, then add environment secrets **RESEND_API_KEY** and **ALERT_FROM** (e.g. `MaldivesScore <alerts@yourdomain>`). Best done after buying maldivesscore.com (item 1), so the sender matches the site.
+3. Redeploy. Readers then get a confirmation email; only confirmed alerts are stored (`alert:<resort>:<token>`), each email has a one-click unsubscribe.
+4. Still missing for the actual "price dropped" email: a live price feed the site may poll automatically (Booking.com Affiliate/Demand API or CJ product feed access through your CJ account). Once you have API credentials, a scheduled Worker can compare prices with stored alerts. Nothing is ever emailed until you approve that step.

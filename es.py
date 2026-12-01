@@ -68,7 +68,7 @@ BNAV = '<nav class="bnav" aria-label="Accesos rápidos"><a href="/es/#ranking"><
 def foot(B):
     f = B.foot()
     tail = f[f.index("</footer>") + len("</footer>"):]
-    return BNAV + f'''</main><footer><div class="wrap"><div class="cols"><div><a class="logo" href="/es/" style="color:#fff;opacity:1"><span class="dot"><i style="background:var(--navy);color:#fff">92</i></span><span>Maldives<b>Score</b></span></a><p style="max-width:340px;opacity:.75">El ranking independiente y basado en datos de los resorts de Maldivas. Una puntuación, el mismo método para todos y hechos con fuente oficial.</p></div>
+    return BNAV + f'''</main><footer><div class="wrap"><div class="cols"><div><a class="logo" href="/es/" style="color:#fff;opacity:1"><span class="dot"><i style="background:var(--navy);color:#fff">92</i></span><span>Maldives<b>Score</b></span></a><p style="max-width:340px;opacity:.75">El ranking independiente y basado en datos de los resorts de Maldivas. Una puntuación, el mismo método para todos y hechos con fuente oficial.</p><p class="follow"><a href="/de/" hreflang="de" lang="de">🇩🇪 Deutsch</a> · <a href="/it/" hreflang="it" lang="it">🇮🇹 Italiano</a></p></div>
 <div><h2 class="fh">En español</h2><a href="/es/">Inicio</a><a href="/es/#ranking">Ranking de resorts</a><a href="/es/guias/">Todas las guías</a><a href="/es/guias/{G["time"][0]}/">Mejor época para ir</a><a href="/es/guias/{G["visa"][0]}/">Visado y entrada</a><a href="/es/guias/{G["tax"][0]}/">Impuestos y tasas</a></div>
 <div><h2 class="fh">En inglés (más detalle)</h2><a href="/" hreflang="en">English homepage</a><a href="/best/" hreflang="en">Best for… rankings</a><a href="/atolls/" hreflang="en">Atolls</a><a href="/when-to-go/" hreflang="en">Month by month</a><a href="/expert/" hreflang="en">Maldives Expert (AI)</a></div>
 <div><h2 class="fh">MaldivesScore</h2><a href="/methodology/" hreflang="en">Cómo puntuamos (EN)</a><a href="/editorial-standards/" hreflang="en">Normas editoriales (EN)</a><a href="/corrections/" hreflang="en">Correcciones (EN)</a><a href="/methodology/#money" hreflang="en">Cómo ganamos dinero (EN)</a></div></div>
@@ -195,7 +195,7 @@ def home(B):
 <section><div class="wrap">
 <h2 class="h2">Los tres primeros</h2><div class="escards">{cards}</div>
 <h2 class="h2" style="margin-top:40px">Por tipo de viaje</h2><div class="eslists">{lhtml}</div>
-<h2 class="h2" id="ranking" style="margin-top:40px">Ranking completo: {n} resorts</h2><p class="sub">Los resorts sin la marca «EN» tienen ficha en español; el resto enlaza de momento a la ficha en inglés, y las estamos traduciendo todas.</p>
+<h2 class="h2" id="ranking" style="margin-top:40px">Ranking completo: {n} resorts</h2><p class="sub">Los {n} resorts tienen ficha completa en español.</p>
 <div class="tblwrap"><table class="tbl esrank"><thead><tr><th scope="col">Nº</th><th scope="col">Resort</th><th scope="col">Nota</th><th scope="col">Atolón</th><th scope="col">Traslado</th></tr></thead><tbody>{rows}</tbody></table></div>
 <h2 class="h2" style="margin-top:40px">Guías para planificar</h2><div class="eslists">{guide_cards()}</div>
 <div class="panel"><h2>Cómo trabajamos</h2><p>Puntuamos cada resort de 0 a 10 en siete criterios con pesos fijos y lo convertimos en una nota sobre 100. Los datos (villas, restaurantes, clubes infantiles, traslados, arrecife) salen de las webs y fichas oficiales de cada resort, y los enlazamos. Los precios son fotos fechadas de Booking.com, nunca inventados. Si reservas desde nuestros botones podemos cobrar una comisión, que no cambia ninguna nota.</p></div>

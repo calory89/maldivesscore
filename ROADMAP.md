@@ -129,7 +129,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 69. Compare up to 4 resorts with every attribute ✅ (Batch 27)
 70. Interactive map with all resorts, filter on map ✅ (Batch 28: /map/ resort finder)
 71. Quiz → shareable result card ✅ (Batch 27)
-72. Price-drop alerts by email (opt-in)
+72. Price-drop alerts by email (opt-in) ⏸ (needs Carlos — Batch 31: double opt-in form on every resort page and best-time sub-page + /api/alert with confirm/unsubscribe built; switches on when a KV namespace ALERTS, a RESEND_API_KEY secret and a verified ALERT_FROM sender are added; the drop check itself needs a live price feed — steps in docs/NEEDS-CARLOS.md)
 73. Mobile bottom nav (Search · Expert · Shortlist · Deals) ✅ (Batch 26: Search · Expert · Shortlist · Prices; hidden where a page has its own sticky price bar)
 74. Dark mode ✅ (Batch 27)
 75. Breadcrumbs everywhere + "next best page" at the end of every page ✅ (Batch 27)
@@ -142,7 +142,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 ### F. Technical SEO & performance
 81. Lighthouse 95+ mobile on every template (LCP < 2.0s; responsive images srcset) 🟡 (Batch 29: one high-priority image per page, analytics loaded after idle; Booking photo URLs cannot be resized — the connector forbids building image URLs — so no srcset)
 82. Self-hosted fonts (remove Google Fonts request) ✅ (done 30-nov: Inter + Fraunces self-hosted (OFL))
-83. hreflang once ES/DE exist 🟡 (Batch 30: en/es/x-default hreflang on every page pair — home, 20 resorts, 3 guides, guides hub — plus a visible 'Leer en español' link; extend as DE/IT arrive)
+83. hreflang once ES/DE exist ✅ (Batch 30–31: one hreflang cluster en/es/de/it/x-default written into every member page — home, every resort with a translation, the 3 key guides, the guides hub — plus a visible language switcher on the English pages; new languages join automatically)
 84. Unique title + meta per page with the search intent ("X review 2026: villas, food, transfer") ✅ (partly done 30-nov: resort titles carry intent; check other templates)
 85. FAQ schema only where visible; Review/AggregateRating only for real Booking data with source ✅ (Batch 27)
 86. ImageObject schema with licence/credit ✅ (Batch 25: ImageObject with Booking.com credit on resort and photo pages)
@@ -152,9 +152,9 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 90. Core Web Vitals monitoring (GA4 + Clarity) ✅ (Batch 29: LCP/CLS/INP sent to GA4 as web_vitals event per page type; Clarity already live)
 
 ### G. Languages & reach
-91. Spanish version (biggest gap: Spanish-language Maldives search has weak competition) 🟡 (Batch 30: /es/ home with full 63-resort ranking, 20 translated resort pages, guides hub + 3 guides — best time, visa/IMUGA, taxes; next: resorts 21–63 and more guides)
-92. German version
-93. Italian version (Italy is a top Maldives source market)
+91. Spanish version (biggest gap: Spanish-language Maldives search has weak competition) ✅ (Batch 30–31: /es/ home with the full ranking, all 63 resorts translated, guides hub + 3 guides — best time, visa/IMUGA, taxes)
+92. German version 🟡 (Batch 31: /de/ home with the full 63-resort ranking, top 20 resort pages, Ratgeber hub + 3 guides — beste Reisezeit, Visum/IMUGA, Steuern; next: resorts 21–63)
+93. Italian version (Italy is a top Maldives source market) 🟡 (Batch 31: /it/ home with the full ranking, top 20 resort pages, guide hub + 3 guides — periodo migliore, visto/IMUGA, tasse; next: resorts 21–63)
 94. Russian/Chinese later if data shows demand
 
 ### H. Trust & E-E-A-T

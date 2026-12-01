@@ -1,5 +1,5 @@
 // MaldivesScore service worker (Batch 27, ROADMAP 80): network-first pages with an offline copy, cache-first versioned assets
-const V='ms-202e6d36',CORE=['/','/offline/','/shortlist/','/assets/style.css?v=202e6d36','/assets/app.js?v=202e6d36','/manifest.webmanifest'];
+const V='ms-ba3454f4',CORE=['/','/offline/','/shortlist/','/assets/style.css?v=ba3454f4','/assets/app.js?v=ba3454f4','/manifest.webmanifest'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin||u.pathname.startsWith('/api/'))return;

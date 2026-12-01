@@ -421,3 +421,22 @@ if (j.ok) f.reset();
 });
 }).catch(function () {});
 })();
+(function () {
+var box = document.querySelector(".alertbox[data-slug]");
+if (!box || !window.fetch) return;
+fetch("/api/alert").then(function (r) { return r.json(); }).then(function (j) {
+if (!j.enabled) return;
+box.hidden = false;
+var f = box.querySelector("form"), msg = box.querySelector(".tipmsg");
+f.addEventListener("submit", function (e) {
+e.preventDefault();
+var q = new URLSearchParams(location.search), d = { slug: box.getAttribute("data-slug"), name: box.getAttribute("data-name"), email: f.elements.email.value, max: f.elements.max.value, consent: f.elements.consent.checked, website: f.elements.website.value, ci: q.get("ci") || "", co: q.get("co") || "", lang: document.documentElement.lang };
+msg.textContent = "Sending…";
+fetch("/api/alert", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(d) })
+.then(function (r) { return r.json(); }).then(function (j) {
+msg.textContent = j.ok ? "Check your inbox and confirm — the alert starts only after you click the link." : (j.error || "Could not send.");
+if (j.ok) f.reset();
+}).catch(function () { msg.textContent = "Could not send — please try again."; });
+});
+}).catch(function () {});
+})();

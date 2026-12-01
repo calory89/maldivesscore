@@ -98,10 +98,20 @@ def build(B):
     for k, title, h1, desc, fn in _ES.GSPEC:
         _b, _f, _s = fn(B)
         guides.append(dict(k="g", n=h1 + " (español)", u=f"/es/guias/{_ES.G[k][0]}/", d=desc, t=[q + " " + _re.sub(r"<[^>]+>", "", a) for q, a in _f]))
-    guides.append(dict(k="g", n="MaldivesScore en español: ranking y fichas de resorts", u="/es/", d="Edición en español: ranking completo de resorts de Maldivas, fichas traducidas de los 20 mejores y guías prácticas.", t=[
+    guides.append(dict(k="g", n="MaldivesScore en español: ranking y fichas de resorts", u="/es/", d="Edición en español: ranking completo de resorts de Maldivas, fichas traducidas de los 63 resorts y guías prácticas.", t=[
         f"Ficha en español de {r['name']}: /es/resorts/{r['slug']}/ ({r['score']}/100, nº {r['rank']})" for r in sorted(R, key=lambda x: x["rank"]) if r["slug"] in _ES.ES_TXT]))
     for d_ in docs:
         if d_["slug"] in _ES.ES_TXT: d_["es"] = f"/es/resorts/{d_['slug']}/"
+    import lang as _LG, lang_de as _DE, lang_it as _IT  # Batch 31: German and Italian guides + edition docs
+    for _pk, _nm in ((_DE, "Deutsch"), (_IT, "italiano")):
+        _ed = _LG.Ed(_pk)
+        for k, title, h1, desc, fn in _pk.GSPEC:
+            _b, _f, _s = fn(_ed, B)
+            guides.append(dict(k="g", n=f"{h1} ({_nm})", u=_ed.gurl(k), d=desc, t=[q + " " + _re.sub(r"<[^>]+>", "", a) for q, a in _f]))
+        guides.append(dict(k="g", n=f"MaldivesScore {_nm}: " + _pk.U["list_name"], u=f"/{_pk.CODE}/", d=_pk.U["h_desc"].format(n=len(R)), t=[
+            f"{r['name']}: /{_pk.CODE}/resorts/{r['slug']}/ ({r['score']}/100, #{r['rank']})" for r in sorted(R, key=lambda x: x["rank"]) if r["slug"] in _ed.TXT]))
+        for d_ in docs:
+            if d_["slug"] in _ed.TXT: d_[_pk.CODE] = f"/{_pk.CODE}/resorts/{d_['slug']}/"
     kb = dict(v=B.TODAY, resorts=docs, guides=guides + bests, months=months, atolls=atolls)
     import os
     os.makedirs(f"{B.OUT}/expert", exist_ok=True)
