@@ -158,13 +158,20 @@ GSC_META = "F_0FVPD5phBLG9qR4EIfPodZHx3POddOCm2kXUwkrmc"   # Google Search Conso
 GSC_FILE = "google96c3e59d29b71a66.html"
 BING_META = ""  # Bing Webmaster verification token (msvalidate.01)
 INDEXNOW_KEY = "7f3c9a1e5b2d4c8f9a6e0b1d2c3f4a5e"
-ANALYTICS = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA4}"></script>'
-    "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+ANALYTICS = ("<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
     "gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});"
     "gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});"
     f"gtag('js',new Date());gtag('config','{GA4}',{{site:'maldivesscore'}});"
     "document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*=\"kqzyfj.com\"]');if(!a)return;var s=(a.href.match(/sid=([^&]+)/)||[])[1]||'';gtag('event','booking_click',{placement:s});window.clarity&&clarity('event','booking_click');},true);</script>"
-    f'<script>(function(c,l,a,r,i,t,y){{c[a]=c[a]||function(){{(c[a].q=c[a].q||[]).push(arguments)}};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);}})(window,document,"clarity","script","{CLARITY}");clarity("set","site","maldivesscore");</script>')
+    # Batch 29 (ROADMAP 81 + 90): GA4 and Clarity load after the page has loaded and gone idle (queued calls are kept),
+    # and Core Web Vitals (LCP, CLS, INP) are sent to GA4 as a "web_vitals" event when the page is hidden.
+    f'<script>window.clarity=window.clarity||function(){{(clarity.q=clarity.q||[]).push(arguments)}};clarity("set","site","maldivesscore");'
+    f'(function(){{function L(){{[["https://www.googletagmanager.com/gtag/js?id={GA4}"],["https://www.clarity.ms/tag/{CLARITY}"]].forEach(function(u){{var t=document.createElement("script");t.async=1;t.src=u[0];document.head.appendChild(t)}})}}'
+    'function I(){(window.requestIdleCallback||function(f){setTimeout(f,1200)})(L,{timeout:4000})}document.readyState==="complete"?I():addEventListener("load",I);'
+    'var v={lcp:0,cls:0,inp:0},sent=0;try{new PerformanceObserver(function(l){var e=l.getEntries();if(e.length)v.lcp=e[e.length-1].startTime}).observe({type:"largest-contentful-paint",buffered:true});'
+    'new PerformanceObserver(function(l){l.getEntries().forEach(function(e){if(!e.hadRecentInput)v.cls+=e.value})}).observe({type:"layout-shift",buffered:true});'
+    'new PerformanceObserver(function(l){l.getEntries().forEach(function(e){if(e.interactionId&&e.duration>v.inp)v.inp=e.duration})}).observe({type:"event",buffered:true,durationThreshold:40})}catch(e){}'
+    'addEventListener("visibilitychange",function(){if(document.visibilityState!=="hidden"||sent)return;sent=1;gtag("event","web_vitals",{lcp_ms:Math.round(v.lcp),cls:Math.round(v.cls*1000)/1000,inp_ms:Math.round(v.inp),page_type:(location.pathname.split("/")[1]||"home"),transport_type:"beacon"})})})();</script>')
 def verif():
     return (f'<meta name="google-site-verification" content="{GSC_META}">' if GSC_META else "") + (f'<meta name="msvalidate.01" content="{BING_META}">' if BING_META else "")
 def head(title, desc, path, extra="", og=None, robots="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"):
@@ -2024,7 +2031,8 @@ def amonths_pick(a, n=3):
 exec(open("conv.py").read())
 exec(open("trust.py").read())  # Batch 18: trust pages + wrappers
 exec(open("batch27.py").read())  # Batch 27: crumbs + next best page everywhere, dark mode, FAQ schema guard, PWA, deep search
-exec(open("batch28.py").read())  # Batch 28: resort finder map + combinable filters, trip planner, internal-link guard
+exec(open("batch28.py").read())
+exec(open("batch29.py").read())  # Batch 29: house reef detail, official videos, accessibility, month table, perf  # Batch 28: resort finder map + combinable filters, trip planner, internal-link guard
 
 IDXH = ""
 def build():
@@ -2048,6 +2056,7 @@ def build():
         page = detail(r)
         page = page.replace('<div class="wrap"><div class="dgrid">', '<div class="wrap">' + tabs + '<div class="dgrid">', 1)
         import factpages as _FP; page = page.replace('<div class="panel" id="villas">', _FP.glance(r) + __import__("prices").table(r, aff) + __import__("reviewthemes").panel(r, bkd(r)) + __import__("reviewthemes").whatsnew(r) + '<div class="panel" id="villas">', 1)  # Batch 20; prices: Batch 21
+        page = b29_resort(r, page)  # Batch 29: video, house-reef detail, accessibility
         write(f"/resorts/{r['slug']}/", page)
     SUBURLS = hotelpages.build_all(sys.modules[__name__])
     for b in BESTS: write(f"/best/{b['slug']}/", best_page(b))

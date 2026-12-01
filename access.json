@@ -1,0 +1,190 @@
+{
+ "resorts": {
+  "four-seasons-landaa-giraavaru": {
+   "facts": [
+    "The resort's services list includes wheelchair availability and wheelchair-accessible facilities."
+   ],
+   "src": [
+    "https://www.fourseasons.com/maldiveslg/services-and-amenities/"
+   ]
+  },
+  "soneva-fushi": {
+   "facts": [
+    "Complimentary bicycles and tricycles are provided at every villa.",
+    "Electric buggies can be provided on request.",
+    "The Barefoot Butler is available 24/7 to help with transport around the resort."
+   ],
+   "src": [
+    "https://soneva.com/resorts/soneva-fushi/frequently-asked-questions"
+   ]
+  },
+  "soneva-jani": {
+   "facts": [
+    "Complimentary bicycles and tricycles are provided at every villa.",
+    "Electric buggies can be provided on request.",
+    "The Barefoot Butler is available 24/7 to help with transport around the resort."
+   ],
+   "src": [
+    "https://soneva.com/resorts/soneva-jani/your-journey-soneva-jani/"
+   ]
+  },
+  "six-senses-laamu": {
+   "facts": [
+    "The official fact sheet says the resort has limited accessibility infrastructure.",
+    "An electric buggy service is available for getting around.",
+    "Ramps can be installed over steps in selected villa types.",
+    "Handles can be installed to help with using the villa bathroom.",
+    "Guests can be served downstairs when a restaurant is on an upper level."
+   ],
+   "src": [
+    "https://media.sixsenses.com/B60H3R33/at/g6whnkrcprxwsvh4rp3p9/Six_Senses_Laamu_Factsheet.pdf"
+   ]
+  },
+  "amilla-maldives": {
+   "facts": [
+    "Holds Inclucare's premier inclusive-hospitality certification (first audited August 2022, audited annually) with a 5-star verified badge; member of the Hidden Disabilities Society.",
+    "All villas except the Treetop Pool Villas are on the ground floor; residences have ground-floor bedrooms, but their upper levels are reached by stairs.",
+    "Easy-access villas have wide doorways and accessible showers, and extra ramps can be installed.",
+    "Indoor and outdoor showers are walk-in and shower seats are available; bathtubs and private pools are not walk-in.",
+    "A bed lift and pool lift can be arranged with enough notice; there is a ramp to the main pool deck and a mobile pool hoist on advance notice.",
+    "All seven restaurants and the Javvu Spa have ramps or ground-floor access; the Kids Club has a ramped entrance.",
+    "Paths are hard-packed sand and the island is flat; beach wheelchairs, beach strollers and a floating wheelchair are available.",
+    "Hearing support: flashing-light fire alarms, phones that light up when ringing, a portable induction loop and hearing-accessible rooms; TVs have subtitles.",
+    "An accessible vehicle can be pre-booked between the international airport and the seaplane terminal.",
+    "The resort says seaplane cabins are very narrow, with an aisle too narrow for wheelchairs; some flights land at a floating platform; an evacuation chair or carry sling is available.",
+    "The domestic flight to Dharavandhoo has no wheelchair lift and is boarded by stairs; speedboats are boarded with staff help, which may include lifting.",
+    "PADI open water scuba certification is offered to guests with movement disabilities, and adaptive yoga is available."
+   ],
+   "src": [
+    "https://amilla.com/inclusive-hospitality/"
+   ]
+  },
+  "cheval-blanc-randheli": {
+   "facts": [
+    "The Maison, its restaurants and the Spa Cheval Blanc are accessible to people with reduced mobility."
+   ],
+   "src": [
+    "https://www.chevalblanc.com/en/maison/randheli/contact/"
+   ]
+  },
+  "ritz-carlton-maldives-fari-islands": {
+   "facts": [
+    "Marriott lists the main entrance, meeting spaces and on-site restaurants as accessible, with accessible routes from the public entrance.",
+    "Room features listed include an adjustable-height hand-held shower wand, lowered electrical outlets and deadbolts, closed-caption TV and alarm-clock telephone ringers.",
+    "The Marriott rooms page states that no accessible rooms are available at this hotel."
+   ],
+   "src": [
+    "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/",
+    "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/rooms/"
+   ]
+  },
+  "st-regis-vommuli": {
+   "facts": [
+    "Marriott's accessibility section for the resort states: 'We do not have accessible access.'",
+    "Guest room doors have lever handles."
+   ],
+   "src": [
+    "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/overview/"
+   ]
+  },
+  "le-meridien-maldives": {
+   "facts": [
+    "Marriott lists the main entrance as accessible, with an accessible route from the public entrance.",
+    "Room features listed include closed-caption TV and lever handles on guest room doors.",
+    "The Marriott rooms page states that no accessible rooms are available at this hotel."
+   ],
+   "src": [
+    "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/",
+    "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/rooms/"
+   ]
+  },
+  "w-maldives": {
+   "facts": [
+    "Marriott lists the arrival jetty as an accessible area.",
+    "Room features listed include bathtub grab bars, lever-handle doors and low-position deadbolts.",
+    "The Marriott rooms page states that no rooms accessible to guests with reduced mobility are available at this hotel."
+   ],
+   "src": [
+    "https://www.marriott.com/ja/hotels/mlewh-w-maldives/overview/",
+    "https://www.marriott.com/fr/hotels/mlewh-w-maldives/rooms/overview/"
+   ]
+  },
+  "westin-maldives-miriandhoo": {
+   "facts": [
+    "Marriott lists the main entrance, the pool entrance, the spa entrance and the on-site restaurants as accessible, with accessible routes from the public entrance.",
+    "Marriott lists mobility-accessible rooms, with a wheelchair-height toilet, bathtub grab rails, an adjustable-height hand-held shower wand, accessible vanities and lowered outlets.",
+    "Hearing and visual aids listed: closed-caption TV and alarm-clock telephone ringers.",
+    "The Marriott rooms page currently shows no accessible rooms available to book online."
+   ],
+   "src": [
+    "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/overview/",
+    "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/rooms"
+   ]
+  },
+  "baros-maldives": {
+   "facts": [
+    "Baros is a natural island with sandy paths, which the resort says can make getting around harder for some guests.",
+    "Companions and carers are welcome, and the resort asks guests with reduced mobility to contact it before arrival to discuss their needs."
+   ],
+   "src": [
+    "https://www.baros.com/faq"
+   ]
+  }
+ },
+ "transport": [
+  {
+   "who": "Trans Maldivian Airways",
+   "fact": "TMA's Coral Lounge at the Noovilu Seaplane Terminal offers special assistance for wheelchair users.",
+   "src": "https://www.transmaldivian.com/nspt-3/"
+  },
+  {
+   "who": "Manta Air",
+   "fact": "Special assistance is provided for passengers travelling with a wheelchair or similar mobility device; it must be requested and confirmed at booking (Conditions of Carriage 3.2.2).",
+   "src": "https://mantaair.mv/conditions-carriage"
+  },
+  {
+   "who": "Manta Air",
+   "fact": "Wheelchairs and other mobility devices used during travel are carried at no extra charge (Conditions of Carriage 6.1.2).",
+   "src": "https://mantaair.mv/conditions-carriage"
+  },
+  {
+   "who": "Manta Air",
+   "fact": "Passengers who cannot travel independently and without assistance are not carried alone; they generally need to travel with a companion (Conditions of Carriage 3.2.1).",
+   "src": "https://mantaair.mv/conditions-carriage"
+  },
+  {
+   "who": "Manta Air",
+   "fact": "Passengers with a disability or medical condition who need special assistance should tell Manta Air in advance; some requests need forms approved by the relevant authorities.",
+   "src": "https://mantaair.mv/faq"
+  },
+  {
+   "who": "Velana International Airport",
+   "fact": "A free wheelchair service with an attendant is available on request through your airline or at the PRM desks at all terminal entrances, with help from curbside to the aircraft door.",
+   "src": "https://velana.macl.aero/accessibility"
+  },
+  {
+   "who": "Velana International Airport",
+   "fact": "There are special assistance lanes at immigration, security and the boarding gates.",
+   "src": "https://velana.macl.aero/accessibility"
+  },
+  {
+   "who": "Velana International Airport",
+   "fact": "Barrier-free restrooms with grab rails and emergency call buttons are located throughout the departure and arrival concourses.",
+   "src": "https://velana.macl.aero/accessibility"
+  },
+  {
+   "who": "Velana International Airport",
+   "fact": "Premium lounges have quiet, sensory-friendly rest areas for passengers with autism, dementia or sensory sensitivities.",
+   "src": "https://velana.macl.aero/accessibility"
+  },
+  {
+   "who": "Velana International Airport",
+   "fact": "Assistance should be requested through your airline or travel agent at least 48 hours before departure or arrival.",
+   "src": "https://velana.macl.aero/accessibility"
+  }
+ ],
+ "_meta": {
+  "checked": "2026-12-01",
+  "note": "Accessibility statements from official resort/brand pages, seaplane operators and Velana airport (Batch 29)."
+ }
+}

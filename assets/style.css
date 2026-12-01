@@ -946,3 +946,11 @@ html[data-theme=dark] .why{color:var(--muted)}html[data-theme=dark] .trustband{b
 @media (max-width:860px){.fgrid{grid-template-columns:1fr}.fmap{position:static;max-width:420px;margin:0 auto}}
 @media (max-width:480px){.fcard img,.fcard .fph{width:92px;height:74px;flex-basis:92px}.ffilt select{min-width:0;width:100%}.ffilt .frow>label:not(.fck){flex:1 1 140px}}
 .rmap text{paint-order:stroke;stroke:#0a4a63;stroke-width:4px;stroke-linejoin:round}
+/* Batch 29: click-to-load official video */
+.ytlite{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:linear-gradient(135deg,#062a3d,#0d5c74);color:#fff;cursor:pointer;padding:16px;text-align:center;font:inherit}
+.ytlite:hover .ytplay,.ytlite:focus-visible .ytplay{transform:scale(1.08)}
+.ytplay{display:grid;place-items:center;width:68px;height:48px;border-radius:12px;background:#e62117;font-size:22px;transition:transform .15s}
+.yttitle{font-weight:700;font-size:17px;max-width:90%}
+.ytch{opacity:.8;font-size:13px}
+.ytframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px;display:block}
+.tipform{display:grid;gap:10px}.tipform label{display:grid;gap:4px;font-weight:600;font-size:14px}.tipform textarea,.tipform input{font:inherit;padding:10px;border:1px solid #cfd8dc;border-radius:10px}.tipform .hp{position:absolute;left:-9999px}

@@ -14,6 +14,7 @@ MLE = (4.1918, 73.5291)  # Velana International Airport
 
 MIN_WORDS = 600  # sub-page indexing threshold (ROADMAP, 30-nov audit)
 STATS = []
+HOOKS = {}  # Batch 29: sub-page slug -> [fn(r, B) -> html] appended to the page body
 PAGES = [  # slug, tab label, emoji
     ("villas", "Villas", "🏝️"), ("restaurants", "Restaurants", "🍽️"), ("spa-gym", "Spa & gym", "💆"),
     ("kids", "Kids & families", "👨‍👩‍👧"), ("snorkelling-diving", "Reef & diving", "🐠"),
@@ -204,6 +205,7 @@ def build_all(B):
 
     def shell(r, s, title, desc, h1, body, faq=None, extra_ld=None):
         path = f"/resorts/{r['slug']}/{s}/"
+        body = body + "".join(h(r, B) for h in HOOKS.get(s, []))
         lab = dict((a, b) for a, b, _ in PAGES)[s]
         ld = [B.crumbs_ld([("Home", "/"), ("Resorts", "/#resorts"), (r["name"], f"/resorts/{r['slug']}/"), (lab, path)])]
         if faq: ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub("<[^>]+>", "", a)}} for q, a in faq]})

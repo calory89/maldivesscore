@@ -66,7 +66,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 12. Restaurant page: each venue with cuisine, meal times, dress code, adults-only, à la carte vs buffet, signature dish ✅ (partly done batches 20–23: top 31 resorts, 250 venues with cuisine/meals/hours/setting/dress code)
 13. Meal plans explained per resort: HB/FB/AI, what all-inclusive actually covers ✅ (partly done batch 20: official meal plans for 16 of the top 31 (batches 20–23))
 14. Transfer page: exact seaplane/domestic/speedboat times, luggage limits (seaplane 20 kg), last-seaplane cut-off, daylight rule ✅ (partly done batch 20: official transfer rules for top 31 (batches 20–23) + seaplane operator rules)
-15. House reef page: entry points, drop-off distance, current notes, what you'll see, best tide
+15. House reef page: entry points, drop-off distance, current notes, what you'll see, best tide 🟡 (Batch 29: official entry/drop-off/depth/currents/guided detail for 13 of the top 20 resorts in housereef.json; the other 7 publish nothing specific)
 16. Dive centre: operator name, PADI/SSI, courses, nearby named dive sites with depth and level ✅ (partly done batch 20: operator/PADI/courses/sites where the resort states them, top 31 (batches 20–23))
 17. Spa & gym page: treatments list, gym equipment level, classes timetable type, tennis/padel ✅ (partly done batch 20: spa name, gym, tennis/padel/yoga/golf from official sites, top 31 (batches 20–23))
 18. Kids page: kids club ages, hours, cost (free/paid), babysitting, kids' menu, teen club ✅ (partly done batch 20: kids' club or age policy for 23 of the top 31 (batches 20–23))
@@ -78,10 +78,10 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 24. Getting-there timeline graphic: landing → transfer lounge → seaplane → arrival ✅ (Batch 23: step-by-step arrival timeline on all 63 getting-there pages, from MACL/Immigration/TMA rules)
 25. Map per resort with nearby dive sites, sandbanks, local islands 🟡 (Batch 28: local SVG map on all 62 location pages with neighbouring resorts, Velana airport and the Ministry of Tourism hyperbaric sites, plus distances; dive sites, sandbanks and local islands still need verified coordinates)
 26. "What's new" per resort: renovations, openings (dated, sourced) ✅ (Batch 26: 7 resorts with dated official changes)
-27. Accessibility info per resort (step-free villas, buggies)
+27. Accessibility info per resort (step-free villas, buggies) ✅ (Batch 29: every resort page + facilities sub-page; Booking.com features for 54, official statements for 12, airport/seaplane rules, new accessible-resorts guide)
 28. Sustainability facts per resort (solar, plastic-free, marine programmes) — sourced ✅ (partly done batch 20: 106 sourced programmes for the top 31 (batches 20–23))
 29. Photo page with 15+ photos grouped (villas, food, beach, underwater) — only Booking/trivago licensed
-30. Video embeds from the resort's official YouTube (embed, not copy)
+30. Video embeds from the resort's official YouTube (embed, not copy) ✅ (Batch 29: 27 resorts, official resort/group channels verified via oEmbed, click-to-load youtube-nocookie; Four Seasons ×2 and Ritz-Carlton have no verifiable resort film)
 
 ### C. Guides & topical authority (Google must see a complete Maldives library)
 31. Cost guide: what a Maldives trip really costs (flights, resort, transfer, food, taxes: 17% T-GST + 10% service + green tax) ✅ (Batch 22: /blog/maldives-trip-cost/ — dated Booking.com medians by season and price band, tax maths, meal plans; flights and transfer prices deliberately not quoted)
@@ -117,7 +117,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 59. Trip planner: dates + budget + who travels → ranked shortlist + month advice ✅ (Batch 28: /expert/#plan)
 60. Expert answers in Spanish/German if asked in those languages ✅ (done)
 61. Save/share the Expert's plan as a link ✅ (done 30-nov: share link /expert/?q=)
-62. Expert FAQ log → turn the most-asked questions into new guide sections (content flywheel)
+62. Expert FAQ log → turn the most-asked questions into new guide sections (content flywheel) ⏸ (needs Carlos — Batch 29: logging in /api/ask + /api/questions ready; switches on when a KV namespace QLOG and secret QLOG_KEY are bound in Cloudflare Pages)
 63. Rate-limit + abuse protection on /api/ask ✅ (done)
 64. Expert works without AI (local fallback search) when the free AI quota runs out ✅ (done)
 65. Voice input on mobile ✅ (done 30-nov: mic button (Web Speech API))
@@ -140,7 +140,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 80. Offline/PWA install ✅ (Batch 27)
 
 ### F. Technical SEO & performance
-81. Lighthouse 95+ mobile on every template (LCP < 2.0s; responsive images srcset)
+81. Lighthouse 95+ mobile on every template (LCP < 2.0s; responsive images srcset) 🟡 (Batch 29: one high-priority image per page, analytics loaded after idle; Booking photo URLs cannot be resized — the connector forbids building image URLs — so no srcset)
 82. Self-hosted fonts (remove Google Fonts request) ✅ (done 30-nov: Inter + Fraunces self-hosted (OFL))
 83. hreflang once ES/DE exist
 84. Unique title + meta per page with the search intent ("X review 2026: villas, food, transfer") ✅ (partly done 30-nov: resort titles carry intent; check other templates)
@@ -149,7 +149,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 87. Internal linking: every resort links to its atoll, month pages, best-for lists and 5 rivals; guides link to 10+ resorts ✅ (Batch 28: build-time guard; resorts link atoll, months, every top-10 best list, 5+ rivals; all guides link 10+ resorts)
 88. Orphan-page check in the build ✅ (done 30-nov: build fails on orphans)
 89. Canonical + trailing-slash consistency check in the build ✅ (done 30-nov: build checks canonical + duplicate robots/titles/descriptions)
-90. Core Web Vitals monitoring (GA4 + Clarity)
+90. Core Web Vitals monitoring (GA4 + Clarity) ✅ (Batch 29: LCP/CLS/INP sent to GA4 as web_vitals event per page type; Clarity already live)
 
 ### G. Languages & reach
 91. Spanish version (biggest gap: Spanish-language Maldives search has weak competition)
@@ -163,4 +163,4 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 97. Last-verified date on every fact block + source link ✅ (Batch 26: per-resort date)
 98. Corrections log public ✅ (already live: /corrections/ — fact fixes, open questions, rebrands, audits)
 99. Contact + press page ✅ (Batch 25: /press/ page with datasets, citation and logo; public contact address ⏸ needs Carlos (arrives with the domain))
-100. Reader submissions: "I stayed here" tips (moderated) → real first-hand experience signal
+100. Reader submissions: "I stayed here" tips (moderated) → real first-hand experience signal ⏸ (needs Carlos — Batch 29: moderated form on every reviews sub-page + /api/tip ready; hidden until a KV namespace TIPS is bound)

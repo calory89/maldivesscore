@@ -1,0 +1,169 @@
+{
+ "_meta": {
+  "checked": "2026-12-01",
+  "note": "House-reef details from official resort pages/PDFs only (Batch 29)."
+ },
+ "four-seasons-landaa-giraavaru": {
+  "guided": "The Marine Discovery Centre runs a Reef Snorkel tour of the lagoon's artificial-reef structures with a researcher. After the evening marine-life presentation, held five nights a week, the resident marine biologist leads a snorkel the next afternoon.",
+  "src": [
+   "https://www.fourseasons.com/maldiveslg/services-and-amenities/marine-discovery-centre/"
+  ]
+ },
+ "six-senses-laamu": {
+  "entry": "Guests enter from a reef access point; the shallow entry points are described as calm.",
+  "life": [
+   "green sea turtles on the seagrass beds",
+   "stingrays",
+   "staghorn corals",
+   "mushroom corals"
+  ],
+  "guided": "The marine team offers guidance every day; the dive and snorkel team also guides night snorkels.",
+  "src": [
+   "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/journal/house-reef-snorkeling/"
+  ]
+ },
+ "waldorf-astoria-ithaafushi": {
+  "entry": "Reef Villas and Overwater Villas have private steps into the lagoon; from Beach Villas the house reef is a short swim.",
+  "depth": "Shallow reef areas are typically 1-5 m deep.",
+  "conditions": "Guests are advised to ask the Ocean team about current conditions before each session.",
+  "life": [
+   "parrotfish",
+   "butterflyfish",
+   "surgeonfish",
+   "baby blacktip reef sharks",
+   "eagle rays",
+   "reef octopus",
+   "lionfish",
+   "hawksbill turtles"
+  ],
+  "guided": "Guided lagoon sessions for beginners; confident swimmers can snorkel with the dive master. A glass-bottomed boat is also available.",
+  "src": [
+   "https://www.waldorfastoriamaldives.com/stories/best-place-to-snorkel-in-maldives/"
+  ]
+ },
+ "gili-lankanfushi": {
+  "dropoff": "A 15 m drop-off zone at the edge of the house reef.",
+  "life": [
+   "small sharks",
+   "turtles",
+   "rays",
+   "schools of reef fish"
+  ],
+  "guided": "The resident marine biologist leads guided snorkels by day and night; self-guided house reef snorkelling is also possible.",
+  "src": [
+   "https://gili-lankanfushi.com/experience/snorkelling/"
+  ]
+ },
+ "amilla-maldives": {
+  "trail": "The house reef includes a blue hole, with coral blocks and schools of fish; Blue Hole Snorkelling is offered as a guided excursion.",
+  "conditions": "Complimentary safety briefing before swimming or snorkelling. No swimming at night. No lifeguard on duty; life vests are provided. Guests are advised to stay within their depth because of currents.",
+  "life": [
+   "colourful corals",
+   "tropical fish"
+  ],
+  "guided": "Guided house reef snorkel, blue hole snorkel and guided night snorkel; booking direct includes one guided snorkelling excursion.",
+  "src": [
+   "https://amilla.com/maldives-faq/",
+   "https://amilla.com/wp-content/uploads/Excursions_2025-2.pdf"
+  ]
+ },
+ "sirru-fen-fushi": {
+  "entry": "The reef is entered straight from the beach, without crossing large seagrass areas or shallow reef flats.",
+  "trail": "The house reef runs 9 km along the island's shoreline; the outer edge drops off as a wall.",
+  "conditions": "Snorkelling is allowed during daylight hours; guests must follow the posted safety flags. The lagoon gives sheltered conditions. January-April has mild currents and calm water.",
+  "life": [
+   "manta rays at cleaning stations",
+   "nurse sharks",
+   "blacktip reef sharks",
+   "whitetip reef sharks",
+   "hawksbill turtles",
+   "parrotfish",
+   "triggerfish",
+   "moray eels",
+   "table, brain and staghorn corals"
+  ],
+  "guided": "The dive and watersports team runs guided reef snorkels on request; snorkel gear is complimentary.",
+  "src": [
+   "https://sirrufenfushi.com/house-reef-maldives/"
+  ]
+ },
+ "kandolhu-maldives": {
+  "entry": "Marked channels lead from the shore to the reef's outer edge.",
+  "guided": "Guided options: night snorkelling, a private-boat trip to the far side of the Kandolhu reef, and reef hopping to two nearby reefs.",
+  "src": [
+   "https://www.kandolhu.com/recreation/snorkeling.html"
+  ]
+ },
+ "vakkaru-maldives": {
+  "conditions": "The official resort map marks a strong current beside the house reef and blue hole.",
+  "guided": "Guided house reef snorkelling, night snorkelling (including UV-light night snorkels) and a glass-bottom boat trip over the house reef (Sun/Wed/Fri), run by Splash Dive & Watersports.",
+  "src": [
+   "https://www.vakkarumaldives.com/pdfs/vakkaru-maldives-fact-sheet-2025.pdf",
+   "https://www.vakkarumaldives.com/pdf/snorkeling-map-vakkaru-maldives.pdf"
+  ]
+ },
+ "anantara-kihavah": {
+  "depth": "The house reef wall descends to 25 m; most marine life is shallow enough to see while snorkelling.",
+  "trail": "The reef wall is known locally as the Golden Wall (also called the Yellow Wall on the resort site); guests can borrow fins and a snorkel.",
+  "life": [
+   "gold and yellow soft corals",
+   "hawksbill turtles",
+   "schools of tropical fish"
+  ],
+  "src": [
+   "https://www.anantara.com/en/kihavah-maldives/the-reef",
+   "https://www.anantara.com/en/kihavah-maldives/experiences/golden-wall"
+  ]
+ },
+ "conrad-maldives-rangali": {
+  "entry": "The house reef is steps from the shore.",
+  "life": [
+   "eels",
+   "lionfish",
+   "reef sharks",
+   "octopus",
+   "stonefish"
+  ],
+  "guided": "Guides lead snorkels through the coral gardens; described as suitable for all swimming abilities.",
+  "src": [
+   "https://www.conradmaldives.com/dive-centre/"
+  ]
+ },
+ "joali-being": {
+  "life": [
+   "turtles",
+   "stingrays",
+   "manta rays",
+   "eagle rays",
+   "reef sharks"
+  ],
+  "guided": "House Reef Snorkelling is one of the daily guided excursions; it can also be booked as a private trip.",
+  "src": [
+   "https://www.joali.com/joali-being/joyful-experiences/marine-and-water-sports/excursions/"
+  ]
+ },
+ "velaa-private-island": {
+  "life": [
+   "manta rays",
+   "turtles",
+   "clownfish and damselfish on the Biorock structures"
+  ],
+  "guided": "Guests can snorkel or dive with the marine team to place adopted corals on the house reef nursery.",
+  "src": [
+   "https://www.velaaprivateisland.com/events-news/qa-with-emeline-bouchet"
+  ]
+ },
+ "cheval-blanc-randheli": {
+  "entry": "Snorkelling directly from the villas.",
+  "life": [
+   "manta rays seen in the lagoon (the Dive Centre has identified ten)",
+   "parrotfish",
+   "sea turtles",
+   "sponge corals"
+  ],
+  "src": [
+   "https://www.chevalblanc.com/en/maison/randheli/experiences/adventures-destination-randheli/",
+   "https://www.chevalblanc.com/en/maison/randheli/travel-diaries/diving-marine-biology-randheli"
+  ]
+ }
+}

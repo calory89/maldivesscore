@@ -429,3 +429,35 @@ document.querySelectorAll('table.rankt:not(.mtab):not(.atable)').forEach((t,ti)=
 (()=>{const r=document.documentElement;const lab=()=>{const d=r.dataset.theme==='dark';document.querySelectorAll('[data-theme-toggle]').forEach(b=>{b.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');b.setAttribute('aria-pressed',d);b.firstChild.textContent=d?'☀️':'🌙'});const m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?'#081820':'#062a3d'};
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-theme-toggle]');if(!b)return;r.dataset.theme=r.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('ms_theme',r.dataset.theme)}catch(x){}lab()});lab();
 if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}))})();
+// Batch 29: official video embeds load only on click (privacy-enhanced youtube-nocookie)
+document.addEventListener("click", function (e) {
+  var b = e.target.closest && e.target.closest(".ytlite[data-yt]");
+  if (!b) return;
+  var f = document.createElement("iframe");
+  f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(b.getAttribute("data-yt")) + "?autoplay=1&rel=0";
+  f.title = b.getAttribute("aria-label") || "Video";
+  f.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture";
+  f.allowFullscreen = true; f.loading = "lazy"; f.className = "ytframe";
+  b.replaceWith(f);
+});
+// Batch 29: moderated reader tips (form shown only when the tip store is switched on)
+(function () {
+  var box = document.querySelector(".tipbox[data-slug]");
+  if (!box || !window.fetch) return;
+  fetch("/api/tip").then(function (r) { return r.json(); }).then(function (j) {
+    if (!j.enabled) return;
+    box.hidden = false;
+    var f = box.querySelector("form"), msg = box.querySelector(".tipmsg");
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var d = { slug: box.getAttribute("data-slug") };
+      ["tip", "when", "name", "website"].forEach(function (k) { d[k] = f.elements[k].value; });
+      msg.textContent = "Sending…";
+      fetch("/api/tip", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(d) })
+        .then(function (r) { return r.json(); }).then(function (j) {
+          msg.textContent = j.ok ? "Thank you — we will read it before publishing." : (j.error || "Could not send.");
+          if (j.ok) f.reset();
+        }).catch(function () { msg.textContent = "Could not send — please try again."; });
+    });
+  }).catch(function () {});
+})();

@@ -70,3 +70,9 @@ Best, Carlos
 
 ## 95. Author page (ROADMAP 95)
 Needs your decision on what of your identity to publish (name, photo, background). The batches will not publish anything personal until you say so.
+
+## Batch 29 (1-dec): two Cloudflare switches (2 minutes, free)
+In Cloudflare dashboard → Workers & Pages → maldivesscore → Settings → Bindings:
+1. Add KV namespace binding **QLOG** (create namespace "maldivesscore-qlog") and an environment secret **QLOG_KEY** (any long random string). The Expert then logs anonymous questions (no IP, emails/numbers stripped, kept 120 days) and `GET /api/questions` with header `x-key: <QLOG_KEY>` lists the most-asked ones → ROADMAP 62.
+2. Add KV namespace binding **TIPS** (namespace "maldivesscore-tips"). The "Stayed here? Share one tip" form on every resort reviews page appears automatically; tips are stored as pending and nothing is published until reviewed → ROADMAP 100.
+Redeploy (or push any commit) after adding bindings.

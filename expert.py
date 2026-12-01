@@ -7,6 +7,7 @@ import json, re
 import hotelpages as HP
 
 SUGGEST = [
+    "Which resorts are wheelchair accessible?",
     "Plan a family trip in August under $800 a night",
     "Best resort for a honeymoon under 1 hour from Malé?",
     "Which resorts have the best house reef for snorkelling?",
@@ -51,7 +52,7 @@ def build(B):
             kc=d.get("kids_club"), reef=d.get("house_reef"), spa=d.get("spa_gym"), pros=d.get("pros") or [], cons=d.get("cons") or [],
             gs=bk.get("score") or tv.get("score"), gr=bk.get("reviews") or tv.get("reviews"),
             bm=B.best_months(r), ci=pol["ci"], co=pol["co"], kids=pol["beds"], age=pol["age"],
-            km=round(HP.km(c, (4.1918, 73.5291))) if c else None, of=" | ".join([f"{t}: {x}" for t, u, x in FP.kb_chunks(r)] + ([__import__("reviewthemes").kb(r["slug"])] if __import__("reviewthemes").kb(r["slug"]) else []) + [f'What is new: {x["date"] or "undated"} {x["title"]} - {x["text"]}' for x in __import__("reviewthemes").WN.get(r["slug"], [])]), px=(__import__("prices").kb(r) or (None, None, None))[2], ai=(B.AI_PLANS.get(r["slug"]) or {}).get("plan"),
+            km=round(HP.km(c, (4.1918, 73.5291))) if c else None, of=" | ".join([f"{t}: {x}" for t, u, x in FP.kb_chunks(r)] + ([__import__("reviewthemes").kb(r["slug"])] if __import__("reviewthemes").kb(r["slug"]) else []) + [f'What is new: {x["date"] or "undated"} {x["title"]} - {x["text"]}' for x in __import__("reviewthemes").WN.get(r["slug"], [])] + __import__("guides29").kb_resort(r["slug"])), px=(__import__("prices").kb(r) or (None, None, None))[2], ai=(B.AI_PLANS.get(r["slug"]) or {}).get("plan"),
         ))
     guides = [dict(k="g", n=p["title"], u=f"/blog/{p['slug']}/", d=p["desc"],
                    t=p["takeaways"] if isinstance(p.get("takeaways"), list) else []) for p in B.POSTS]
@@ -77,6 +78,9 @@ def build(B):
     _g26 = _G26.kb_map()
     for g in guides:
         if g["u"] in _g26: g["t"] = g["t"] + _g26[g["u"]]
+    import guides29 as _G29  # Batch 29: accessibility transport facts
+    for g in guides:
+        if g["u"] in _G29.kb_map(): g["t"] = g["t"] + _G29.kb_map()[g["u"]]
     guides.append(dict(k="g", n="MaldivesScore tools: shortlist, trip plan, compare, dark mode, offline", u="/shortlist/", d="How to save resorts, share a shortlist with your dates, print a trip plan, compare up to four resorts and use the site offline.", t=[  # Batch 27
         "Tap the heart on any resort to save it to your shortlist at /shortlist/; the list stays on your device.",
         "The shortlist share link carries the resorts and your trip dates (check-in, check-out, adults, children), so it opens the same plan on another phone or laptop.",
