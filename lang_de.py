@@ -132,7 +132,7 @@ def g_tax(ed, B):
             ("Was ist die Green Tax der Malediven?", "Eine Abgabe von 12 US$ pro Gast und Nacht in Resorts seit dem 1. Januar 2025 (vorher 6 US$). Kinder unter zwei Jahren sind befreit."),
             ("Wird die T-GST auch auf die Servicegebühr erhoben?", "In der Regel ja: Die T-GST wird auf den Preis plus 10 % Service berechnet."),
             ("Enthalten die Preise bei Booking.com die Steuern der Malediven?", "Achten Sie auf den letzten Schritt: „inklusive Steuern und Gebühren“ heißt, sie sind im Gesamtpreis; „+ Steuern und Gebühren“ heißt, sie kommen hinzu. Die Green Tax steht manchmal separat oder wird im Resort kassiert.")]
-    srcs = [("KPMG — Reformen von GST, Tourismusgesetz und Flughafengebühren", "https://kpmg.com/us/en/taxnewsflash/news/2024/11/tnf-maldives-amendments-gst-tourism-act-airport-fees-ratified.html"), ("Preis-Momentaufnahme über den Booking.com-Connector", "https://www.booking.com/")]
+    srcs = [("KPMG — Reformen von GST, Tourismusgesetz und Flughafengebühren", "https://kpmg.com/us/en/taxnewsflash/news/2024/11/tnf-maldives-amendments-gst-tourism-act-airport-fees-ratified.html"), ("Preis-Momentaufnahme über den Booking.com-Connector", "https://www.kqzyfj.com/click-101900239-17288959?sid=maldivesscore-source&url=https%3A%2F%2Fwww.booking.com%2F")]
     return body, faqs, srcs
 
 

@@ -27,7 +27,7 @@ def _src(urls, extra=""):
     seen, out = set(), []
     for u in urls:
         if not u or u in seen or not u.startswith("http"): continue
-        seen.add(u); out.append(f'<a href="{E(u)}" rel="nofollow noopener" target="_blank">{E(_host(u))}</a>')
+        seen.add(u); out.append(f'<a href="{E(u)}" rel="sponsored nofollow noopener" target="_blank">Booking.com</a>' if "kqzyfj.com" in u else f'<a href="{E(u)}" rel="nofollow noopener" target="_blank">{E(_host(u))}</a>')
     return '<p class="srcs">Sources (checked 1 December 2026): ' + " · ".join(out) + (f". {extra}" if extra else ".") + "</p>"
 
 
@@ -131,7 +131,7 @@ def _budget(R):
 <li><b>Check what the meal plan really includes</b> — resort food and drink add up fast: <a href="/blog/maldives-meal-plans-explained/">meal plans explained</a>.</li>
 <li><b>Remember local-island rules:</b> no alcohol for sale, modest dress away from the bikini beach.</li></ol>
 <p>Our broader take on value: <a href="/blog/maldives-on-a-budget/">the Maldives on a sensible budget</a> and the <a href="/best/value/">best-value ranking</a>.</p>
-{_src(["https://www.booking.com/", "https://visitmaldives.com/en/experience/pick-a-direction-in-maldives-and-lets-go"], "Prices: Booking.com connector snapshots — " + m["captured"] + " (guesthouses) and " + PX["_meta"]["captured"] + " (resorts). Guesthouse links go to Booking.com via our affiliate partner; it does not change the price.")}"""
+{_src(["https://www.kqzyfj.com/click-101900239-17288959?sid=maldivesscore-source&url=https%3A%2F%2Fwww.booking.com%2F", "https://visitmaldives.com/en/experience/pick-a-direction-in-maldives-and-lets-go"], "Prices: Booking.com connector snapshots — " + m["captured"] + " (guesthouses) and " + PX["_meta"]["captured"] + " (resorts). Guesthouse links go to Booking.com via our affiliate partner; it does not change the price.")}"""
 
 
 # ---------- 45 surf by break ----------

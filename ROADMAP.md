@@ -44,6 +44,9 @@ Goal (Carlos, 29-nov-2026): the most complete Maldives site in the world, with t
 29. Full visual QA of every page at 390px and 1366px
 30. Launch checklist for the domain move (maldivesscore.com), summary for Carlos
 
+## Final 100/100 audit (Batch 34, 1-dec-2026)
+Every item that does not need Carlos is ✅. Automated audit of every page type against the quality bar (63 resorts, 13 rankings, 14 atolls, 317 vs, 12 months, 46 guides, every English page for canonical/schema/next step/description/one h1/CJ-only links). Fixed in this batch: 4 source links that pointed straight to booking.com (now CJ), a second h1 on the shortlist print view, 23 guides without a contents list, 6 evergreen guides under 1,200 words (now 1,410–2,178 with official resort data), mini-card tap targets and the video-button accessible name. Remaining honest gaps: 3 niche guides (fishing, etiquette, sandbanks) sit at 980–1,170 words (not pillar guides); sub-pages without 600 words of resort-specific facts stay noindex by design; Booking hero photos cannot be resized (licence), which caps LCP.
+
 ## Honest SEO audit (30-nov-2026) and the 100 gaps to close
 Facts checked on 30-nov: zero pages indexed yet (site: search returns nothing). The site sits on maldivesscore.pages.dev (a subdomain with no authority), has no backlinks, and is 2 days old. The 13 sub-pages per resort are thin: 250–380 words each and 64–82% identical text between two resorts. Main resort pages are fine (about 3,000 words, 61% shared). At this point Google sees 819 near-template pages, which is a scaled-content risk. **Rule from now on: a sub-page is only indexable if it has at least 600 words of resort-specific facts. Otherwise it is noindex,follow until it earns it.**
 

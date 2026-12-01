@@ -793,3 +793,15 @@ Other page types:
 8. Maldives Expert: each resort doc now carries official spa/gym/yoga facts and its calculated sun times; house-reef detail for the 27 new resorts flows in automatically.
 9. Performance (roadmap 81): off-screen resort cards and sub-page panels use `content-visibility:auto` with intrinsic sizes, so the browser skips rendering them until they scroll near; GA4 and Clarity now load on the first interaction (or 7 s after load). Live Lighthouse mobile went from 87/75/85/80/87 to 95/96/98/95/100 (home, resort, location sub-page, guide, Expert); TBT 410–610 ms → 10–190 ms; CLS 0.
 10. Roadmap: 90/100 done; every item that does not need Carlos is now ✅ — next run is the final 100/100 audit. Checks: build passes (links, a11y, SEO); headless Chrome at 390 px and 1366 px on 13 changed page types: no overflow, no JS errors.
+
+## Batch 34 (1-dec): final 100/100 audit — quality bar checked on every page type, failures fixed
+1. Audit: a script checked all 63 resort pages, 13 rankings, 14 atolls, 317 vs pages, 12 month pages and 46 guides against the quality bar in ROADMAP.md, plus canonical, JSON-LD, meta description, single h1, next step and "CJ links only" on every English page.
+2. Rule fix: 4 source links (budget-guesthouses guide and the ES/DE/IT tax guides) pointed straight to booking.com; they now go through the CJ link.
+3. Guides: the contents list now builds from any `<h2>`, with or without an id — 23 guides that had none now have "In this guide" navigation.
+4. Guides: six evergreen guides under 1,200 words now carry resort-by-resort tables from official data we already hold (facts.json, wellness.json, housereef.json): meal plans at 36 resorts, restaurant counts and unusual settings, spa/gym/yoga at 32, transfer modes and shortest times at 54, private-pool and no-kids'-club lists, the largest one-bedroom overwater pool villas, the top three per criterion and the largest entry villas. Word counts 739–1,183 → 1,410–2,178.
+5. Key takeaways on those six guides are computed from the same data and flow into kb.json, so the Maldives Expert can answer them.
+6. Every page with resort mini-cards: larger, separated "Check prices" tap targets (Lighthouse target-size).
+7. Resort pages: the official-video button's accessible name now matches its visible text (label-content-name-mismatch).
+8. Shortlist: the printable trip plan uses an h2, so the page keeps a single h1.
+9. ROADMAP: "Final 100/100 audit" section with what was checked, fixed and the honest remaining gaps.
+10. Checks: build passes (links, a11y, SEO); headless Chrome at 390 px and 1366 px on 17 pages: no overflow, no JS errors.

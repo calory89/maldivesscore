@@ -60,8 +60,8 @@ def video_panel(r):
     return (f'<div class="panel" id="video"><h2>Official video: {E(r["name"])}</h2>'
             f'<p>Published by <b>{E(v["channel"])}</b> on YouTube. We embed it (we do not copy or host it); it only loads, '
             f'with YouTube\'s privacy-enhanced mode, when you press play.</p>'
-            f'<button type="button" class="ytlite" data-yt="{E(v["id"])}" aria-label="Play video: {E(v["title"])}">'
-            f'<span class="ytplay" aria-hidden="true">▶</span><span class="yttitle">{E(v["title"])}</span><span class="ytch">{E(v["channel"])} · YouTube</span></button>'
+            f'<button type="button" class="ytlite" data-yt="{E(v["id"])}">'
+            f'<span class="ytplay" aria-hidden="true">▶</span><span class="yttitle"><span class="srh">Play video: </span>{E(v["title"])}</span><span class="ytch">{E(v["channel"])} · YouTube</span></button>'
             f'<p class="muted" style="font-size:13px">Video © {E(v["channel"])}. Marketing footage from the resort: useful for layout and atmosphere, not a review.</p></div>')
 
 

@@ -259,7 +259,7 @@ def g_tax(B):
             ("¿Qué es la tasa verde de Maldivas?", "Una tasa de 12 US$ por huésped y noche en los resorts desde el 1 de enero de 2025 (antes eran 6 US$). Los menores de dos años están exentos."),
             ("¿El T-GST se aplica también al cargo por servicio?", "Normalmente sí: el T-GST se calcula sobre el precio más el 10 % de servicio."),
             ("¿Los precios de Booking.com incluyen los impuestos de Maldivas?", "Mira la pantalla final: «incluye impuestos y cargos» significa que están en el total; «+ impuestos y cargos», que se añaden. La tasa verde a veces aparece aparte o se cobra en el resort.")]
-    srcs = [("KPMG — reformas del GST, la Ley de Turismo y las tasas aeroportuarias", "https://kpmg.com/us/en/taxnewsflash/news/2024/11/tnf-maldives-amendments-gst-tourism-act-airport-fees-ratified.html"), ("Foto de precios del conector de Booking.com", "https://www.booking.com/")]
+    srcs = [("KPMG — reformas del GST, la Ley de Turismo y las tasas aeroportuarias", "https://kpmg.com/us/en/taxnewsflash/news/2024/11/tnf-maldives-amendments-gst-tourism-act-airport-fees-ratified.html"), ("Foto de precios del conector de Booking.com", "https://www.kqzyfj.com/click-101900239-17288959?sid=maldivesscore-source&url=https%3A%2F%2Fwww.booking.com%2F")]
     return body, faqs, srcs
 
 

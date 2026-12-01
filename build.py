@@ -1105,11 +1105,16 @@ def gshort(p):
     return '<div class="gshort"><h2 id="shortlist">Your shortlist from this guide</h2><p class="sub">The resorts this guide recommends most, with live prices for your dates.</p><div class="gsgrid">' + "".join(f'<div class="gs"><a href="/resorts/{r["slug"]}/" tabindex="-1" aria-hidden="true">{img(r, 0, "gsph") or art(r["slug"])}</a><div class="gst"><span class="kicker">{r["score"]}/100 · {E(r["atoll"])} · {TIER[r["tier"]]}</span><a href="/resorts/{r["slug"]}/"><b>{E(r["name"])}</b></a><p>{E(r["highlight"])}.</p><a class="btn btn-primary sm" href="{aff(r, "guide-shortlist")}" rel="nofollow sponsored noopener" target="_blank">Check prices</a> <a class="btn btn-ghost sm" href="/resorts/{r["slug"]}/">Review</a></div></div>' for r in rs) + f'</div><p><a class="btn btn-ghost sm" href="/compare/?r={",".join(r["slug"] for r in rs[:3])}">⚖️ Compare the top 3 side by side</a></p></div>'
 def blog_post(p):
     body = p["body"](RESORTS)
-    heads = re.findall(r"<h2>(.*?)</h2>", body)
-    for t in heads:
-        body = body.replace(f"<h2>{t}</h2>", f'<h2 id="{gid(t)}">{t}</h2>', 1)
+    tl = []
+    def _h2(m):  # 1-dec (Batch 34): every guide gets a contents list, also when its h2s already carry ids
+        attrs, t = m.group(1) or "", m.group(2)
+        im = re.search(r'id="([^"]+)"', attrs)
+        i = im.group(1) if im else gid(t)
+        tl.append((i, re.sub(r"^\d+\.\s*", "", re.sub("<[^>]+>", "", t)).strip()))
+        return m.group(0) if im else f'<h2 id="{i}"{attrs}>{t}</h2>'
+    body = re.sub(r"<h2(\s[^>]*)?>(.*?)</h2>", _h2, body, flags=re.S)
+    heads = tl[:]
     faq = p.get("faq") or []
-    tl = [(gid(t), re.sub(r"^\d+\.\s*","",re.sub("<[^>]+>","",t))) for t in heads]
     if post_resorts(p): tl.append(("shortlist", "Your shortlist"))
     if faq: tl.append(("faq", "FAQ"))
     toc = ('<nav class="toc" aria-label="Contents"><b>In this guide</b><ol>' + "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in tl) + '</ol></nav>') if len(heads) >= 3 else ""
@@ -2033,7 +2038,7 @@ exec(open("conv.py").read())
 exec(open("trust.py").read())  # Batch 18: trust pages + wrappers
 exec(open("batch27.py").read())  # Batch 27: crumbs + next best page everywhere, dark mode, FAQ schema guard, PWA, deep search
 exec(open("batch28.py").read())
-exec(open("batch29.py").read()); exec(open("batch31.py").read()); exec(open("batch32.py").read()); exec(open("batch33.py").read())  # Batch 29: house reef detail, official videos, accessibility, month table, perf  # Batch 28: resort finder map + combinable filters, trip planner, internal-link guard
+exec(open("batch29.py").read()); exec(open("batch31.py").read()); exec(open("batch32.py").read()); exec(open("batch33.py").read()); exec(open("batch34.py").read())  # Batch 29: house reef detail, official videos, accessibility, month table, perf  # Batch 28: resort finder map + combinable filters, trip planner, internal-link guard
 
 IDXH = ""
 def build():

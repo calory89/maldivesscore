@@ -904,7 +904,7 @@ html[data-theme=dark] svg text{fill:var(--muted)}
 @media print{.nbp,.thbtn{display:none!important}}
 /* Batch 27: printable trip plan from the shortlist (ROADMAP 79) */
 .tplan{display:none}
-@media print{body.tpmode main>*:not(.tplanwrap),body.tpmode .bnav{display:none!important}body.tpmode .tplan{display:block}.tplan h1{font-size:28px;margin:0 0 4px}.tplan h2{font-size:19px;margin:18px 0 6px;break-after:avoid}.tplan table{width:100%;border-collapse:collapse;font-size:12.5px}.tplan th,.tplan td{border:1px solid #bbb;padding:5px 7px;text-align:left;vertical-align:top}.tplan .tpr{break-inside:avoid;border:1px solid #ccc;border-radius:8px;padding:10px 12px;margin:10px 0}.tplan ul{margin:4px 0 0;padding-left:18px}html[data-theme=dark] body{background:#fff;color:#000}}
+@media print{body.tpmode main>*:not(.tplanwrap),body.tpmode .bnav{display:none!important}body.tpmode .tplan{display:block}.tplan h2.tph{font-size:28px;margin:0 0 4px}.tplan h2{font-size:19px;margin:18px 0 6px;break-after:avoid}.tplan table{width:100%;border-collapse:collapse;font-size:12.5px}.tplan th,.tplan td{border:1px solid #bbb;padding:5px 7px;text-align:left;vertical-align:top}.tplan .tpr{break-inside:avoid;border:1px solid #ccc;border-radius:8px;padding:10px 12px;margin:10px 0}.tplan ul{margin:4px 0 0;padding-left:18px}html[data-theme=dark] body{background:#fff;color:#000}}
 @media print{html[data-theme=dark]{--sand:#fff;--card:#fff;--ink:#13232d;--muted:#5d707b;--line:#ddd}}
 html[data-theme=dark] .bnav{background:rgba(11,26,34,.97)}html[data-theme=dark] :is(.am,.astats b,.avf input,.avf select,.bfa,.bigscore .ring .val,.bmore a,.bnav a,.btn-ghost,.feat,.gfc,.gst a,.hcard,.hl,.mcard,.mev li b,.mfout a,.mnav a,.mpick.yr button,.ms,.nav nav a:hover,.nextstep .mini,.nfsug .sres,.nobkn b,.oc,.pband b,.pband.on,.pband.on b,.pcall,.pcard,.podb p,.rankt .rk,.rin,.sdlg,.searchbar input,.secnav a,.sform input,.steps b,.sugg,.t3,.tb a,.tcard,.tcard b,.tcf .tck,.tcf input[type=number],.top3l,.tripchip,.tsel label,.tstats b,.ubt,.uchip,.utl a,.wgrid output,/* ===== Batch 17: site-wide search ===== */
 .nsrch,kbd){color:var(--ink)}
@@ -970,3 +970,7 @@ html[data-theme=dark] .why{color:var(--muted)}html[data-theme=dark] .trustband{b
 .grid .card:nth-child(n+7){content-visibility:auto;contain-intrinsic-size:auto 560px}
 .sbody>.panel:nth-child(n+4),.post .panel:nth-of-type(n+4){content-visibility:auto;contain-intrinsic-size:auto 640px}
 @media print{.grid .card,.sbody>.panel,.post .panel{content-visibility:visible}}
+/* Batch 34: tap targets in resort mini-cards (Lighthouse target-size) */
+.mini>a[aria-hidden]{flex:0 0 92px;display:block;line-height:0}
+.mini .btn.sm{align-self:flex-start;margin-top:4px;min-height:36px}
+.srh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
