@@ -817,3 +817,8 @@ Other page types:
 2. Cloudflare: created KV namespaces maldivesscore-qlog and maldivesscore-tips and bound them as QLOG and TIPS. The Expert now logs anonymous questions, and the "Stayed here? Share one tip" form is live (/api/tip → enabled:true). Tips are stored as pending; nothing is published without review.
 3. Google Search Console: the home page is indexed. Request indexing hit the daily quota, so the remaining key URLs carry over to the next days. sitemap.xml was resubmitted (it is now an index of 12 sitemaps); Googlebot gets 200 for every sitemap.
 4. maldivesscore.com is still available to register. The purchase waits for Carlos's yes.
+
+## Batch 36 (1-dec, evening): re-check only — nothing left to improve without Carlos
+1. Live site, /expert/ and /blog/ return 200; live /api/ask answers grounded (Soneva Jani seaplane 40 min).
+2. ROADMAP 4 (Bing Webmaster) marked ✅ after the afternoon verification; ROADMAP 62 notes that the QLOG question log is now live and collecting.
+3. Safety stop: the run found nothing left to improve, so the hourly task is switched off.
