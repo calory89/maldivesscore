@@ -81,3 +81,5 @@ https://maldivesscore.pages.dev/resorts/lux-south-ari-atoll/
 https://maldivesscore.pages.dev/resorts/w-maldives/
 https://maldivesscore.pages.dev/resorts/huvafen-fushi/
 https://maldivesscore.pages.dev/resorts/hilton-maldives-amingiri/
+https://maldivesscore.pages.dev/corrections/
+https://maldivesscore.pages.dev/editorial-standards/

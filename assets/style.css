@@ -974,3 +974,4 @@ html[data-theme=dark] .why{color:var(--muted)}html[data-theme=dark] .trustband{b
 .mini>a[aria-hidden]{flex:0 0 92px;display:block;line-height:0}
 .mini .btn.sm{align-self:flex-start;margin-top:4px;min-height:36px}
 .srh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mini>div>a:not(.btn){display:block;min-height:24px;padding:2px 0}

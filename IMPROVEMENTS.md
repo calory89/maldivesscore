@@ -804,4 +804,4 @@ Other page types:
 7. Resort pages: the official-video button's accessible name now matches its visible text (label-content-name-mismatch).
 8. Shortlist: the printable trip plan uses an h2, so the page keeps a single h1.
 9. ROADMAP: "Final 100/100 audit" section with what was checked, fixed and the honest remaining gaps.
-10. Checks: build passes (links, a11y, SEO); headless Chrome at 390 px and 1366 px on 17 pages: no overflow, no JS errors.
+10. Checks: build passes (links, a11y, SEO); headless Chrome at 390 px and 1366 px on 17 pages: no overflow, no JS errors. Live Lighthouse mobile (performance/accessibility/best-practices/SEO): home 99/100/100/100, resort 93/100/100/100, location sub-page 98/100/100/100, guide 97/96→100 after the tap-target fix/100/100, Expert 100/100/100/100; CLS 0 and page weight 187–509 KB everywhere; LCP 1.4–3.3 s (the resort hero is the Booking.com photo we may not resize). Audit passed.
