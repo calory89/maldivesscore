@@ -167,7 +167,8 @@ ANALYTICS = ("<script>window.dataLayer=window.dataLayer||[];function gtag(){data
     # and Core Web Vitals (LCP, CLS, INP) are sent to GA4 as a "web_vitals" event when the page is hidden.
     f'<script>window.clarity=window.clarity||function(){{(clarity.q=clarity.q||[]).push(arguments)}};clarity("set","site","maldivesscore");'
     f'(function(){{function L(){{[["https://www.googletagmanager.com/gtag/js?id={GA4}"],["https://www.clarity.ms/tag/{CLARITY}"]].forEach(function(u){{var t=document.createElement("script");t.async=1;t.src=u[0];document.head.appendChild(t)}})}}'
-    'function I(){(window.requestIdleCallback||function(f){setTimeout(f,1200)})(L,{timeout:4000})}document.readyState==="complete"?I():addEventListener("load",I);'
+    'var D=0;function G(){if(D)return;D=1;["pointerdown","keydown","scroll","touchstart"].forEach(function(t){removeEventListener(t,G,{passive:true})});L()}'  # Batch 33: analytics wait for the first interaction (or 7 s after load) so they never block first paint/interaction
+    'function I(){["pointerdown","keydown","scroll","touchstart"].forEach(function(t){addEventListener(t,G,{passive:true,once:true})});setTimeout(G,7000)}document.readyState==="complete"?I():addEventListener("load",I);'
     'var v={lcp:0,cls:0,inp:0},sent=0;try{new PerformanceObserver(function(l){var e=l.getEntries();if(e.length)v.lcp=e[e.length-1].startTime}).observe({type:"largest-contentful-paint",buffered:true});'
     'new PerformanceObserver(function(l){l.getEntries().forEach(function(e){if(!e.hadRecentInput)v.cls+=e.value})}).observe({type:"layout-shift",buffered:true});'
     'new PerformanceObserver(function(l){l.getEntries().forEach(function(e){if(e.interactionId&&e.duration>v.inp)v.inp=e.duration})}).observe({type:"event",buffered:true,durationThreshold:40})}catch(e){}'
