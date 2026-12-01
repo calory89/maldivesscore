@@ -94,6 +94,14 @@ def build(B):
         "On /map/ the address bar keeps your filters, so a filtered map can be shared; choosing a travel month re-ranks resorts for that month and uses the nearest price-snapshot season.",
         "The trip planner at /expert/#plan takes month, nights, who is travelling (couple, family, solo, friends), a nightly budget, a priority and a no-seaplane option, and returns the 5 best-fitting resorts with the month reason and a room-only estimate (snapshot price x nights, before transfers and taxes).",
         "Every resort's Location page (/resorts/<resort>/location/) has a local map with the nearest resorts we score, the distance to Velana airport and the nearest hyperbaric site on the Ministry of Tourism list."]))
+    import es as _ES, re as _re  # Batch 30: Spanish guides + Spanish edition doc, so Spanish questions can link /es/ pages
+    for k, title, h1, desc, fn in _ES.GSPEC:
+        _b, _f, _s = fn(B)
+        guides.append(dict(k="g", n=h1 + " (español)", u=f"/es/guias/{_ES.G[k][0]}/", d=desc, t=[q + " " + _re.sub(r"<[^>]+>", "", a) for q, a in _f]))
+    guides.append(dict(k="g", n="MaldivesScore en español: ranking y fichas de resorts", u="/es/", d="Edición en español: ranking completo de resorts de Maldivas, fichas traducidas de los 20 mejores y guías prácticas.", t=[
+        f"Ficha en español de {r['name']}: /es/resorts/{r['slug']}/ ({r['score']}/100, nº {r['rank']})" for r in sorted(R, key=lambda x: x["rank"]) if r["slug"] in _ES.ES_TXT]))
+    for d_ in docs:
+        if d_["slug"] in _ES.ES_TXT: d_["es"] = f"/es/resorts/{d_['slug']}/"
     kb = dict(v=B.TODAY, resorts=docs, guides=guides + bests, months=months, atolls=atolls)
     import os
     os.makedirs(f"{B.OUT}/expert", exist_ok=True)

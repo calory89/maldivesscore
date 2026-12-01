@@ -191,7 +191,7 @@ def head(title, desc, path, extra="", og=None, robots="index,follow,max-image-pr
 BNAV = '<nav class="bnav" aria-label="Quick links"><a href="/search/" data-search><span aria-hidden="true">🔍</span>Search</a><a href="/expert/"><span aria-hidden="true">🏝️</span>Expert</a><a href="/shortlist/"><span aria-hidden="true">♥</span>Shortlist <i data-slc></i></a><a href="/data/price-seasonality/"><span aria-hidden="true">💲</span>Prices</a></nav>'  # Batch 26: ROADMAP 73
 def foot():
     return BNAV + f'''</main><footer><div class="wrap"><div class="cols"><div><a class="logo" href="/" style="color:#fff;opacity:1"><span class="dot"><i style="background:var(--navy);color:#fff">92</i></span><span>Maldives<b>Score</b></span></a><p style="max-width:340px;opacity:.75">The independent, data-driven ranking of Maldives resorts. One score. No fluff. Pick the right island in minutes.</p>
-<p class="follow"><a href="/blog/feed.xml">📰 RSS feed of new guides</a><a href="/updates/">🛠 Public update log</a><a href="/updates/feed.xml">🔔 Updates feed</a><a href="/accessibility/">♿ Accessibility</a></p></div>
+<p class="follow"><a href="/blog/feed.xml">📰 RSS feed of new guides</a><a href="/updates/">🛠 Public update log</a><a href="/updates/feed.xml">🔔 Updates feed</a><a href="/accessibility/">♿ Accessibility</a><a href="/es/" hreflang="es" lang="es">🇪🇸 En español</a></p></div>
 <div><h2 class="fh">Rankings</h2><a href="/#resorts">All resorts</a><a href="/best/honeymoon/">Honeymoon</a><a href="/best/families/">Families</a><a href="/best/snorkelling/">Snorkelling</a><a href="/best/diving/">Diving & marine life</a><a href="/best/overwater/">Overwater villas</a><a href="/best/value/">Best value</a><a href="/best/">All rankings →</a></div>
 <div><h2 class="fh">Plan</h2><a href="/expert/">🏝️ Ask the Maldives Expert (free)</a><a href="/when-to-go/">Month-by-month planner</a><a href="/map/">🗺️ Resort finder map</a><a href="/atolls/">Atoll map</a><a href="/vs/">Resort vs resort</a><a href="/blog/seaplane-vs-speedboat/">Seaplane vs speedboat</a><a href="/blog/maldives-on-a-budget/">Maldives on a budget</a><a href="/compare/">Compare resorts</a><a href="/data/">📊 Open data (CSV)</a></div>
 <div><h2 class="fh">MaldivesScore</h2><a href="/methodology/">How we score</a><a href="/about/">About us</a><a href="/editorial-standards/">Editorial standards</a><a href="/corrections/">Corrections</a><a href="/updates/">What&#39;s new</a><a href="/methodology/#money">How we make money</a><a href="/accessibility/">Accessibility</a><a href="/press/">Press &amp; data</a></div></div>
@@ -2085,6 +2085,7 @@ def build():
     open(f"{OUT}/sw.js", "w").write(SW_JS.replace("__V__", V))
     import expert; XURLS = expert.build(sys.modules[__name__])  # 30-nov: Maldives Expert (free AI guide)
     import datapages; XURLS += datapages.build(sys.modules[__name__])  # Batch 20: open data assets
+    import es as _ES; XURLS += _ES.build(sys.modules[__name__])  # Batch 30: Spanish edition /es/ + hreflang (ROADMAP 91, 83)
     open(f"{OUT}/assets/search-deep.json", "w").write(json.dumps(deep_index(), separators=(",", ":")))  # Batch 27: ROADMAP 77
     print(f"deep search: {len(json.load(open(f'{OUT}/assets/search-deep.json')))} entries; FAQ schema questions dropped (not visible): {sum(n for _, n in FAQ_STRIPPED)} on {len(FAQ_STRIPPED)} pages")
     urls = ["/", "/best/", "/compare/", "/blog/", "/methodology/", "/about/", "/press/", "/accessibility/", "/updates/", "/corrections/", "/editorial-standards/", "/atolls/", "/vs/", "/when-to-go/", "/map/"] + [murl(i) for i in range(12)] + [f"/atolls/{aslug(a)}/" for a in ATOLLS] + [f"/vs/{k}/" for k in pairs] + [f"/resorts/{r['slug']}/" for r in RESORTS] + [f"/best/{b['slug']}/" for b in BESTS] + [f"/blog/{p['slug']}/" for p in POSTS] + XURLS + SUBURLS
@@ -2111,6 +2112,7 @@ def build():
         if LM.get(u, {}).get("h") != hsh: LM[u] = {"h": hsh, "d": TODAY}; changed.append(u)
     json.dump(LM, open("lastmod.json", "w"), indent=0, sort_keys=True)
     def grp(u):
+        if u.startswith("/es/"): return "es"
         if u.startswith("/resorts/"): return "resorts" if u.count("/") == 3 else "resort-pages"
         for p, g in (("/blog/", "guides"), ("/best/", "rankings"), ("/atolls/", "atolls"), ("/when-to-go/", "months"), ("/vs/", "comparisons"), ("/data/", "data")):
             if u.startswith(p): return g
@@ -2193,7 +2195,7 @@ def check_a11y():
             ids = re.findall(r'\sid="([^"]+)"', t2)
             d = {x for x in ids if ids.count(x) > 1}
             if d: bad.append((fp, "duplicate id " + ", ".join(sorted(d)[:3])))
-            if not re.search(r'<html lang="en"', t2): bad.append((fp, "missing lang"))
+            if not re.search(r'<html lang="(en|es)"', t2): bad.append((fp, "missing lang"))
             if t2.count("<h1") != 1: bad.append((fp, f"{t2.count('<h1')} h1 elements"))
     if bad:
         for fp, why in bad[:25]: print("A11Y", why, "in", fp)

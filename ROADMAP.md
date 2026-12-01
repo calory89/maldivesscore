@@ -142,7 +142,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 ### F. Technical SEO & performance
 81. Lighthouse 95+ mobile on every template (LCP < 2.0s; responsive images srcset) 🟡 (Batch 29: one high-priority image per page, analytics loaded after idle; Booking photo URLs cannot be resized — the connector forbids building image URLs — so no srcset)
 82. Self-hosted fonts (remove Google Fonts request) ✅ (done 30-nov: Inter + Fraunces self-hosted (OFL))
-83. hreflang once ES/DE exist
+83. hreflang once ES/DE exist 🟡 (Batch 30: en/es/x-default hreflang on every page pair — home, 20 resorts, 3 guides, guides hub — plus a visible 'Leer en español' link; extend as DE/IT arrive)
 84. Unique title + meta per page with the search intent ("X review 2026: villas, food, transfer") ✅ (partly done 30-nov: resort titles carry intent; check other templates)
 85. FAQ schema only where visible; Review/AggregateRating only for real Booking data with source ✅ (Batch 27)
 86. ImageObject schema with licence/credit ✅ (Batch 25: ImageObject with Booking.com credit on resort and photo pages)
@@ -152,7 +152,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 90. Core Web Vitals monitoring (GA4 + Clarity) ✅ (Batch 29: LCP/CLS/INP sent to GA4 as web_vitals event per page type; Clarity already live)
 
 ### G. Languages & reach
-91. Spanish version (biggest gap: Spanish-language Maldives search has weak competition)
+91. Spanish version (biggest gap: Spanish-language Maldives search has weak competition) 🟡 (Batch 30: /es/ home with full 63-resort ranking, 20 translated resort pages, guides hub + 3 guides — best time, visa/IMUGA, taxes; next: resorts 21–63 and more guides)
 92. German version
 93. Italian version (Italy is a top Maldives source market)
 94. Russian/Chinese later if data shows demand

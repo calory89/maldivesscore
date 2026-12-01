@@ -954,3 +954,13 @@ html[data-theme=dark] .why{color:var(--muted)}html[data-theme=dark] .trustband{b
 .ytch{opacity:.8;font-size:13px}
 .ytframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px;display:block}
 .tipform{display:grid;gap:10px}.tipform label{display:grid;gap:4px;font-weight:600;font-size:14px}.tipform textarea,.tipform input{font:inherit;padding:10px;border:1px solid #cfd8dc;border-radius:10px}.tipform .hp{position:absolute;left:-9999px}
+/* Batch 30: Spanish edition (/es/) + language switch */
+.langsw{max-width:1180px;margin:0 auto;padding:8px 20px 0;font-size:14px;text-align:right}.langsw a{color:var(--lagoon-t);font-weight:600;text-decoration:none}.langsw a:hover{text-decoration:underline}
+.esgrid,.esart{max-width:880px;margin:0 auto}
+.esfacts{display:grid;grid-template-columns:minmax(120px,max-content) 1fr;gap:6px 16px;margin:0}.esfacts dt{color:var(--muted);font-weight:600}.esfacts dd{margin:0}
+.esgal{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}.esgal img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:10px}
+.escards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.escard{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:var(--shadow)}.escard img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}.esc{display:flex;flex-direction:column;gap:2px;padding:12px 14px}.esc span{color:var(--muted);font-size:14px}
+.eslists{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.eslists .panel{margin:0}.eslists h3{margin-top:0}
+.procon{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.procon h3{margin:0 0 6px}
+.tldr{background:rgba(23,195,178,.08);border:1px solid rgba(23,195,178,.35);border-radius:12px;padding:6px 18px;margin-bottom:18px}.tldr h2{font-size:18px}
+.esrank td,.esrank th{white-space:nowrap}.esrank th a{white-space:normal}
