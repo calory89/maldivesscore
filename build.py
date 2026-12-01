@@ -156,7 +156,7 @@ SPEC = json.dumps({"prerender": [{"where": {"and": [{"href_matches": "/*"}, {"no
 GA4 = "G-H5TGZJ1KNG"; CLARITY = "wqn50nb6kp"
 GSC_META = "F_0FVPD5phBLG9qR4EIfPodZHx3POddOCm2kXUwkrmc"   # Google Search Console (Carlos's Google account), URL-prefix property https://maldivesscore.pages.dev/ — do not remove
 GSC_FILE = "google96c3e59d29b71a66.html"
-BING_META = ""  # Bing Webmaster verification token (msvalidate.01)
+BING_META = "05B8339A86426AD018D8A40369B078EF"  # Bing Webmaster verification token (msvalidate.01)
 INDEXNOW_KEY = "7f3c9a1e5b2d4c8f9a6e0b1d2c3f4a5e"
 ANALYTICS = ("<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
     "gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});"
