@@ -821,4 +821,4 @@ Other page types:
 ## Batch 36 (1-dec, evening): re-check only — nothing left to improve without Carlos
 1. Live site, /expert/ and /blog/ return 200; live /api/ask answers grounded (Soneva Jani seaplane 40 min).
 2. ROADMAP 4 (Bing Webmaster) marked ✅ after the afternoon verification; ROADMAP 62 notes that the QLOG question log is now live and collecting.
-3. Safety stop: the run found nothing left to improve, so the hourly task is switched off.
+3. Safety stop: the run found nothing left to improve. Switching the hourly task off was refused again by the permission check, so Carlos has to disable it himself (already reported in Batch 35).
