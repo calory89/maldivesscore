@@ -1,0 +1,8 @@
+{"_meta":{"captured":"2026-12-01","method":"Median of the listing coordinates of the Booking.com guest houses on each island (Booking.com connector, accommodations_search_headless, 9-10 properties per island). Approximate island centre, not a survey point.","source":"Booking.com listing coordinates"},
+"islands":{
+"Maafushi":{"atoll":"Kaafu (South Malé)","lat":3.9437,"lng":73.4910,"guide":"/blog/maldives-local-islands-island-by-island/"},
+"Thulusdhoo":{"atoll":"Kaafu (North Malé)","lat":4.3737,"lng":73.6530,"guide":"/blog/maldives-local-islands-island-by-island/"},
+"Dhigurah":{"atoll":"Alif Dhaal (South Ari)","lat":3.5355,"lng":72.9285,"guide":"/blog/maldives-local-islands-island-by-island/"},
+"Ukulhas":{"atoll":"Alif Alif (North Ari)","lat":4.2140,"lng":72.8645,"guide":"/blog/maldives-local-islands-island-by-island/"},
+"Fulidhoo":{"atoll":"Vaavu","lat":3.6803,"lng":73.4152,"guide":"/blog/maldives-local-islands-island-by-island/"},
+"Thoddoo":{"atoll":"Alif Alif (North Ari)","lat":4.4380,"lng":72.9600,"guide":"/blog/maldives-local-islands-island-by-island/"}}}

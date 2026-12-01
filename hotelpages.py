@@ -83,6 +83,8 @@ def policies(r):
 # Batch 24 (ROADMAP 52 + 42): resort-specific diver-safety and marine-season panel on every reef & diving page.
 # Hyperbaric sites as listed by the Ministry of Tourism (safety.json); coordinates are approximate island centres,
 # so distances are rounded straight-line figures, labelled as such.
+_LI = json.load(open("local_islands_geo.json"))["islands"] if os.path.exists("local_islands_geo.json") else {}
+LOCAL_ISLANDS = [(n, (v["lat"], v["lng"]), v) for n, v in _LI.items()]  # Batch 33: local islands with guest houses (Booking listing coordinates)
 CHAMBERS = [("Bandos Maldives (North Malé)", (4.271, 73.492)), ("ADK Hospital, Malé", (4.175, 73.509)),
             ("Kuramathi Maldives (Rasdhoo)", (4.259, 72.984)), ("Kuredu Island Resort (Lhaviyani)", (5.544, 73.462)),
             ("Kandima Maldives (Dhaalu)", (2.996, 72.936))]
@@ -114,6 +116,9 @@ def resort_map(r, c, B, RESORTS):
     for n, p in CHAMBERS:
         if inside(p):
             px, py = xy(p); g += f'<g class="rmch"><path d="M{px - 6:.1f} {py:.1f}h12M{px:.1f} {py - 6:.1f}v12"/><text x="{px + (9 if px < W * 0.58 else -9):.1f}" y="{py + 18:.1f}" text-anchor="{"start" if px < W * 0.58 else "end"}">Hyperbaric: {E(n.split(" (")[0])}</text></g>'
+    for n, p, _v in LOCAL_ISLANDS:
+        if inside(p):
+            px, py = xy(p); g += f'<g class="rmli"><polygon points="{px:.1f},{py - 7:.1f} {px + 7:.1f},{py:.1f} {px:.1f},{py + 7:.1f} {px - 7:.1f},{py:.1f}"/><text x="{px + (10 if px < W * 0.58 else -10):.1f}" y="{py - 8:.1f}" text-anchor="{"start" if px < W * 0.58 else "end"}">Local island: {E(n)}</text></g>'
     da = km(c, MLE)
     if inside(MLE):
         px, py = xy(MLE); g += f'<g class="rmap"><rect x="{px - 6:.1f}" y="{py - 6:.1f}" width="12" height="12" rx="2"/><text x="{px + (10 if px < W * 0.58 else -10):.1f}" y="{py + 5:.1f}" text-anchor="{"start" if px < W * 0.58 else "end"}">Velana airport (MLE)</text></g>'
@@ -122,7 +127,7 @@ def resort_map(r, c, B, RESORTS):
         ex, ey = W / 2 + math.cos(ang) * (W / 2 - 60), H / 2 + math.sin(ang) * (H / 2 - 30)
         g += f'<text class="rmapt" x="{ex:.0f}" y="{ey:.0f}" text-anchor="middle">→ Malé airport {da:.0f} km</text>'
     g += f'<g class="rmme"><circle cx="{W/2}" cy="{H/2}" r="10"/><text x="{W/2}" y="{H/2 + 32}" text-anchor="middle">{E(r["name"])}</text></g>'
-    svg = f'<figure class="rmap"><svg viewBox="0 0 {W} {H}" role="group" aria-label="Local map around {E(r["name"])}: nearby resorts, airport and hyperbaric sites"><rect width="{W}" height="{H}" rx="16" class="rmsea"/>{g}</svg><figcaption>Straight-line distances from listing coordinates; rings every {R*0.25:.0f} km. Tap a resort to see its own map.</figcaption></figure>'
+    svg = f'<figure class="rmap"><svg viewBox="0 0 {W} {H}" role="group" aria-label="Local map around {E(r["name"])}: nearby resorts, local islands, airport and hyperbaric sites"><rect width="{W}" height="{H}" rx="16" class="rmsea"/>{g}</svg><figcaption>Straight-line distances from listing coordinates; rings every {R*0.25:.0f} km. Tap a resort to see its own map.</figcaption></figure>'
     ch = sorted((km(c, p), n) for n, p in CHAMBERS)[0]
     near_txt = ", ".join(f"{x['name']} ({d:.0f} km, {x['score']}/100)" for x, d in others[:4])
     txt = (f'<p>{E(r["name"])} sits about <b>{da:.0f} km</b> in a straight line from Velana International Airport in {E(r["atoll"])} Atoll'
@@ -130,6 +135,13 @@ def resort_map(r, c, B, RESORTS):
            f'The closest resorts we score are {E(near_txt)}. '
            f'{len(shown)} of them fall inside this map, which covers roughly {2*R:.0f} × {1.4*R:.0f} km of ocean and reef. '
            f'The nearest hyperbaric treatment site on the Ministry of Tourism list is {E(ch[1])}, about {max(5, int(round(ch[0] / 5.0)) * 5)} km away.</p>')
+    li = sorted((km(c, p), n, v) for n, p, v in LOCAL_ISLANDS)
+    if li and li[0][0] <= 60:
+        close = [t for t in li if t[0] <= 60][:3]
+        txt += (f'<p><b>Local islands nearby.</b> The closest inhabited local island with a cluster of guest houses we track is '
+                f'<a href="{close[0][2]["guide"]}">{E(close[0][1])}</a> ({E(close[0][2]["atoll"])}), about {close[0][0]:.0f} km away'
+                + (", then " + ", ".join(f"{E(n)} ({d:.0f} km)" for d, n, v in close[1:]) if len(close) > 1 else "")
+                + '. Local islands follow Maldivian law (no alcohol, modest dress away from the designated bikini beach), and many resorts sell half-day visits; ask yours. Positions are approximate (centre of the island\'s Booking.com guest-house listings).</p>')
     return f'<div class="panel" id="localmap"><h2>Map: what is around {E(r["name"])}</h2>{txt}{svg}<p class="muted">Compare them all on the <a href="/map/?a={B.aslug(r["atoll"])}">resort finder map</a>.</p></div>'
 
 

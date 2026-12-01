@@ -1,7 +1,7 @@
 {
  "_meta": {
   "checked": "2026-12-01",
-  "note": "House-reef details from official resort pages/PDFs only (Batch 29)."
+  "note": "House-reef details from official resort pages/PDFs only (Batch 29). Batch 33: +24 resorts ranked 31-63 and 3 more top-30 resorts."
  },
  "four-seasons-landaa-giraavaru": {
   "guided": "The Marine Discovery Centre runs a Reef Snorkel tour of the lagoon's artificial-reef structures with a researcher. After the evening marine-life presentation, held five nights a week, the resident marine biologist leads a snorkel the next afternoon.",
@@ -263,6 +263,303 @@
   "guided": "Guests snorkelling the house reef can learn about the resort's conservation work from its resident marine biologist.",
   "src": [
    "https://raffles.com/maldives/experiences/house-reef-snorkling"
+  ]
+ },
+ "joali-maldives": {
+  "guided": "Under the JOALI Reef Restoration Programme, corals grown in the resort's nurseries are outplanted onto the house reef after 10-12 months.",
+  "src": [
+   "https://www.joali.com/joali-maldives/joali-reef-restoration-programme/"
+  ]
+ },
+ "como-maalifushi": {
+  "entry": "On the guided reef tour, guests start snorkelling from the house jetty.",
+  "guided": "The resident marine biologist leads an in-depth guided tour of the coral reef. It starts with a briefing and a visit to the resort aquarium and touch pool, and the biologist also gives complimentary 30-minute marine talks twice a week.",
+  "src": [
+   "https://www.comohotels.com/maldives/como-maalifushi/experiences/aqua-safari",
+   "https://www.comohotels.com/maldives/como-maalifushi/experiences"
+  ]
+ },
+ "le-meridien-maldives": {
+  "life": [
+   "green turtles",
+   "hawksbill turtles",
+   "shoals of marine life"
+  ],
+  "src": [
+   "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/experiences/",
+   "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/"
+  ]
+ },
+ "baros-maldives": {
+  "entry": "Guests can wade into the lagoon from the shore or step down from their overwater villa deck, and the reef begins just a few fin kicks from shore.",
+  "depth": "The house reef slopes gently to a depth of around 20 metres.",
+  "conditions": "Beginners can float over coral in the shallows while stronger swimmers follow the reef edge.",
+  "guided": "The marine team runs a guided Baros House Reef Tour, and the resident marine biologist leads fish-identification outings and coral-frame planting on the house reef.",
+  "life": [
+   "hawksbill turtles",
+   "green turtles",
+   "rays",
+   "batfish",
+   "surgeonfish",
+   "fusiliers",
+   "blacktip reef sharks",
+   "groupers",
+   "tuna"
+  ],
+  "src": [
+   "https://www.baros.com/divers-baros-maldives/the-baros-house-reef",
+   "https://www.baros.com/blog/snorkelling-the-baros-house-reef",
+   "https://www.baros.com/underwater-discovery/snorkelling"
+  ]
+ },
+ "sun-siyam-iru-fushi": {
+  "guided": "The resident marine biologist leads a Conservation Snorkeling session on the lagoon and house reef, where guests help record coral health and fish populations.",
+  "src": [
+   "https://sunsiyam.com/sun-siyam-iru-fushi/experiences/conservation-snorkeling",
+   "https://www.sunsiyam.com/about-sun-siyam/news-press/iru-fushi-conservation-snorkeling"
+  ]
+ },
+ "cocoa-island-como": {
+  "entry": "Guests reach the house reef straight from their villa or set off from the beach, with no boat needed.",
+  "guided": "The resort's marine biologist gives a short briefing and then joins guests on complimentary guided house reef snorkels; a UV night snorkel is also offered.",
+  "life": [
+   "kashmir snapper",
+   "oriental sweetlips",
+   "needlefish",
+   "reef sharks"
+  ],
+  "src": [
+   "https://comohotels.com/maldives/como-cocoa-island/experiences/house-reef-snorkel",
+   "https://www.comohotels.com/maldives/como-cocoa-island/about/faq"
+  ]
+ },
+ "ozen-reserve-bolifushi": {
+  "entry": "Guests can snorkel the house reef straight from the beach.",
+  "guided": "The resident marine biologist looks after the reef, runs snorkelling tours and invites guests to join coral planting.",
+  "life": [
+   "nurse sharks",
+   "stingrays",
+   "sea turtles"
+  ],
+  "src": [
+   "https://theozencollection.com/ozenreserve-bolifushi/?p=843",
+   "https://theozencollection.com/bolifushi/sustainability"
+  ]
+ },
+ "w-maldives": {
+  "entry": "The house reef surrounds the island, and guests can jump in from anywhere on the resort at any time after collecting free gear at the DOWN UNDER dive centre.",
+  "guided": "The resident marine biologist leads snorkelling tours of the house reef; a beginner course with an optional guided reef tour and night snorkelling sessions are also offered.",
+  "life": [
+   "reef sharks",
+   "turtles",
+   "tuna"
+  ],
+  "src": [
+   "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/experiences/"
+  ]
+ },
+ "huvafen-fushi": {
+  "entry": "Buoys mark the entry and exit points for house reef snorkelling, and the resort map shows zones marked safe to snorkel and stay clear.",
+  "guided": "Guided house reef snorkels run on Friday and Sunday from 10:00 to 11:00, plus a Thursday 14:00 to 15:00 session with the marine biologist; the night snorkel includes a wetsuit and torch.",
+  "life": [
+   "lobster",
+   "octopus",
+   "lionfish"
+  ],
+  "src": [
+   "https://www.huvafenfushi.com/wp-content/uploads/2024/04/Digital_FLOAT-Brochure-2024.pdf",
+   "https://www.huvafenfushi.com/signature-experience/water-adventures"
+  ]
+ },
+ "jumeirah-olhahali": {
+  "entry": "Guests explore the house reef around the island from a designated entry point.",
+  "guided": "Snorkelling guides accompany guests for safety, and masks and fins are free to borrow.",
+  "src": [
+   "https://www.jumeirah.com/en/article/facilities/maldives/underwater-world"
+  ]
+ },
+ "kuramathi": {
+  "trail": "Snorkel channels are marked on the island map with signs, entrances, flags and buoys.",
+  "guided": "The resident marine biologist runs guided house reef snorkels, and older children can join a guided snorkel trip on the house reef.",
+  "life": [
+   "green turtles",
+   "hawksbill turtles",
+   "parrotfish",
+   "needlefish",
+   "surgeonfish",
+   "butterflyfish",
+   "spotted eagle rays",
+   "blacktip reef sharks",
+   "octopus"
+  ],
+  "src": [
+   "https://www.nivakuramathi.com/experience/house-reef-encounters/",
+   "https://www.kuramathi.com/environment/environmental-initiatives.html"
+  ]
+ },
+ "mirihi-island": {
+  "conditions": "The house reef is accessible at all times, even at night, has a wreck to explore, suits easy dives, and is where all entry-level dive training takes place.",
+  "life": [
+   "turtles",
+   "eagle rays",
+   "large school of batfish",
+   "tropical fish"
+  ],
+  "src": [
+   "https://mirihi.com/ocean-pro-diving-old/",
+   "https://www.vvillasmaldivesatmirihi.com/things-to-do/"
+  ]
+ },
+ "coco-bodu-hithi": {
+  "conditions": "A thila (an underwater mountain) off the Spa beach suits strong swimmers, and on the east side near Coco Residences sharks and eagle rays can be seen.",
+  "guided": "On select days the marine biologist leads a group coral garden snorkel, and private guided tours can be booked on request.",
+  "life": [
+   "resident hawksbill turtles",
+   "oriental sweetlips",
+   "giant parrotfish",
+   "octopus",
+   "sharks",
+   "eagle rays",
+   "giant table corals",
+   "sea anemones"
+  ],
+  "src": [
+   "https://www.cococollection.com/en/bodu-hithi/activities/go-eco/be-guided-by-the-marine-biologist-bh",
+   "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf"
+  ]
+ },
+ "niva-kurumba": {
+  "entry": "The house reef (Eelsville) is entered from the service jetty and is suitable at any tide.",
+  "depth": "The reef flat is 1 to 2 metres deep and drops off to 30 metres.",
+  "conditions": "It can be choppy, with variable current and some surge; the bottom is mostly sand with scattered coral stands, and it is rated for intermediate to advanced snorkellers.",
+  "guided": "All guests are advised to take a complimentary snorkel lesson with the recreation team first.",
+  "life": [
+   "blue triggerfish",
+   "remoras",
+   "moray eels"
+  ],
+  "src": [
+   "https://www.kurumba.com/wp-content/uploads/2023/10/Snorkelling_UpdateJul2022.pdf"
+  ]
+ },
+ "park-hyatt-hadahaa": {
+  "entry": "The 360° house reef can be reached from just outside the villas.",
+  "dropoff": "The resort sits against Hadahaa's reef drop-off, which it describes as one of the deepest reef walls in the Maldives (no distance is given).",
+  "guided": "Marine guides lead day and night explorations of the house reef, and the Ocean Lab team holds Reef Talks.",
+  "life": [
+   "colourful coral",
+   "sea turtles",
+   "reef fish"
+  ],
+  "src": [
+   "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/dive-snorkel-freedive"
+  ]
+ },
+ "finolhu": {
+  "entry": "Many areas of the resort have direct access to the sea, and advanced swimmers can swim from the overwater villas to the house reef.",
+  "depth": "Coral trees are planted at a depth of 15 metres on the edge of the house reef.",
+  "guided": "A coral protection programme is run by the resident marine biologist, and guided snorkelling trips go to other reefs.",
+  "src": [
+   "https://www.finolhu.com/island/",
+   "https://www.finolhu.com/faq/"
+  ]
+ },
+ "constance-moofushi": {
+  "entry": "The house reef lies just metres from the beach.",
+  "life": [
+   "stingrays",
+   "lionfish",
+   "snappers",
+   "eels"
+  ],
+  "src": [
+   "https://www.constancehotels.com/en/hotels-resorts/moofushi/experiences/diving/"
+  ]
+ },
+ "banyan-tree-vabbinfaru": {
+  "guided": "The Marine Lab team gives guests complimentary marine biology classes and guided educational snorkelling; the activity guide also lists guided, night and species-spotter snorkels.",
+  "src": [
+   "https://www.banyantree.com/maldives/vabbinfaru/sustainability",
+   "https://www.banyantree.com/assets/2023-02/BTMVMV%20Activity%20Guide%2016Jan2023.pdf"
+  ]
+ },
+ "vilamendhoo": {
+  "entry": "Guests are shown the reef's entry and exit point at orientation.",
+  "guided": "Night snorkelling on the house reef is only allowed with a guide; unguided night snorkelling is prohibited.",
+  "life": [
+   "turtles",
+   "schools of jacks",
+   "napoleon wrasse",
+   "blacktip reef sharks",
+   "eagle rays"
+  ],
+  "src": [
+   "https://www.vilamendhoo.com/dive-centre/scuba-diving/house-reef.html"
+  ]
+ },
+ "angsana-velavaru": {
+  "entry": "The house reef is reached by a short boat ride.",
+  "guided": "A daily house reef snorkel runs from 11:00 to 12:15 for experienced snorkellers or guests who have passed the snorkel test or lesson; separate trips to nearby reefs go with a marine biologist.",
+  "life": [
+   "diverse coral formations",
+   "tropical fish"
+  ],
+  "src": [
+   "https://www.angsana.com/maldives/velavaru/experiences/into-the-blue",
+   "https://www.angsana.com/assets/2023-02/ANMVVE%20Fact%20Sheet%20EU%2008Feb2023.pdf"
+  ]
+ },
+ "centara-grand-island": {
+  "conditions": "The resort brochure describes the house reef as complemented by a sunken shipwreck, explored on a snorkelling excursion.",
+  "src": [
+   "https://www.centarahotelsresorts.com/the-centara-collection/sites/centara-the-centara-collection/files/2024-09/67647_CIRM_Brochure_alt_2023_08_29_withEdited.pdf"
+  ]
+ },
+ "hurawalhi": {
+  "entry": "The house reef is a few fin kicks away and can be snorkelled from in front of the villas or the jetty; guests are asked to check with Island Hosts or the dive centre where to enter and exit safely.",
+  "depth": "The resort describes it as a sheltered, shallow house reef close to the beach.",
+  "guided": "Prodivers holds regular free introduction sessions covering entry and exit points and where not to snorkel, and guests can sign up for a guided reef tour.",
+  "life": [
+   "fusiliers",
+   "snappers",
+   "bannerfish",
+   "mobula rays",
+   "cleaner wrasses",
+   "juvenile lemon sharks",
+   "glassfish",
+   "ornate eagle ray",
+   "parrotfish",
+   "clownfish",
+   "pufferfish",
+   "lobsters",
+   "hawksbill turtles",
+   "manta rays"
+  ],
+  "src": [
+   "https://www.hurawalhi.com/recreation/maldives-snorkelling/",
+   "https://www.hurawalhi.com/latest/house-reef-snorkel-dive/",
+   "https://www.hurawalhi.com/latest/house-reef/"
+  ]
+ },
+ "nova-maldives": {
+  "conditions": "The resort calls the house reef a pelagic haven with plankton-rich waters.",
+  "guided": "The resort team gives snorkelling lessons that guide guests through the currents of the lagoon and the sea beyond.",
+  "life": [
+   "sea turtles",
+   "eagle rays"
+  ],
+  "src": [
+   "https://nova-maldives.com/things-to-do/aquaholics/snorkelling/"
+  ]
+ },
+ "kandima-maldives": {
+  "guided": "Six complimentary snorkelling excursions run daily from HQ, guided by the Aquaholics team, to explore the house reef and the lagoon.",
+  "life": [
+   "fish",
+   "diverse corals"
+  ],
+  "src": [
+   "https://kandima.com/en/?view=article&id=441&catid=33"
   ]
  }
 }
