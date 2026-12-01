@@ -811,3 +811,9 @@ Other page types:
 2. Every ROADMAP item that does not need Carlos is ✅ and the final audit passed, so the final report was sent to Carlos. Disabling the hourly task from inside the run was refused by the permission check, so Carlos has to switch it off himself; until then each run only re-confirms and stops.
 3. Numbers: 444 of 819 resort sub-pages indexable (the rest stay noindex until they hold 600 words of resort-specific facts), 46 guides, 4 languages (EN + ES/DE/IT, 68 URLs each), 317 vs pages, 14 atolls, 12 months, 13 rankings.
 4. Still needs Carlos (docs/NEEDS-CARLOS.md): 1 domain maldivesscore.com + 301s, 4 Bing Webmaster, 6 GSC indexing requests, 7 outreach (drafts ready, nothing sent), 29 photo licence, 62/72/100 Cloudflare KV + secrets, 94 RU/ZH demand data, 95 author page.
+
+## 1-dec (afternoon, Carlos: "implementa, no pares")
+1. Bing Webmaster Tools: added maldivesscore.pages.dev under Carlos's Bing account, verified with the msvalidate meta tag (BING_META in build.py), and submitted sitemap.xml (status: Processing).
+2. Cloudflare: created KV namespaces maldivesscore-qlog and maldivesscore-tips and bound them as QLOG and TIPS. The Expert now logs anonymous questions, and the "Stayed here? Share one tip" form is live (/api/tip → enabled:true). Tips are stored as pending; nothing is published without review.
+3. Google Search Console: the home page is indexed. Request indexing hit the daily quota, so the remaining key URLs carry over to the next days. sitemap.xml was resubmitted (it is now an index of 12 sitemaps); Googlebot gets 200 for every sitemap.
+4. maldivesscore.com is still available to register. The purchase waits for Carlos's yes.

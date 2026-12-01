@@ -18,13 +18,13 @@ Nothing here has been bought, sent or signed up for. Each item is ready for you 
    - re-submit the sitemaps in Search Console (new property) and ping IndexNow.
 4. In Google Search Console: add the new Domain property, then use **Settings → Change of address** from the pages.dev property.
 
-## 4. Bing Webmaster Tools (ROADMAP 4)
+## 4. Bing Webmaster Tools (ROADMAP 4) — ✅ DONE 1-dec (verified with meta tag under Carlos's Bing account, sitemap submitted)
 1. Sign in at https://www.bing.com/webmasters with your Microsoft account.
 2. "Import from Google Search Console" (fastest) or add `https://maldivesscore.pages.dev/` and choose the HTML meta-tag method.
 3. If you use the meta tag, paste the code into the chat; the batch adds it to `verif()` in build.py.
 4. Submit `https://maldivesscore.pages.dev/sitemap.xml`. (IndexNow pings already reach Bing on every deploy.)
 
-## 6. Request indexing in Google Search Console (ROADMAP 6)
+## 6. Request indexing in Google Search Console (ROADMAP 6) — in progress: home is indexed; daily request quota was used up on 1-dec, continue from /best/ on the next days
 URL Inspection → paste each URL → "Request indexing" (about 10 a day are allowed):
 - https://maldivesscore.pages.dev/
 - https://maldivesscore.pages.dev/best/
@@ -71,7 +71,7 @@ Best, Carlos
 ## 95. Author page (ROADMAP 95)
 Needs your decision on what of your identity to publish (name, photo, background). The batches will not publish anything personal until you say so.
 
-## Batch 29 (1-dec): two Cloudflare switches (2 minutes, free)
+## Batch 29 (1-dec): two Cloudflare switches — ✅ DONE 1-dec: KV maldivesscore-qlog bound as QLOG, maldivesscore-tips bound as TIPS (live: /api/tip enabled). QLOG_KEY secret not set on purpose: read the question log in Cloudflare → Workers KV → maldivesscore-qlog
 In Cloudflare dashboard → Workers & Pages → maldivesscore → Settings → Bindings:
 1. Add KV namespace binding **QLOG** (create namespace "maldivesscore-qlog") and an environment secret **QLOG_KEY** (any long random string). The Expert then logs anonymous questions (no IP, emails/numbers stripped, kept 120 days) and `GET /api/questions` with header `x-key: <QLOG_KEY>` lists the most-asked ones → ROADMAP 62.
 2. Add KV namespace binding **TIPS** (namespace "maldivesscore-tips"). The "Stayed here? Share one tip" form on every resort reviews page appears automatically; tips are stored as pending and nothing is published until reviewed → ROADMAP 100.
