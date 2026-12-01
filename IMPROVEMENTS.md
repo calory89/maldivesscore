@@ -805,3 +805,9 @@ Other page types:
 8. Shortlist: the printable trip plan uses an h2, so the page keeps a single h1.
 9. ROADMAP: "Final 100/100 audit" section with what was checked, fixed and the honest remaining gaps.
 10. Checks: build passes (links, a11y, SEO); headless Chrome at 390 px and 1366 px on 17 pages: no overflow, no JS errors. Live Lighthouse mobile (performance/accessibility/best-practices/SEO): home 99/100/100/100, resort 93/100/100/100, location sub-page 98/100/100/100, guide 97/96→100 after the tap-target fix/100/100, Expert 100/100/100/100; CLS 0 and page weight 187–509 KB everywhere; LCP 1.4–3.3 s (the resort hero is the Booking.com photo we may not resize). Audit passed.
+
+## Batch 35 (1-dec): closing run — 100/100 confirmed, hourly task stopped
+1. Re-verified after the Batch 34 audit: `python3 build.py` passes (links, a11y, SEO), 1,135 pages, 1,134 sitemap URLs; live site, a resort page, a sub-page, /guides/, /es/ and /expert/ return 200; live /api/ask answers grounded (Soneva Jani seaplane 40 min).
+2. Every ROADMAP item that does not need Carlos is ✅ and the final audit passed, so the hourly improvement task was disabled and the final report sent to Carlos.
+3. Numbers: 444 of 819 resort sub-pages indexable (the rest stay noindex until they hold 600 words of resort-specific facts), 46 guides, 4 languages (EN + ES/DE/IT, 68 URLs each), 317 vs pages, 14 atolls, 12 months, 13 rankings.
+4. Still needs Carlos (docs/NEEDS-CARLOS.md): 1 domain maldivesscore.com + 301s, 4 Bing Webmaster, 6 GSC indexing requests, 7 outreach (drafts ready, nothing sent), 29 photo licence, 62/72/100 Cloudflare KV + secrets, 94 RU/ZH demand data, 95 author page.
