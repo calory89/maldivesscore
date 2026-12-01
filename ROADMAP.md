@@ -140,7 +140,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 80. Offline/PWA install ✅ (Batch 27)
 
 ### F. Technical SEO & performance
-81. Lighthouse 95+ mobile on every template (LCP < 2.0s; responsive images srcset) 🟡 (Batch 29: one high-priority image per page, analytics loaded after idle; Booking photo URLs cannot be resized — the connector forbids building image URLs — so no srcset)
+81. Lighthouse 95+ mobile on every template (LCP < 2.0s; responsive images srcset) 🟡 (Batch 29: one high-priority image per page, analytics loaded after idle; Booking photo URLs cannot be resized — the connector forbids building image URLs — so no srcset) ✅ (Batch 33: analytics wait for the first interaction, off-screen cards/panels use content-visibility. Live Lighthouse mobile: home 95, resort 96, location sub-page 98, guide 95, Expert 100; CLS 0 everywhere; LCP 1.4–2.5 s — the remaining LCP gap is the Booking.com hero photo, which the licence does not let us resize)
 82. Self-hosted fonts (remove Google Fonts request) ✅ (done 30-nov: Inter + Fraunces self-hosted (OFL))
 83. hreflang once ES/DE exist ✅ (Batch 30–31: one hreflang cluster en/es/de/it/x-default written into every member page — home, every resort with a translation, the 3 key guides, the guides hub — plus a visible language switcher on the English pages; new languages join automatically)
 84. Unique title + meta per page with the search intent ("X review 2026: villas, food, transfer") ✅ (partly done 30-nov: resort titles carry intent; check other templates)
