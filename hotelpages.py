@@ -92,6 +92,72 @@ ATOLL_SEA = {"Baa": "Baa is home to Hanifaru Bay, a protected area where hundred
              "North Ari": "Rasdhoo, at the top of Ari, is known for early-morning scalloped hammerhead sightings, best January–April (possible, not guaranteed); the channel is an advanced, strong-current dive."}
 
 
+def resort_map(r, c, B, RESORTS):
+    "Batch 28 (ROADMAP 25): local map around the resort: resorts we score, the airport and hyperbaric sites, drawn from coordinates"
+    E = B.E
+    others = sorted(((x, km(c, coords(x))) for x in RESORTS if x is not r and coords(x)), key=lambda t: t[1])
+    R = max(12.0, min(60.0, (others[3][1] if len(others) > 3 else 30) * 1.15))
+    W, H = 600, 420
+    dla = (R * 0.7) / 111.0; dlo = R / (111.0 * math.cos(math.radians(c[0])))
+    def xy(p): return ((p[1] - (c[1] - dlo)) / (2 * dlo) * W, ((c[0] + dla) - p[0]) / (2 * dla) * H)
+    def inside(p): x, y = xy(p); return 8 <= x <= W - 8 and 8 <= y <= H - 8
+    g = ""
+    for k in (0.25, 0.5, 0.75): g += f'<circle class="rmring" cx="{W/2}" cy="{H/2}" r="{W/2*k:.0f}"/>'
+    g += f'<text class="rmscale" x="{W/2 + W/2*0.5 + 4:.0f}" y="{H/2 - 4}">{R*0.5:.0f} km</text>'
+    shown = []
+    for x, d in others:
+        p = coords(x)
+        if not inside(p): continue
+        px, py = xy(p); shown.append((x, d))
+        g += f'<a href="/resorts/{x["slug"]}/location/" class="rmo"><circle cx="{px:.1f}" cy="{py:.1f}" r="9"/><text x="{px + (13 if px < W * 0.58 else -13):.1f}" y="{py + 6:.1f}" text-anchor="{"start" if px < W * 0.58 else "end"}">{E(x["name"][:24])}</text><title>{E(x["name"])}: {d:.0f} km, {x["score"]}/100</title></a>'
+    for n, p in CHAMBERS:
+        if inside(p):
+            px, py = xy(p); g += f'<g class="rmch"><path d="M{px - 6:.1f} {py:.1f}h12M{px:.1f} {py - 6:.1f}v12"/><text x="{px + (9 if px < W * 0.58 else -9):.1f}" y="{py + 18:.1f}" text-anchor="{"start" if px < W * 0.58 else "end"}">Hyperbaric: {E(n.split(" (")[0])}</text></g>'
+    da = km(c, MLE)
+    if inside(MLE):
+        px, py = xy(MLE); g += f'<g class="rmap"><rect x="{px - 6:.1f}" y="{py - 6:.1f}" width="12" height="12" rx="2"/><text x="{px + (10 if px < W * 0.58 else -10):.1f}" y="{py + 5:.1f}" text-anchor="{"start" if px < W * 0.58 else "end"}">Velana airport (MLE)</text></g>'
+    else:
+        ang = math.atan2(-(MLE[0] - c[0]) / dla, (MLE[1] - c[1]) / dlo)
+        ex, ey = W / 2 + math.cos(ang) * (W / 2 - 60), H / 2 + math.sin(ang) * (H / 2 - 30)
+        g += f'<text class="rmapt" x="{ex:.0f}" y="{ey:.0f}" text-anchor="middle">→ Malé airport {da:.0f} km</text>'
+    g += f'<g class="rmme"><circle cx="{W/2}" cy="{H/2}" r="10"/><text x="{W/2}" y="{H/2 + 32}" text-anchor="middle">{E(r["name"])}</text></g>'
+    svg = f'<figure class="rmap"><svg viewBox="0 0 {W} {H}" role="group" aria-label="Local map around {E(r["name"])}: nearby resorts, airport and hyperbaric sites"><rect width="{W}" height="{H}" rx="16" class="rmsea"/>{g}</svg><figcaption>Straight-line distances from listing coordinates; rings every {R*0.25:.0f} km. Tap a resort to see its own map.</figcaption></figure>'
+    ch = sorted((km(c, p), n) for n, p in CHAMBERS)[0]
+    near_txt = ", ".join(f"{x['name']} ({d:.0f} km, {x['score']}/100)" for x, d in others[:4])
+    txt = (f'<p>{E(r["name"])} sits about <b>{da:.0f} km</b> in a straight line from Velana International Airport in {E(r["atoll"])} Atoll'
+           f'{", which is why the transfer is by " + E(r["transfer"].lower()) + " (about " + str(r["mins"]) + " minutes)" if r.get("transfer") else ""}. '
+           f'The closest resorts we score are {E(near_txt)}. '
+           f'{len(shown)} of them fall inside this map, which covers roughly {2*R:.0f} × {1.4*R:.0f} km of ocean and reef. '
+           f'The nearest hyperbaric treatment site on the Ministry of Tourism list is {E(ch[1])}, about {max(5, int(round(ch[0] / 5.0)) * 5)} km away.</p>')
+    return f'<div class="panel" id="localmap"><h2>Map: what is around {E(r["name"])}</h2>{txt}{svg}<p class="muted">Compare them all on the <a href="/map/?a={B.aslug(r["atoll"])}">resort finder map</a>.</p></div>'
+
+
+FX28 = json.load(open("facts.json")) if os.path.exists("facts.json") else {}
+
+
+def alt_compare(r, x, B):
+    "Batch 28: one resort-specific paragraph — when to pick x instead of r, from scores and official facts only"
+    E = B.E; L = B.LABELS
+    up = sorted(((x["s"][k] - r["s"][k], k) for k in B.WEIGHTS if x["s"][k] > r["s"][k]), reverse=True)
+    dn = sorted(((r["s"][k] - x["s"][k], k) for k in B.WEIGHTS if r["s"][k] > x["s"][k]), reverse=True)
+    t = [f'<b><a href="/resorts/{x["slug"]}/">{E(x["name"])}</a></b> ({x["score"]}/100, {E(x["atoll"])} Atoll, {B.TIER_TXT[x["tier"]].lower()}).']
+    if up: t.append("It scores higher on " + ", ".join(f"{L[k].lower()} ({x['s'][k]} vs {r['s'][k]})" for _, k in up[:3]) + ".")
+    if dn: t.append(f"{E(r['name'])} keeps the edge on " + ", ".join(f"{L[k].lower()} ({r['s'][k]} vs {x['s'][k]})" for _, k in dn[:3]) + ".")
+    if x["transfer"] != r["transfer"] or abs(x["mins"] - r["mins"]) >= 15:
+        t.append(f"Transfer: {E(x['transfer'].lower())} of about {x['mins']} min, against {E(r['transfer'].lower())} of about {r['mins']} min.")
+    fa, fb = FX28.get(x["slug"]) or {}, FX28.get(r["slug"]) or {}
+    va, vb = (fa.get("totals") or {}).get("villas"), (fb.get("totals") or {}).get("villas")
+    if isinstance(va, int) and isinstance(vb, int) and va != vb: t.append(f"Size: {va} villas against {vb}, per the resorts' official pages.")
+    ra, rb = len(fa.get("restaurants") or []), len(fb.get("restaurants") or [])
+    if ra and rb and ra != rb: t.append(f"Dining: {ra} official restaurants and bars against {rb}.")
+    if bool(x["adults"]) != bool(r["adults"]): t.append("It is adults-only." if x["adults"] else f"It welcomes children, unlike {E(r['name'])}.")
+    ka, kb = (fa.get("kids_club") or {}).get("name") if isinstance(fa.get("kids_club"), dict) else None, (fb.get("kids_club") or {}).get("name") if isinstance(fb.get("kids_club"), dict) else None
+    if ka and not kb and not r["adults"]: t.append(f"It has an official kids' club ({E(ka)}).")
+    ga, gb = B.bkd(x), B.bkd(r)
+    if ga and gb and abs(ga["score"] - gb["score"]) >= 0.2: t.append(f"Booking.com guests rate it {ga['score']:.1f}/10 against {gb['score']:.1f}.")
+    return "<li>" + " ".join(t) + "</li>"
+
+
 def diver_safety(r, c):
     near = ""
     if c:
@@ -216,6 +282,19 @@ def build_all(B):
                 + f'<div class="panel"><h2>Reefs compared nearby</h2>{B.rank_table(sorted([r] + [x for x, _ in nb[:4]], key=lambda x: -x["s"]["reef"]), "reef", where="sub-reef-table")}<p><a href="/best/snorkelling/">Best for snorkelling</a> · <a href="/best/diving/">Best for diving</a> · <a href="/blog/scuba-diving-maldives-guide/">Diving guide</a> · <a href="/blog/maldives-marine-life-calendar/">Marine-life calendar</a> · <a href="/blog/maldives-liveaboard-guide/">Liveaboards</a></p></div>'
                 + diver_safety(r, c))
         faq = [(f"Does {r['name']} have a house reef?", E(hr) if hr else "Not confirmed."), (f"Can you dive at {r['name']}?", "Yes, diving is on the facilities list." if has_fac(r, "diving") else "Diving is not on the listing we checked.")]
+        if c:  # Batch 28: reef neighbours — resort-specific comparison from our reef scores, distances and official dive-centre facts
+            _nb = near(r, 5)
+            def _dc(x):
+                dc = (FX28.get(x["slug"]) or {}).get("dive_centre") or {}
+                return (dc.get("operator") or "") + (f" ({dc['affiliation']})" if dc.get("affiliation") else "") if isinstance(dc, dict) else ""
+            _rows = "".join(f'<tr><th scope="row"><a href="/resorts/{x["slug"]}/snorkelling-diving/">{E(x["name"])}</a></th><td>{dk:.0f} km</td><td>{x["s"]["reef"]}/10</td><td>{E(_dc(x)) or "—"}</td></tr>' for x, dk in _nb)
+            _best = max(_nb, key=lambda t: (t[0]["s"]["reef"], -t[1])) if _nb else None
+            _me = _dc(r)
+            body += (f'<div class="panel" id="reef-neighbours"><h2>How {n}&#39;s reef compares with its neighbours</h2><p>{n} scores <b>{r["s"]["reef"]}/10</b> for its house reef in our method'
+                     + (f', and its official dive centre is {E(_me)}' if _me else '') + '. '
+                     + (f'Among the five nearest resorts we score, the best-rated reef is at {E(_best[0]["name"])} ({_best[0]["s"]["reef"]}/10, about {_best[1]:.0f} km away)' + ('' if _best[0]["s"]["reef"] > r["s"]["reef"] else f', so {n} matches or beats everything close by') + '. ' if _best else '')
+                     + f'Distances are straight lines between listing coordinates; dive centres are named from each resort&#39;s official pages where we have them.</p>'
+                     + f'<div class="tblwrap"><table class="cmptable"><thead><tr><th scope="col">Nearby resort</th><th scope="col">Distance</th><th scope="col">Reef score</th><th scope="col">Official dive centre</th></tr></thead><tbody>{_rows}</tbody></table></div></div>')
         urls.append(shell(r, "snorkelling-diving", f"{r['name']} House Reef, Snorkelling & Diving ({B.YEAR})", f"House reef, snorkelling, nearby dive sites and the best months for marine life at {r['name']}.", f"{n}: reef, snorkelling &amp; diving", body, faq))
 
         # 6 getting there
@@ -269,7 +348,7 @@ def build_all(B):
             bb = f"{c[1]-0.06:.4f}%2C{c[0]-0.04:.4f}%2C{c[1]+0.06:.4f}%2C{c[0]+0.04:.4f}"
             mapf = f'<iframe class="osm" title="Map of {n}" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox={bb}&amp;layer=mapnik&amp;marker={c[0]:.5f}%2C{c[1]:.5f}"></iframe><p class="muted"><a href="https://www.openstreetmap.org/?mlat={c[0]:.5f}&amp;mlon={c[1]:.5f}#map=12/{c[0]:.4f}/{c[1]:.4f}" rel="nofollow noopener" target="_blank">Open larger map</a> · GPS {c[0]:.4f}, {c[1]:.4f}</p>'
             nrows = "".join(f'<tr><th scope="row"><a href="/resorts/{x["slug"]}/">{E(x["name"])}</a></th><td>{dk:.0f} km</td><td>{x["score"]}/100</td><td>{E(x["atoll"])}</td></tr>' for x, dk in nb)
-            body = (f'<div class="panel"><h2>Where {n} is</h2>{mapf}{B.loc_extra(r)}</div>'
+            body = (f'<div class="panel"><h2>Where {n} is</h2>{mapf}{B.loc_extra(r)}</div>' + resort_map(r, c, B, RESORTS)
                     + f'<div class="panel"><h2>Nearest resorts we score</h2><div class="tblwrap"><table class="cmptable"><thead><tr><th scope="col">Resort</th><th scope="col">Distance</th><th scope="col">Score</th><th scope="col">Atoll</th></tr></thead><tbody>{nrows}</tbody></table></div></div>')
         else:
             body = f'<div class="panel"><h2>Where {n} is</h2>{B.loc_extra(r)}</div>'
@@ -287,6 +366,10 @@ def build_all(B):
                 + (f'<div class="panel"><h2>Other {E(r["atoll"])} resorts</h2><div class="minis">{"".join(B.mini(x, "sub-alt-atoll") for x in same)}</div></div>' if same else "")
                 + f'<div class="panel"><h2>Same price level ({B.TIER_TXT[r["tier"]]})</h2><div class="minis">{"".join(B.mini(x, "sub-alt-tier") for x in tier)}</div></div>'
                 + (f'<div class="panel"><h2>Head-to-head comparisons</h2><ul class="ticks">{"".join(f"<li><a href=/vs/{k}/>{E(a["name"])} vs {E(b["name"])}</a></li>" for k, a, b in vsl)}</ul></div>' if vsl else ""))
+        _alts, _s2 = [], {r["slug"]}
+        for x in B.nearest3(r) + same[:2] + tier[:2]:
+            if x["slug"] not in _s2: _s2.add(x["slug"]); _alts.append(x)
+        body += f'<div class="panel" id="pick-instead"><h2>When to pick an alternative instead of {n}</h2><p>Each line compares {n} ({r["score"]}/100) with one alternative, using our sub-scores out of 10 and the resorts&#39; official facts.</p><ul class="ticks">{"".join(alt_compare(r, x, B) for x in _alts[:6])}</ul></div>'
         _seen = set(); pc = PR.compare([x for x in [r] + tier + same if not (x['slug'] in _seen or _seen.add(x['slug']))][:9])
         if pc: body += f'<div class="panel" id="price-compare"><h2>{n} vs similar resorts: dated Booking.com prices</h2><p>The same three stays priced on the same day, so the rows are directly comparable.</p>{pc}</div>'
         urls.append(shell(r, "alternatives", f"Alternatives to {r['name']}: Similar Maldives Resorts", f"Resorts similar to {r['name']} — closest rivals, same atoll, same price level and head-to-head comparisons.", f"Alternatives to {n}", body))

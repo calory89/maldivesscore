@@ -7,6 +7,7 @@ import json, re
 import hotelpages as HP
 
 SUGGEST = [
+    "Plan a family trip in August under $800 a night",
     "Best resort for a honeymoon under 1 hour from Malé?",
     "Which resorts have the best house reef for snorkelling?",
     "Where can I see manta rays, and when?",
@@ -84,6 +85,11 @@ def build(B):
         "Dark mode follows your phone or computer setting; switch it with the moon/sun button in the header.",
         "Pages you have opened keep working offline (for example on the seaplane); live prices need a connection.",
         "Site search (press / or Ctrl+K) also finds every resort sub-page and answers from our FAQs."]))
+    guides.append(dict(k="g", n="Resort finder map and trip planner", u="/map/", d="Map of every resort we score with filters that combine, and a trip planner that turns month, nights, who is travelling and budget into a ranked shortlist.", t=[  # Batch 28
+        f"The resort finder at /map/ shows all {len(R)} resorts we score on a map of the atolls; filters combine: budget per night (dated Booking.com snapshots for February, May and August 2027), transfer type (speedboat, seaplane, domestic flight + boat, yacht), maximum transfer time, adults only, kids' club, top house reef (8/10 or more), all-inclusive option, overwater villas and Booking.com guest score 9+.",
+        "On /map/ the address bar keeps your filters, so a filtered map can be shared; choosing a travel month re-ranks resorts for that month and uses the nearest price-snapshot season.",
+        "The trip planner at /expert/#plan takes month, nights, who is travelling (couple, family, solo, friends), a nightly budget, a priority and a no-seaplane option, and returns the 5 best-fitting resorts with the month reason and a room-only estimate (snapshot price x nights, before transfers and taxes).",
+        "Every resort's Location page (/resorts/<resort>/location/) has a local map with the nearest resorts we score, the distance to Velana airport and the nearest hyperbaric site on the Ministry of Tourism list."]))
     kb = dict(v=B.TODAY, resorts=docs, guides=guides + bests, months=months, atolls=atolls)
     import os
     os.makedirs(f"{B.OUT}/expert", exist_ok=True)

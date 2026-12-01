@@ -186,7 +186,7 @@ def foot():
     return BNAV + f'''</main><footer><div class="wrap"><div class="cols"><div><a class="logo" href="/" style="color:#fff;opacity:1"><span class="dot"><i style="background:var(--navy);color:#fff">92</i></span><span>Maldives<b>Score</b></span></a><p style="max-width:340px;opacity:.75">The independent, data-driven ranking of Maldives resorts. One score. No fluff. Pick the right island in minutes.</p>
 <p class="follow"><a href="/blog/feed.xml">📰 RSS feed of new guides</a><a href="/updates/">🛠 Public update log</a><a href="/updates/feed.xml">🔔 Updates feed</a><a href="/accessibility/">♿ Accessibility</a></p></div>
 <div><h2 class="fh">Rankings</h2><a href="/#resorts">All resorts</a><a href="/best/honeymoon/">Honeymoon</a><a href="/best/families/">Families</a><a href="/best/snorkelling/">Snorkelling</a><a href="/best/diving/">Diving & marine life</a><a href="/best/overwater/">Overwater villas</a><a href="/best/value/">Best value</a><a href="/best/">All rankings →</a></div>
-<div><h2 class="fh">Plan</h2><a href="/expert/">🏝️ Ask the Maldives Expert (free)</a><a href="/when-to-go/">Month-by-month planner</a><a href="/atolls/">Atoll map</a><a href="/vs/">Resort vs resort</a><a href="/blog/seaplane-vs-speedboat/">Seaplane vs speedboat</a><a href="/blog/maldives-on-a-budget/">Maldives on a budget</a><a href="/compare/">Compare resorts</a><a href="/data/">📊 Open data (CSV)</a></div>
+<div><h2 class="fh">Plan</h2><a href="/expert/">🏝️ Ask the Maldives Expert (free)</a><a href="/when-to-go/">Month-by-month planner</a><a href="/map/">🗺️ Resort finder map</a><a href="/atolls/">Atoll map</a><a href="/vs/">Resort vs resort</a><a href="/blog/seaplane-vs-speedboat/">Seaplane vs speedboat</a><a href="/blog/maldives-on-a-budget/">Maldives on a budget</a><a href="/compare/">Compare resorts</a><a href="/data/">📊 Open data (CSV)</a></div>
 <div><h2 class="fh">MaldivesScore</h2><a href="/methodology/">How we score</a><a href="/about/">About us</a><a href="/editorial-standards/">Editorial standards</a><a href="/corrections/">Corrections</a><a href="/updates/">What&#39;s new</a><a href="/methodology/#money">How we make money</a><a href="/accessibility/">Accessibility</a><a href="/press/">Press &amp; data</a></div></div>
 <p class="ftrust" aria-label="Our promises"><span>✓ Same method for every resort</span><span>✓ No paid placements</span><span>✓ Facts traced to official sources</span><span>✓ Corrections logged in public</span></p>
 <p class="fpop"><b>Popular searches:</b> {" ".join(f'<a href="/search/?q={_q(p)}">{E(p)}</a>' for p in POPULAR[:8])}</p><p class="fmonths"><b>The Maldives by month:</b> {" ".join(f'<a href="/when-to-go/{m[0].lower()}/">{m[0][:3]}</a>' for m in MONTHS)}</p>
@@ -2024,6 +2024,7 @@ def amonths_pick(a, n=3):
 exec(open("conv.py").read())
 exec(open("trust.py").read())  # Batch 18: trust pages + wrappers
 exec(open("batch27.py").read())  # Batch 27: crumbs + next best page everywhere, dark mode, FAQ schema guard, PWA, deep search
+exec(open("batch28.py").read())  # Batch 28: resort finder map + combinable filters, trip planner, internal-link guard
 
 IDXH = ""
 def build():
@@ -2071,12 +2072,13 @@ def build():
     write("404.html", notfound())
     write("/search/", search_page())
     write("/offline/", offline_page())  # Batch 27: ROADMAP 80
+    write("/map/", finder_page()); open(f"{OUT}/assets/finder.json", "w").write(json.dumps(finder_data(), separators=(",", ":")))  # Batch 28: ROADMAP 70 + 67 + 59
     open(f"{OUT}/sw.js", "w").write(SW_JS.replace("__V__", V))
     import expert; XURLS = expert.build(sys.modules[__name__])  # 30-nov: Maldives Expert (free AI guide)
     import datapages; XURLS += datapages.build(sys.modules[__name__])  # Batch 20: open data assets
     open(f"{OUT}/assets/search-deep.json", "w").write(json.dumps(deep_index(), separators=(",", ":")))  # Batch 27: ROADMAP 77
     print(f"deep search: {len(json.load(open(f'{OUT}/assets/search-deep.json')))} entries; FAQ schema questions dropped (not visible): {sum(n for _, n in FAQ_STRIPPED)} on {len(FAQ_STRIPPED)} pages")
-    urls = ["/", "/best/", "/compare/", "/blog/", "/methodology/", "/about/", "/press/", "/accessibility/", "/updates/", "/corrections/", "/editorial-standards/", "/atolls/", "/vs/", "/when-to-go/"] + [murl(i) for i in range(12)] + [f"/atolls/{aslug(a)}/" for a in ATOLLS] + [f"/vs/{k}/" for k in pairs] + [f"/resorts/{r['slug']}/" for r in RESORTS] + [f"/best/{b['slug']}/" for b in BESTS] + [f"/blog/{p['slug']}/" for p in POSTS] + XURLS + SUBURLS
+    urls = ["/", "/best/", "/compare/", "/blog/", "/methodology/", "/about/", "/press/", "/accessibility/", "/updates/", "/corrections/", "/editorial-standards/", "/atolls/", "/vs/", "/when-to-go/", "/map/"] + [murl(i) for i in range(12)] + [f"/atolls/{aslug(a)}/" for a in ATOLLS] + [f"/vs/{k}/" for k in pairs] + [f"/resorts/{r['slug']}/" for r in RESORTS] + [f"/best/{b['slug']}/" for b in BESTS] + [f"/blog/{p['slug']}/" for p in POSTS] + XURLS + SUBURLS
     def imgs_for(u):
         ma = re.match(r"^/atolls/([^/]+)/$", u); mb = re.match(r"^/best/([^/]+)/$", u)
         grp = [r for r in RESORTS if aslug(r["atoll"]) == ma.group(1)] if ma else (best_list(BESTS_BY[mb.group(1)])[:5] if mb and mb.group(1) in BESTS_BY else [])

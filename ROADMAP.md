@@ -76,7 +76,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 22. Price calendar per resort: cheapest months (dated snapshots) ✅ (partly done batch 21: 3-season snapshot per resort on best-time page, resort page, vs, atoll, month pages, /data/price-seasonality/)
 23. Guest-review summary: what Booking guests praise/complain about (paraphrased themes, with score and count) ✅ (Batch 26: 9 resorts with enough Booking reviews; more as the connector finds themes)
 24. Getting-there timeline graphic: landing → transfer lounge → seaplane → arrival ✅ (Batch 23: step-by-step arrival timeline on all 63 getting-there pages, from MACL/Immigration/TMA rules)
-25. Map per resort with nearby dive sites, sandbanks, local islands
+25. Map per resort with nearby dive sites, sandbanks, local islands 🟡 (Batch 28: local SVG map on all 62 location pages with neighbouring resorts, Velana airport and the Ministry of Tourism hyperbaric sites, plus distances; dive sites, sandbanks and local islands still need verified coordinates)
 26. "What's new" per resort: renovations, openings (dated, sourced) ✅ (Batch 26: 7 resorts with dated official changes)
 27. Accessibility info per resort (step-free villas, buggies)
 28. Sustainability facts per resort (solar, plastic-free, marine programmes) — sourced ✅ (partly done batch 20: 106 sourced programmes for the top 31 (batches 20–23))
@@ -113,8 +113,8 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 ### D. Maldives Expert (our free AI guide)
 56. Ask-anything chat page /expert/ answering only from our verified data, with links to resorts and guides ✅ (started 30-nov)
 57. Floating "Ask the Maldives Expert" button on every page ✅ (started 30-nov)
-58. Expert suggests 3 resorts with photos + Check prices (CJ) for any trip brief
-59. Trip planner: dates + budget + who travels → ranked shortlist + month advice
+58. Expert suggests 3 resorts with photos + Check prices (CJ) for any trip brief ✅ (Batch 28: every resort the answer links gets a photo card with CJ Check prices, max 3)
+59. Trip planner: dates + budget + who travels → ranked shortlist + month advice ✅ (Batch 28: /expert/#plan)
 60. Expert answers in Spanish/German if asked in those languages ✅ (done)
 61. Save/share the Expert's plan as a link ✅ (done 30-nov: share link /expert/?q=)
 62. Expert FAQ log → turn the most-asked questions into new guide sections (content flywheel)
@@ -124,10 +124,10 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 
 ### E. UX & functionality
 66. Real date-based price search (dates + guests → Booking deep link with dates via CJ) ✅ (Batch 27)
-67. Filters that combine: budget, transfer type, transfer time, adults-only, kids club, house reef, all-inclusive
+67. Filters that combine: budget, transfer type, transfer time, adults-only, kids club, house reef, all-inclusive ✅ (Batch 28: /map/)
 68. Shortlist sync across devices (link) ✅ (Batch 27)
 69. Compare up to 4 resorts with every attribute ✅ (Batch 27)
-70. Interactive map with all resorts, filter on map
+70. Interactive map with all resorts, filter on map ✅ (Batch 28: /map/ resort finder)
 71. Quiz → shareable result card ✅ (Batch 27)
 72. Price-drop alerts by email (opt-in)
 73. Mobile bottom nav (Search · Expert · Shortlist · Deals) ✅ (Batch 26: Search · Expert · Shortlist · Prices; hidden where a page has its own sticky price bar)
@@ -146,7 +146,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 84. Unique title + meta per page with the search intent ("X review 2026: villas, food, transfer") ✅ (partly done 30-nov: resort titles carry intent; check other templates)
 85. FAQ schema only where visible; Review/AggregateRating only for real Booking data with source ✅ (Batch 27)
 86. ImageObject schema with licence/credit ✅ (Batch 25: ImageObject with Booking.com credit on resort and photo pages)
-87. Internal linking: every resort links to its atoll, month pages, best-for lists and 5 rivals; guides link to 10+ resorts
+87. Internal linking: every resort links to its atoll, month pages, best-for lists and 5 rivals; guides link to 10+ resorts ✅ (Batch 28: build-time guard; resorts link atoll, months, every top-10 best list, 5+ rivals; all guides link 10+ resorts)
 88. Orphan-page check in the build ✅ (done 30-nov: build fails on orphans)
 89. Canonical + trailing-slash consistency check in the build ✅ (done 30-nov: build checks canonical + duplicate robots/titles/descriptions)
 90. Core Web Vitals monitoring (GA4 + Clarity)

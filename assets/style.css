@@ -911,3 +911,38 @@ html[data-theme=dark] .bnav{background:rgba(11,26,34,.97)}html[data-theme=dark] 
 /* Batch 27 dark: light tinted boxes keep their tint and get dark text */html[data-theme=dark] :is(.achoose div,.afacts div,.agrid12 td.dry,.agrid12 td.tr,.agrid12 td.wet,.aiplan,.am,.am.dry,.am.tr,.am.wet,.apill,.apill:hover,.apos span,.atollbox,.bfa,.bfa:hover,.fit .n,.fit .y,.gsr li>a:hover,.gsr li[aria-selected=true]>a,.gtable td.win,.howrank div,.late.no,.late.ok,.mchip,.mcmp td.on,.mcmp th.on,.mleg i.dry,.mleg i.tr,.mleg i.wet,.mnav a.dry,.mnav a.tr,.mnav a.wet,.mout .tag,.mpick.yr button.dry,.mpick.yr button.tr,.mpick.yr button.wet,.ms.dry,.ms.tr,.ms.wet,.mv.no,.mv.up,.nbt tr.cur td,.nbt tr.cur th,.ocrule,.ocwater,.opt:hover,.pa,.pband.on,.pc>div:first-child,.pc>div:last-child,.podi,.qbanner,.repbox,.shint,.sres li>a:hover,.sugg li a:hover,.sugg li[aria-selected=true] a,.trip.top,.tripchip,.tselh .x,.tv.f,.tv.g,.tv.o,.tv.p,.uaud,.vsi,.vsm.va,.vsm.vb,.vsqg div,.vstag,.vstag.close,.vstag.near,.vtags span,.warn,.wcal td.w4,.wcal td.w5,.wgrid>div,.xbot,.xmic.on,tr.tfhit td,tr.tfhit th),html[data-theme=dark] :is(.achoose div,.afacts div,.agrid12 td.dry,.agrid12 td.tr,.agrid12 td.wet,.aiplan,.am,.am.dry,.am.tr,.am.wet,.apill,.apill:hover,.apos span,.atollbox,.bfa,.bfa:hover,.fit .n,.fit .y,.gsr li>a:hover,.gsr li[aria-selected=true]>a,.gtable td.win,.howrank div,.late.no,.late.ok,.mchip,.mcmp td.on,.mcmp th.on,.mleg i.dry,.mleg i.tr,.mleg i.wet,.mnav a.dry,.mnav a.tr,.mnav a.wet,.mout .tag,.mpick.yr button.dry,.mpick.yr button.tr,.mpick.yr button.wet,.ms.dry,.ms.tr,.ms.wet,.mv.no,.mv.up,.nbt tr.cur td,.nbt tr.cur th,.ocrule,.ocwater,.opt:hover,.pa,.pband.on,.pc>div:first-child,.pc>div:last-child,.podi,.qbanner,.repbox,.shint,.sres li>a:hover,.sugg li a:hover,.sugg li[aria-selected=true] a,.trip.top,.tripchip,.tselh .x,.tv.f,.tv.g,.tv.o,.tv.p,.uaud,.vsi,.vsm.va,.vsm.vb,.vsqg div,.vstag,.vstag.close,.vstag.near,.vtags span,.warn,.wcal td.w4,.wcal td.w5,.wgrid>div,.xbot,.xmic.on,tr.tfhit td,tr.tfhit th) :not(.btn){color:#13232d}html[data-theme=dark] [style*="background:#f"]:not([style*="background:#fff"]),html[data-theme=dark] [style*="background:#f"]:not([style*="background:#fff"]) *{color:#13232d}
 html[data-theme=dark] .btn-primary,html[data-theme=dark] .btn-lagoon{color:#06222f!important}html[data-theme=dark] .tcnote{color:var(--ink)}html[data-theme=dark] .trip.top,html[data-theme=dark] .trip.top :not(.btn){color:var(--ink)!important}
 html[data-theme=dark] .why{color:var(--muted)}html[data-theme=dark] .trustband{background:linear-gradient(180deg,#0f2a2c,var(--sand))}
+/* Batch 28: resort finder map + combinable filters, trip planner, local resort map, related links */
+.ffilt .frow{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:flex-end;border:0;margin:0 0 12px;padding:0}
+.ffilt legend{font-weight:700;font-size:13px;color:var(--muted);margin-bottom:6px;padding:0}
+.ffilt label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--muted)}
+.ffilt select,.ffilt input[type=number]{font:inherit;font-size:15px;padding:9px 10px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);min-width:130px}
+.ffilt label.fck{flex-direction:row;align-items:center;gap:7px;color:var(--ink);font-size:14.5px;background:var(--sand);border:1px solid var(--line);border-radius:999px;padding:8px 13px;cursor:pointer}
+.ffilt label.fck input{width:18px;height:18px;accent-color:var(--lagoon-t)}
+.ffilt .frange{min-width:220px}.ffilt .frange input{width:100%;accent-color:var(--lagoon-t)}
+.fbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:4px 0 0}
+.fgrid{display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:22px;align-items:start;margin-bottom:22px}
+.fmap{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:sticky;top:80px}
+.fmapp{margin:0}.fmapp figcaption{font-size:12.5px;font-weight:700;color:var(--muted);margin-bottom:4px}
+.fmapp svg,.rmap svg{width:100%;height:auto;display:block}
+.fsea,.rmsea{fill:#0a4a63}.fat{fill:rgba(155,231,223,.13);stroke:rgba(155,231,223,.35)}.fal{fill:#cfeeea;font:600 13px Inter,sans-serif}
+.fap rect,.rmap rect.x{fill:var(--gold)}.fap text{fill:#ffe6a8;font:600 12px Inter,sans-serif}
+.fdot circle{fill:var(--lagoon);stroke:#062a3d;stroke-width:1.5;transition:.15s}.fdot:hover circle,.fdot.hl circle{fill:var(--gold);r:9}
+.fdot.off circle{fill:#5a7d8c;opacity:.35}
+.flist{display:grid;gap:10px}
+.fcard{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px}
+.fcard[hidden]{display:none}.fcard.hl{border-color:var(--lagoon-t);box-shadow:var(--shadow)}
+.fcard img,.fcard .fph{width:120px;height:86px;flex:0 0 120px;border-radius:12px;object-fit:cover;display:block;overflow:hidden}
+.fcard>div{display:flex;flex-direction:column;gap:3px;min-width:0}.fcard b{font-size:15.5px;line-height:1.25}
+.fcard span,.fcard small{font-size:12.8px;color:var(--muted)}.fcard .fpx{color:var(--ink);font-weight:600}.fcard .fmw{color:var(--lagoon-t);font-weight:700}
+.fcard .btn{align-self:flex-start;margin-top:4px}
+.tlist{list-style:none;padding:0;display:grid;gap:10px}
+.relinks{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:14.5px;line-height:1.7}
+.rmap{margin:12px 0 0}.rmap figcaption{font-size:12.5px;color:var(--muted);margin-top:6px}
+.rmring{fill:none;stroke:rgba(155,231,223,.22);stroke-dasharray:4 5}.rmscale{fill:#9be7df;font:600 15px Inter,sans-serif}
+.rmo circle{fill:var(--lagoon);stroke:#062a3d;stroke-width:1.5}.rmo text{fill:#e7f6f4;font:600 17px Inter,sans-serif}.rmo:hover circle{fill:var(--gold)}
+.rmme circle{fill:var(--coral);stroke:#fff;stroke-width:3}.rmme text{fill:#fff;font:800 19px Inter,sans-serif}
+.rmch path{stroke:#ff9c8f;stroke-width:3}.rmch text{fill:#ffc9c1;font:600 15px Inter,sans-serif}
+.rmap g.rmap rect{fill:var(--gold)}.rmap g.rmap text,.rmapt{fill:#ffe6a8;font:700 16px Inter,sans-serif}
+@media (max-width:860px){.fgrid{grid-template-columns:1fr}.fmap{position:static;max-width:420px;margin:0 auto}}
+@media (max-width:480px){.fcard img,.fcard .fph{width:92px;height:74px;flex-basis:92px}.ffilt select{min-width:0;width:100%}.ffilt .frow>label:not(.fck){flex:1 1 140px}}
+.rmap text{paint-order:stroke;stroke:#0a4a63;stroke-width:4px;stroke-linejoin:round}

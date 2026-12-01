@@ -1,5 +1,5 @@
 // Maldives Expert — chat UI (floating on every page + full page at /expert/).
-import { retrieve } from "/assets/retrieve.js?v=df2ec606";
+import { retrieve } from "/assets/retrieve.js?v=9656ed8f";
 
 const H = [];             // conversation history sent to /api/ask
 let KB = null;
@@ -68,7 +68,10 @@ function mount(root) {
     if (!res || !res.answer) res = local(q);
     H.push({ role: "user", content: q }, { role: "assistant", content: res.answer });
     while (H.length > 8) H.shift();
-    wait.innerHTML = md(res.answer) + cards(res.picks) + `<p class="xshare"><button type="button" class="xcopy" data-q="${esc(q)}">🔗 Share this answer</button></p>`;
+    // Batch 28 (ROADMAP 58): every resort the answer links gets a card with photo + Check prices (max 3)
+    const linked = [...String(res.answer).matchAll(/\(\/resorts\/([a-z0-9-]+)\//g)].map(m => m[1]);
+    const picks = [...new Set([...linked, ...(res.picks || [])])].slice(0, 3);
+    wait.innerHTML = md(res.answer) + cards(picks) + `<p class="xshare"><button type="button" class="xcopy" data-q="${esc(q)}">🔗 Share this answer</button></p>`;
     log.scrollTop = wait.offsetTop - 8;
   }
   form.addEventListener("submit", e => { e.preventDefault(); ask(ta.value); });
