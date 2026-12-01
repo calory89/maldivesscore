@@ -166,4 +166,4 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 97. Last-verified date on every fact block + source link ✅ (Batch 26: per-resort date)
 98. Corrections log public ✅ (already live: /corrections/ — fact fixes, open questions, rebrands, audits)
 99. Contact + press page ✅ (Batch 25: /press/ page with datasets, citation and logo; public contact address ⏸ needs Carlos (arrives with the domain))
-100. Reader submissions: "I stayed here" tips (moderated) → real first-hand experience signal ⏸ (needs Carlos — Batch 29: moderated form on every reviews sub-page + /api/tip ready; hidden until a KV namespace TIPS is bound)
+100. Reader submissions: "I stayed here" tips (moderated) → real first-hand experience signal (Batch 29: moderated form on every reviews sub-page + /api/tip ready; hidden until a KV namespace TIPS is bound; 1-dec: TIPS bound, /api/tip enabled:true, form live, tips held for review) ✅
