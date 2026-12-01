@@ -165,5 +165,104 @@
    "https://www.chevalblanc.com/en/maison/randheli/experiences/adventures-destination-randheli/",
    "https://www.chevalblanc.com/en/maison/randheli/travel-diaries/diving-marine-biology-randheli"
   ]
+ },
+ "four-seasons-kuda-huraa": {
+  "entry": "The resort's own pages describe the Kuda Huraa house reef as reached by a small whaler boat from the Dive Centre, not by swimming out from the beach.",
+  "guided": "A guided orientation dive with a dive guide runs on the house reef every morning and afternoon, and certified divers can book further house-reef dives.",
+  "src": [
+   "https://www.fourseasons.com/maldiveskh/experiences/aquatic-escapades/orientation-dive/",
+   "https://www.fourseasons.com/maldiveskh/services-and-amenities/menus/diving/"
+  ]
+ },
+ "patina-maldives": {
+  "entry": "The house reef is on the north-west side of the island, which the resort says can be reached in about 10 to 15 minutes of paddling.",
+  "life": [
+   "numerous species of marine life",
+   "colourful corals"
+  ],
+  "guided": "A resident marine biologist runs Marine Talk sessions about what guests will see when snorkelling the house reef, and the resort has planted ceramic coral frames and structures into the house reef.",
+  "src": [
+   "https://patinahotels.com/maldives/faq",
+   "https://patinahotels.com/content/dam/patina/files/maldives/patinamaldives-teensactivity-brochure.pdf",
+   "https://patinahotels.com/content/dam/patina/maldives/press/press-releases/pam-oceanday.pdf"
+  ]
+ },
+ "the-nautilus": {
+  "entry": "The house reef sits at the edge of the lagoon and the resort calls it an easy swim away; the lagoon is a few steps from the island houses, and literally at the doorstep of the overwater Ocean Houses.",
+  "life": [
+   "vibrant corals",
+   "multiple tropical fish species",
+   "dolphins",
+   "mantas"
+  ],
+  "src": [
+   "https://www.thenautilusmaldives.com/blog/snorkelling-in-the-maldives-the-best-spots-to-explore",
+   "https://www.thenautilusmaldives.com/underwater"
+  ]
+ },
+ "intercontinental-maamunagau": {
+  "entry": "The resort says its active house reef is just steps away from the accommodations, and that a large lagoon with several snorkelling spots surrounds the whole island.",
+  "life": [
+   "manta rays"
+  ],
+  "guided": "The resort offers expert-led snorkelling excursions on the Maamunagau house reef.",
+  "src": [
+   "https://maldives.intercontinental.com/blog/common-facts-you-didnt-know-about-maamunagau/",
+   "https://maldives.intercontinental.com/leisure/water-sports/",
+   "https://www.ihg.com/intercontinental/hotels/gb/en/maamunagau-island/mlemm/hoteldetail/local-area-guide"
+  ]
+ },
+ "lily-beach": {
+  "entry": "The house reef encircles the island and the resort calls it well protected and easily accessible, so guests can snorkel and dive straight from the island at any time of day.",
+  "life": [
+   "abundant coral",
+   "abundant fish life"
+  ],
+  "guided": "A guided house reef tour starts with a short introduction in shallow water with a guide and then moves on to the reef itself; Prodivers also runs night outings to see nocturnal creatures.",
+  "src": [
+   "https://www.lilybeachmaldives.com/snorkeling/",
+   "https://www.lilybeachmaldives.com/maldives-diving/",
+   "https://www.lilybeachmaldives.com/news/south-ari-atoll-marine-adventures/"
+  ]
+ },
+ "milaidhoo-maldives": {
+  "entry": "Guests can snorkel straight from the beach or step into the water from the deck of an overwater villa; the resort says the reef is just steps from the villas.",
+  "dropoff": "The reef edge, called the Milaidhoo Wall, runs vertically from shallow water and drops suddenly into deep water (no distance is given).",
+  "life": [
+   "green turtles",
+   "hawksbill turtles",
+   "blue snappers",
+   "clownfish",
+   "spotted eagle rays",
+   "grey reef sharks",
+   "blacktip reef sharks",
+   "trumpetfish",
+   "surgeonfish",
+   "jackfish",
+   "butterflyfish",
+   "sleeping parrotfish",
+   "stingrays",
+   "lionfish",
+   "moray eels",
+   "starfish"
+  ],
+  "guided": "The resident marine biologist leads guided snorkels of the house reef, and the Ocean Stories team runs night snorkels on it several times a week, weather permitting.",
+  "src": [
+   "https://www.milaidhoo.com/the-siren-call-of-milaidhoo-maldives",
+   "https://www.milaidhoo.com/explore-maldives-underwater-diving-holidays-milaidhoo-island.html",
+   "https://www.milaidhoo.com/dive-into-the-wonders-of-maldives-marine-life-a-paradise-for-snorkellers-and-divers.html",
+   "https://www.milaidhoo.com/night-snorkelling.html",
+   "https://www.milaidhoo.com/about-us/reef-stories.html"
+  ],
+  "conditions": "The resort advises diving the wall in a light current so the soft yellow corals open, and describes grey reef sharks moving through a gentle current on the house reef."
+ },
+ "raffles-meradhoo": {
+  "life": [
+   "tropical fish in bright yellow and electric blue"
+  ],
+  "guided": "Guests snorkelling the house reef can learn about the resort's conservation work from its resident marine biologist.",
+  "src": [
+   "https://raffles.com/maldives/experiences/house-reef-snorkling"
+  ]
  }
 }

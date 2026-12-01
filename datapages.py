@@ -97,11 +97,37 @@ def build(B):
          "Maldives resort prices by season", f"What {len(pr)} resorts cost per night on the same day for a February, May and August stay — so you can see how much the season changes the price.",
          body, "maldives-resort-prices-by-season.csv", ["resort", "atoll", "peak_feb_usd_night", "shoulder_may_usd_night", "low_aug_usd_night", "peak_to_low_drop_pct", "maldivesscore", "captured", "url"], rows)
 
+    # ---- transfer prices (Batch 32): each resort's own Booking.com listing fine print ----
+    import terms32 as T32
+    tp = []
+    for r in R:
+        t = T32.T.get(r["slug"]) or {}
+        for x in t.get("transfers") or []:
+            if x.get("adult_usd") is not None or x.get("child_usd") is not None: tp.append((r, x))
+    tp.sort(key=lambda rx: (rx[1].get("adult_usd") if rx[1].get("adult_usd") is not None else 10**9, rx[0]["name"]))
+    rows = []; trs = ""
+    for r, x in tp:
+        rows.append([r["name"], r["atoll"], x.get("mode") or "", x.get("minutes") or "", x.get("adult_usd") if x.get("adult_usd") is not None else "", x.get("child_usd") if x.get("child_usd") is not None else "", x.get("child_ages") or "", x.get("basis") or "", x.get("valid") or "", "2026-11-30", f"{B.SITE}/resorts/{r['slug']}/getting-there/"])
+        trs += f'<tr><th scope="row"><a href="/resorts/{r["slug"]}/getting-there/">{E(r["name"])}</a></th><td>{E(x.get("mode") or "")}</td><td>{x.get("minutes") or "—"}</td><td><b>{T32._usd(x.get("adult_usd"))}</b></td><td>{T32._usd(x.get("child_usd"))}</td><td>{E(x.get("basis") or "—")}</td><td>{E(x.get("valid") or "—")}</td></tr>'
+    sea = [x["adult_usd"] for r, x in tp if x.get("adult_usd") and "shared seaplane" in (x.get("mode") or "") and "round" in (x.get("basis") or "")]
+    nres = len({r["slug"] for r, x in tp})
+    kn = (f'<li><b>{nres}</b> resorts publish at least one transfer price in the fine print of their Booking.com listing ({len(tp)} price lines in total).</li>'
+          + (f'<li>Shared seaplane, round trip per adult: from <b>US${min(sea):,.0f}</b> to <b>US${max(sea):,.0f}</b> across {len(sea)} listed prices.</li>' if sea else "")
+          + '<li>Transfers are almost always charged on top of the room rate, and taxes (10% service charge, 17% T-GST) may be added to them.</li>')
+    body = (f'<div class="panel"><h2>Key numbers</h2><ul class="ticks">{kn}</ul></div>'
+            f'<div class="panel"><h2>Every listed transfer price, cheapest adult fare first</h2><div class="tscroll"><table class="cmptable"><thead><tr><th scope="col">Resort</th><th scope="col">Transfer</th><th scope="col">Min</th><th scope="col">Adult</th><th scope="col">Child</th><th scope="col">Basis</th><th scope="col">Valid</th></tr></thead><tbody>{trs}</tbody></table></div>'
+            '<p class="muted">Source: the fine print each property publishes on its own Booking.com listing, captured 30 Nov 2026; amounts, ages and dates as listed, paraphrased by us. Expired price periods are left out. Prices change — always confirm with the resort.</p></div>'
+            '<div class="panel"><h2>Related</h2><p>See the <a href="/data/transfer-times/">transfer-time table</a>, <a href="/blog/seaplane-vs-speedboat/">seaplane vs speedboat</a>, the <a href="/blog/maldives-trip-cost/">trip cost guide</a> and the <a href="/best/no-seaplane/">best resorts without a seaplane</a>.</p></div>')
+    page("/data/transfer-prices/", "Maldives Resort Transfer Prices: Seaplane & Speedboat Costs (Open Data)", f"Seaplane, speedboat and domestic-flight transfer prices for {nres} Maldives resorts, from each resort's own listing (captured 30 Nov 2026). Free CSV.",
+         "Maldives resort transfer prices", f"What {nres} resorts charge to get you from Malé airport to the island — seaplane, speedboat, yacht or domestic flight — as each resort lists it, with child fares and validity dates.",
+         body, "maldives-resort-transfer-prices.csv", ["resort", "atoll", "transfer", "minutes", "adult_usd", "child_usd", "child_ages", "basis", "valid", "captured", "url"], rows)
+
     # ---- index ----
     body = ('<div class="panel"><h2>Datasets</h2><ul class="ticks">'
             f'<li><a href="/data/transfer-times/"><b>Resort transfer-time table</b></a> — {len(R)} resorts, transfer type, minutes, km from Malé airport, late-arrival rule. <a href="/data/maldives-resort-transfer-times.csv" download>CSV</a></li>'
             f'<li><a href="/data/house-reef-ranking/"><b>House reef ranking</b></a> — {len(R)} resorts ranked by reef score with official house-reef facts. <a href="/data/maldives-house-reef-ranking.csv" download>CSV</a></li>'
             f'<li><a href="/data/price-seasonality/"><b>Resort prices by season</b></a> — {len(pr)} resorts, dated Booking.com from-prices for February, May and August. <a href="/data/maldives-resort-prices-by-season.csv" download>CSV</a></li>'
+            f'<li><a href="/data/transfer-prices/"><b>Resort transfer prices</b></a> — seaplane, speedboat and domestic-flight fares as each resort lists them, with child fares and validity. <a href="/data/maldives-resort-transfer-prices.csv" download>CSV</a></li>'
             '</ul><p>All datasets are free to reuse under <b>CC BY 4.0</b>: credit “MaldivesScore” with a link. We never publish invented numbers; prices appear only as dated snapshots with their stay and capture dates.</p></div>'
             '<div class="panel"><h2>Ask the data</h2><p>The <a href="/expert/">Maldives Expert</a> answers questions from the same data, for free.</p></div>')
     page("/data/", "Maldives Open Data: Transfer Times, House Reefs & Prices by Season", "Free, citable Maldives resort datasets from MaldivesScore: transfer times and house reef ranking, with CSV downloads (CC BY 4.0).",

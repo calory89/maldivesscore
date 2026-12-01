@@ -1,282 +1,1744 @@
 {
-"four-seasons-landaa-giraavaru": {
- "why": "Un paradiso per la biologia marina accanto a Hanifaru Bay, celebre per i raduni stagionali di mante, con l'impeccabile servizio per famiglie firmato Four Seasons.",
- "best": "Famiglie, appassionati di vita marina, stagione delle mante (indicativamente maggio–novembre)",
- "notfor": "Chi cerca un resort riservato agli adulti",
- "gym": "Palestra, tennis e un rinomato ritiro ayurvedico.",
- "dining": "Un'offerta varia, dalla cucina indiana a quella italiana, con ottimi menu per bambini.",
- "hl": "Esperienze con le mante",
- "kids": "Kids club Kuda Velaa, gratuito dai 4 ai 12 anni; moduli di biologia marina a pagamento per i ragazzi dai 13 ai 18 anni",
- "reef": null,
- "spa": "Spa AyurMa con ritiro ayurvedico e padiglioni sull'acqua, oltre a centro fitness, yoga quotidiano e campo da tennis.",
- "pros": ["La spa ayurvedica AyurMa è una vera meta di benessere", "Il kids club Kuda Velaa è perfetto per le famiglie", "I biologi marini del resort guidano programmi educativi interni"],
- "cons": ["Resort grande, meno intimo di un'isola privata", "Posizione remota nel nord dell'atollo di Baa", "Prezzi elevati"],
- "rest": ["Italiana", "Araba", "Ristorante aperto tutto il giorno, bancone teppanyaki", "Grill all'aperto", "Lounge bar", "Bar in piscina"]
-},
-"soneva-fushi": {
- "why": "Il resort che ha inventato il «no news, no shoes»: ville immense immerse nella giungla, un kids club leggendario e un impegno serio per la sostenibilità all'interno di una Riserva della Biosfera UNESCO.",
- "best": "Famiglie, puristi del lusso a piedi nudi, chi torna alle Maldive",
- "notfor": "Chi vuole soltanto ville sull'acqua",
- "gym": "Palestra, yoga e un centro benessere completo nel cuore della giungla.",
- "dining": "Diversi ristoranti, una sala dedicata a cioccolato e gelato e un osservatorio.",
- "hl": "Il miglior kids club delle Maldive",
- "kids": "Kids club The Den, dai 4 anni in su (i bambini sotto i 4 anni devono essere accompagnati)",
- "reef": "Soneva Fushi ha un proprio house reef dove fare snorkeling, e oltre 30 siti di immersione nelle vicinanze grazie al centro diving Soleni.",
- "spa": "Spa di benessere integrativo Soneva Soul e palestra del resort.",
- "pros": ["Una straordinaria varietà di ristoranti creativi", "The Den è uno dei kids club più grandi della regione", "Ville spaziose, molte con piscina privata"],
- "cons": ["Prezzi altissimi, anche per gli standard delle Maldive", "Serve l'idrovolante oppure volo più barca", "Lo stile a piedi nudi può risultare troppo rustico per alcuni"],
- "rest": ["Cucina asiatica sul mare", "Cena tra le chiome degli alberi sopra i giardini", "Bancone sushi omakase", "Cena tra gli alberi raggiunta in zipline", "Internazionale e mediterranea", "Pesce in una baracca sulla spiaggia", "Cocktail e tapas in riva al mare"]
-},
-"soneva-jani": {
- "why": "Ville sull'acqua con scivolo diretto nella laguna e tetti che si aprono per guardare le stelle. Il concept di villa più famoso delle Maldive.",
- "best": "Lune di miele, viaggi della vita, famiglie in cerca dell'effetto «wow»",
- "notfor": "Budget limitati; chi desidera un trasferimento breve",
- "gym": "Centro fitness ben attrezzato, padiglione yoga e centro sport acquatici.",
- "dining": "Diversi locali, tra cui un ristorante sull'acqua, un osservatorio per ammirare le stelle e un cinema all'aperto.",
- "hl": "Ville con scivolo",
- "kids": "The Den, kids club su due piani, dai 4 ai 17 anni, gratuito (babysitting per i bambini sotto i 4 anni)",
- "reef": "La laguna poco profonda è un'area protetta; l'house reef si raggiunge con una breve uscita in barca, non a nuoto dalla riva.",
- "spa": "Spa e palestra sull'isola, con un medico ayurvedico e un Wellbeing Studio che apre a ottobre 2026.",
- "pros": ["Ville sull'acqua con i celebri scivoli", "The Den è un kids club enorme e accreditato", "Ampia scelta di ristoranti e cucine"],
- "cons": ["Trasferimento in idrovolante oppure volo più barca da Malé", "Niente snorkeling sull'house reef partendo dalla riva", "Tra i soggiorni più cari delle Maldive"],
- "rest": ["Giapponese sulla laguna", "Indonesiana", "Pesce alla srilankese", "Cucina maldiviana sul fuoco in spiaggia", "Internazionale in riva all'acqua", "Lunghi pranzi maldiviano-peruviani", "Cocktail serviti in tuk-tuk"]
-},
-"joali-maldives": {
- "why": "Un resort di «arte immersiva»: ogni angolo è curato nei minimi dettagli, le ville sono immense e il servizio è tra i più personali del Paese.",
- "best": "Coppie, amanti dell'arte, soggiorni da cartolina",
- "notfor": "Chi cerca il risparmio",
- "gym": "Palestra moderna e tennis, oltre a una spa dedicata.",
- "dining": "Concept giapponese, turco-mediterraneo e sulla spiaggia.",
- "hl": "Isola dell'arte immersiva",
- "kids": "Kids club Muramas, dai 4 ai 12 anni, gratuito (sotto i 4 anni con un genitore o una babysitter)",
- "reef": null,
- "spa": "JOALI Spa by ESPA con hammam, sauna, bagno turco e vitality pool, oltre a centro fitness e campi da tennis.",
- "pros": ["Resort di design ricco di opere d'arte, con sole 73 ville", "Ogni villa ha la piscina privata", "Il kids club accoglie bambini di tutte le età"],
- "cons": ["Prezzi altissimi anche per gli standard delle Maldive"],
- "rest": ["Sud-est asiatico, mediterranea, levantina", "Italiana", "Levantina sulla spiaggia", "Menu con i prodotti dell'orto", "Cocktail, whisky e sala sigari", "Cioccolato e gelato"]
-},
-"velaa-private-island": {
- "why": "Ultraesclusivo, con un'accademia di golf, una snow room e alcune delle residenze più riservate del Paese.",
- "best": "Grandi patrimoni, golfisti, privacy assoluta",
- "notfor": "Chiunque badi al prezzo",
- "gym": "Centro fitness, accademia di golf, tennis e padel.",
- "dining": "Alta cucina di livello Michelin in un iconico ristorante sull'acqua.",
- "hl": "Accademia di golf",
- "kids": "Kids club Lha Velaa, dai 4 ai 12 anni",
- "reef": null,
- "spa": "Velaa Spa con ville private per i trattamenti e snow room, oltre a centro fitness Technogym, tennis coperto, squash e accademia di golf.",
- "pros": ["Accademia di golf e campo da tennis coperto sull'isola", "La torre Tavaru ospita un'immensa cantina privata", "Kids club Lha Velaa con parco acquatico"],
- "cons": ["Prezzi stratosferici", "Idrovolante fino al remoto atollo di Noonu", "Non è su Booking.com"],
- "rest": ["Alta cucina tra Oriente e Occidente", "Teppanyaki, torre-cantina", "Cucina globale tutto il giorno", "Piatti leggeri dall'orto", "Champagne e grandi vini", "Cocktail lounge a bordo piscina", "Beach bar informale"]
-},
-"six-senses-laamu": {
- "why": "La stella dell'eco-lusso del profondo sud: un'onda da surf di livello mondiale, un team di conservazione marina di riferimento e il benessere firmato Six Senses.",
- "best": "Surfisti, viaggiatori eco-consapevoli, subacquei",
- "notfor": "Chi ha pochi giorni a disposizione",
- "gym": "Palestra, padiglione yoga e programmi benessere Six Senses.",
- "dining": "Una cucina all'insegna della sostenibilità, con una gelateria sull'acqua.",
- "hl": "Surf + conservazione",
- "kids": "Kids club The Den, dai 3 ai 12 anni, gratuito",
- "reef": "L'house reef è proprio accanto al resort (il Chill Bar sull'acqua è a pochi metri), con snorkeling guidato gratuito da un biologo marino residente.",
- "spa": "Six Senses Spa con nove sale trattamenti, oltre a palestra e padiglione yoga con lezioni di gruppo gratuite.",
- "pros": ["Unico resort nel remoto e tranquillo atollo di Laamu", "Un solido programma di biologia marina e conservazione", "Onda da surf stagionale con uscite quotidiane in barca"],
- "cons": ["Lungo trasferimento in idrovolante, di circa un'ora", "Prezzi premium per ristoranti e attività"],
- "rest": ["Buffet, cene a tema dell'Asia meridionale", "Mediterranea in giardino, solo adulti", "Giapponese, omakase", "Menu teppanyaki", "Bar sull'acqua accanto all'house reef", "Bar in piscina incassata, cucina informale", "Cene e degustazioni nella torre del vino"]
-},
-"waldorf-astoria-ithaafushi": {
- "why": "Una potenza gastronomica con un'infinità di ristoranti e bar, ville grandi e un breve trasferimento in yacht, senza bisogno di idrovolante.",
- "best": "Buongustai, famiglie, chi atterra tardi",
- "notfor": "Chi cerca qualcosa di piccolo e intimo",
- "gym": "Grande centro fitness e spa con sale trattamenti sull'acqua.",
- "dining": "Una delle offerte di ristoranti più ampie di tutti i resort delle Maldive.",
- "hl": "Il migliore per mangiare bene",
- "kids": "The Stars Club per bambini dai 4 agli 11 anni",
- "reef": "L'isola ha un reef privato per snorkeling e immersioni, con snorkeling guidato.",
- "spa": "Waldorf Astoria Spa, una spa di grandi dimensioni con padiglioni per i trattamenti dal pavimento in vetro.",
- "pros": ["Dieci ristoranti e bar, tra cui Zuma", "Trasferimento in yacht privato al posto dell'idrovolante", "Spa molto grande con percorsi benessere personalizzati"],
- "cons": ["Resort grande, meno intimo delle isole più piccole", "Prezzi altissimi; gli extra si sommano in fretta"],
- "rest": ["Cena in un nido di bambù tra gli alberi", "Shanghainese, anatra alla pechinese", "Barbecue australiano moderno", "Giapponese contemporanea, robata", "Cene con vino in una grotta calcarea", "Cucine a vista internazionali", "Lounge con musica dal vivo"]
-},
-"gili-lankanfushi": {
- "why": "Lusso a piedi nudi interamente sull'acqua, a circa 30 minuti di motoscafo dall'aeroporto, con la leggendaria villa «Private Reserve».",
- "best": "Lune di miele, romanticismo con trasferimento breve",
- "notfor": "Famiglie che vogliono un grande kids club",
- "gym": "Palestra e spa sull'acqua.",
- "dining": "Cucina giapponese, cene in cantina e un grill fronte spiaggia.",
- "hl": "Lusso a piedi nudi sull'acqua, senza idrovolante",
- "kids": "Nessun kids club vero e proprio; attività quotidiane per bambini e servizio di babysitting",
- "reef": "Il bordo del reef si raggiunge a nuoto dalla riva, e sono previste anche uscite di snorkeling guidate in barca.",
- "spa": "Meera Spa con sale trattamenti sull'acqua dal pavimento in vetro, oltre a un centro fitness.",
- "pros": ["Breve trasferimento in motoscafo da Malé", "Spa sull'acqua con sale dal pavimento in vetro", "Orto biologico e grande cantina sotterranea"],
- "cons": ["Nessun kids club vero e proprio", "Pochi ristoranti sull'isola per i soggiorni lunghi", "Prezzi elevati"],
- "rest": ["Fronte spiaggia, cene a tema in stile mercato", "Alta cucina giapponese", "Gelati e snack a bordo piscina", "Cocktail bar al tramonto", "Cantina e abbinamenti", "Menu degustazione nell'orto"]
-},
-"amilla-maldives": {
- "why": "Ville e residenze grandi, un'atmosfera familiare e giocosa e una filosofia gastronomica «dall'orto alla tavola».",
- "best": "Famiglie, gruppi multigenerazionali",
- "notfor": "Chi cerca un resort riservato agli adulti",
- "gym": "Centro fitness, tennis e una spa tra le chiome degli alberi.",
- "dining": "Ristoranti vari con prodotti coltivati sull'isola.",
- "hl": "Residenze per famiglie",
- "kids": "Kids club e una mini spa per bambini",
- "reef": "Le Reef Water Pool Villas hanno accesso diretto al reef, e si può fare snorkeling sopra l'Amilla Blue Hole.",
- "spa": "Javvu Spa con bagno turco e sauna, oltre alla palestra Strength Studio, al Cardio Studio, alla Jungle Gym all'aperto e al Movement Pavilion.",
- "pros": ["Ampia scelta di ristoranti per un'isola di medie dimensioni", "Accesso diretto al reef dalle Reef Water Pool Villas", "Un'offerta per famiglie solida, con kids club e residenze"],
- "cons": ["Per raggiungere Baa serve l'idrovolante o un volo interno", "Prezzi elevati", "Molte ville sono grandi residenze; meno opzioni d'ingresso"],
- "rest": ["Colazioni e bowl salutari", "Italiana", "Panasiatica", "Giapponese, sushi e sashimi", "Piatti da condividere di ispirazione araba", "Pizza", "Beach bar"]
-},
-"sirru-fen-fushi": {
- "why": "Un'immensa laguna privata con un reef di circa 9 km, l'installazione d'arte subacquea Coralarium e ville che vanno dalle tende nella giungla alle residenze con più camere.",
- "best": "Famiglie, appassionati di snorkeling, viaggiatori in cerca di spazio e di qualcosa di diverso",
- "notfor": "Soggiorni brevi: il volo in idrovolante è tra i più lunghi",
- "gym": "Arufen Spa e palestra aperta 24 ore su 24 con area CrossFit, boxe e personal trainer.",
- "dining": "Azure (mediterraneo), Kata (giapponese), Raha Market (aperto tutto il giorno) e Spice Box, oltre all'Onu Onu Beach Bar.",
- "hl": "Coralarium + reef di 9 km",
- "kids": "Kids club (4–12 anni) con spazi interni ed esterni",
- "reef": "Un house reef di circa 9 km — tra i più lunghi delle Maldive — all'interno di una laguna privata di 600 ettari, oltre all'installazione d'arte subacquea Coralarium.",
- "spa": "Arufen Spa; palestra aperta 24 ore su 24 con area CrossFit, attrezzatura da boxe e personal trainer.",
- "pros": ["Coralarium, arte subacquea e rigenerazione dei coralli", "House reef lunghissimo in un'enorme laguna privata", "Ville dalle tende nella giungla alle residenze con più camere"],
- "cons": ["Idrovolante di circa 55 minuti", "Non fa più parte di Fairmont/Accor: niente vantaggi del programma fedeltà Accor"],
- "rest": ["Di ispirazione mediterranea", "Giapponese", "Cucina globale tutto il giorno", "Piatti asiatici informali", "Cocktail in spiaggia"]
-},
-"cheval-blanc-randheli": {
- "why": "Una cura dei dettagli da LVMH: ville firmate da architetti, una lounge privata per l'idrovolante e parte della migliore cucina dell'Oceano Indiano.",
- "best": "Amanti del design, gourmet, viaggi per festeggiare",
- "notfor": "Appassionati di snorkeling che vogliono un grande house reef",
- "gym": "Padiglione fitness con personal trainer e una spa Guerlain su un'isola tutta sua.",
- "dining": "Un'offerta guidata dall'alta cucina, con concept francesi e asiatici.",
- "hl": "Isola-spa Guerlain",
- "kids": "Kids club Le Carrousel e club per ragazzi Le Paddock",
- "reef": null,
- "spa": "Cheval Blanc Spa con rituali Guerlain, hair spa Leonor Greyl, hammam, sauna e centro fitness.",
- "pros": ["Ville molto grandi per la categoria", "Club dedicati a bambini e ragazzi"],
- "cons": ["Tra i resort più cari delle Maldive", "Alcuni ristoranti aprono solo in certi giorni", "Trasferimento obbligatorio in idrovolante"],
- "rest": ["Menu degustazione francese con tocchi maldiviani", "Brasserie contemporanea aperta tutto il giorno", "Italiana sull'acqua", "Giapponese e dell'Asia orientale", "Cene private con piatti da condividere", "Cocktail bar e lounge", "Collezione di vini, sala sigari"]
-},
-"joali-being": {
- "why": "Il primo resort delle Maldive costruito interamente attorno al benessere: programmi per sonno, movimento, mente e pelle, con un grande villaggio del benessere.",
- "best": "Ritiri benessere, viaggiatori fitness, chi deve riprendersi dal burnout",
- "notfor": "Chi cerca la festa",
- "gym": "L'offerta fitness più forte delle Maldive: studi di movimento, programmi personalizzati e un circuito di idroterapia.",
- "dining": "Menu pensati a partire dalla nutrizione, che non sembrano mai una dieta.",
- "hl": "N. 1 per benessere e fitness",
- "kids": "Kids club B'Kidult e area giochi",
- "reef": "In ogni villa c'è l'attrezzatura da snorkeling e dall'isola partono escursioni sul reef guidate da biologi marini; c'è anche un vivaio di coralli.",
- "spa": "Spa Areka con idroterapia (Kaashi), terapia del suono (Seda), erboristeria (Aktar) e lo spazio movimento e fitness Core.",
- "pros": ["Programmi di benessere su un'isola-spa dedicata", "Ogni villa ha piscina privata e maggiordomo", "Cucina salutare con cucine vegana e pescetariana"],
- "cons": ["L'alcol non viene promosso; non è un'isola per far festa", "Poca varietà di ristoranti classici"],
- "rest": ["Menu signature dalla terra alla tavola", "Vegetariana e vegana", "Pescetariana dal mare alla tavola", "Bar di succhi sulla terrazza in spiaggia", "Sala da tè con sommelier"]
-},
-"one-and-only-reethi-rah": {
- "why": "Una delle isole-resort più grandi, con una lunga serie di spiagge: spazio e privacy senza idrovolante.",
- "best": "Famiglie, amanti della spiaggia, chi cerca privacy",
- "notfor": "Romantici delle isole piccole",
- "gym": "Grande centro fitness, tennis e spa completa.",
- "dining": "Diversi ristoranti, tra cui uno giapponese e uno mediterraneo.",
- "hl": "Tantissime spiagge",
- "kids": "Club KidsOnly, dai 4 agli 11 anni; OneTribe per i ragazzi",
- "reef": null,
- "spa": "One&Only Spa immersa nei suoi giardini, oltre a un centro fitness con personal trainer.",
- "pros": ["Isola enorme con tantissime spiagge", "Ampia scelta di ristoranti", "Club per bambini e ragazzi"],
- "cons": ["Prezzi altissimi per ville e ristoranti"],
- "rest": ["Giapponese, sull'acqua", "Dall'orto alla tavola", "Mediorientale, sulla spiaggia", "Colazioni e cene a tema", "Italiana", "Insalate, pesce e grigliate", "Cocktail e musica dal vivo"]
-},
-"anantara-kihavah": {
- "why": "Cantina e ristorante subacquei, un osservatorio sull'acqua e immense ville con piscina in una riserva della biosfera.",
- "best": "Coppie, buongustai, osservatori delle stelle",
- "notfor": "Viaggiatori con un budget ridotto",
- "gym": "Palestra e spa Anantara completa.",
- "dining": "Il ristorante subacqueo SEA e la cena nell'osservatorio sull'acqua.",
- "hl": "Cantina subacquea",
- "kids": "Kids club Thiththi Boli, dai 4 ai 12 anni",
- "reef": "House reef con una vita marina visibile dal ristorante subacqueo SEA; l'attrezzatura da snorkeling è gratuita.",
- "spa": "Anantara Spa, con snorkeling e ritiri benessere.",
- "pros": ["Ristorante e cantina subacquei SEA", "Ogni villa ha la piscina privata", "Vicino alle uscite verso Hanifaru Bay nella stagione delle mante"],
- "cons": ["Trasferimento in idrovolante, solo con la luce del giorno", "Prezzi elevati"],
- "rest": ["Alta cucina subacquea, cantina", "Grill nippo-peruviano", "Asiatica", "Mediterraneo-italiana fronte spiaggia", "Colazione internazionale, cene a tema", "Bar sull'acqua e osservatorio"]
-},
-"kandolhu-maldives": {
- "why": "Una minuscola isola boutique con uno dei migliori house reef delle Maldive e la formula «dine-around» tra i ristoranti.",
- "best": "Appassionati di snorkeling, coppie, amanti delle isole piccole",
- "notfor": "Chi vuole grandi strutture",
- "gym": "Piccola sala fitness: non è un'isola per fanatici della palestra.",
- "dining": "Diversi ristoranti su un'isola piccolissima, una varietà rara per le sue dimensioni.",
- "hl": "House reef d'eccellenza",
- "kids": null,
- "reef": "Un house reef coloratissimo circonda l'isola ed è facile da raggiungere dalla riva; attrezzatura da snorkeling gratuita per tutti gli ospiti.",
- "spa": "Kandolhu Spa con quattro sale trattamenti, sauna, bagno turco e jacuzzi, oltre a una sala fitness separata.",
- "pros": ["Isola minuscola con sole 30 ville", "House reef eccellente e facile da raggiungere", "Quattro ristoranti, una rarità per un'isola così piccola"],
- "cons": ["Isola piccola con strutture limitate"],
- "rest": ["Internazionale e locale tutto il giorno", "Italiana e mediterranea", "Grill di carne e pesce fronte spiaggia", "Giapponese, sushi e teppan", "Beach bar con pavimento di sabbia"]
-},
-"six-senses-kanuhura": {
- "why": "Un'isola dalla lunga spiaggia a Lhaviyani, con due isole private in più per cene da naufraghi, rinnovata da Six Senses nel 2023 con un solido programma di sostenibilità (imbottigliamento dell'acqua in loco, orto biologico, Earth Lab) e un team di biologia marina.",
- "best": "Famiglie e coppie attente al benessere che vogliono una grande spiaggia e una spa seria",
- "notfor": "Chi vuole un breve trasferimento in motoscafo da Malé o un soggiorno economico",
- "gym": "La Six Senses Spa ha otto sale trattamenti, Alchemy Bar e Biohacking Recovery Lounge, oltre a palestra, studio yoga al coperto, padiglione yoga sulla spiaggia e campi da tennis e squash.",
- "dining": "Ristoranti come The Market, Bottega (italiano), The Point (di influenza spagnola), Drift (grill da naufraghi su Jehunuhura), i bar in piscina Sip & Sand e Sunset Point e la gelateria Scoops.",
- "hl": "Spiaggia lunga, isole da naufraghi",
- "kids": "Kids club Grow With Six Senses, dai 3 agli 11 anni (gratuito); Island Hideout per i ragazzi",
- "reef": "Un reef di laguna con tartarughe stanziali, squali di barriera e coralli; il team di biologia marina organizza incontri ed esperienze in acqua.",
- "spa": "Six Senses Spa con otto sale trattamenti, aree separate per calore e acqua, nail bar, Alchemy Bar e Biohacking Recovery Lounge, oltre a palestra, studio yoga, padiglione yoga sulla spiaggia e campi da tennis e squash.",
- "pros": ["Una delle spiagge naturali più lunghe delle Maldive e due isole private", "Ottimi club per bambini e ragazzi", "Spa e strutture fitness molto complete"],
- "cons": ["Accesso da Malé solo in idrovolante: costi in più e orari di arrivo limitati", "Resort grande, meno intimo delle isole più piccole"],
- "rest": ["Buffet con menu a rotazione asiatici, indiani e di influenza giapponese", "Italiana, pizza nel forno a legna e pasta", "Tapas e vino di influenza spagnola", "Bar in piscina: grill a carbone di giorno, giapponese la sera", "Bar in piscina con vista sul tramonto", "Grill da naufraghi con pesce di barriera locale", "Gelati, prodotti da forno e succhi"]
-},
-"ritz-carlton-maldives-fari-islands": {
- "why": "Ville circolari firmate Kerry Hill Architects, una marina vivace e l'affidabilità di un grande marchio senza idrovolante.",
- "best": "Famiglie, coppie che vogliono un trasferimento breve",
- "notfor": "Puristi dell'isola remota",
- "gym": "Centro fitness e spa sull'acqua.",
- "dining": "Diversi ristoranti e il Fari Marina Village.",
- "hl": "Design di Kerry Hill",
- "kids": "Ritz Kids, dai 4 ai 12 anni",
- "reef": "L'isola è circondata da una barriera corallina e lo snorkeling è tra i servizi offerti dal resort.",
- "spa": "The Ritz-Carlton Spa con nove sale trattamenti, oltre a un centro fitness.",
- "pros": ["Sette ristoranti e bar, più il Fari Marina Village", "Piscina in ogni villa"],
- "cons": ["Isola artificiale, con poco reef raggiungibile dalla spiaggia", "Prezzi elevati per ristoranti ed extra"],
- "rest": ["Italiana del Sud", "Cantonese moderna", "Chef's table giapponese", "Bar in piscina, serate con DJ", "Mediterranea sulla spiaggia", "Levantina e dell'India del Nord", "Street food asiatico"]
-},
-"conrad-maldives-rangali": {
- "why": "La casa di Ithaa, il celebre ristorante sottomarino, e di The Muraka, la residenza subacquea: due isole e tantissima scelta.",
- "best": "Buongustai, famiglie, chi va alle Maldive per la prima volta",
- "notfor": "Chi cerca l'intimità di un'isola piccola",
- "gym": "Palestra, tennis e spa sull'acqua.",
- "dining": "Il ristorante sottomarino Ithaa e una vasta offerta distribuita su due isole.",
- "hl": "Ristorante sottomarino Ithaa",
- "kids": "Club per bambini e ragazzi sull'isola per famiglie Rangali-Finolhu",
- "reef": null,
- "spa": "The Spa Retreat, oltre a centro fitness e yoga.",
- "pros": ["Il celebre ristorante sottomarino Ithaa", "Due isole: una per famiglie e una pensata per gli adulti", "Ampia scelta di ristoranti e bar"],
- "cons": ["Serve l'idrovolante; in motoscafo ci vogliono ore", "Resort grande, meno intimo delle isole boutique", "Prezzi elevati"],
- "rest": ["Cena sotto il mare", "Cinese", "Giapponese", "Mediterranea", "Biologica, sulla laguna", "Cucine a vista internazionali", "Formaggi e vini"]
-},
-"st-regis-vommuli": {
- "why": "Un'architettura spettacolare, il servizio di maggiordomo e una biblioteca a forma di balena, su un'isola grande adatta alle famiglie.",
- "best": "Famiglie, amanti del design",
- "notfor": "Chi vuole trasferimenti brevi",
- "gym": "Centro fitness e Iridium Spa sull'acqua.",
- "dining": "Diversi ristoranti, tra cui uno sull'acqua a forma di balena.",
- "hl": "Servizio di maggiordomo",
- "kids": "Kids club",
- "reef": "House reef per lo snorkeling, con escursioni di snorkeling gratuite e oltre 40 siti di immersione nell'atollo.",
- "spa": "Iridium Spa sull'acqua e centro fitness gratuito con Jumping Fitness.",
- "pros": ["Sette ristoranti e bar diversi tra loro", "Iridium Spa sull'acqua", "House reef ed escursioni di snorkeling gratuite"],
- "cons": ["Il trasferimento obbligatorio in idrovolante condiviso è costoso", "Chi arriva tardi deve pernottare a Malé", "Prezzi elevati"],
- "rest": ["Mediterranea con influenze mediorientali", "Estremo Oriente, sushi e wok", "Kaiseki giapponese moderno", "Spezie dell'Oceano Indiano", "Pizza, per famiglie sulla spiaggia", "Menu degustazione in cantina", "Tapas latine e cocktail"]
-},
-"vakkaru-maldives": {
- "why": "Un resort equilibrato e dall'accoglienza calorosa vicino a Hanifaru Bay, con un buon house reef e prezzi corretti.",
- "best": "Famiglie, coppie, stagione delle mante",
- "notfor": "Chi cerca l'ultralusso",
- "gym": "Palestra e spa.",
- "dining": "Diversi ristoranti, tra cui una cantina.",
- "hl": "Equilibrato su tutti i fronti",
- "kids": "Parrotfish Club, dai 3 ai 12 anni",
- "reef": "Vakkaru ha un proprio house reef nell'atollo di Baa, Riserva della Biosfera UNESCO.",
- "spa": "Merana Spa con 12 sale trattamenti e trattamenti ayurvedici Siddhalepa, oltre a una palestra sull'acqua aperta 24/7.",
- "pros": ["Ampia scelta di ville e residenze con più camere", "Si trova nell'atollo di Baa, tutelato dall'UNESCO"],
- "cons": ["Trasferimento in idrovolante oppure volo più motoscafo", "Resort grande, meno intimo delle isole boutique"],
- "rest": ["Italiana e internazionale a bordo piscina", "Teppanyaki interattivo", "Dalla fattoria alla tavola", "Cantina, cene con vino", "Lounge bar a bordo piscina"]
-}
+ "four-seasons-landaa-giraavaru": {
+  "why": "Un paradiso per la biologia marina accanto a Hanifaru Bay, celebre per i raduni stagionali di mante, con l'impeccabile servizio per famiglie firmato Four Seasons.",
+  "best": "Famiglie, appassionati di vita marina, stagione delle mante (indicativamente maggio–novembre)",
+  "notfor": "Chi cerca un resort riservato agli adulti",
+  "gym": "Palestra, tennis e un rinomato ritiro ayurvedico.",
+  "dining": "Un'offerta varia, dalla cucina indiana a quella italiana, con ottimi menu per bambini.",
+  "hl": "Esperienze con le mante",
+  "kids": "Kids club Kuda Velaa, gratuito dai 4 ai 12 anni; moduli di biologia marina a pagamento per i ragazzi dai 13 ai 18 anni",
+  "reef": null,
+  "spa": "Spa AyurMa con ritiro ayurvedico e padiglioni sull'acqua, oltre a centro fitness, yoga quotidiano e campo da tennis.",
+  "pros": [
+   "La spa ayurvedica AyurMa è una vera meta di benessere",
+   "Il kids club Kuda Velaa è perfetto per le famiglie",
+   "I biologi marini del resort guidano programmi educativi interni"
+  ],
+  "cons": [
+   "Resort grande, meno intimo di un'isola privata",
+   "Posizione remota nel nord dell'atollo di Baa",
+   "Prezzi elevati"
+  ],
+  "rest": [
+   "Italiana",
+   "Araba",
+   "Ristorante aperto tutto il giorno, bancone teppanyaki",
+   "Grill all'aperto",
+   "Lounge bar",
+   "Bar in piscina"
+  ]
+ },
+ "soneva-fushi": {
+  "why": "Il resort che ha inventato il «no news, no shoes»: ville immense immerse nella giungla, un kids club leggendario e un impegno serio per la sostenibilità all'interno di una Riserva della Biosfera UNESCO.",
+  "best": "Famiglie, puristi del lusso a piedi nudi, chi torna alle Maldive",
+  "notfor": "Chi vuole soltanto ville sull'acqua",
+  "gym": "Palestra, yoga e un centro benessere completo nel cuore della giungla.",
+  "dining": "Diversi ristoranti, una sala dedicata a cioccolato e gelato e un osservatorio.",
+  "hl": "Il miglior kids club delle Maldive",
+  "kids": "Kids club The Den, dai 4 anni in su (i bambini sotto i 4 anni devono essere accompagnati)",
+  "reef": "Soneva Fushi ha un proprio house reef dove fare snorkeling, e oltre 30 siti di immersione nelle vicinanze grazie al centro diving Soleni.",
+  "spa": "Spa di benessere integrativo Soneva Soul e palestra del resort.",
+  "pros": [
+   "Una straordinaria varietà di ristoranti creativi",
+   "The Den è uno dei kids club più grandi della regione",
+   "Ville spaziose, molte con piscina privata"
+  ],
+  "cons": [
+   "Prezzi altissimi, anche per gli standard delle Maldive",
+   "Serve l'idrovolante oppure volo più barca",
+   "Lo stile a piedi nudi può risultare troppo rustico per alcuni"
+  ],
+  "rest": [
+   "Cucina asiatica sul mare",
+   "Cena tra le chiome degli alberi sopra i giardini",
+   "Bancone sushi omakase",
+   "Cena tra gli alberi raggiunta in zipline",
+   "Internazionale e mediterranea",
+   "Pesce in una baracca sulla spiaggia",
+   "Cocktail e tapas in riva al mare"
+  ]
+ },
+ "soneva-jani": {
+  "why": "Ville sull'acqua con scivolo diretto nella laguna e tetti che si aprono per guardare le stelle. Il concept di villa più famoso delle Maldive.",
+  "best": "Lune di miele, viaggi della vita, famiglie in cerca dell'effetto «wow»",
+  "notfor": "Budget limitati; chi desidera un trasferimento breve",
+  "gym": "Centro fitness ben attrezzato, padiglione yoga e centro sport acquatici.",
+  "dining": "Diversi locali, tra cui un ristorante sull'acqua, un osservatorio per ammirare le stelle e un cinema all'aperto.",
+  "hl": "Ville con scivolo",
+  "kids": "The Den, kids club su due piani, dai 4 ai 17 anni, gratuito (babysitting per i bambini sotto i 4 anni)",
+  "reef": "La laguna poco profonda è un'area protetta; l'house reef si raggiunge con una breve uscita in barca, non a nuoto dalla riva.",
+  "spa": "Spa e palestra sull'isola, con un medico ayurvedico e un Wellbeing Studio che apre a ottobre 2026.",
+  "pros": [
+   "Ville sull'acqua con i celebri scivoli",
+   "The Den è un kids club enorme e accreditato",
+   "Ampia scelta di ristoranti e cucine"
+  ],
+  "cons": [
+   "Trasferimento in idrovolante oppure volo più barca da Malé",
+   "Niente snorkeling sull'house reef partendo dalla riva",
+   "Tra i soggiorni più cari delle Maldive"
+  ],
+  "rest": [
+   "Giapponese sulla laguna",
+   "Indonesiana",
+   "Pesce alla srilankese",
+   "Cucina maldiviana sul fuoco in spiaggia",
+   "Internazionale in riva all'acqua",
+   "Lunghi pranzi maldiviano-peruviani",
+   "Cocktail serviti in tuk-tuk"
+  ]
+ },
+ "joali-maldives": {
+  "why": "Un resort di «arte immersiva»: ogni angolo è curato nei minimi dettagli, le ville sono immense e il servizio è tra i più personali del Paese.",
+  "best": "Coppie, amanti dell'arte, soggiorni da cartolina",
+  "notfor": "Chi cerca il risparmio",
+  "gym": "Palestra moderna e tennis, oltre a una spa dedicata.",
+  "dining": "Concept giapponese, turco-mediterraneo e sulla spiaggia.",
+  "hl": "Isola dell'arte immersiva",
+  "kids": "Kids club Muramas, dai 4 ai 12 anni, gratuito (sotto i 4 anni con un genitore o una babysitter)",
+  "reef": null,
+  "spa": "JOALI Spa by ESPA con hammam, sauna, bagno turco e vitality pool, oltre a centro fitness e campi da tennis.",
+  "pros": [
+   "Resort di design ricco di opere d'arte, con sole 73 ville",
+   "Ogni villa ha la piscina privata",
+   "Il kids club accoglie bambini di tutte le età"
+  ],
+  "cons": [
+   "Prezzi altissimi anche per gli standard delle Maldive"
+  ],
+  "rest": [
+   "Sud-est asiatico, mediterranea, levantina",
+   "Italiana",
+   "Levantina sulla spiaggia",
+   "Menu con i prodotti dell'orto",
+   "Cocktail, whisky e sala sigari",
+   "Cioccolato e gelato"
+  ]
+ },
+ "velaa-private-island": {
+  "why": "Ultraesclusivo, con un'accademia di golf, una snow room e alcune delle residenze più riservate del Paese.",
+  "best": "Grandi patrimoni, golfisti, privacy assoluta",
+  "notfor": "Chiunque badi al prezzo",
+  "gym": "Centro fitness, accademia di golf, tennis e padel.",
+  "dining": "Alta cucina di livello Michelin in un iconico ristorante sull'acqua.",
+  "hl": "Accademia di golf",
+  "kids": "Kids club Lha Velaa, dai 4 ai 12 anni",
+  "reef": null,
+  "spa": "Velaa Spa con ville private per i trattamenti e snow room, oltre a centro fitness Technogym, tennis coperto, squash e accademia di golf.",
+  "pros": [
+   "Accademia di golf e campo da tennis coperto sull'isola",
+   "La torre Tavaru ospita un'immensa cantina privata",
+   "Kids club Lha Velaa con parco acquatico"
+  ],
+  "cons": [
+   "Prezzi stratosferici",
+   "Idrovolante fino al remoto atollo di Noonu",
+   "Non è su Booking.com"
+  ],
+  "rest": [
+   "Alta cucina tra Oriente e Occidente",
+   "Teppanyaki, torre-cantina",
+   "Cucina globale tutto il giorno",
+   "Piatti leggeri dall'orto",
+   "Champagne e grandi vini",
+   "Cocktail lounge a bordo piscina",
+   "Beach bar informale"
+  ]
+ },
+ "six-senses-laamu": {
+  "why": "La stella dell'eco-lusso del profondo sud: un'onda da surf di livello mondiale, un team di conservazione marina di riferimento e il benessere firmato Six Senses.",
+  "best": "Surfisti, viaggiatori eco-consapevoli, subacquei",
+  "notfor": "Chi ha pochi giorni a disposizione",
+  "gym": "Palestra, padiglione yoga e programmi benessere Six Senses.",
+  "dining": "Una cucina all'insegna della sostenibilità, con una gelateria sull'acqua.",
+  "hl": "Surf + conservazione",
+  "kids": "Kids club The Den, dai 3 ai 12 anni, gratuito",
+  "reef": "L'house reef è proprio accanto al resort (il Chill Bar sull'acqua è a pochi metri), con snorkeling guidato gratuito da un biologo marino residente.",
+  "spa": "Six Senses Spa con nove sale trattamenti, oltre a palestra e padiglione yoga con lezioni di gruppo gratuite.",
+  "pros": [
+   "Unico resort nel remoto e tranquillo atollo di Laamu",
+   "Un solido programma di biologia marina e conservazione",
+   "Onda da surf stagionale con uscite quotidiane in barca"
+  ],
+  "cons": [
+   "Lungo trasferimento in idrovolante, di circa un'ora",
+   "Prezzi premium per ristoranti e attività"
+  ],
+  "rest": [
+   "Buffet, cene a tema dell'Asia meridionale",
+   "Mediterranea in giardino, solo adulti",
+   "Giapponese, omakase",
+   "Menu teppanyaki",
+   "Bar sull'acqua accanto all'house reef",
+   "Bar in piscina incassata, cucina informale",
+   "Cene e degustazioni nella torre del vino"
+  ]
+ },
+ "waldorf-astoria-ithaafushi": {
+  "why": "Una potenza gastronomica con un'infinità di ristoranti e bar, ville grandi e un breve trasferimento in yacht, senza bisogno di idrovolante.",
+  "best": "Buongustai, famiglie, chi atterra tardi",
+  "notfor": "Chi cerca qualcosa di piccolo e intimo",
+  "gym": "Grande centro fitness e spa con sale trattamenti sull'acqua.",
+  "dining": "Una delle offerte di ristoranti più ampie di tutti i resort delle Maldive.",
+  "hl": "Il migliore per mangiare bene",
+  "kids": "The Stars Club per bambini dai 4 agli 11 anni",
+  "reef": "L'isola ha un reef privato per snorkeling e immersioni, con snorkeling guidato.",
+  "spa": "Waldorf Astoria Spa, una spa di grandi dimensioni con padiglioni per i trattamenti dal pavimento in vetro.",
+  "pros": [
+   "Dieci ristoranti e bar, tra cui Zuma",
+   "Trasferimento in yacht privato al posto dell'idrovolante",
+   "Spa molto grande con percorsi benessere personalizzati"
+  ],
+  "cons": [
+   "Resort grande, meno intimo delle isole più piccole",
+   "Prezzi altissimi; gli extra si sommano in fretta"
+  ],
+  "rest": [
+   "Cena in un nido di bambù tra gli alberi",
+   "Shanghainese, anatra alla pechinese",
+   "Barbecue australiano moderno",
+   "Giapponese contemporanea, robata",
+   "Cene con vino in una grotta calcarea",
+   "Cucine a vista internazionali",
+   "Lounge con musica dal vivo"
+  ]
+ },
+ "gili-lankanfushi": {
+  "why": "Lusso a piedi nudi interamente sull'acqua, a circa 30 minuti di motoscafo dall'aeroporto, con la leggendaria villa «Private Reserve».",
+  "best": "Lune di miele, romanticismo con trasferimento breve",
+  "notfor": "Famiglie che vogliono un grande kids club",
+  "gym": "Palestra e spa sull'acqua.",
+  "dining": "Cucina giapponese, cene in cantina e un grill fronte spiaggia.",
+  "hl": "Lusso a piedi nudi sull'acqua, senza idrovolante",
+  "kids": "Nessun kids club vero e proprio; attività quotidiane per bambini e servizio di babysitting",
+  "reef": "Il bordo del reef si raggiunge a nuoto dalla riva, e sono previste anche uscite di snorkeling guidate in barca.",
+  "spa": "Meera Spa con sale trattamenti sull'acqua dal pavimento in vetro, oltre a un centro fitness.",
+  "pros": [
+   "Breve trasferimento in motoscafo da Malé",
+   "Spa sull'acqua con sale dal pavimento in vetro",
+   "Orto biologico e grande cantina sotterranea"
+  ],
+  "cons": [
+   "Nessun kids club vero e proprio",
+   "Pochi ristoranti sull'isola per i soggiorni lunghi",
+   "Prezzi elevati"
+  ],
+  "rest": [
+   "Fronte spiaggia, cene a tema in stile mercato",
+   "Alta cucina giapponese",
+   "Gelati e snack a bordo piscina",
+   "Cocktail bar al tramonto",
+   "Cantina e abbinamenti",
+   "Menu degustazione nell'orto"
+  ]
+ },
+ "amilla-maldives": {
+  "why": "Ville e residenze grandi, un'atmosfera familiare e giocosa e una filosofia gastronomica «dall'orto alla tavola».",
+  "best": "Famiglie, gruppi multigenerazionali",
+  "notfor": "Chi cerca un resort riservato agli adulti",
+  "gym": "Centro fitness, tennis e una spa tra le chiome degli alberi.",
+  "dining": "Ristoranti vari con prodotti coltivati sull'isola.",
+  "hl": "Residenze per famiglie",
+  "kids": "Kids club e una mini spa per bambini",
+  "reef": "Le Reef Water Pool Villas hanno accesso diretto al reef, e si può fare snorkeling sopra l'Amilla Blue Hole.",
+  "spa": "Javvu Spa con bagno turco e sauna, oltre alla palestra Strength Studio, al Cardio Studio, alla Jungle Gym all'aperto e al Movement Pavilion.",
+  "pros": [
+   "Ampia scelta di ristoranti per un'isola di medie dimensioni",
+   "Accesso diretto al reef dalle Reef Water Pool Villas",
+   "Un'offerta per famiglie solida, con kids club e residenze"
+  ],
+  "cons": [
+   "Per raggiungere Baa serve l'idrovolante o un volo interno",
+   "Prezzi elevati",
+   "Molte ville sono grandi residenze; meno opzioni d'ingresso"
+  ],
+  "rest": [
+   "Colazioni e bowl salutari",
+   "Italiana",
+   "Panasiatica",
+   "Giapponese, sushi e sashimi",
+   "Piatti da condividere di ispirazione araba",
+   "Pizza",
+   "Beach bar"
+  ]
+ },
+ "sirru-fen-fushi": {
+  "why": "Un'immensa laguna privata con un reef di circa 9 km, l'installazione d'arte subacquea Coralarium e ville che vanno dalle tende nella giungla alle residenze con più camere.",
+  "best": "Famiglie, appassionati di snorkeling, viaggiatori in cerca di spazio e di qualcosa di diverso",
+  "notfor": "Soggiorni brevi: il volo in idrovolante è tra i più lunghi",
+  "gym": "Arufen Spa e palestra aperta 24 ore su 24 con area CrossFit, boxe e personal trainer.",
+  "dining": "Azure (mediterraneo), Kata (giapponese), Raha Market (aperto tutto il giorno) e Spice Box, oltre all'Onu Onu Beach Bar.",
+  "hl": "Coralarium + reef di 9 km",
+  "kids": "Kids club (4–12 anni) con spazi interni ed esterni",
+  "reef": "Un house reef di circa 9 km — tra i più lunghi delle Maldive — all'interno di una laguna privata di 600 ettari, oltre all'installazione d'arte subacquea Coralarium.",
+  "spa": "Arufen Spa; palestra aperta 24 ore su 24 con area CrossFit, attrezzatura da boxe e personal trainer.",
+  "pros": [
+   "Coralarium, arte subacquea e rigenerazione dei coralli",
+   "House reef lunghissimo in un'enorme laguna privata",
+   "Ville dalle tende nella giungla alle residenze con più camere"
+  ],
+  "cons": [
+   "Idrovolante di circa 55 minuti",
+   "Non fa più parte di Fairmont/Accor: niente vantaggi del programma fedeltà Accor"
+  ],
+  "rest": [
+   "Di ispirazione mediterranea",
+   "Giapponese",
+   "Cucina globale tutto il giorno",
+   "Piatti asiatici informali",
+   "Cocktail in spiaggia"
+  ]
+ },
+ "cheval-blanc-randheli": {
+  "why": "Una cura dei dettagli da LVMH: ville firmate da architetti, una lounge privata per l'idrovolante e parte della migliore cucina dell'Oceano Indiano.",
+  "best": "Amanti del design, gourmet, viaggi per festeggiare",
+  "notfor": "Appassionati di snorkeling che vogliono un grande house reef",
+  "gym": "Padiglione fitness con personal trainer e una spa Guerlain su un'isola tutta sua.",
+  "dining": "Un'offerta guidata dall'alta cucina, con concept francesi e asiatici.",
+  "hl": "Isola-spa Guerlain",
+  "kids": "Kids club Le Carrousel e club per ragazzi Le Paddock",
+  "reef": null,
+  "spa": "Cheval Blanc Spa con rituali Guerlain, hair spa Leonor Greyl, hammam, sauna e centro fitness.",
+  "pros": [
+   "Ville molto grandi per la categoria",
+   "Club dedicati a bambini e ragazzi"
+  ],
+  "cons": [
+   "Tra i resort più cari delle Maldive",
+   "Alcuni ristoranti aprono solo in certi giorni",
+   "Trasferimento obbligatorio in idrovolante"
+  ],
+  "rest": [
+   "Menu degustazione francese con tocchi maldiviani",
+   "Brasserie contemporanea aperta tutto il giorno",
+   "Italiana sull'acqua",
+   "Giapponese e dell'Asia orientale",
+   "Cene private con piatti da condividere",
+   "Cocktail bar e lounge",
+   "Collezione di vini, sala sigari"
+  ]
+ },
+ "joali-being": {
+  "why": "Il primo resort delle Maldive costruito interamente attorno al benessere: programmi per sonno, movimento, mente e pelle, con un grande villaggio del benessere.",
+  "best": "Ritiri benessere, viaggiatori fitness, chi deve riprendersi dal burnout",
+  "notfor": "Chi cerca la festa",
+  "gym": "L'offerta fitness più forte delle Maldive: studi di movimento, programmi personalizzati e un circuito di idroterapia.",
+  "dining": "Menu pensati a partire dalla nutrizione, che non sembrano mai una dieta.",
+  "hl": "N. 1 per benessere e fitness",
+  "kids": "Kids club B'Kidult e area giochi",
+  "reef": "In ogni villa c'è l'attrezzatura da snorkeling e dall'isola partono escursioni sul reef guidate da biologi marini; c'è anche un vivaio di coralli.",
+  "spa": "Spa Areka con idroterapia (Kaashi), terapia del suono (Seda), erboristeria (Aktar) e lo spazio movimento e fitness Core.",
+  "pros": [
+   "Programmi di benessere su un'isola-spa dedicata",
+   "Ogni villa ha piscina privata e maggiordomo",
+   "Cucina salutare con cucine vegana e pescetariana"
+  ],
+  "cons": [
+   "L'alcol non viene promosso; non è un'isola per far festa",
+   "Poca varietà di ristoranti classici"
+  ],
+  "rest": [
+   "Menu signature dalla terra alla tavola",
+   "Vegetariana e vegana",
+   "Pescetariana dal mare alla tavola",
+   "Bar di succhi sulla terrazza in spiaggia",
+   "Sala da tè con sommelier"
+  ]
+ },
+ "one-and-only-reethi-rah": {
+  "why": "Una delle isole-resort più grandi, con una lunga serie di spiagge: spazio e privacy senza idrovolante.",
+  "best": "Famiglie, amanti della spiaggia, chi cerca privacy",
+  "notfor": "Romantici delle isole piccole",
+  "gym": "Grande centro fitness, tennis e spa completa.",
+  "dining": "Diversi ristoranti, tra cui uno giapponese e uno mediterraneo.",
+  "hl": "Tantissime spiagge",
+  "kids": "Club KidsOnly, dai 4 agli 11 anni; OneTribe per i ragazzi",
+  "reef": null,
+  "spa": "One&Only Spa immersa nei suoi giardini, oltre a un centro fitness con personal trainer.",
+  "pros": [
+   "Isola enorme con tantissime spiagge",
+   "Ampia scelta di ristoranti",
+   "Club per bambini e ragazzi"
+  ],
+  "cons": [
+   "Prezzi altissimi per ville e ristoranti"
+  ],
+  "rest": [
+   "Giapponese, sull'acqua",
+   "Dall'orto alla tavola",
+   "Mediorientale, sulla spiaggia",
+   "Colazioni e cene a tema",
+   "Italiana",
+   "Insalate, pesce e grigliate",
+   "Cocktail e musica dal vivo"
+  ]
+ },
+ "anantara-kihavah": {
+  "why": "Cantina e ristorante subacquei, un osservatorio sull'acqua e immense ville con piscina in una riserva della biosfera.",
+  "best": "Coppie, buongustai, osservatori delle stelle",
+  "notfor": "Viaggiatori con un budget ridotto",
+  "gym": "Palestra e spa Anantara completa.",
+  "dining": "Il ristorante subacqueo SEA e la cena nell'osservatorio sull'acqua.",
+  "hl": "Cantina subacquea",
+  "kids": "Kids club Thiththi Boli, dai 4 ai 12 anni",
+  "reef": "House reef con una vita marina visibile dal ristorante subacqueo SEA; l'attrezzatura da snorkeling è gratuita.",
+  "spa": "Anantara Spa, con snorkeling e ritiri benessere.",
+  "pros": [
+   "Ristorante e cantina subacquei SEA",
+   "Ogni villa ha la piscina privata",
+   "Vicino alle uscite verso Hanifaru Bay nella stagione delle mante"
+  ],
+  "cons": [
+   "Trasferimento in idrovolante, solo con la luce del giorno",
+   "Prezzi elevati"
+  ],
+  "rest": [
+   "Alta cucina subacquea, cantina",
+   "Grill nippo-peruviano",
+   "Asiatica",
+   "Mediterraneo-italiana fronte spiaggia",
+   "Colazione internazionale, cene a tema",
+   "Bar sull'acqua e osservatorio"
+  ]
+ },
+ "kandolhu-maldives": {
+  "why": "Una minuscola isola boutique con uno dei migliori house reef delle Maldive e la formula «dine-around» tra i ristoranti.",
+  "best": "Appassionati di snorkeling, coppie, amanti delle isole piccole",
+  "notfor": "Chi vuole grandi strutture",
+  "gym": "Piccola sala fitness: non è un'isola per fanatici della palestra.",
+  "dining": "Diversi ristoranti su un'isola piccolissima, una varietà rara per le sue dimensioni.",
+  "hl": "House reef d'eccellenza",
+  "kids": null,
+  "reef": "Un house reef coloratissimo circonda l'isola ed è facile da raggiungere dalla riva; attrezzatura da snorkeling gratuita per tutti gli ospiti.",
+  "spa": "Kandolhu Spa con quattro sale trattamenti, sauna, bagno turco e jacuzzi, oltre a una sala fitness separata.",
+  "pros": [
+   "Isola minuscola con sole 30 ville",
+   "House reef eccellente e facile da raggiungere",
+   "Quattro ristoranti, una rarità per un'isola così piccola"
+  ],
+  "cons": [
+   "Isola piccola con strutture limitate"
+  ],
+  "rest": [
+   "Internazionale e locale tutto il giorno",
+   "Italiana e mediterranea",
+   "Grill di carne e pesce fronte spiaggia",
+   "Giapponese, sushi e teppan",
+   "Beach bar con pavimento di sabbia"
+  ]
+ },
+ "six-senses-kanuhura": {
+  "why": "Un'isola dalla lunga spiaggia a Lhaviyani, con due isole private in più per cene da naufraghi, rinnovata da Six Senses nel 2023 con un solido programma di sostenibilità (imbottigliamento dell'acqua in loco, orto biologico, Earth Lab) e un team di biologia marina.",
+  "best": "Famiglie e coppie attente al benessere che vogliono una grande spiaggia e una spa seria",
+  "notfor": "Chi vuole un breve trasferimento in motoscafo da Malé o un soggiorno economico",
+  "gym": "La Six Senses Spa ha otto sale trattamenti, Alchemy Bar e Biohacking Recovery Lounge, oltre a palestra, studio yoga al coperto, padiglione yoga sulla spiaggia e campi da tennis e squash.",
+  "dining": "Ristoranti come The Market, Bottega (italiano), The Point (di influenza spagnola), Drift (grill da naufraghi su Jehunuhura), i bar in piscina Sip & Sand e Sunset Point e la gelateria Scoops.",
+  "hl": "Spiaggia lunga, isole da naufraghi",
+  "kids": "Kids club Grow With Six Senses, dai 3 agli 11 anni (gratuito); Island Hideout per i ragazzi",
+  "reef": "Un reef di laguna con tartarughe stanziali, squali di barriera e coralli; il team di biologia marina organizza incontri ed esperienze in acqua.",
+  "spa": "Six Senses Spa con otto sale trattamenti, aree separate per calore e acqua, nail bar, Alchemy Bar e Biohacking Recovery Lounge, oltre a palestra, studio yoga, padiglione yoga sulla spiaggia e campi da tennis e squash.",
+  "pros": [
+   "Una delle spiagge naturali più lunghe delle Maldive e due isole private",
+   "Ottimi club per bambini e ragazzi",
+   "Spa e strutture fitness molto complete"
+  ],
+  "cons": [
+   "Accesso da Malé solo in idrovolante: costi in più e orari di arrivo limitati",
+   "Resort grande, meno intimo delle isole più piccole"
+  ],
+  "rest": [
+   "Buffet con menu a rotazione asiatici, indiani e di influenza giapponese",
+   "Italiana, pizza nel forno a legna e pasta",
+   "Tapas e vino di influenza spagnola",
+   "Bar in piscina: grill a carbone di giorno, giapponese la sera",
+   "Bar in piscina con vista sul tramonto",
+   "Grill da naufraghi con pesce di barriera locale",
+   "Gelati, prodotti da forno e succhi"
+  ]
+ },
+ "ritz-carlton-maldives-fari-islands": {
+  "why": "Ville circolari firmate Kerry Hill Architects, una marina vivace e l'affidabilità di un grande marchio senza idrovolante.",
+  "best": "Famiglie, coppie che vogliono un trasferimento breve",
+  "notfor": "Puristi dell'isola remota",
+  "gym": "Centro fitness e spa sull'acqua.",
+  "dining": "Diversi ristoranti e il Fari Marina Village.",
+  "hl": "Design di Kerry Hill",
+  "kids": "Ritz Kids, dai 4 ai 12 anni",
+  "reef": "L'isola è circondata da una barriera corallina e lo snorkeling è tra i servizi offerti dal resort.",
+  "spa": "The Ritz-Carlton Spa con nove sale trattamenti, oltre a un centro fitness.",
+  "pros": [
+   "Sette ristoranti e bar, più il Fari Marina Village",
+   "Piscina in ogni villa"
+  ],
+  "cons": [
+   "Isola artificiale, con poco reef raggiungibile dalla spiaggia",
+   "Prezzi elevati per ristoranti ed extra"
+  ],
+  "rest": [
+   "Italiana del Sud",
+   "Cantonese moderna",
+   "Chef's table giapponese",
+   "Bar in piscina, serate con DJ",
+   "Mediterranea sulla spiaggia",
+   "Levantina e dell'India del Nord",
+   "Street food asiatico"
+  ]
+ },
+ "conrad-maldives-rangali": {
+  "why": "La casa di Ithaa, il celebre ristorante sottomarino, e di The Muraka, la residenza subacquea: due isole e tantissima scelta.",
+  "best": "Buongustai, famiglie, chi va alle Maldive per la prima volta",
+  "notfor": "Chi cerca l'intimità di un'isola piccola",
+  "gym": "Palestra, tennis e spa sull'acqua.",
+  "dining": "Il ristorante sottomarino Ithaa e una vasta offerta distribuita su due isole.",
+  "hl": "Ristorante sottomarino Ithaa",
+  "kids": "Club per bambini e ragazzi sull'isola per famiglie Rangali-Finolhu",
+  "reef": null,
+  "spa": "The Spa Retreat, oltre a centro fitness e yoga.",
+  "pros": [
+   "Il celebre ristorante sottomarino Ithaa",
+   "Due isole: una per famiglie e una pensata per gli adulti",
+   "Ampia scelta di ristoranti e bar"
+  ],
+  "cons": [
+   "Serve l'idrovolante; in motoscafo ci vogliono ore",
+   "Resort grande, meno intimo delle isole boutique",
+   "Prezzi elevati"
+  ],
+  "rest": [
+   "Cena sotto il mare",
+   "Cinese",
+   "Giapponese",
+   "Mediterranea",
+   "Biologica, sulla laguna",
+   "Cucine a vista internazionali",
+   "Formaggi e vini"
+  ]
+ },
+ "st-regis-vommuli": {
+  "why": "Un'architettura spettacolare, il servizio di maggiordomo e una biblioteca a forma di balena, su un'isola grande adatta alle famiglie.",
+  "best": "Famiglie, amanti del design",
+  "notfor": "Chi vuole trasferimenti brevi",
+  "gym": "Centro fitness e Iridium Spa sull'acqua.",
+  "dining": "Diversi ristoranti, tra cui uno sull'acqua a forma di balena.",
+  "hl": "Servizio di maggiordomo",
+  "kids": "Kids club",
+  "reef": "House reef per lo snorkeling, con escursioni di snorkeling gratuite e oltre 40 siti di immersione nell'atollo.",
+  "spa": "Iridium Spa sull'acqua e centro fitness gratuito con Jumping Fitness.",
+  "pros": [
+   "Sette ristoranti e bar diversi tra loro",
+   "Iridium Spa sull'acqua",
+   "House reef ed escursioni di snorkeling gratuite"
+  ],
+  "cons": [
+   "Il trasferimento obbligatorio in idrovolante condiviso è costoso",
+   "Chi arriva tardi deve pernottare a Malé",
+   "Prezzi elevati"
+  ],
+  "rest": [
+   "Mediterranea con influenze mediorientali",
+   "Estremo Oriente, sushi e wok",
+   "Kaiseki giapponese moderno",
+   "Spezie dell'Oceano Indiano",
+   "Pizza, per famiglie sulla spiaggia",
+   "Menu degustazione in cantina",
+   "Tapas latine e cocktail"
+  ]
+ },
+ "vakkaru-maldives": {
+  "why": "Un resort equilibrato e dall'accoglienza calorosa vicino a Hanifaru Bay, con un buon house reef e prezzi corretti.",
+  "best": "Famiglie, coppie, stagione delle mante",
+  "notfor": "Chi cerca l'ultralusso",
+  "gym": "Palestra e spa.",
+  "dining": "Diversi ristoranti, tra cui una cantina.",
+  "hl": "Equilibrato su tutti i fronti",
+  "kids": "Parrotfish Club, dai 3 ai 12 anni",
+  "reef": "Vakkaru ha un proprio house reef nell'atollo di Baa, Riserva della Biosfera UNESCO.",
+  "spa": "Merana Spa con 12 sale trattamenti e trattamenti ayurvedici Siddhalepa, oltre a una palestra sull'acqua aperta 24/7.",
+  "pros": [
+   "Ampia scelta di ville e residenze con più camere",
+   "Si trova nell'atollo di Baa, tutelato dall'UNESCO"
+  ],
+  "cons": [
+   "Trasferimento in idrovolante oppure volo più motoscafo",
+   "Resort grande, meno intimo delle isole boutique"
+  ],
+  "rest": [
+   "Italiana e internazionale a bordo piscina",
+   "Teppanyaki interattivo",
+   "Dalla fattoria alla tavola",
+   "Cantina, cene con vino",
+   "Lounge bar a bordo piscina"
+  ]
+ },
+ "four-seasons-kuda-huraa": {
+  "why": "La qualità Four Seasons con un breve trasferimento in motoscafo e l'accesso a celebri spot di surf.",
+  "best": "Surfisti, famiglie, soggiorni brevi",
+  "notfor": "Chi vuole fare snorkeling sul reef di casa",
+  "gym": "Palestra, scuola di surf e sport acquatici.",
+  "dining": "Ottima cucina italiana e maldiviana.",
+  "hl": "Surf + trasferimento breve",
+  "kids": "Kids For All Seasons club",
+  "reef": "Le escursioni di snorkeling (compresi i safari con tartarughe e squali) esplorano le formazioni coralline che circondano l'isola.",
+  "spa": "ŪRJĀ Naturopathy Island, spa su un isolotto tutto suo, più un Fitness Centre con vista sull'oceano.",
+  "pros": [
+   "Breve tragitto in motoscafo dall'aeroporto di Malé",
+   "Spa su un'isola privata tutta sua",
+   "A misura di famiglia, con un programma dedicato ai bambini"
+  ],
+  "cons": [
+   "Niente snorkeling d'eccellenza sul reef direttamente dalla riva",
+   "Scelta gastronomica più ridotta rispetto ai mega-resort"
+  ],
+  "rest": [
+   "Indiana raffinata",
+   "Italiana sulla spiaggia",
+   "Pan-asiatica moderna",
+   "Carne e pesce",
+   "Insalate e panini",
+   "Cocktail"
+  ]
+ },
+ "patina-maldives": {
+  "why": "Design modernista, uno skyspace di James Turrell e un pubblico più giovane e creativo alle Fari Islands.",
+  "best": "Coppie amanti del design, viaggiatori creativi",
+  "notfor": "Tradizionalisti del lusso classico",
+  "gym": "Palestra contemporanea e studio di movimento.",
+  "dining": "Proposte a base vegetale e concept internazionali in tutte le Fari Islands.",
+  "hl": "Skyspace di James Turrell",
+  "kids": "Footprints, centro attività per bambini",
+  "reef": null,
+  "spa": "Flow spa con suite watsu, bagno turco e bagni a contrasto, più reformer Pilates, TRX e corsi di fitness.",
+  "pros": [
+   "Tante opzioni gastronomiche, più il Fari Marina Village",
+   "Ogni villa ha una piscina privata",
+   "Centro bambini Footprints per le famiglie"
+  ],
+  "cons": [
+   "Condivide le Fari Islands con altri resort",
+   "Prezzi elevati"
+  ],
+  "rest": [
+   "Asiatica",
+   "",
+   "",
+   "",
+   "Panetteria",
+   "Bar",
+   "Beach club"
+  ]
+ },
+ "the-nautilus": {
+  "why": "Un rifugio su isola privata «senza copione» nella Riserva della Biosfera UNESCO di Baa: niente orari fissi di check-in, niente orari dei ristoranti e nessun dress code — solo 26 residenze, ciascuna con piscina e maggiordomo.",
+  "best": "Viaggi per celebrare, coppie e famiglie che vogliono libertà totale",
+  "notfor": "Chi cerca il miglior rapporto qualità-prezzo; chi ama i resort grandi e animati",
+  "gym": "Solasta Spa con padiglione yoga sull'acqua.",
+  "dining": "Zeytoun (alta cucina mediterranea), Ocaso (griglia giapponese, messicana e peruviana), Thyme (tutto il giorno), il pool lounge Naiboli e Ananda (ayurvedica).",
+  "hl": "Niente orari, niente dress code",
+  "kids": "Young Wonderers, spazio per bambini",
+  "reef": null,
+  "spa": "Solasta Spa con programmi benessere su misura e un padiglione yoga sull'acqua.",
+  "pros": [
+   "Solo 26 residenze, ciascuna con piscina privata",
+   "Un maggiordomo dedicato per ogni residenza",
+   "Possibilità di idrovolante privato da Malé"
+  ],
+  "cons": [
+   "Prezzi molto elevati",
+   "Isola piccola, servizi limitati per soggiorni lunghi",
+   "Serve l'idrovolante; arrivo entro metà pomeriggio"
+  ],
+  "rest": [
+   "Alta cucina euro-mediterranea",
+   "Griglia giapponese e latina",
+   "Internazionale tutto il giorno, fronte spiaggia",
+   "Lounge a bordo piscina",
+   "Cocktail al tramonto"
+  ]
+ },
+ "emerald-maldives": {
+  "why": "Un all-inclusive curato su un'isola di 20 ettari con circa 1,5 km di spiaggia, un buon reef di casa e un enorme kids' club di 1.500 m² con area giochi d'acqua.",
+  "best": "Famiglie e coppie che vogliono l'all-inclusive con tanto spazio",
+  "notfor": "Chi cerca un'isola minuscola e intima",
+  "gym": "Centro sportivo più la Emerald Spa con nove sale trattamenti, sauna e bagno turco.",
+  "dining": "Aqua, Amazònico, un ristorante asiatico e la griglia del Beach Club, più due bar.",
+  "hl": "All-inclusive con kids' club di 1.500 m²",
+  "kids": "Emerald Dolphin Kids Club, 3-12 anni",
+  "reef": "L'isola ha un reef di casa facilmente accessibile e un diving center PADI 5 stelle.",
+  "spa": "La Emerald Spa, più ampie strutture sportive.",
+  "pros": [
+   "Ville sulla spiaggia e sull'acqua in egual misura",
+   "Reef di casa accessibile e diving center PADI"
+  ],
+  "cons": [
+   "Lungo trasferimento fino all'atollo di Raa",
+   "Resort grande, atmosfera meno intima"
+  ],
+  "rest": [
+   "Buffet internazionale, show cooking",
+   "Griglia e mediterranea",
+   "Sapori asiatici",
+   "Centro e Sud America"
+  ]
+ },
+ "intercontinental-maamunagau": {
+  "why": "Ogni villa ha piscina privata e i vantaggi Club InterContinental; il kids' club Planet Trekkers convive con l'area Retreat riservata agli adulti, e le esperienze con le mante si svolgono insieme al Manta Trust.",
+  "best": "Famiglie e coppie che vogliono ville con piscina e la sicurezza di un grande marchio",
+  "notfor": "Viaggi low cost — l'idrovolante incide parecchio",
+  "gym": "AVI spa sull'acqua (yoga e Medicina Tradizionale Cinese) più un centro fitness.",
+  "dining": "The Lighthouse (franco-mediterranea), Fish Market (dal mare alla tavola), The Collective (gastronomia e pizza) e Café Umi.",
+  "hl": "Ville con piscina + kids' club + Retreat per adulti",
+  "kids": "Planet Trekkers Kids' Club (4–12 anni) con piscina propria; c'è anche un programma per teenager",
+  "reef": "Reef di casa e laguna per lo snorkeling, in un atollo Riserva della Biosfera UNESCO accanto a un santuario delle mante; Manta Ray Experience con il Manta Trust (circa gennaio–aprile).",
+  "spa": "AVI Spa sull'acqua (yoga e Medicina Tradizionale Cinese) e un centro fitness.",
+  "pros": [
+   "Ogni villa ha piscina privata e i vantaggi Club InterContinental",
+   "Kids' club più un'area Retreat solo per adulti",
+   "Incontri con le mante insieme al Manta Trust"
+  ],
+  "cons": [
+   "L'idrovolante comporta un costo extra elevato",
+   "L'esperienza con le mante è stagionale"
+  ],
+  "rest": [
+   "Alta cucina franco-mediterranea",
+   "Dal mare alla tavola, sud-est asiatico",
+   "Gastronomia e pizza al forno a legna",
+   "Internazionale tutto il giorno",
+   "Drink al tramonto, musica la sera"
+  ]
+ },
+ "lily-beach": {
+  "why": "Uno degli all-inclusive più conosciuti, con un ottimo reef di casa e, poco lontano, le acque degli squali balena di South Ari.",
+  "best": "Amanti dell'all-inclusive, famiglie, appassionati di snorkeling",
+  "notfor": "Chi cerca il lusso estremo",
+  "gym": "Palestra e spa.",
+  "dining": "All-inclusive premium con una buona carta dei vini.",
+  "hl": "Il miglior all-inclusive per qualità-prezzo",
+  "kids": "Turtles Kids Club, 3–12 anni",
+  "reef": "Il reef di casa si trova a 10–50 metri dalla riva, con avvistamenti frequenti di squali di barriera, razze e tartarughe.",
+  "spa": "Tamara Spa, una spa sull'acqua, più una palestra completamente attrezzata.",
+  "pros": [
+   "Eccellente reef di casa vicino alla spiaggia",
+   "Diversi ristoranti à la carte e bar"
+  ],
+  "cons": [
+   "Trasferimento in idrovolante da Malé",
+   "Atmosfera più affollata, da resort grande"
+  ],
+  "rest": [
+   "Buffet internazionale, serate a tema",
+   "Thai-indiana sull'acqua",
+   "Alta cucina",
+   "Giapponese con show cooking",
+   "Bar in piscina, spuntini leggeri",
+   "Lounge bar nella lobby",
+   "Tranquillo bar sulla piscina a sfioro"
+  ]
+ },
+ "milaidhoo-maldives": {
+  "why": "Una piccola isola pensata soprattutto per le coppie, nella Riserva della Biosfera UNESCO dell'atollo di Baa, con un reef di casa tutto suo — dove si trovano le Milaidhoo Caves — e una solida reputazione gastronomica.",
+  "best": "Sposi in luna di miele, appassionati di snorkeling, coppie buongustaie",
+  "notfor": "Famiglie con bambini piccoli (solo bambini dagli 8 anni)",
+  "gym": "Palestra aperta 24 ore su 24 e una spa sull'acqua.",
+  "dining": "Il ristorante signature Ba'theli più altri locali.",
+  "hl": "Reef di casa con le Milaidhoo Caves",
+  "kids": "Nessun kids' club; bambini dagli 8 anni benvenuti, programma Junior Islanders",
+  "reef": "Milaidhoo ha il suo reef di casa, comprese le Milaidhoo Caves, con maschera e pinne gratuite e snorkeling notturno guidato.",
+  "spa": "Serenity Spa con quattro sale trattamenti sull'acqua, più una palestra aperta 24 ore su 24.",
+  "pros": [
+   "Isola intima con sole 50 ville",
+   "Reef di casa con attrezzatura da snorkeling gratuita",
+   "Ristorante signature maldiviano Ba'theli"
+  ],
+  "cons": [
+   "Trasferimento solo in idrovolante, solo nelle ore diurne",
+   "Numero limitato di ristoranti"
+  ],
+  "rest": [
+   "Alta cucina maldiviana",
+   "Griglia",
+   "Ristorante principale",
+   "Bar in piscina, musica dal vivo"
+  ]
+ },
+ "raffles-meradhoo": {
+  "why": "Il servizio di maggiordomo Raffles su due isole nell'estremo sud: appena 38 ville e residenze, tutte con piscina privata, circondate da reef di casa.",
+  "best": "Coppie in cerca di isolamento, habitué diretti al sud",
+  "notfor": "Soggiorni brevi — il viaggio richiede un volo interno più una barca",
+  "gym": "Centro fitness e una spa sull'acqua.",
+  "dining": "Tre ristoranti e due bar.",
+  "hl": "Maggiordomi Raffles, lontano dalla folla",
+  "kids": "Raffles Kids Club",
+  "reef": "Due reef di casa ricchi di vita marina per snorkeling e immersioni.",
+  "spa": "Raffles Spa con sale trattamenti per coppie sull'acqua, più centro fitness e yoga su terrazza all'aperto.",
+  "pros": [
+   "Solo 38 ville su due isole",
+   "Due reef di casa per lo snorkeling",
+   "Ogni villa ha una piscina privata"
+  ],
+  "cons": [
+   "Lungo trasferimento fino al remoto atollo di Gaafu Alifu",
+   "Numero limitato di ristoranti",
+   "Non presente su Booking.com"
+  ],
+  "rest": [
+   "Cucina internazionale tutto il giorno",
+   "Fusion nikkei sull'acqua",
+   "Piatti affumicati sul fuoco vivo",
+   "Cocktail nippo-sudamericani",
+   "Caviale, frutti di mare e drink"
+  ]
+ },
+ "kuda-villingili": {
+  "why": "Lusso a pochi minuti di motoscafo, con lo spot di surf Chickens sotto casa, sette concept gastronomici, un kids' club gratuito e una piscina che il resort definisce la più lunga delle Maldive.",
+  "best": "Surfisti, famiglie, buongustai con arrivo in tarda serata",
+  "notfor": "Appassionati di snorkeling — il reef di casa si raggiunge in barca, non dalle ville",
+  "gym": "The Gym (Technogym), padiglione yoga e tennis, più una spa su un'isola privata tutta sua.",
+  "dining": "The Restaurant (Fire, Earth, Ocean), Mar-Umi (nikkei), Med, Spice ed East, più il Raalhu Bar.",
+  "hl": "Spot di surf + 30 min di motoscafo",
+  "kids": "Kuda Fiyo Kids Club (principalmente 4–12 anni), gratuito, 09:00–18:00",
+  "reef": "Il reef di casa si trova oltre la laguna ed è difficile da raggiungere dalle ville; gli ospiti lo esplorano con uscite in barca più volte a settimana (squali di barriera, pastinache, a volte tartarughe).",
+  "spa": "Spa con otto ville trattamenti vista mare su un'isola tutta sua; The Gym (Technogym), padiglione yoga e campo da tennis.",
+  "pros": [
+   "Breve trasferimento in motoscafo, di giorno o di notte",
+   "Spot di surf Chickens proprio davanti all'isola",
+   "Sette concept gastronomici"
+  ],
+  "cons": [
+   "Reef di casa raggiungibile in barca, non dalle ville"
+  ],
+  "rest": [
+   "Concept Fire, Earth & Ocean",
+   "Nikkei peruviano-giapponese",
+   "Italo-mediterranea, pizza",
+   "Indo-araba, tandoor",
+   "Thailandese e coreana",
+   "Terrazza al tramonto",
+   "Sigari, whisky, cognac"
+  ]
+ },
+ "kudadoo-private-island": {
+  "why": "Una minuscola isola interamente sull'acqua, pensata per le coppie, con un vero all-inclusive «qualsiasi cosa, in qualsiasi momento».",
+  "best": "Coppie che vogliono tutto incluso",
+  "notfor": "Famiglie — non ci sono servizi per bambini né ville sulla spiaggia",
+  "gym": "Sala fitness e spa; sport acquatici sull'isola gemella.",
+  "dining": "Cucina senza menu — ordinate ciò che volete, quando volete.",
+  "hl": "All-inclusive «tutto, sempre»",
+  "kids": null,
+  "reef": "Gli ospiti possono fare snorkeling direttamente dalle terrazze delle residenze sul reef circostante.",
+  "spa": "Trattamenti spa illimitati e sessioni con personal trainer inclusi, con una camera di sale dell'Himalaya.",
+  "pros": [
+   "Solo 15 residenze sull'acqua, ciascuna con piscina",
+   "Tutto incluso, anche i trattamenti spa",
+   "Maggiordomo personale per ogni residenza"
+  ],
+  "cons": [
+   "Prezzi altissimi",
+   "Ristorazione limitata sull'isola; per variare bisogna andare in barca a Hurawalhi"
+  ],
+  "rest": [
+   "Ristorante principale, cantina dei vini",
+   "Cena sottomarina, con supplemento"
+  ]
+ },
+ "como-maalifushi": {
+  "why": "Il remoto atollo di Thaa, con spot di surf poco affollati e il DNA benessere di COMO.",
+  "best": "Surfisti, chi cerca la fuga",
+  "notfor": "Soggiorni brevi",
+  "gym": "Palestra, yoga e surf.",
+  "dining": "Menu giapponesi e salutari firmati COMO.",
+  "hl": "Surf senza folla",
+  "kids": "Kids' club Play, con una sala separata per teenager",
+  "reef": "Escursioni di snorkeling di gruppo esplorano il reef locale, e l'attrezzatura da snorkeling è inclusa nella tariffa.",
+  "spa": "COMO Shambhala Retreat spa con yoga, Pilates e terapie olistiche asiatiche.",
+  "pros": [
+   "Posizione remota nell'atollo di Thaa con spot di surf",
+   "Ricca offerta benessere COMO Shambhala",
+   "Kids' club più una sala per teenager"
+  ],
+  "cons": [
+   "Lungo trasferimento in idrovolante di circa un'ora",
+   "Ristorazione limitata: solo due ristoranti e un bar"
+  ],
+  "rest": [
+   "Asiatico-mediterranea tutto il giorno",
+   "Giapponese sull'acqua",
+   "Bar a bordo piscina, pizze"
+  ]
+ },
+ "constance-halaveli": {
+  "why": "Tutte le sue 86 ville hanno una plunge pool privata — cosa rara in questa fascia di prezzo — e il volo in idrovolante da Malé dura solo 25 minuti circa.",
+  "best": "Coppie che vogliono una villa con piscina, famiglie che vogliono un vero kids' club",
+  "notfor": "Chi atterra dopo il tramonto (l'idrovolante vola solo di giorno)",
+  "gym": "Spa in loco; l'all-inclusive è disponibile come opzione, non come formula standard.",
+  "dining": "Quattro ristoranti — Jahaz (buffet), Jing (fusion asiatica sul pontile), Meeru (griglia sulla spiaggia) e Kaika (sushi) — più due bar.",
+  "hl": "Una plunge pool in ogni villa",
+  "kids": "Kids' club in loco",
+  "reef": null,
+  "spa": "Spa Constance con wet deck all'aperto e Ocean Salon, più palestra completamente attrezzata e tennis.",
+  "pros": [
+   "Tutte le ville hanno piscina privata",
+   "Kids' club adatto alle famiglie"
+  ],
+  "cons": [
+   "Il trasferimento in idrovolante fa salire i costi",
+   "Scelta gastronomica più ristretta rispetto ai resort più grandi"
+  ],
+  "rest": [
+   "Internazionale, buffet a tema",
+   "Est-Ovest, con focus sui vini",
+   "Giapponese",
+   "Carne e pesce alla griglia",
+   "Bar",
+   "Bar"
+  ]
+ },
+ "le-meridien-maldives": {
+  "why": "L'unico resort sui nove ettari di Thilamaafushi, con design mid-century modern, una spa sull'acqua con pavimenti in vetro e un reef di casa popolato da tartarughe verdi ed embricate.",
+  "best": "Famiglie e coppie che vogliono un resort Marriott moderno e di design, con tante opzioni gastronomiche",
+  "notfor": "Famiglie con bambini sotto i 12 anni decise a soggiornare in villa sull'acqua, o chi vuole un breve trasferimento in motoscafo",
+  "gym": "Explore Spa by Le Méridien ha sale trattamenti sull'acqua con pavimenti a pannelli di vetro, e il centro fitness gratuito del Waves Lifestyle Hub offre attrezzi cardio, corsi settimanali e personal training.",
+  "dining": "Tra i ristoranti: Turquoise (internazionale tutto il giorno), Tabemasu (giapponese), Riviera (tapas mediterranee), Velaa Bar + Grill, Waves Café e il bar La Vie, riservato agli adulti.",
+  "hl": "Reef di casa con tartarughe, design ricercato",
+  "kids": "Le Méridien Family Kids Hub / Kids Club, 4–12 anni (i bambini sotto i 4 anni devono essere accompagnati)",
+  "reef": "Il reef di casa ospita tartarughe verdi ed embricate e numerose specie di pesci, ed è un apprezzato spot di snorkeling.",
+  "spa": "Explore Spa by Le Méridien unisce trattamenti ayurvedici e moderni in sale sull'acqua con pavimenti a pannelli di vetro; il centro fitness del Waves Lifestyle Hub è gratuito.",
+  "pros": [
+   "Reef di casa ricco di tartarughe",
+   "Spa sull'acqua con pavimenti in vetro",
+   "Ristorazione varia, incluso La Vie solo per adulti"
+  ],
+  "cons": [
+   "I bambini sotto i 12 anni non possono soggiornare nelle ville sull'acqua (secondo le schede dei tour operator)",
+   "L'idrovolante opera solo di giorno e limita gli orari dei voli"
+  ],
+  "rest": [
+   "Internazionale tutto il giorno",
+   "Giapponese con tecnica francese",
+   "Tapas mediterranee sulla spiaggia",
+   "Bar di giorno, griglia di pesce e carne la sera",
+   "Caffetteria leggera e salutare",
+   "Bar con piscina solo per adulti"
+  ]
+ },
+ "baros-maldives": {
+  "why": "Un classico delle Maldive: piccola, romantica, con un reef di casa eccellente e a soli 25 minuti dall'aeroporto.",
+  "best": "Coppie, appassionati di snorkeling, soggiorni brevi",
+  "notfor": "Famiglie con bambini sotto gli 8 anni",
+  "gym": "Palestra compatta e spa.",
+  "dining": "Il ristorante Lighthouse è un favorito di lunga data.",
+  "hl": "Reef di casa top vicino a Malé",
+  "kids": "Nessun kids' club; solo bambini dagli 8 anni",
+  "reef": "Reef corallino di casa appena al largo dell'isola, da esplorare in libertà, con un diving center PADI.",
+  "spa": "Serenity Spa più palestra e percorso jogging.",
+  "pros": [
+   "Reef di casa proprio davanti alla spiaggia",
+   "Vicino all'aeroporto di Malé",
+   "Atmosfera tranquilla, pensata per le coppie"
+  ],
+  "cons": [
+   "Isola piccola con spazi limitati",
+   "Prezzi elevati"
+  ],
+  "rest": [
+   "Internazionale e maldiviana, tutto il giorno",
+   "Alta cucina asiatico-mediterranea",
+   "Drink al tramonto, musica dal vivo",
+   "Griglia all'aperto, tocco indiano",
+   "Bar informale e snack"
+  ]
+ },
+ "sun-siyam-iru-fushi": {
+  "why": "Un'isola grande e lussureggiante con molte ville con piscina e tanta scelta gastronomica — ottimo rapporto qualità-prezzo nella fascia medio-alta.",
+  "best": "Famiglie, amanti delle ville con piscina",
+  "notfor": "Chi vuole fare snorkeling sul reef di casa",
+  "gym": "Palestra e una grande spa.",
+  "dining": "Numerosi ristoranti sparsi per l'isola.",
+  "hl": "Ville con piscina ovunque",
+  "kids": "Koamas Kidz Club, 3-11 anni",
+  "reef": null,
+  "spa": "The Spa by Thalgo, più un centro fitness aperto 24 ore su 24.",
+  "pros": [
+   "La maggior parte delle ville ha piscina privata"
+  ],
+  "cons": [
+   "Resort grande, può sembrare affollato"
+  ],
+  "rest": [
+   "Buffet dal mondo, show cooking",
+   "Italiana sull'acqua",
+   "Alta cucina francese sull'acqua",
+   "Sud-est asiatico",
+   "Pesce maldiviano alla griglia",
+   "Cucina indiana e cocktail",
+   "Bar in piscina solo per adulti (16+)"
+  ]
+ },
+ "cocoa-island-como": {
+  "why": "Intime ville sull'acqua ispirate ai dhoni, il benessere COMO Shambhala e ottime immersioni.",
+  "best": "Coppie, sub, amanti del benessere",
+  "notfor": "Chi cerca i servizi di un grande resort",
+  "gym": "Yoga, palestra e spa COMO Shambhala.",
+  "dining": "Cucina COMO raffinata e salutare.",
+  "hl": "Ville a forma di dhoni",
+  "kids": null,
+  "reef": "Un reef di casa si raggiunge con una breve nuotata, con accesso diretto al reef da alcune ville sull'acqua.",
+  "spa": "COMO Shambhala Retreat spa con palestra, studio Pilates, piscina idroterapica e padiglione yoga.",
+  "pros": [
+   "Trasferimento in motoscafo, niente idrovolante",
+   "Isola piccola e intima con ville a forma di dhoni",
+   "Buon snorkeling su un reef di casa facilmente raggiungibile"
+  ],
+  "cons": [
+   "Ristorazione molto limitata: un solo ristorante"
+  ],
+  "rest": [
+   "Pesce, cucina del Malabar e thailandese",
+   "Bar a bordo piscina"
+  ]
+ },
+ "ozen-reserve-bolifushi": {
+  "why": "Lusso all-inclusive a circa 35 minuti di barca dall'aeroporto — niente idrovolante, nessuno stress.",
+  "best": "Soggiorni brevi, arrivi in tarda serata, coppie amanti dell'all-inclusive",
+  "notfor": "Puristi dell'isola remota",
+  "gym": "Palestra e spa.",
+  "dining": "All-inclusive con diversi ristoranti compresi.",
+  "hl": "Lusso all-inclusive, senza idrovolante",
+  "kids": "Kuda Koli Kids Club, più una lounge per teenager",
+  "reef": null,
+  "spa": "Elena Elements of Nature Spa con padiglioni trattamenti sull'acqua, più una palestra sull'acqua.",
+  "pros": [
+   "La formula all-inclusive copre pasti e bevande",
+   "Breve trasferimento in barca da Malé",
+   "Kids' club e lounge per teenager"
+  ],
+  "cons": [
+   "Vicino a Malé, quindi meno remoto",
+   "Prezzi dell'all-inclusive elevati"
+  ],
+  "rest": [
+   "Fronte spiaggia tutto il giorno",
+   "Indiana",
+   "Street food pan-asiatico",
+   "Levantina",
+   "Menu degustazione di alta cucina"
+  ]
+ },
+ "lux-south-ari-atoll": {
+  "why": "Un'isola lunga e vivace con due miglia di spiaggia a South Ari — l'atollo noto per gli incontri con gli squali balena tutto l'anno — più otto ristoranti e un vero kids' club.",
+  "best": "Famiglie, appassionati di squali balena, gruppi che cercano varietà",
+  "notfor": "Coppie in cerca di un'isola minuscola e silenziosa",
+  "gym": "Corsi di fitness e yoga, tennis e altri sport, più la spa LUX* Me.",
+  "dining": "Otto ristoranti e cinque bar.",
+  "hl": "Terra di squali balena",
+  "kids": "Kids' club PLAY, 3–11 anni, più un programma per teenager",
+  "reef": "Attrezzatura da snorkeling gratuita ed escursioni di snorkeling sul reef di casa.",
+  "spa": "LUX* Me Spa più il LUX* Me Fitness Center.",
+  "pros": [
+   "Ampia scelta di ristoranti e bar",
+   "Kids' club PLAY e programma per teenager",
+   "Breve volo in idrovolante da Malé"
+  ],
+  "cons": [
+   "Resort grande, può sembrare affollato",
+   "L'alternativa in motoscafo richiede diverse ore"
+  ],
+  "rest": [
+   "Buffet internazionale",
+   "Sud-est asiatico",
+   "Giapponese moderna",
+   "Italiana",
+   "Beach club mediterraneo",
+   "Orientale, tocco dell'Oceano Indiano",
+   "Caffè tostato in casa"
+  ]
+ },
+ "w-maldives": {
+  "why": "Completamente rinnovato e riaperto a marzo 2025: uno dei reef di casa più famosi delle Maldive, con squali di barriera e tartarughe vicino alla riva, più una vivace scena di bar e musica.",
+  "best": "Coppie socievoli, appassionati di snorkeling e sub, amanti del design",
+  "notfor": "Famiglie con bambini piccoli — nessun kids' club e niente ville sull'acqua per i bambini sotto i 12 anni",
+  "gym": "Palestra FIT sull'oceano, più la AWAY Spa sull'acqua con quattro sale trattamenti per coppie.",
+  "dining": "FISH (sull'acqua, dal mare alla tavola), FIRE (griglia e affumicatoio), KITCHEN (tutto il giorno) e il bar sull'acqua SIP.",
+  "hl": "Reef di casa top + isola privata Gaathafushi",
+  "kids": "Nessun kids' club; i bambini sotto i 12 anni non possono soggiornare nelle ville sull'acqua",
+  "reef": "Uno dei reef di casa più famosi delle Maldive, con squali di barriera e tartarughe vicino alla riva; snorkeling e immersioni partono a pochi passi dalla spiaggia, con il diving center PADI DOWN UNDER in loco.",
+  "spa": "AWAY Spa sull'acqua (quattro sale trattamenti per coppie, ciascuna con il proprio bagno turco) e la palestra FIT affacciata sull'oceano.",
+  "pros": [
+   "Eccellente reef di casa raggiungibile dalla spiaggia",
+   "Completamente rinnovato nel 2025",
+   "Isola privata Gaathafushi per giornate da naufraghi"
+  ],
+  "cons": [
+   "Solo idrovolante, trasferimento costoso",
+   "Nessun kids' club; niente ville sull'acqua per i minori di 12 anni"
+  ],
+  "rest": [
+   "Dal mare alla tavola, sull'acqua",
+   "Griglia e affumicatoio sulla spiaggia",
+   "Bistrot a cucina aperta tutto il giorno",
+   "Cocktail bar latino/nikkei sull'acqua",
+   "Bar in piscina swim-up, pizza"
+  ]
+ },
+ "huvafen-fushi": {
+  "why": "Una piccola isola di design con 46 bungalow e padiglioni, famosa soprattutto per la sala trattamenti sottomarina per coppie della Huvafen Spa e per Vinum, una cantina sotterranea che ospita cene degustazione. I 30 minuti di motoscafo dall'aeroporto e un apprezzato reef di casa aggiungono fascino.",
+  "best": "Coppie e sposi in luna di miele che cercano design, spa e alta cucina vicino a Malé",
+  "notfor": "Famiglie che vogliono un kids' club, o chi cerca un resort grande e animato",
+  "gym": "La Huvafen Spa ha una sala trattamenti sottomarina per coppie, sale trattamenti sull'acqua, bagno turco e sauna, più una palestra sull'acqua, un padiglione yoga e la piscina di galleggiamento in acqua salata Lonu Veyo.",
+  "dining": "Tra ristoranti e bar: Celsius, Fogliani's, Salt, Vinum, Raw, Cardamom e UMBar, più il servizio in bungalow 24 ore su 24.",
+  "hl": "Sala trattamenti sottomarina",
+  "kids": null,
+  "reef": "Il resort descrive il suo reef di casa come uno dei migliori delle Maldive per lo snorkeling, e un biologo marino gestisce un programma di adozione dei coralli.",
+  "spa": "La Huvafen Spa ha una sala sottomarina per coppie, due sale per coppie sull'acqua e quattro sale singole, con bagno turco e sauna separati per uomini e donne; ci sono anche una palestra sull'acqua e un padiglione yoga.",
+  "pros": [
+   "Sala trattamenti sottomarina",
+   "Solo 30 minuti di motoscafo",
+   "Ottimo reef di casa e diving center PADI"
+  ],
+  "cons": [
+   "Nessun kids' club",
+   "Isola piccola con scelta limitata di tipologie di villa"
+  ],
+  "rest": [
+   "Colazione e cena, vista mare",
+   "Mediterranea contemporanea, sulla spiaggia",
+   "Izakaya nippo-latino, sull'acqua",
+   "Degustazione in cantina",
+   "Pranzo in bistrot crudista e biologico",
+   "Banchetti al tandoor all'aperto",
+   "Cocktail bar fronte spiaggia"
+  ]
+ },
+ "jumeirah-olhahali": {
+  "why": "Una piccola isola all'estremità settentrionale dell'atollo di North Malé con 67 ville sulla spiaggia e sull'acqua, ciascuna con piscina a sfioro e terrazza sul tetto. Il menu nippo-peruviano di Kayto e la Talise Spa sull'acqua sono i punti forti, e un kids' club la rende adatta anche alle famiglie.",
+  "best": "Coppie e famiglie che vogliono una villa con piscina privata e una buona cucina",
+  "notfor": "Sub a caccia di grandi incontri marini, o chi vuole un resort grande con molti ristoranti",
+  "gym": "La Talise Spa ha ville trattamenti sull'acqua con pavimenti in vetro, e il resort dispone anche di palestra e corsi di fitness.",
+  "dining": "Tra i ristoranti: Kayto (nippo-peruviano), Shimmers (beach club mediterraneo), GLOW (colazione e bordo piscina) e il Café Lounge.",
+  "hl": "Piscina e terrazza sul tetto in ogni villa",
+  "kids": "Kids Club, 4–11 anni",
+  "reef": "Le ville sull'acqua hanno scalette che scendono direttamente sul reef di casa.",
+  "spa": "La Talise Spa ha cinque ville trattamenti sull'acqua con sale dal fondo in vetro, e c'è una palestra con corsi di fitness.",
+  "pros": [
+   "Piscina a sfioro e terrazza sul tetto in ogni villa",
+   "Kids' club per bambini dai 4 agli 11 anni",
+   "Spa sull'acqua con pavimenti in vetro"
+  ],
+  "cons": [
+   "Tragitto in motoscafo piuttosto lungo per North Malé",
+   "Pochi ristoranti tra cui scegliere"
+  ],
+  "rest": [
+   "Nippo-peruviana (nikkei)",
+   "Beach club mediterraneo",
+   "Colazione, internazionale a bordo piscina",
+   "Caffè e spuntini leggeri"
+  ]
+ },
+ "heritance-aarah": {
+  "why": "Un grande resort nell'atollo di Raa costruito attorno a una formula Premium All-Inclusive, con dine-around in sette ristoranti, escursioni di snorkeling e immersioni e credito spa compresi. Le Ocean Suites con piscina a sfioro si trovano in una zona sull'acqua riservata agli adulti, mentre kids' club e ville familiari con piscina sono pensati per le famiglie.",
+  "best": "Famiglie e coppie che vogliono un all-inclusive con grande varietà gastronomica",
+  "notfor": "Chi cerca un'isola piccola, intima o in stile barefoot minimalista",
+  "gym": "La IASO Medi Spa sull'acqua offre valutazioni e trattamenti benessere, insieme a una palestra completamente attrezzata e a un centro ricreativo con padel e calcio.",
+  "dining": "La ristorazione comprende Ranba (buffet), Baani (alta cucina sull'acqua), i ristoranti sull'acqua Ambula, Hathaa e Ralu, le cene private nei pod Ginifati e la Pizza Shack, più diversi bar tra cui lo Sky Overwater Bar.",
+  "hl": "Premium all-inclusive, sette ristoranti",
+  "kids": "Koka Kids Club, 4–12 anni, più una sala giochi per teenager",
+  "reef": "C'è un reef di casa per lo snorkeling, e ogni villa è dotata di attrezzatura da snorkeling.",
+  "spa": "La IASO Medi Spa si affaccia sulla laguna e offre consulenze e trattamenti benessere; ci sono anche una palestra completamente attrezzata e un centro ricreativo.",
+  "pros": [
+   "Pacchetto all-inclusive davvero completo",
+   "Ampia scelta di ristoranti e bar",
+   "Zona suite solo per adulti, più ville familiari e kids' club"
+  ],
+  "cons": [
+   "Resort grande con 150 unità, quindi meno intimo",
+   "Alcuni locali sono riservati a specifiche categorie di villa"
+  ],
+  "rest": [
+   "Buffet tutto il giorno",
+   "Alta cucina sull'acqua",
+   "Menu degustazione maldiviano e srilankese sull'acqua",
+   "Cucina interattiva sull'acqua",
+   "Ristorante e lounge bar sull'acqua",
+   "Cene private nei pod",
+   "Pizza informale",
+   "Bar al tramonto"
+  ]
+ },
+ "kuramathi": {
+  "why": "Un'isola grande con tanti ristoranti e attività — ideale per famiglie e soggiorni lunghi con un budget ragionevole.",
+  "best": "Famiglie, budget medi, chi viene per la prima volta",
+  "notfor": "Romantici in cerca di un'isola intima",
+  "gym": "Palestra, tennis e tanti sport.",
+  "dining": "Ampia scelta di ristoranti su un'unica isola.",
+  "hl": "Varietà a prezzi contenuti",
+  "kids": "Kids' club Bageecha, 3-12 anni",
+  "reef": "Il reef di casa di Kuramathi è molto apprezzato, con avvistamenti di tartarughe, squali di barriera e razze, più un diving center sull'isola.",
+  "spa": "Una spa con 13 sale trattamenti e un grande centro fitness.",
+  "pros": [
+   "Enorme scelta di ristoranti e bar",
+   "Kids' club Bageecha con programmi sul mondo marino",
+   "Ottimo reef di casa e diving center"
+  ],
+  "cons": [
+   "Isola molto grande, può sembrare affollata",
+   "Lungo trasferimento in motoscafo se non si vola in idrovolante"
+  ],
+  "rest": [
+   "Ristorante a buffet",
+   "Thailandese regionale",
+   "Indiana e tandoori",
+   "Pesce cucinato al momento",
+   "Teppanyaki giapponese",
+   "Alta cucina signature",
+   "Asiatica in riva alla laguna"
+  ]
+ },
+ "hilton-maldives-amingiri": {
+  "why": "Aperto nel 2022 a soli 20 minuti di motoscafo da Malé: 109 ville sulla spiaggia e sull'acqua, tutte con piscina privata, più il Krakengiri Kids' Club e una lounge sul tetto riservata ai teenager.",
+  "best": "Famiglie e membri Hilton Honors che vogliono un trasferimento breve",
+  "notfor": "Appassionati di snorkeling in cerca di un grande reef di casa; viaggiatori attenti al budget",
+  "gym": "La Amingiri Spa propone rituali hammam, e la palestra ha vista oceano, una piattaforma yoga, bagno turco e sauna.",
+  "dining": "Tra i ristoranti: Habitat (tutto il giorno), Origin (pesce) e Beach Shack, con il pool bar Aura, il bar champagne e gin Eden e la Sip Tea Lounge.",
+  "hl": "Ogni villa ha la piscina",
+  "kids": "Krakengiri Kids' Club (fasce d'età non pubblicate)",
+  "reef": "Non c'è un reef di casa d'eccezione; recensori indipendenti giudicano discreto lo snorkeling attorno all'isola, con coralli sparsi e squali di barriera spesso avvistati vicino al porticciolo.",
+  "spa": "La Amingiri Spa offre trattamenti e un hammam, e la palestra vista oceano ha bagno turco, sauna e una piattaforma yoga all'aperto.",
+  "pros": [
+   "Piscina privata in ogni villa",
+   "Breve trasferimento di 20 minuti in motoscafo",
+   "Ottime strutture per bambini e teenager"
+  ],
+  "cons": [
+   "Il trasferimento obbligatorio in motoscafo del resort è costoso",
+   "Lo snorkeling è solo nella media"
+  ],
+  "rest": [
+   "Tutto il giorno, buffet internazionale e menu",
+   "Pesce sostenibile",
+   "Ristorante rustico sulla spiaggia",
+   "Bar in piscina e cocktail lab",
+   "Bar champagne e gin sull'acqua solo per adulti",
+   "Sala da tè",
+   "Lounge sul tetto solo per teenager"
+  ]
+ },
+ "siyam-world": {
+  "why": "Un'enorme isola dedicata alle attività, con un parco acquatico galleggiante, equitazione e una formula all-inclusive.",
+  "best": "Famiglie attive, teenager, gruppi",
+  "notfor": "Chi cerca un romanticismo tranquillo",
+  "gym": "Grandi strutture fitness, campi sportivi e sport acquatici.",
+  "dining": "Tanti ristoranti con la formula all-inclusive WOW.",
+  "hl": "Parco acquatico galleggiante",
+  "kids": "KIDZ WORLD, 3–11 anni",
+  "reef": null,
+  "spa": "Veyo Spa, più palestra e campi da padel, tennis e basket.",
+  "pros": [
+   "Enorme scelta di ristoranti e bar",
+   "Parco acquatico galleggiante, maneggio e go-kart"
+  ],
+  "cons": [
+   "Resort molto grande, può sembrare affollato",
+   "Trasferimento in idrovolante o volo più barca"
+  ],
+  "rest": [
+   "Buffet internazionale tutto il giorno",
+   "Carne e pesce (surf and turf)",
+   "Spagnola",
+   "Thailandese sull'acqua",
+   "Indiana sull'acqua",
+   "Giapponese",
+   "Sports bar 24/7, karaoke"
+  ]
+ },
+ "mirihi-island": {
+  "why": "Una piccola isola accogliente con un reef di casa eccellente e, poco lontano, le immersioni con gli squali balena di South Ari, a prezzi onesti.",
+  "best": "Appassionati di snorkeling, sub, coppie attente al budget",
+  "notfor": "Amanti della palestra e di chi cerca grandi strutture",
+  "gym": "Fitness essenziale — non è questo il punto forte.",
+  "dining": "Due buoni ristoranti su un'isola minuscola.",
+  "hl": "Reef + qualità-prezzo",
+  "kids": null,
+  "reef": "L'isola è circondata da un lungo reef di casa dove si avvistano tartarughe, razze e squali di barriera.",
+  "spa": "Mirihi Spa in un padiglione fronte spiaggia, più un centro fitness Technogym.",
+  "pros": [
+   "Isola piccola e intima",
+   "Ottimo reef di casa a South Ari"
+  ],
+  "cons": [
+   "Pochi ristoranti",
+   "Serve il trasferimento in idrovolante"
+  ],
+  "rest": [
+   "Tutto il giorno, pesce, cene a tema",
+   "Contemporanea, sull'acqua",
+   "Cocktail e rum bar"
+  ]
+ },
+ "coco-bodu-hithi": {
+  "why": "Eleganti ville sull'acqua, una splendida laguna e un trasferimento in motoscafo a un prezzo più onesto rispetto ai concorrenti.",
+  "best": "Coppie, lune di miele con budget contenuto",
+  "notfor": "Famiglie con bambini piccolissimi",
+  "gym": "Palestra e spa.",
+  "dining": "Diversi ristoranti, tra cui uno sull'acqua.",
+  "hl": "Romanticismo a prezzi più bassi",
+  "kids": null,
+  "reef": null,
+  "spa": "Coco Spa con sale trattamenti sull'isola.",
+  "pros": [
+   "Buona varietà di ristoranti per le sue dimensioni",
+   "Trasferimento in motoscafo, niente idrovolante",
+   "Escape Water Villas su un pontile separato"
+  ],
+  "cons": [
+   "Il tragitto in motoscafo può essere movimentato",
+   "Isola grande, si cammina parecchio",
+   "Poca vita notturna dopo cena"
+  ],
+  "rest": [
+   "Buffet internazionale, a bordo piscina",
+   "Pesce thailandese e del sud-est asiatico",
+   "Fusion mediterraneo-asiatica",
+   "Giapponese",
+   "Bar, pizze e spuntini informali",
+   "Wine bar"
+  ]
+ },
+ "niva-kurumba": {
+  "why": "Il primo resort-isola delle Maldive, aperto dal 1972 e a soli 10 minuti di motoscafo dall'aeroporto — con sette ristoranti e un kids' club.",
+  "best": "Famiglie, soggiorni brevi, arrivi in tarda serata, buongustai con budget contenuto",
+  "notfor": "Chi cerca l'atmosfera di un'isola remota e incontaminata",
+  "gym": "Palestra, spa e strutture sportive.",
+  "dining": "Sette ristoranti, tre bar e una shisha lounge.",
+  "hl": "10 minuti dall'aeroporto",
+  "kids": "Majaa Kids Club, più il Majaa Teens Club",
+  "reef": "L'isola rotonda è circondata da un reef di casa protettivo, con un diving center PADI in loco.",
+  "spa": "Veli Spa, più un centro fitness aperto 24 ore su 24.",
+  "pros": [
+   "Sette ristoranti con cucine diverse",
+   "Club per bambini e per teenager"
+  ],
+  "cons": [
+   "Vicino a Malé, atmosfera meno remota",
+   "Le camere base non hanno piscina privata"
+  ],
+  "rest": [
+   "Buffet internazionale, serate a tema",
+   "Grill house semi-gourmet",
+   "Teppanyaki e sushi giapponesi",
+   "Mediorientale e nordafricana",
+   "Indiana",
+   "Thailandese",
+   "Bar sull'acqua, musica dal vivo"
+  ]
+ },
+ "park-hyatt-hadahaa": {
+  "why": "Una piccola isola remota nell'estremo sud, circondata da un reef raggiungibile da ogni villa e spiaggia — tranquilla, votata al mare e lontana dalla folla.",
+  "best": "Coppie, appassionati di snorkeling, viaggiatori che cercano isolamento e calma",
+  "notfor": "Famiglie che hanno bisogno di un kids' club; soggiorni brevi",
+  "gym": "Vidhun Spa con cinque ville trattamenti, e un centro fitness aperto 24 ore su 24.",
+  "dining": "The Dining Room, The Island Grill, Koi at The Drift (giapponese sull'acqua) e The Treehouse (vegetale).",
+  "hl": "Reef tutt'intorno a un'isola remota",
+  "kids": "Nessun kids' club al chiuso; attività all'aperto e sessioni Ocean Lab ogni settimana",
+  "reef": "Un reef circonda l'intera isola ed è raggiungibile da ogni villa e spiaggia; il drop-off migliore è tra il pontile d'arrivo e le ville sull'acqua.",
+  "spa": "Vidhun Spa con cinque ville trattamenti private, e un centro fitness aperto 24 ore su 24.",
+  "pros": [
+   "Reef tutt'intorno all'isola, raggiungibile da ogni villa",
+   "Piccola: solo 51 ville",
+   "Ocean Lab con un biologo marino residente"
+  ],
+  "cons": [
+   "Trasferimento lungo: volo interno più motoscafo",
+   "Nessun kids' club tradizionale"
+  ],
+  "rest": [
+   "Tutto il giorno, piatti maldiviani",
+   "Griglia di pesce a legna",
+   "Giapponese sull'acqua",
+   "Vegetale, prodotti dell'orto",
+   "Bar informale sul reef"
+  ]
+ },
+ "anantara-dhigu": {
+  "why": "Un resort per famiglie raggiungibile in motoscafo, in una laguna ampia e cristallina, con il Dhoni Kids' Club, una scuola di surf e un pontile verso i ristoranti dell'isola gemella Anantara Veli.",
+  "best": "Famiglie, chi atterra in tarda serata, surfisti principianti",
+  "notfor": "Appassionati di snorkeling che vogliono un reef con drop-off dalla spiaggia",
+  "gym": "Anantara Spa sull'acqua e un centro fitness con attrezzature Technogym.",
+  "dining": "Fushi Café (buffet), Aqua (italiano) e Sea Fire Salt (griglia), più cucina thailandese, giapponese e sud-asiatica ad Anantara Veli.",
+  "hl": "Kids' club + 30 min di motoscafo",
+  "kids": "Dhoni Kids' Club con giochi al chiuso e all'aperto",
+  "reef": "Nessun reef di casa con drop-off davanti alla spiaggia: il resort si trova in una laguna ampia e limpida per lo snorkeling in laguna, e il diving center PADI organizza uscite in barca verso i reef vicini.",
+  "spa": "Anantara Spa sull'acqua e un centro fitness con attrezzature Technogym.",
+  "pros": [
+   "30 minuti di motoscafo, niente idrovolante",
+   "Kids' club e ristoranti su due isole collegate",
+   "Centro surf e sport acquatici"
+  ],
+  "cons": [
+   "Laguna anziché reef di casa con drop-off",
+   "Parte della ristorazione è ad Anantara Veli, orientata agli adulti"
+  ],
+  "rest": [
+   "Buffet internazionale, cene a tema",
+   "Italiana",
+   "Pesce e carne alla griglia",
+   "Thailandese",
+   "Giapponese",
+   "Sud-asiatica"
+  ]
+ },
+ "westin-maldives-miriandhoo": {
+  "why": "Un resort di 70 ville, tutte con piscina, nella Riserva della Biosfera UNESCO dell'atollo di Baa, gestito secondo la filosofia benessere Westin con corsi di fitness gratuiti ogni giorno e la Heavenly Spa. Hanifaru Bay, famosa per i raduni stagionali di mante, è a circa 18 km.",
+  "best": "Famiglie e coppie attente al benessere che vogliono un'isola di medie dimensioni con ville con piscina",
+  "notfor": "Buongustai che vogliono tanta scelta gastronomica o chi desidera un'isola grande",
+  "gym": "La Heavenly Spa by Westin ha sale trattamenti sull'acqua, e allo studio fitness WestinWORKOUT si aggiungono campi da tennis e corsi gratuiti ogni giorno.",
+  "dining": "I ristoranti sono The Pearl (giapponese sull'acqua), Island Kitchen (internazionale tutto il giorno) e Hawker (street food asiatico), più il Sunset Bar e il Beach Bar.",
+  "hl": "Ville con piscina all'insegna del benessere vicino a Hanifaru",
+  "kids": "Westin Family Kids Club, dai 4 anni (i più piccoli con un genitore), con piscina e parco giochi a forma di nave pirata",
+  "reef": "Il reef di casa è ottimo per lo snorkeling, con squali di barriera e tartarughe avvistati regolarmente.",
+  "spa": "La Heavenly Spa by Westin offre sale trattamenti sull'acqua, insieme allo studio fitness WestinWORKOUT, campi da tennis e corsi di fitness gratuiti ogni giorno.",
+  "pros": [
+   "Ogni villa ha una piscina privata",
+   "Ottime strutture per famiglie, kids' club compreso",
+   "Vicino a Hanifaru Bay per la stagione delle mante"
+  ],
+  "cons": [
+   "Scelta limitata di ristoranti",
+   "Isola piccola; ristoranti che aprono tardi per le famiglie con bambini piccoli"
+  ],
+  "rest": [
+   "Giapponese sull'acqua",
+   "Internazionale tutto il giorno",
+   "Street food asiatico",
+   "Cocktail e tapas",
+   "Drink sulla spiaggia"
+  ]
+ },
+ "finolhu": {
+  "why": "Retro-chic e socievole, con una lunga lingua di sabbia, serate con DJ e un pubblico giovane.",
+  "best": "Viaggi tra amici, coppie socievoli",
+  "notfor": "Chi cerca tranquillità",
+  "gym": "Palestra e sport acquatici.",
+  "dining": "Cene divertenti sulla spiaggia e una vivace scena di bar.",
+  "hl": "Lingua di sabbia + atmosfera conviviale",
+  "kids": "Oceaneers Club, dai più piccoli ai teenager",
+  "reef": null,
+  "spa": "Fehi Spa, più palestre al chiuso e all'aperto e un padiglione yoga.",
+  "pros": [
+   "Vivace atmosfera da beach club con DJ",
+   "Kids' club dai più piccoli ai teenager",
+   "Metà delle ville ha piscina privata"
+  ],
+  "cons": [
+   "La posizione remota a Baa rende costoso il trasferimento",
+   "Atmosfera festaiola, non per chi cerca la quiete"
+  ],
+  "rest": [
+   "Internazionale tutto il giorno",
+   "Alta cucina giapponese sull'acqua",
+   "Nordafricana, mediorientale",
+   "Rustico chiosco di pesce sulla spiaggia",
+   "Frullati, caffè e succhi",
+   "DJ e cocktail"
+  ]
+ },
+ "constance-moofushi": {
+  "why": "Un all-inclusive premium pensato per chi fa snorkeling e immersioni: reef di casa con attrezzatura gratuita, snorkeling guidato con un biologo marino e una carta dei vini di oltre 125 etichette inclusa.",
+  "best": "Coppie, appassionati di snorkeling e sub che non vogliono conti a fine vacanza",
+  "notfor": "Famiglie che hanno bisogno di un kids' club (non c'è)",
+  "gym": "Centro fitness e padiglione yoga, più una spa sull'acqua (trattamenti a pagamento).",
+  "dining": "Manta (buffet) e Alizée (à la carte fronte spiaggia), con i bar Totem e Manta — tutto compreso nell'all-inclusive premium.",
+  "hl": "Isola del reef all-inclusive",
+  "kids": "Nessun kids' club",
+  "reef": null,
+  "spa": "Constance Spa su un pontile sull'acqua, più una palestra completamente attrezzata.",
+  "pros": [
+   "Formula all-inclusive",
+   "Posizione a South Ari ideale per le immersioni"
+  ],
+  "cons": [
+   "Solo due ristoranti",
+   "Nessun kids' club",
+   "Il trasferimento in idrovolante fa salire i costi"
+  ],
+  "rest": [
+   "Buffet internazionale e locale",
+   "Griglia sulla spiaggia, à la carte",
+   "Bar",
+   "Bar"
+  ]
+ },
+ "banyan-tree-vabbinfaru": {
+  "why": "Una piccola isola rotonda con 48 ville con piscina, un reef di casa a pochi passi dalla sabbia e un Marine Lab che porta avanti progetti sul reef dal 2004 — a soli 25 minuti dall'aeroporto.",
+  "best": "Coppie, appassionati di snorkeling, soggiorni brevi",
+  "notfor": "Chi cerca ville sull'acqua; chi vuole tanti ristoranti",
+  "gym": "Banyan Tree Spa — descritta dal resort come la prima spa internazionale delle Maldive — e un centro fitness.",
+  "dining": "Madi Hiyaa (giapponese sull'acqua), Saffron (thailandese) e Sangu Garden (griglia sulla spiaggia), più cene in location esclusive.",
+  "hl": "48 ville con piscina + Marine Lab",
+  "kids": "Non indicato dal resort — verificate prima di prenotare con bambini piccoli",
+  "reef": "La piccola isola è circondata da un reef di casa a pochi passi dalla riva; diving center PADI e oltre 40 siti d'immersione nei dintorni.",
+  "spa": "Banyan Tree Spa (descritta dal resort come la prima spa internazionale delle Maldive) e un centro fitness.",
+  "pros": [
+   "Intima: solo 48 ville con piscina",
+   "Reef di casa davanti alla spiaggia e un Marine Lab attivo dal 2004",
+   "25 minuti di motoscafo"
+  ],
+  "cons": [
+   "Pochi ristoranti su un'isola piccola",
+   "Nessuna villa sull'acqua"
+  ],
+  "rest": [
+   "Giapponese sull'acqua",
+   "Thailandese",
+   "Griglia a carbone fronte spiaggia",
+   "Pasti privati in spiaggia e galleggianti"
+  ]
+ },
+ "vilamendhoo": {
+  "why": "Un all-inclusive molto amato per il rapporto qualità-prezzo a South Ari: un reef di casa tutt'intorno all'isola a breve nuotata dalla spiaggia, Euro-Divers in loco e la terra degli squali balena a due passi.",
+  "best": "Appassionati di snorkeling e sub con budget contenuto, fan dell'all-inclusive",
+  "notfor": "Famiglie che hanno bisogno di un vero kids' club; chi non ama l'idrovolante",
+  "gym": "Duniye Spa sull'acqua e un centro fitness.",
+  "dining": "Funama (buffet), Asian Wok (sull'acqua), Hot Rock (griglia su pietra lavica) e Ahima (solo adulti), più i bar Bonthi e Sunset.",
+  "hl": "Reef di casa + All Inclusive Plus",
+  "kids": "Nessun kids' club; sala giochi per bambini, parco giochi e piscina per i più piccoli",
+  "reef": "Il reef di casa circonda l'isola a breve nuotata dalla spiaggia, con snorkeling su entrambi i lati.",
+  "spa": "Duniye Spa sull'acqua e un centro fitness.",
+  "pros": [
+   "Reef di casa facile da raggiungere tutt'intorno all'isola",
+   "Disponibile il pacchetto All Inclusive Plus",
+   "Centro PADI Euro-Divers in loco"
+  ],
+  "cons": [
+   "Solo idrovolante, arrivi di giorno",
+   "Nessun kids' club dedicato"
+  ],
+  "rest": [
+   "Buffet a tema",
+   "Buffet solo per adulti (ville con Jacuzzi)",
+   "Asiatica sull'acqua, teppanyaki",
+   "Cucinate da voi sulla pietra lavica",
+   "Bar sull'acqua, sport in TV",
+   "Bar sulla piscina a sfioro solo per adulti"
+  ]
+ },
+ "niva-velassaru": {
+  "why": "Eleganti bungalow sull'acqua e una spa sull'acqua a soli 25–30 minuti di motoscafo dall'aeroporto — un'ottima scelta per le coppie senza il costo dell'idrovolante.",
+  "best": "Coppie, sposi in luna di miele, arrivi in tarda serata",
+  "notfor": "Famiglie che hanno bisogno di un kids' club (non c'è)",
+  "gym": "Centro fitness più una spa sull'acqua con dieci sale trattamenti, bagno turco e piscina idroterapica.",
+  "dining": "Cinque ristoranti — Vela, Turquoise, Etesian, Teppanyaki e Sand — più il Chill Bar.",
+  "hl": "Romanticismo sull'acqua, senza idrovolante",
+  "kids": null,
+  "reef": "Reef corallino di casa con attrezzatura da snorkeling gratuita ed escursioni guidate ai reef esterni.",
+  "spa": "Spa LIME Wellbeing con sale trattamenti sull'acqua, più un centro fitness.",
+  "pros": [
+   "Breve trasferimento in motoscafo da Malé",
+   "Reef corallino di casa con attrezzatura da snorkeling gratuita",
+   "Ristorazione varia in sette locali"
+  ],
+  "cons": [
+   "Resort più grande, meno appartato delle isole private"
+  ],
+  "rest": [
+   "Spuntini leggeri continentali e asiatici",
+   "Mediterranea",
+   "Pesce dell'Oceano Indiano, sulla spiaggia",
+   "Show cooking dal mondo",
+   "Nippo-peruviana, teppanyaki",
+   "Bar sulla piscina a sfioro",
+   "Drink al tramonto e tapas"
+  ]
+ },
+ "bandos-maldives": {
+  "why": "Uno dei trasferimenti più brevi del paese, uno storico diving center PADI con clinica e camera di decompressione in loco, e tanti ristoranti e bar per il prezzo.",
+  "best": "Coppie attente al budget, sub, famiglie, brevi soste",
+  "notfor": "Chi cerca privacy — è un'isola grande e affollata",
+  "gym": "Orchid Spa, più la palestra del Clubhouse con squash, badminton, tennis, sauna e bagno turco.",
+  "dining": "Gallery (buffet), Sea Breeze, Grill Bar e Umi Yaki (teppanyaki), più Huvan, Sand Bar e Pool Bar.",
+  "hl": "Trasferimento di 15 min + clinica per sub",
+  "kids": "Kokko Club (3–11 anni; babysitting a pagamento per i bambini sotto i 3 anni)",
+  "reef": "Il resort indica il suo reef di casa come un punto forte, con oltre 40 siti d'immersione raggiungibili dal centro PADI Dive Bandos.",
+  "spa": "Orchid Spa, e la palestra del Clubhouse con squash, badminton, tennis, sauna e bagno turco.",
+  "pros": [
+   "10–15 minuti di motoscafo",
+   "Tanti ristoranti e bar, più un kids' club",
+   "Clinica in loco con camera di decompressione"
+  ],
+  "cons": [
+   "Grande (circa 220 camere) e meno riservato",
+   "Solo 6 ville sull'acqua"
+  ],
+  "rest": [
+   "Buffet internazionale",
+   "In riva all'acqua, cucine varie",
+   "Pesce e carne",
+   "Teppanyaki",
+   "Cocktail bar al tramonto",
+   "Bar swim-up, musica dal vivo"
+  ]
+ },
+ "angsana-velavaru": {
+  "why": "Pacchetti all-inclusive, un kids' club e InOcean Pool Villas su due piani raggruppate lontano nella laguna — un modo conveniente per vivere in una villa sull'acqua con piscina.",
+  "best": "Coppie e famiglie che vogliono all-inclusive e piscine sull'acqua",
+  "notfor": "Chi fa snorkeling dalla spiaggia — il reef di casa è al largo, vicino alle ville InOcean",
+  "gym": "Angsana Spa e un centro fitness.",
+  "dining": "Kaani (buffet), Azzurro (mediterraneo, per gli ospiti InOcean), Funa (pan-asiatico) e il Kuredhi Pool Bar.",
+  "hl": "Ville InOcean su due piani con piscina",
+  "kids": "Angsana Rangers' Club",
+  "reef": "Il reef di casa si trova attorno alle ville InOcean al largo, non davanti alla spiaggia dell'isola; snorkeling guidato ogni giorno per nuotatori sicuri.",
+  "spa": "Angsana Spa e un centro fitness.",
+  "pros": [
+   "InOcean Pool Villas su due piani",
+   "Pacchetti all-inclusive",
+   "Kids' club e ville familiari con piscina"
+  ],
+  "cons": [
+   "Idrovolante più motoscafo",
+   "Dalle ville sull'isola serve la barca per raggiungere il reef di casa"
+  ],
+  "rest": [
+   "Buffet internazionale, show cooking",
+   "Mediterranea, per gli ospiti InOcean",
+   "Padiglione pan-asiatico sul pontile",
+   "Cocktail accanto alla piscina a sfioro"
+  ]
+ },
+ "centara-grand-island": {
+  "why": "Un all-inclusive per famiglie con una lingua di sabbia e un kids' club a un prezzo ragionevole.",
+  "best": "Famiglie, all-inclusive con budget contenuto",
+  "notfor": "Chi cerca il lusso",
+  "gym": "Palestra e sport acquatici.",
+  "dining": "Buffet all-inclusive più à la carte.",
+  "hl": "All-inclusive per famiglie, ottimo rapporto qualità-prezzo",
+  "kids": "Kids' club Camp Safari con E-Zone",
+  "reef": "Un reef di casa si trova appena al largo della riva, con un relitto storico da esplorare e accesso diretto al reef dalle ville sull'acqua.",
+  "spa": "SPA Cenvaree, più un centro fitness.",
+  "pros": [
+   "Eccellente reef di casa con un relitto",
+   "Le ville sull'acqua hanno accesso diretto al reef",
+   "Ville familiari sull'acqua con camera per i bambini"
+  ],
+  "cons": [
+   "Meno ristoranti rispetto ai concorrenti più grandi",
+   "Rebranding in corso; nomi e locali potrebbero cambiare"
+  ],
+  "rest": [
+   "Buffet internazionali",
+   "Thailandese tradizionale",
+   "Italiana e pesce",
+   "Club lounge, cucina occidentale",
+   "Bar in piscina, intrattenimento",
+   "Cocktail e snack"
+  ]
+ },
+ "hurawalhi": {
+  "why": "Solo per adulti, con 5.8 — uno dei più grandi ristoranti sottomarini interamente in vetro al mondo.",
+  "best": "Coppie, lune di miele",
+  "notfor": "Famiglie",
+  "gym": "Palestra e spa.",
+  "dining": "Il ristorante sottomarino 5.8 più diversi locali sulla spiaggia.",
+  "hl": "Cena sottomarina al 5.8",
+  "kids": "Nessun kids' club (solo adulti, dai 15 anni)",
+  "reef": "Il reef di casa del resort è usato per lo snorkeling, e un centro di biologia marina organizza escursioni con mante e delfini.",
+  "spa": "Sulha Spa, più un centro fitness con personal training.",
+  "pros": [
+   "Solo adulti, atmosfera tranquilla",
+   "Buon reef di casa per lo snorkeling"
+  ],
+  "cons": [
+   "Nessun kids' club; non adatto alle famiglie"
+  ],
+  "rest": [
+   "Menu degustazione sottomarino",
+   "Pan-asiatica, teppanyaki",
+   "Buffet internazionale",
+   "Comfort food a bordo piscina",
+   "Bar in riva alla laguna",
+   "Champagne al tramonto sull'acqua"
+  ]
+ },
+ "nova-maldives": {
+  "why": "Una piccola isola completamente rinnovata con 76 ville, gestita da Pulse Hotels & Resorts: NOVA unisce un reef di casa facile a una posizione a South Ari dove si possono vedere squali balena tutto l'anno. La sua Eskape Spa sull'acqua ha pannelli di vetro nel pavimento per osservare la vita marina durante i trattamenti.",
+  "best": "Coppie e sub che vogliono un'isola intima vicino ai siti di squali balena e mante",
+  "notfor": "Famiglie che vogliono un kids' club, o chi ha bisogno di molti servizi su un'isola più grande",
+  "gym": "La Eskape Spa sull'acqua, con quattro sale trattamenti, una sala thai e un padiglione yoga, più la palestra MUSCLE, aperta 24/7.",
+  "dining": "Soul Kitchen (buffet tutto il giorno), Flames (griglia) e Mizu (teppanyaki sull'acqua), con Wink come bar principale e Solis come bar della piscina.",
+  "hl": "Squali balena, isola intima",
+  "kids": null,
+  "reef": "NOVA sorge sul proprio reef di casa con snorkeling facile, dove si avvistano squali di barriera, pastinache e occasionalmente mante, anche se è stato segnalato un certo sbiancamento dei coralli.",
+  "spa": "Eskape Spa sull'acqua con quattro sale trattamenti, una sala thai e un padiglione yoga, più la palestra MUSCLE aperta 24/7.",
+  "pros": [
+   "Snorkeling facile sul reef di casa",
+   "Avvistamenti di squali balena tutto l'anno nei dintorni",
+   "Breve trasferimento in idrovolante"
+  ],
+  "cons": [
+   "Isola piccola con servizi limitati",
+   "La musica del bar può arrivare fino alle ville sull'acqua"
+  ],
+  "rest": [
+   "Buffet tutto il giorno",
+   "Grill house, pesce e carne",
+   "Teppanyaki sull'acqua",
+   "Bar principale con pizza, musica dal vivo e DJ",
+   "Bar in piscina con servizio swim-up"
+  ]
+ },
+ "kandima-maldives": {
+  "why": "Un'isola di quasi 3 km con 270 studio e ville, una piscina di 100 m e uno dei kids' club più grandi delle Maldive: Kandima è un lifestyle resort grande e vivace, costruito attorno alle attività più che all'isolamento. Dieci tra ristoranti e bar, go-kart e un atelier d'arte lo rendono più una cittadina-resort autosufficiente che un rifugio.",
+  "best": "Famiglie, gruppi e viaggiatori attivi che vogliono avere tanto da fare",
+  "notfor": "Coppie in cerca di pace e tranquillità, o appassionati di snorkeling che vogliono un reef di casa",
+  "gym": "Spa esKape più un centro fitness aperto 24/7, con sessioni di yoga.",
+  "dining": "Tra i ristoranti: Flavour-Zest (buffet internazionale), Azure (mediterraneo), Smoked (griglia), Sea Dragon (pesce fusion asiatico), Aroma café e Deli, con il Breeze Pool Bar, il Beach Club e il Forbidden Bar, riservato agli adulti.",
+  "hl": "Isola enorme, attività infinite",
+  "kids": "Kandiland, da 6 mesi a 12 anni",
+  "reef": "Kandima non sorge su un reef di casa, quindi lo snorkeling avviene soprattutto con attività in laguna ed escursioni in barca organizzate da Aquaholics.",
+  "spa": "Spa esKape e un centro fitness aperto 24/7.",
+  "pros": [
+   "Uno dei kids' club più grandi delle Maldive",
+   "Ampia scelta di ristoranti e bar",
+   "Tantissime attività, dal go-kart all'atelier d'arte"
+  ],
+  "cons": [
+   "Nessun reef di casa per lo snorkeling",
+   "Grande e affollato, non per chi cerca la quiete"
+  ],
+  "rest": [
+   "Buffet internazionale con show cooking",
+   "Mediterranea fronte spiaggia, pesce e pizza",
+   "Griglia, teppanyaki e smoke pit",
+   "Pesce fusion asiatico",
+   "Caffetteria di specialty coffee sul lago",
+   "Bar in piscina con cocktail e musica dal vivo",
+   "Beach bar con bar swim-up e cabanas",
+   "Cocktail bar solo per adulti"
+  ]
+ },
+ "oblu-select-lobigili": {
+  "why": "Una piccola isola solo per adulti a soli 15 minuti di motoscafo da Malé, proposta con il Lobi Plan all-inclusive e sede di Only BLU, un ristorante subacqueo sotto la laguna.",
+  "best": "Coppie che vogliono un'isola solo per adulti, all-inclusive e facile da raggiungere",
+  "notfor": "Famiglie, e puristi in cerca di un reef di casa di prima classe",
+  "gym": "Alla spa del resort, ELE|NA, si aggiunge una palestra sull'acqua completamente attrezzata con vista oceano.",
+  "dining": "La ristorazione comprende Ylang Ylang (internazionale, tutto il giorno), Only BLU (subacqueo), Gaadiya 17 (griglie da food truck) e The Swing Bar.",
+  "hl": "Cena subacquea, solo adulti",
+  "kids": "Nessun kids' club (solo adulti)",
+  "reef": "Il resort ha un reef di casa per lo snorkeling, con attrezzatura gratuita, anche se recensori indipendenti lo giudicano inferiore ai migliori delle Maldive e i siti più belli richiedono un'uscita in barca.",
+  "spa": "ELE|NA THE SPA offre trattamenti pensati per le coppie, e una palestra sull'acqua ha vetrate a tutta altezza sull'oceano.",
+  "pros": [
+   "Trasferimento in motoscafo brevissimo",
+   "Lobi Plan all-inclusive con minibar rifornito ogni giorno",
+   "Ristorante subacqueo Only BLU"
+  ],
+  "cons": [
+   "Il reef di casa è nella media per le Maldive",
+   "Un solo bar, e le cene nei ristoranti speciali sono contingentate in base alla durata del soggiorno"
+  ],
+  "rest": [
+   "Internazionale tutto il giorno, angoli pizza e tandoor",
+   "Cucina moderna, ristorante subacqueo",
+   "Griglie da food truck sulla spiaggia",
+   "Bar principale accanto alla piscina a sfioro"
+  ]
+ }
 }

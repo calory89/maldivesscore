@@ -43,7 +43,7 @@ _home_faq31 = home_faq
 
 
 def home_faq():
-    return _home_faq31() + [("Is MaldivesScore available in other languages?", 'Yes. The full ranking of all 63 resorts and the key guides (best time, visa and IMUGA, taxes) are published in <a href="/es/" hreflang="es">Spanish</a>, <a href="/de/" hreflang="de">German</a> and <a href="/it/" hreflang="it">Italian</a>; every resort has a Spanish page and the top 20 have German and Italian pages, with the same official facts and sources as the English site. The Maldives Expert answers in the language you write in.')]
+    return _home_faq31() + [("Is MaldivesScore available in other languages?", 'Yes. The full ranking of all 63 resorts and the key guides (best time, visa and IMUGA, taxes) are published in <a href="/es/" hreflang="es">Spanish</a>, <a href="/de/" hreflang="de">German</a> and <a href="/it/" hreflang="it">Italian</a>; every one of the 63 resorts has its own Spanish, German and Italian page, with the same official facts and sources as the English site. The Maldives Expert answers in the language you write in.')]
 
 
 _best_page0 = best_page

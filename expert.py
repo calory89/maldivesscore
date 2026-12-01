@@ -52,7 +52,7 @@ def build(B):
             kc=d.get("kids_club"), reef=d.get("house_reef"), spa=d.get("spa_gym"), pros=d.get("pros") or [], cons=d.get("cons") or [],
             gs=bk.get("score") or tv.get("score"), gr=bk.get("reviews") or tv.get("reviews"),
             bm=B.best_months(r), ci=pol["ci"], co=pol["co"], kids=pol["beds"], age=pol["age"],
-            km=round(HP.km(c, (4.1918, 73.5291))) if c else None, of=" | ".join([f"{t}: {x}" for t, u, x in FP.kb_chunks(r)] + ([__import__("reviewthemes").kb(r["slug"])] if __import__("reviewthemes").kb(r["slug"]) else []) + [f'What is new: {x["date"] or "undated"} {x["title"]} - {x["text"]}' for x in __import__("reviewthemes").WN.get(r["slug"], [])] + __import__("guides29").kb_resort(r["slug"])), px=(__import__("prices").kb(r) or (None, None, None))[2], ai=(B.AI_PLANS.get(r["slug"]) or {}).get("plan"),
+            km=round(HP.km(c, (4.1918, 73.5291))) if c else None, of=" | ".join([f"{t}: {x}" for t, u, x in FP.kb_chunks(r)] + ([__import__("reviewthemes").kb(r["slug"])] if __import__("reviewthemes").kb(r["slug"]) else []) + [f'What is new: {x["date"] or "undated"} {x["title"]} - {x["text"]}' for x in __import__("reviewthemes").WN.get(r["slug"], [])] + __import__("guides29").kb_resort(r["slug"]) + __import__("terms32").kb(r["slug"])), px=(__import__("prices").kb(r) or (None, None, None))[2], ai=(B.AI_PLANS.get(r["slug"]) or {}).get("plan"),
         ))
     guides = [dict(k="g", n=p["title"], u=f"/blog/{p['slug']}/", d=p["desc"],
                    t=p["takeaways"] if isinstance(p.get("takeaways"), list) else []) for p in B.POSTS]
@@ -94,6 +94,9 @@ def build(B):
         "On /map/ the address bar keeps your filters, so a filtered map can be shared; choosing a travel month re-ranks resorts for that month and uses the nearest price-snapshot season.",
         "The trip planner at /expert/#plan takes month, nights, who is travelling (couple, family, solo, friends), a nightly budget, a priority and a no-seaplane option, and returns the 5 best-fitting resorts with the month reason and a room-only estimate (snapshot price x nights, before transfers and taxes).",
         "Every resort's Location page (/resorts/<resort>/location/) has a local map with the nearest resorts we score, the distance to Velana airport and the nearest hyperbaric site on the Ministry of Tourism list."]))
+    import terms32 as _T32  # Batch 32: transfer prices from each resort's Booking.com listing
+    _sr = _T32.seaplane_range()
+    guides.append(dict(k="g", n="Maldives resort transfer prices (seaplane, speedboat, domestic flight)", u="/data/transfer-prices/", d="Transfer fares each resort lists on its Booking.com listing (captured 30 Nov 2026), with child fares and validity dates.", t=([f"Shared seaplane round trip per adult, across {_sr[2]} listed fares: US${_sr[0]:,.0f} to US${_sr[1]:,.0f}, usually on top of the room rate."] if _sr else []) + _T32.kb_guide()))
     import es as _ES, re as _re  # Batch 30: Spanish guides + Spanish edition doc, so Spanish questions can link /es/ pages
     for k, title, h1, desc, fn in _ES.GSPEC:
         _b, _f, _s = fn(B)

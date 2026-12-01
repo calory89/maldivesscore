@@ -58,7 +58,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 6. Request indexing in GSC for the 20 money pages (home, best/, top 10 resorts, top guides) ⏸ (needs Carlos — the 20 URLs are listed in docs/NEEDS-CARLOS.md)
 7. Earned links only (no paid): pitch the free tools/data (Maldives Expert, price calendar, house-reef ranking) to travel journalists and Reddit/forums ⏸ (needs Carlos — email + forum drafts ready in docs/NEEDS-CARLOS.md, nothing sent)
 8. Unique, linkable data assets: "Maldives resort transfer-time table", "house reef ranking", "seaplane vs speedboat cost table" ✅ (partly done batch 20: /data/ with transfer-time table + house reef ranking, CSV, CC BY 4.0, Dataset schema; cost table waits for official transfer prices)
-9. Wikipedia-grade citations on every factual claim (official resort pages, Maldives Tourism, Met office)
+9. Wikipedia-grade citations on every factual claim (official resort pages, Maldives Tourism, Met office) ✅ (Batch 32: all 63 resorts carry official sources in details.json, every one of the 46 guides cites 2+ official external sources, and every Booking.com listing fact shows its capture date and source)
 10. Google Business-style entity: Organization schema with logo, sameAs (social profiles once created) ✅ (partly done 30-nov: Organization schema on home (sameAs once social profiles exist))
 
 ### B. Content depth per resort (beat every other page on each hotel)
@@ -66,7 +66,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 12. Restaurant page: each venue with cuisine, meal times, dress code, adults-only, à la carte vs buffet, signature dish ✅ (partly done batches 20–23: top 31 resorts, 250 venues with cuisine/meals/hours/setting/dress code)
 13. Meal plans explained per resort: HB/FB/AI, what all-inclusive actually covers ✅ (partly done batch 20: official meal plans for 16 of the top 31 (batches 20–23))
 14. Transfer page: exact seaplane/domestic/speedboat times, luggage limits (seaplane 20 kg), last-seaplane cut-off, daylight rule ✅ (partly done batch 20: official transfer rules for top 31 (batches 20–23) + seaplane operator rules)
-15. House reef page: entry points, drop-off distance, current notes, what you'll see, best tide 🟡 (Batch 29: official entry/drop-off/depth/currents/guided detail for 13 of the top 20 resorts in housereef.json; the other 7 publish nothing specific)
+15. House reef page: entry points, drop-off distance, current notes, what you'll see, best tide 🟡 (Batch 29: official entry/drop-off/depth/currents/guided detail for 13 of the top 20 resorts in housereef.json; the other 7 publish nothing specific. Batch 32: +7 of resorts ranked 21–30 — 20 resorts in total; Emerald, Kuda Villingili and Kudadoo publish nothing usable)
 16. Dive centre: operator name, PADI/SSI, courses, nearby named dive sites with depth and level ✅ (partly done batch 20: operator/PADI/courses/sites where the resort states them, top 31 (batches 20–23))
 17. Spa & gym page: treatments list, gym equipment level, classes timetable type, tennis/padel ✅ (partly done batch 20: spa name, gym, tennis/padel/yoga/golf from official sites, top 31 (batches 20–23))
 18. Kids page: kids club ages, hours, cost (free/paid), babysitting, kids' menu, teen club ✅ (partly done batch 20: kids' club or age policy for 23 of the top 31 (batches 20–23))
@@ -80,7 +80,7 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 26. "What's new" per resort: renovations, openings (dated, sourced) ✅ (Batch 26: 7 resorts with dated official changes)
 27. Accessibility info per resort (step-free villas, buggies) ✅ (Batch 29: every resort page + facilities sub-page; Booking.com features for 54, official statements for 12, airport/seaplane rules, new accessible-resorts guide)
 28. Sustainability facts per resort (solar, plastic-free, marine programmes) — sourced ✅ (partly done batch 20: 106 sourced programmes for the top 31 (batches 20–23))
-29. Photo page with 15+ photos grouped (villas, food, beach, underwater) — only Booking/trivago licensed
+29. Photo page with 15+ photos grouped (villas, food, beach, underwater) — only Booking/trivago licensed ⏸ (needs Carlos — Batch 32 check: the Booking.com connector returns at most 5 photos per property and trivago 1, so 15+ licensed photos need a new photo licence or partnership; nothing else may be hotlinked)
 30. Video embeds from the resort's official YouTube (embed, not copy) ✅ (Batch 29: 27 resorts, official resort/group channels verified via oEmbed, click-to-load youtube-nocookie; Four Seasons ×2 and Ritz-Carlton have no verifiable resort film)
 
 ### C. Guides & topical authority (Google must see a complete Maldives library)
@@ -153,9 +153,9 @@ Ranked by impact. Batches 19–30 work through this list top-down; each batch ti
 
 ### G. Languages & reach
 91. Spanish version (biggest gap: Spanish-language Maldives search has weak competition) ✅ (Batch 30–31: /es/ home with the full ranking, all 63 resorts translated, guides hub + 3 guides — best time, visa/IMUGA, taxes)
-92. German version 🟡 (Batch 31: /de/ home with the full 63-resort ranking, top 20 resort pages, Ratgeber hub + 3 guides — beste Reisezeit, Visum/IMUGA, Steuern; next: resorts 21–63)
-93. Italian version (Italy is a top Maldives source market) 🟡 (Batch 31: /it/ home with the full ranking, top 20 resort pages, guide hub + 3 guides — periodo migliore, visto/IMUGA, tasse; next: resorts 21–63)
-94. Russian/Chinese later if data shows demand
+92. German version ✅ (Batch 31: /de/ home with the full 63-resort ranking, top 20 resort pages, Ratgeber hub + 3 guides; Batch 32: all 63 resort pages)
+93. Italian version (Italy is a top Maldives source market) ✅ (Batch 31: /it/ home with the full ranking, top 20 resort pages, guide hub + 3 guides; Batch 32: all 63 resort pages)
+94. Russian/Chinese later if data shows demand ⏸ (needs Carlos — needs Search Console demand data, which only he can see; the lang.py engine makes a new edition a language pack + JSON)
 
 ### H. Trust & E-E-A-T
 95. Author page with real person (Carlos) and editorial team, photo, credentials ⏸ (needs Carlos)

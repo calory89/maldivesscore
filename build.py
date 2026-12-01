@@ -2032,7 +2032,7 @@ exec(open("conv.py").read())
 exec(open("trust.py").read())  # Batch 18: trust pages + wrappers
 exec(open("batch27.py").read())  # Batch 27: crumbs + next best page everywhere, dark mode, FAQ schema guard, PWA, deep search
 exec(open("batch28.py").read())
-exec(open("batch29.py").read()); exec(open("batch31.py").read())  # Batch 29: house reef detail, official videos, accessibility, month table, perf  # Batch 28: resort finder map + combinable filters, trip planner, internal-link guard
+exec(open("batch29.py").read()); exec(open("batch31.py").read()); exec(open("batch32.py").read())  # Batch 29: house reef detail, official videos, accessibility, month table, perf  # Batch 28: resort finder map + combinable filters, trip planner, internal-link guard
 
 IDXH = ""
 def build():

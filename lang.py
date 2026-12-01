@@ -1,5 +1,5 @@
 # ===== Batch 31 (1-dec-2026): generic translated-edition engine (ROADMAP 92 German, 93 Italian, 83 hreflang).
-# Same page set as the Spanish edition (es.py): home with the full ranking, the top-20 resort pages, a guides hub and
+# Same page set as the Spanish edition (es.py): home with the full ranking, all 63 resort pages (top 20 since Batch 31, all 63 since Batch 32), a guides hub and
 # three key guides. Facts come from the same data files as the English site; only wording comes from a language pack
 # (lang_de.py, lang_it.py). Villa and restaurant names stay as the resorts publish them.
 # finish_hreflang() runs once after every edition is built and writes the full en/es/de/it/x-default cluster into
@@ -85,7 +85,7 @@ class Ed:
         bk = B.BK.get(s) or {}; photos = bk.get("photos") or []
         gal = (f'<div class="panel" id="photos"><h2>📷 {U["photos"]}</h2><div class="esgal">' + "".join(f'<img src="{E(u)}" alt="{E(r["name"])}, {U["maldives"]} — {U["photo_n"].format(i=i+1)}" width="500" height="334" loading="{"eager" if i == 0 else "lazy"}"{" fetchpriority=\"high\"" if i == 0 else ""} decoding="async" referrerpolicy="no-referrer">' for i, u in enumerate(photos[:5])) + f'</div><p class="muted fsrc">{U["photo_cr"]}</p></div>') if photos else ""
         rest = d.get("restaurants") or []
-        rest_rows = "".join(f'<tr><th scope="row">{E(x["name"])}</th><td>{E(t["rest"][i] if i < len(t["rest"]) else x.get("style", ""))}</td></tr>' for i, x in enumerate(rest))
+        rest_rows = "".join(f'<tr><th scope="row">{E(x["name"])}</th><td>{E((t["rest"][i] if i < len(t["rest"]) else "") or x.get("style", ""))}</td></tr>' for i, x in enumerate(rest))
         strong = sorted(LAB, key=lambda k: -r["s"][k])[:3]; weak = min(LAB, key=lambda k: r["s"][k])
         bkscore = L.num(bk["score"]) if bk.get("score") else None
         late = U["late_sea"] if r["transfer"] == "Seaplane" else (U["late_boat"] if r["transfer"] in ("Speedboat", "Yacht") else U["late_flight"])

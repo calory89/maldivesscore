@@ -1,0 +1,1754 @@
+{
+ "four-seasons-landaa-giraavaru": {
+  "transfers": [
+   {
+    "mode": "seaplane",
+    "minutes": 35,
+    "adult_usd": null,
+    "child_usd": null,
+    "child_ages": null,
+    "infant_usd": null,
+    "basis": null,
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "For bookings made less than 3 days before arrival, seaplane seats are subject to availability; confirm with the resort."
+  ],
+  "kids_notes": [
+   "Children under 5 eat free on the meal plan when with an adult (alcohol excluded), up to two free children per paid unit.",
+   "A Green Tax of USD 12 per child per night applies on top of the booking price."
+  ],
+  "meal_notes": [
+   "Breakfast for additional guests: USD 64.35 per adult (13+) per day, USD 32.18 per child (5–12) per day; children 0–4 free."
+  ],
+  "other_notes": [
+   "Present the same credit card used to guarantee the booking at check-in; the property may verify the cardholder.",
+   "Drones and model aircraft are prohibited."
+  ]
+ },
+ "soneva-fushi": {
+  "transfers": [
+   {
+    "mode": "domestic flight + speedboat",
+    "minutes": null,
+    "adult_usd": 600,
+    "child_usd": 300,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "1 Jan 2026 – 31 Dec 2027"
+   },
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 1300,
+    "child_usd": 650,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "1 Jan 2026 – 3 May 2026"
+   },
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 950,
+    "child_usd": 475,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "4 May 2026 – 30 Sep 2026"
+   },
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 1300,
+    "child_usd": 650,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "1 Oct 2026 – 3 May 2027"
+   }
+  ],
+  "transfer_notes": [
+   "Reachable by seaplane, domestic flight or speedboat; adult transfer rates apply from age 12.",
+   "One-way private charter: USD 7000 nett per way for up to 14 guests, or USD 9600 nett per way for up to 9 guests."
+  ],
+  "kids_notes": [
+   "A Green Tax of USD 6 per child per night applies."
+  ],
+  "other_notes": [
+   "Present the same credit card used to guarantee the booking; if paying with another person's card, contact the property for bank transfer details.",
+   "Drones and model aircraft are prohibited.",
+   "An extra charge applies once some villas' maximum occupancy is reached."
+  ]
+ },
+ "soneva-jani": {
+  "transfers": [
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 1300,
+    "child_usd": 650,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "1 Jan 2026 – 3 May 2026 and 1 Oct 2026 – 3 May 2027"
+   },
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 950,
+    "child_usd": 475,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "4 May 2026 – 30 Sep 2026"
+   }
+  ],
+  "transfer_notes": [
+   "Reached by seaplane from Malé International Airport; adult transfer rates apply from age 12.",
+   "One-way private seaplane: USD 7000 nett per trip for up to 14 guests, or USD 9600 nett per trip for up to 9 guests."
+  ],
+  "kids_notes": [
+   "A Green Tax of USD 6 per child per night applies in addition."
+  ],
+  "other_notes": [
+   "Present the same credit card used to guarantee the booking; the property may verify the cardholder.",
+   "Drones and model aircraft are prohibited.",
+   "Extra-person charges apply beyond the villa's standard occupancy."
+  ]
+ },
+ "six-senses-laamu": {
+  "transfers": [
+   {
+    "mode": "seaplane (DH-6 Twin Otter)",
+    "minutes": null,
+    "adult_usd": 1209,
+    "child_usd": 706,
+    "child_ages": "2–11",
+    "infant_usd": 0,
+    "basis": "round trip per person (from)",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "Seaplanes fly in daylight only; same-day transfers are guaranteed for arrivals at Malé by 15:00 and departures from Malé after 9:30.",
+   "Round-trip prices are 'from' rates and include taxes and service charge; infants under 2 fly free on a parent's lap."
+  ],
+  "meal_notes": [
+   "A Gala Dinner is compulsory on Christmas Eve and New Year's Eve; contact the resort for rates.",
+   "Half-board rates include dinner for up to 2 adults only; extra people and children are charged at standard rates."
+  ]
+ },
+ "waldorf-astoria-ithaafushi": {
+  "transfers": [
+   {
+    "mode": "shared yacht/speedboat",
+    "minutes": 40,
+    "adult_usd": 1235.52,
+    "child_usd": 617.76,
+    "child_ages": "6–11.99",
+    "infant_usd": 0,
+    "basis": null,
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "About 40 minutes by yacht from Velana International Airport, available 24 hours a day.",
+   "Private yacht: USD 9266.40 for up to 8 guests; children 0–6 free, ages 6–11.99 USD 617.76.",
+   "Share arrival and departure flight details 72 hours before arrival.",
+   "Resort airport concierge meets guests in the arrivals hall and assists on departure too."
+  ],
+  "other_notes": [
+   "Photo ID and credit card required at check-in."
+  ]
+ },
+ "gili-lankanfushi": {
+  "transfers": [
+   {
+    "mode": "speedboat",
+    "minutes": null,
+    "adult_usd": 302.44,
+    "child_usd": 151.22,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "from 14 Sep 2026"
+   },
+   {
+    "mode": "speedboat",
+    "minutes": null,
+    "adult_usd": 386.0,
+    "child_usd": 151.22,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "from 1 Jan 2027"
+   }
+  ],
+  "transfer_notes": [
+   "Private speedboat: USD 772.20 per boat one way, up to 6 guests.",
+   "Private luxury yacht: USD 1,287 per boat one way, up to 6 guests.",
+   "Share flight details at least 72 hours before arrival to secure transfer seats.",
+   "Listed prices exclude taxes and service charge, which are added to the final invoice."
+  ],
+  "kids_notes": [
+   "Children's New Year's Eve gala dinner is charged at 50% of the adult rate."
+  ],
+  "meal_notes": [
+   "Stays on 31 December carry a compulsory New Year's Eve Gala Dinner charge of USD 700 per adult, not included in rates."
+  ],
+  "other_notes": [
+   "A 20% deposit is due on confirmation, with the remaining 80% due 30 days before arrival.",
+   "Photo ID and credit card required at check-in."
+  ]
+ },
+ "amilla-maldives": {
+  "transfers": [
+   {
+    "mode": "shared seaplane",
+    "minutes": 30,
+    "adult_usd": 1094,
+    "child_usd": 580,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": null,
+    "valid": null
+   },
+   {
+    "mode": "domestic flight + speedboat",
+    "minutes": null,
+    "adult_usd": 901,
+    "child_usd": 515,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": null,
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "About 125 km from Velana airport; seaplane ride is about 30 minutes, or a 20-minute domestic flight to Dharavandhoo plus a 10-minute speedboat.",
+   "For the seaplane, international arrivals should land before 3:30 PM; departures before 9:00 AM may require leaving the resort the night before.",
+   "Seaplane allows 30 kg checked plus 5 kg carry-on; excess is USD 5.00 per kg plus taxes. Expect at least a 2-hour wait at the terminal.",
+   "Domestic flight allows 20 kg total per guest (excluding infants); excess is USD 3.00 per kg plus taxes.",
+   "Share flight details at least 5 days before arrival."
+  ],
+  "other_notes": [
+   "Photo ID and credit card required at check-in."
+  ]
+ },
+ "cheval-blanc-randheli": {
+  "transfer_notes": [
+   "Seaplane transfers run in daylight only and are arranged by the resort.",
+   "Arrivals must land at Velana between 06:00 and 15:30; later arrivals stay in Malé or a nearby resort and transfer the next day.",
+   "Departure transfers are available for international flights leaving from 09:00 onwards.",
+   "Luggage allowance is 20 kg checked and 5 kg hand luggage per guest."
+  ],
+  "other_notes": [
+   "Hen, stag and similar parties are not accommodated."
+  ]
+ },
+ "joali-being": {
+  "transfers": [
+   {
+    "mode": "shared seaplane",
+    "minutes": 40,
+    "adult_usd": 1420,
+    "child_usd": 710,
+    "child_ages": "2–11.99",
+    "infant_usd": 0,
+    "basis": "round trip per person",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "Infants (0–1.99) transfer free when sharing a seat with a parent or guardian.",
+   "Share flight details at least 7 days before arrival.",
+   "Same-day transfers for arrivals between 6:00 am and 3:30 pm; later arrivals may need a night in Malé. Departing flights should leave after 9:00 am.",
+   "Flight takes about 40 minutes but may stop at other resorts; a private seaplane can be arranged on request.",
+   "Guests 2+ get 20 kg checked and 5 kg hand luggage; excess is USD 5.80 per kg."
+  ],
+  "other_notes": [
+   "Guests under 18 can only check in with a parent or official guardian."
+  ]
+ },
+ "anantara-kihavah": {
+  "transfers": [
+   {
+    "mode": "seaplane",
+    "minutes": null,
+    "adult_usd": 850,
+    "child_usd": 425,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "1 Dec 2025 – 10 Jan 2027"
+   },
+   {
+    "mode": "domestic flight + speedboat",
+    "minutes": null,
+    "adult_usd": 850,
+    "child_usd": 425,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "1 Dec 2025 – 10 Jan 2027"
+   },
+   {
+    "mode": "seaplane",
+    "minutes": null,
+    "adult_usd": 900,
+    "child_usd": 450,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "11 Jan 2027 – 10 Jan 2028"
+   },
+   {
+    "mode": "domestic flight + speedboat",
+    "minutes": null,
+    "adult_usd": 900,
+    "child_usd": 450,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "11 Jan 2027 – 10 Jan 2028"
+   }
+  ],
+  "transfer_notes": [
+   "Round-trip transfers are mandatory, arranged by the hotel and not included in the room rate.",
+   "Domestic flight takes 25 minutes to Dharavandhoo, then a 30-minute speedboat to the resort.",
+   "Guests arriving in Malé after 18:30 can only transfer by domestic flight; schedule departing flights after 9:00 for same-day departure."
+  ],
+  "kids_notes": [
+   "Up to 2 children eat free on the accompanying adult's meal plan (alcohol excluded); not applicable to multi-bedroom options."
+  ],
+  "other_notes": [
+   "Bookings of more than 7 rooms count as a group and need a separately negotiated contract; the property may cancel them otherwise.",
+   "Photo ID and credit card required at check-in."
+  ]
+ },
+ "kandolhu-maldives": {
+  "transfers": [
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 482,
+    "child_usd": 319,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "The adult round-trip seaplane fare (age 12+) is included in the booking price; the child fare is charged on top.",
+   "Share flight details with the property before arrival to secure seats."
+  ],
+  "other_notes": [
+   "Honeymoon-package extras apply only for travel within 6 months of the wedding; a wedding certificate is required."
+  ]
+ },
+ "ritz-carlton-maldives-fari-islands": {
+  "transfer_notes": [
+   "Reachable by speedboat or seaplane from Velana International Airport; transfers are not included in room rates.",
+   "Transfers are on request and must be confirmed by the resort."
+  ],
+  "meal_notes": [
+   "Christmas Eve Dinner, 24 Dec 2026: USD 836.55 per adult (12+), USD 418.28 per child (3–11), including taxes.",
+   "New Year's Eve Dinner, 31 Dec 2026: USD 1801.80 per adult (12+), USD 900.90 per child (3–11), including taxes."
+  ],
+  "other_notes": [
+   "Advance reservation required, with full pre-payment due 7 days before arrival.",
+   "Photo ID and credit card required at check-in."
+  ]
+ },
+ "conrad-maldives-rangali": {
+  "transfers": [
+   {
+    "mode": "seaplane",
+    "minutes": null,
+    "adult_usd": 700,
+    "child_usd": 350,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": null,
+    "valid": "1 Jan 2026 – 31 Dec 2026"
+   }
+  ],
+  "transfer_notes": [
+   "Private speedboat (1 Jan – 31 Dec 2026): USD 6000 listed under the adult rate."
+  ],
+  "kids_notes": [
+   "New Year's Eve supplement: children 5 and under pay nothing; ages 6–11.99 pay 50% of the adult rate."
+  ],
+  "meal_notes": [
+   "Stays on 31 Dec 2026 carry a compulsory New Year's Eve supplement of USD 1093.95 per adult including taxes, covering a Gala Dinner at Atoll Buffet Restaurant."
+  ]
+ },
+ "st-regis-vommuli": {
+  "transfers": [
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": null,
+    "child_usd": 480,
+    "child_ages": null,
+    "infant_usd": null,
+    "basis": "round trip per child",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "Share flight details before arrival to secure seaplane seats.",
+   "The island runs on 'Island Time' (GMT+6), one hour ahead of Maldives time (GMT+5); butlers coordinate transfer times."
+  ],
+  "kids_notes": [
+   "One child aged 0–2 per one-bedroom eats free on the adult's meal plan (alcohol excluded); maximum 2 free children per paid one-bedroom unit.",
+   "Under-18s cannot occupy a villa alone unless accompanied by a parent or guardian."
+  ],
+  "meal_notes": [
+   "Half-board dinner is a set menu at ALBA restaurant, excluding beverages; stays include breakfast for 2 at ALBA.",
+   "Christmas Eve dinner: USD 504 net per adult, 70% off for ages 7–12, free under 6.",
+   "New Year's Eve dinner: USD 1,450 net per adult, 50% off for ages 7–12, free for the youngest guests."
+  ],
+  "other_notes": [
+   "Stays include butler service, yoga, meditation and snorkeling.",
+   "Rollaway bed fee is USD 330 plus 12% GST, excluding Green Tax.",
+   "Present the same credit card used to guarantee the booking; drones and model aircraft are prohibited.",
+   "Notify the resort of medical conditions, allergies or pregnancy when booking."
+  ]
+ },
+ "vakkaru-maldives": {
+  "transfers": [],
+  "transfer_notes": [
+   "Round-trip transfers are mandatory and charged on top of the room rate; seaplane and domestic transfers cost the same.",
+   "The same period is also listed at USD 960 adult / USD 480 child, subject to 10% service charge and 16% TGST.",
+   "Seaplanes fly 6:00–18:00; for same-day transfer, arrive between 06:00 and 15:00, otherwise a domestic transfer is used.",
+   "Domestic option: 25-minute flight to Dharavandhoo plus a 20-minute speedboat.",
+   "Send arrival time, flight number and passport names at least 96 hours before arrival.",
+   "The transfer prices on the listing were for periods that have already ended, so we do not repeat them; ask the resort for current rates."
+  ],
+  "other_notes": [
+   "Guests under 18 can only check in with a parent or legal guardian.",
+   "Photo ID and credit card required at check-in."
+  ]
+ },
+ "four-seasons-kuda-huraa": {
+  "transfers": [
+   {
+    "mode": "shared speedboat",
+    "minutes": 25,
+    "adult_usd": 289.58,
+    "child_usd": 141.57,
+    "child_ages": "5–12",
+    "infant_usd": 0,
+    "basis": "one way per person",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "Accessible only by speedboat, 25 minutes from Velana; transfers are not included in room rates.",
+   "Shared speedboat rates include all taxes; adult rate applies from 13, children 0–4 travel free.",
+   "Premium and private boats are available on request; contact the property with flight details."
+  ],
+  "kids_notes": [
+   "Children under 4 eat free on the meal plan with an adult (alcohol excluded), up to 2 free children per paid unit.",
+   "A mandatory Green Tax of USD 12 per child per night is charged.",
+   "Children under 8 are welcome in overwater villas, but parents must sign a liability form."
+  ],
+  "meal_notes": [
+   "Compulsory Christmas Eve Gala Dinner (24 Dec): USD 482.63 per adult (13+), USD 193.05 per child (5–12), free 0–4, taxes included.",
+   "Compulsory New Year's Eve Gala Dinner (31 Dec): USD 643.50 per adult (13+), USD 193.05 per child (5–12), free 0–4, taxes included.",
+   "One-bedrooms include breakfast for 2, family units for up to 4; extra guests pay USD 64.35 per adult or USD 32.18 per child (5–12) per day."
+  ],
+  "other_notes": [
+   "Present the same credit card used to guarantee the booking; drones and model aircraft are prohibited."
+  ]
+ },
+ "patina-maldives": {
+  "other_notes": [
+   "Payment by bank transfer before arrival is required; the property sends instructions after booking.",
+   "Photo ID and credit card required at check-in."
+  ]
+ },
+ "the-nautilus": {
+  "transfers": [
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 1750,
+    "child_usd": 1150,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "17 Jun 2025 – 31 Oct 2026"
+   }
+  ],
+  "transfer_notes": [
+   "Private seaplane (8 seats): USD 7500 per way to/from Velana, valid until 10 Jan 2028.",
+   "The child seaplane fare is charged on top of the booking price.",
+   "The 8-seat seaplane flies directly to the resort with no stops.",
+   "Share return flight details at least 72 hours before arrival; rates don't apply to packages that include transfers."
+  ],
+  "kids_notes": [
+   "Up to 2 children under 12 per house get free lunch and dinner from a kids' menu when dining with a parent.",
+   "Kids' club Young Wonders welcomes ages 3–12; babysitting costs USD 55 per hour.",
+   "A Green Tax of USD 6 per child per night applies in addition.",
+   "Infant cots are free on request; extra beds depend on configuration."
+  ],
+  "meal_notes": [
+   "Gala dinners on 25 and 31 December are included in the adult price."
+  ]
+ },
+ "emerald-maldives": {
+  "transfers": [
+   {
+    "mode": "shared seaplane",
+    "minutes": 40,
+    "adult_usd": 590,
+    "child_usd": 360,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "until 23 Dec 2026"
+   },
+   {
+    "mode": "domestic flight + speedboat",
+    "minutes": null,
+    "adult_usd": 610,
+    "child_usd": 380,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "until 23 Dec 2026"
+   }
+  ],
+  "transfer_notes": [
+   "Transfers cost extra; send arrival and departure flight details at least 72 hours ahead or risk an overnight in Malé at your own expense.",
+   "Domestic option: 35-minute flight plus 25-minute speedboat."
+  ],
+  "kids_notes": [
+   "Up to two children (up to 13.99) can share a villa with parents on all-inclusive; ages 2–13.99 pay USD 260 per child per night.",
+   "Children 14 and over count as adults."
+  ],
+  "meal_notes": [
+   "Deluxe all-inclusive covers minibar, soft drinks, wine, beer, water, non-motorised water sports and snorkel gear.",
+   "All-inclusive includes 1 excursion for stays of 7+ nights, 2 for 10+ nights."
+  ],
+  "other_notes": [
+   "Honeymoon perks need a minimum 4-night stay within 12 months of the wedding, with a valid certificate.",
+   "Present the same credit card used to guarantee the booking; drones and model aircraft are prohibited."
+  ]
+ },
+ "lily-beach": {
+  "transfers": [
+   {
+    "mode": "seaplane",
+    "minutes": null,
+    "adult_usd": 480,
+    "child_usd": 275,
+    "child_ages": "2–11",
+    "infant_usd": 0,
+    "basis": null,
+    "valid": "until 23 Dec 2026"
+   },
+   {
+    "mode": "domestic flight",
+    "minutes": null,
+    "adult_usd": 310,
+    "child_usd": 155,
+    "child_ages": "2–11",
+    "infant_usd": 0,
+    "basis": null,
+    "valid": "until 23 Dec 2026"
+   }
+  ],
+  "transfer_notes": [
+   "Reachable by speedboat, seaplane or domestic flight; share flight details at least 3 days before arrival.",
+   "Infants (0–1.99) transfer free."
+  ],
+  "meal_notes": [
+   "Mandatory Christmas Gala, 24 Dec 2026: USD 265 per adult, USD 135 per child (6–11.99), under 6 free.",
+   "Mandatory New Year Gala, 31 Dec 2026: USD 345 per adult, USD 175 per child (6–11.99), under 6 free.",
+   "All-inclusive covers buffet meals at LilyMaa, à la carte lunch at Aqua and Vibes, and one Tamarind visit per person per week (villas only).",
+   "'Villa only' rates do not include the all-inclusive benefits."
+  ],
+  "other_notes": [
+   "Guests under 18 can only check in with a parent or official guardian.",
+   "Present the same credit card used to guarantee the booking; drones and model aircraft are prohibited."
+  ]
+ },
+ "milaidhoo-maldives": {
+  "transfers": [
+   {
+    "mode": "shared domestic flight transfer",
+    "minutes": null,
+    "adult_usd": 670,
+    "child_usd": 335,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "until 10 Jan 2027"
+   },
+   {
+    "mode": "shared domestic flight transfer",
+    "minutes": null,
+    "adult_usd": 748,
+    "child_usd": 374,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "11 Jan 2027 – 31 Oct 2027"
+   },
+   {
+    "mode": "shared domestic flight transfer",
+    "minutes": null,
+    "adult_usd": 880,
+    "child_usd": 440,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "from 1 Nov 2027"
+   },
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 670,
+    "child_usd": 335,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "until 10 Jan 2027"
+   },
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 748,
+    "child_usd": 374,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "11 Jan 2027 – 31 Oct 2027"
+   },
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 880,
+    "child_usd": 440,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "from 1 Nov 2027"
+   }
+  ],
+  "transfer_notes": [
+   "Transfers are not included in the booking price and are charged separately; seaplane and domestic transfers cost the same."
+  ],
+  "other_notes": [
+   "Honeymoon perks need a minimum 4-night stay within 12 months of the wedding; tell the resort when booking and show the certificate on request."
+  ]
+ },
+ "como-maalifushi": {
+  "transfers": [
+   {
+    "mode": "shared seaplane",
+    "minutes": 60,
+    "adult_usd": 1050,
+    "child_usd": 550,
+    "child_ages": null,
+    "infant_usd": 0,
+    "basis": "round trip per person",
+    "valid": "before 5 Jan 2027"
+   },
+   {
+    "mode": "shared seaplane",
+    "minutes": 60,
+    "adult_usd": 1100,
+    "child_usd": 550,
+    "child_ages": null,
+    "infant_usd": 0,
+    "basis": "round trip per person",
+    "valid": "from 5 Jan 2027"
+   }
+  ],
+  "transfer_notes": [
+   "Infants under 2 travel free; private seaplanes for up to 10 guests are available on request.",
+   "Share flight details at least 3 days before arrival."
+  ],
+  "kids_notes": [
+   "Children under 6 eat free on the meal plan with an adult (alcohol excluded), up to 2 free children per paid unit.",
+   "A Green Tax of USD 6 per child per night applies in addition."
+  ],
+  "other_notes": [
+   "Early departure is charged at the full amount of the stay.",
+   "Guests under 18 can only check in with a parent or official guardian.",
+   "Honeymoon perks need a marriage certificate dated within six months of the stay.",
+   "Present the same credit card used to guarantee the booking; drones and model aircraft are prohibited."
+  ]
+ },
+ "constance-halaveli": {
+  "transfers": [
+   {
+    "mode": "seaplane",
+    "minutes": null,
+    "adult_usd": 650,
+    "child_usd": 360,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "The fine print also describes a 45-minute speedboat ride from Malé airport.",
+   "Send full flight details at least 7 days before arrival to guarantee seaplane seats, or face waiting, a speedboat supplement or a night in Malé.",
+   "International arrivals after 15:30 need a night in Malé at their own expense and transfer the next morning.",
+   "Flights leaving Malé before 09:00 mean transferring the previous afternoon and a night in Malé at your own expense."
+  ],
+  "kids_notes": [
+   "Children 0–2 eat free on the meal plan with an adult (alcohol excluded); ages 2–11 pay a supplement of USD 120 per child.",
+   "A Green Tax of USD 12 per child per night applies in addition."
+  ],
+  "meal_notes": [
+   "Christmas Eve Gala Dinner (24 Dec), paid at the hotel: USD 395 per adult, USD 200 per child (7–12).",
+   "New Year's Eve Gala Dinner (31 Dec), paid at the hotel: USD 520 per adult, USD 260 per child (7–12)."
+  ],
+  "other_notes": [
+   "The name on the booking credit card must match the staying guest.",
+   "Drones and model aircraft are prohibited."
+  ]
+ },
+ "baros-maldives": {
+  "transfers": [
+   {
+    "mode": "shared speedboat",
+    "minutes": 25,
+    "adult_usd": 116,
+    "child_usd": null,
+    "child_ages": null,
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "until 31 Oct 2026"
+   },
+   {
+    "mode": "shared speedboat",
+    "minutes": 25,
+    "adult_usd": 232,
+    "child_usd": null,
+    "child_ages": null,
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "1 Nov 2026 – 10 Jan 2027"
+   },
+   {
+    "mode": "shared speedboat",
+    "minutes": 25,
+    "adult_usd": 240,
+    "child_usd": null,
+    "child_ages": null,
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "11 Jan 2027 – 31 Mar 2027"
+   },
+   {
+    "mode": "shared speedboat",
+    "minutes": 25,
+    "adult_usd": 120,
+    "child_usd": null,
+    "child_ages": null,
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "1 Apr 2027 – 31 Oct 2027"
+   },
+   {
+    "mode": "shared speedboat",
+    "minutes": 25,
+    "adult_usd": 240,
+    "child_usd": null,
+    "child_ages": null,
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": "from 1 Nov 2027"
+   }
+  ],
+  "transfer_notes": [
+   "Reachable only by shared speedboat, a 25-minute trip timed to international flights.",
+   "Private return speedboat from 1 Apr 2026: USD 710 (listed as adult rate).",
+   "Children 9–11.99 get 50% off the transfer rates; adult rates apply from 12."
+  ],
+  "other_notes": [
+   "Honeymoon perks need a minimum 4-night stay within 6 months of the wedding, with a marriage certificate.",
+   "Drones and model aircraft are prohibited."
+  ]
+ },
+ "sun-siyam-iru-fushi": {
+  "transfers": [
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 490,
+    "child_usd": 295,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "17 Jun 2025 – 31 Oct 2026"
+   },
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 515,
+    "child_usd": 310,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "1 Nov 2026 – 31 Oct 2027"
+   },
+   {
+    "mode": "private seaplane",
+    "minutes": null,
+    "adult_usd": 8890,
+    "child_usd": 0,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "one way",
+    "valid": "17 Jun 2025 – 31 Oct 2026"
+   }
+  ],
+  "transfer_notes": [
+   "Transfer rates are charged on top of the booking price.",
+   "Free seaplane transfers for up to 2 guests staying at least 7 nights, except stays between 26 Dec 2026 and 10 Jan 2027."
+  ],
+  "meal_notes": [
+   "Mandatory gala dinner on 24 December: USD 500 per adult, USD 255 per child.",
+   "Mandatory gala dinner on 31 December: USD 525 per adult, USD 265 per child."
+  ],
+  "other_notes": [
+   "The resort sends a secure payment link; pay within 48 hours or the room may be cancelled.",
+   "Green Tax rose from USD 6 to USD 12 per person per night on 1 Jan 2025; infants up to 2 are exempt.",
+   "Present the same credit card used to guarantee the booking; drones and model aircraft are prohibited."
+  ]
+ },
+ "cocoa-island-como": {
+  "transfers": [
+   {
+    "mode": "speedboat",
+    "minutes": 40,
+    "adult_usd": 350,
+    "child_usd": 175,
+    "child_ages": "2–11",
+    "infant_usd": 0,
+    "basis": "round trip per person",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "Infants under 2 travel free; the resort team meets guests in the Malé arrivals hall.",
+   "Share flight details at least 3 days before arrival."
+  ],
+  "other_notes": [
+   "Payment by bank transfer before arrival is required.",
+   "Honeymoon perks need a marriage certificate dated within six months.",
+   "Present the same credit card used to guarantee the booking; drones and model aircraft are prohibited."
+  ]
+ },
+ "ozen-reserve-bolifushi": {
+  "transfers": [
+   {
+    "mode": "luxury catamaran",
+    "minutes": 35,
+    "adult_usd": 0,
+    "child_usd": null,
+    "child_ages": null,
+    "infant_usd": null,
+    "basis": "round trip, included in all-inclusive",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "35 minutes by luxury catamaran or speedboat from Velana; return catamaran transfers are included in the all-inclusive package."
+  ],
+  "meal_notes": [
+   "All-inclusive covers speciality fine dining, premium drinks, snorkel gear, non-motorised water sports and a daily minibar refill.",
+   "Speciality fine dining and spa experiences apply to stays of 4 nights or more."
+  ],
+  "other_notes": [
+   "Payment by bank transfer before arrival is required.",
+   "Guests under 18 can only check in with a parent or official guardian."
+  ]
+ },
+ "lux-south-ari-atoll": {
+  "transfer_notes": [
+   "Round-trip seaplane transfers cost extra; the flight takes about 25–35 minutes.",
+   "Seaplanes operate 06:00–16:00 in daylight only; expect about 2 hours in the free arrival lounge.",
+   "Share flight details at least 4 days before arrival; bookings within 3 days are subject to seat availability."
+  ],
+  "kids_notes": [
+   "A Green Tax of USD 12 per child per night applies in addition."
+  ]
+ },
+ "siyam-world": {
+  "transfers": [
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 490,
+    "child_usd": 295,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "17 Jun 2025 – 31 Oct 2026"
+   },
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 515,
+    "child_usd": 310,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "1 Nov 2026 – 31 Oct 2027"
+   },
+   {
+    "mode": "private seaplane",
+    "minutes": null,
+    "adult_usd": 8890,
+    "child_usd": 0,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "one way",
+    "valid": "17 Jun 2025 – 31 Oct 2027"
+   }
+  ],
+  "transfer_notes": [
+   "Transfer rates are charged on top of the booking price; share flight details at least 7 days before arrival.",
+   "Free seaplane transfers for up to 2 guests staying at least 7 nights, except stays between 26 December and 10 January.",
+   "Flights leaving Malé before 09:00 mean transferring the previous afternoon (seaplane) or night (domestic flight); Malé hotels cost extra.",
+   "Departing guests reach the airport at least 3 hours before their flight.",
+   "Luggage allowance is 20 kg checked plus 5 kg hand per person; excess is USD 5 + GST per kg."
+  ],
+  "kids_notes": [
+   "Up to 2 children aged 2–12 stay free using existing bedding; from the third child, USD 250 per night per child (2–11.99).",
+   "Breakfast is free for children under 12.",
+   "A Green Tax of USD 12 per child per night applies in addition.",
+   "Children under 12 are exempt from gala dinner charges, up to 2 children per booking."
+  ],
+  "meal_notes": [
+   "Festive gala dinners, paid to the resort: 24 December USD 500 adult / USD 255 child; 31 December USD 525 adult / USD 265 child."
+  ],
+  "other_notes": [
+   "Drones and model aircraft are prohibited."
+  ]
+ },
+ "coco-bodu-hithi": {
+  "transfers": [
+   {
+    "mode": "shared speedboat",
+    "minutes": 35,
+    "adult_usd": 308.88,
+    "child_usd": 154.44,
+    "child_ages": "2–11",
+    "infant_usd": 0,
+    "basis": "round trip per person",
+    "valid": "until 4 Jan 2027"
+   },
+   {
+    "mode": "shared speedboat",
+    "minutes": 35,
+    "adult_usd": 321.75,
+    "child_usd": 160.88,
+    "child_ages": "2–11",
+    "infant_usd": 0,
+    "basis": "round trip per person",
+    "valid": "from 5 Jan 2027"
+   }
+  ],
+  "transfer_notes": [
+   "Accessible only by speedboat, 35 minutes from Malé; transfer fees include taxes and are paid at the property.",
+   "Expect a 60–90 minute wait at the airport; send flight details and guest names at least 3 days ahead.",
+   "No-shows are charged a one-way speedboat transfer fee."
+  ],
+  "meal_notes": [
+   "Compulsory gala dinners 2026: Christmas Eve USD 340 adult / USD 170 child (2–11); New Year's Eve USD 380 / USD 190.",
+   "Compulsory gala dinners 2027: Christmas Eve USD 360 adult / USD 180 child (2–11); New Year's Eve USD 400 / USD 200."
+  ],
+  "other_notes": [
+   "Payment by bank transfer before arrival is required.",
+   "USD notes issued in 2006 or earlier are not accepted."
+  ]
+ },
+ "niva-kurumba": {
+  "transfers": [
+   {
+    "mode": "shared speedboat",
+    "minutes": 10,
+    "adult_usd": 60.5,
+    "child_usd": 30.25,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "one way per person",
+    "valid": null
+   },
+   {
+    "mode": "private speedboat",
+    "minutes": 10,
+    "adult_usd": 96.53,
+    "child_usd": 48.26,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "one way per person",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "A 10-minute speedboat ride from Velana; transfers are charged on top of the booking price.",
+   "Third-party transfers are not allowed; all guests must use the resort's speedboat."
+  ],
+  "meal_notes": [
+   "Half board includes daily buffet breakfast and buffet dinner at the main restaurant with tea, coffee and water.",
+   "All-inclusive covers meals and selected drinks at the main restaurant, drinks at Athiri, Kandu and Fez Lounge, and 50% off à la carte dinner food.",
+   "All-inclusive excludes the minibar, premium brands and drinks from other outlets."
+  ],
+  "other_notes": [
+   "The full reservation amount is due before arrival."
+  ]
+ },
+ "finolhu": {
+  "transfers": [
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 580,
+    "child_usd": 348,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person, plus 10% service charge and 17% TGST",
+    "valid": "until 31 Oct 2026"
+   },
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 595,
+    "child_usd": 357,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person, plus 10% service charge and 17% TGST",
+    "valid": "from 1 Nov 2026"
+   }
+  ],
+  "kids_notes": [
+   "Children under 12 eat free on the meal plan with an adult (beverages excluded).",
+   "A Green Tax of USD 12 per child per night applies in addition."
+  ],
+  "meal_notes": [
+   "All-inclusive covers meals at Beach Kitchen, pizza 13:00–22:00, standard drinks by the glass and daily non-alcoholic minibar refill.",
+   "Stays of 5+ nights include one meal each at Crab Shack, Kanusan and Arabian Grill; further visits earn USD 50 per adult / USD 25 per child per day credit.",
+   "Premium-list drinks are 30% off; Milk Lab, Beach Club à la carte, destination and in-villa dining are fully charged."
+  ],
+  "other_notes": [
+   "The booking card name must match the guest; third-party bookings need an authorization form plus the cardholder's ID and card copy."
+  ]
+ },
+ "constance-moofushi": {
+  "transfers": [],
+  "transfer_notes": [
+   "Seaplane transfers are not included in room rates and may change with fuel surcharges.",
+   "Send flight details at least 7 days before arrival; lounge waits for the seaplane are 45 minutes to 2 hours.",
+   "Last seaplane leaves Malé at 16:00; international arrivals after 15:30 need a night in Malé at their own expense.",
+   "Flights leaving Malé before 08:50 mean transferring the previous afternoon and a night in Malé at your own expense.",
+   "Infants (0–2) fly free if they don't take a seat.",
+   "The transfer prices on the listing were for periods that have already ended, so we do not repeat them; ask the resort for current rates."
+  ],
+  "meal_notes": [
+   "Christmas Eve Gala Dinner (24 Dec), paid at the hotel: USD 250 per adult, USD 125 per child (7–12).",
+   "New Year's Eve Gala Dinner (31 Dec), paid at the hotel: USD 310 per adult, USD 155 per child (7–12)."
+  ],
+  "other_notes": [
+   "Pre-payment is due before arrival via a secure payment link sent by the property.",
+   "Present the same credit card used to guarantee the booking; drones and model aircraft are prohibited."
+  ]
+ },
+ "niva-velassaru": {
+  "transfers": [
+   {
+    "mode": "shared speedboat",
+    "minutes": null,
+    "adult_usd": 187,
+    "child_usd": 93.5,
+    "child_ages": "2–12",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "1 Aug 2025 – 31 Oct 2026"
+   },
+   {
+    "mode": "private speedboat",
+    "minutes": null,
+    "adult_usd": 425,
+    "child_usd": null,
+    "child_ages": null,
+    "infant_usd": null,
+    "basis": "per boat one way, up to 6 people",
+    "valid": "1 Aug 2025 – 31 Oct 2026"
+   }
+  ],
+  "transfer_notes": [
+   "Reachable only by speedboat; transfer charges are added to the booking price.",
+   "Third-party transfers are not allowed; share flight details at least 72 hours before arrival.",
+   "The resort describes a 25-minute round trip by speedboat from Malé airport."
+  ],
+  "kids_notes": [
+   "A Green Tax of USD 12 per child per night applies in addition.",
+   "The fine print says children 12 and over count as adults, though shared transfer adult rates start at 13."
+  ],
+  "other_notes": [
+   "Payment is made online via a gateway link after booking, in USD, EUR or GBP.",
+   "On cancellation, taxes are charged on top of the cancellation fee."
+  ]
+ },
+ "hurawalhi": {
+  "transfers": [
+   {
+    "mode": "seaplane",
+    "minutes": null,
+    "adult_usd": 480,
+    "child_usd": null,
+    "child_ages": null,
+    "infant_usd": null,
+    "basis": "round trip per adult",
+    "valid": "from 17 Aug 2026"
+   },
+   {
+    "mode": "private chartered domestic flight",
+    "minutes": null,
+    "adult_usd": 9500,
+    "child_usd": null,
+    "child_ages": null,
+    "infant_usd": null,
+    "basis": "per adult per flight",
+    "valid": "from 17 Aug 2026"
+   }
+  ],
+  "transfer_notes": [
+   "Share international arrival and departure times before arrival, or seaplane transfers may be delayed or unavailable."
+  ],
+  "meal_notes": [
+   "All-inclusive includes 3-course lunch and dinner, one sunset dolphin cruise, a group snorkelling lesson and half a bottle of champagne per stay.",
+   "Entry to the 5.8 Undersea Restaurant is only for lunch or dinner guests or private reservations."
+  ],
+  "other_notes": [
+   "Adults only: guests must be 15 or older, otherwise the booking is refused and Kudadoo Maldives offered at a surcharge.",
+   "Full prepayment is required via the secure payment link.",
+   "Drones and model aircraft are prohibited."
+  ]
+ },
+ "intercontinental-maamunagau": {
+  "transfers": [
+   {
+    "mode": "seaplane",
+    "minutes": 35,
+    "adult_usd": 979,
+    "child_usd": 490,
+    "child_ages": "under 12",
+    "infant_usd": null,
+    "basis": "round trip per person, taxes included",
+    "valid": null
+   },
+   {
+    "mode": "shared domestic flight + speedboat",
+    "minutes": null,
+    "adult_usd": 1049,
+    "child_usd": 528,
+    "child_ages": "under 12",
+    "infant_usd": null,
+    "basis": "round trip per person, taxes included",
+    "valid": null
+   },
+   {
+    "mode": "seaplane",
+    "minutes": 35,
+    "adult_usd": 783,
+    "child_usd": 392,
+    "child_ages": "under 12",
+    "infant_usd": null,
+    "basis": "round trip per person, taxes included (20% offer)",
+    "valid": "from 8 May 2026"
+   },
+   {
+    "mode": "shared domestic flight + speedboat",
+    "minutes": null,
+    "adult_usd": 1049,
+    "child_usd": 528,
+    "child_ages": "under 12",
+    "infant_usd": null,
+    "basis": "round trip per person, taxes included",
+    "valid": "from 8 May 2026"
+   },
+   {
+    "mode": "seaplane",
+    "minutes": 35,
+    "adult_usd": 824,
+    "child_usd": 412,
+    "child_ages": "under 12",
+    "infant_usd": null,
+    "basis": "round trip per person, taxes included (20% offer)",
+    "valid": "from 10 Jan 2027"
+   },
+   {
+    "mode": "shared domestic flight + speedboat",
+    "minutes": null,
+    "adult_usd": 1094,
+    "child_usd": 547,
+    "child_ages": "under 12",
+    "infant_usd": null,
+    "basis": "round trip per person, taxes included",
+    "valid": "from 10 Jan 2027"
+   }
+  ],
+  "transfer_notes": [
+   "Seaplane takes 35 minutes; the domestic option is a 25-minute flight to Dharavandhoo then a 40-minute speedboat.",
+   "Guests arriving in Malé after 3:30 pm can only transfer by domestic flight; departing flights should leave after 9:00 am.",
+   "Transfer fees are collected by the resort on confirmation; the 20% seaplane offer excludes IHG points, certificates, friends & family and employee rates."
+  ],
+  "kids_notes": [
+   "Children under 12 stay and eat free on their parents' meal plan; 12 and over count as adults."
+  ],
+  "meal_notes": [
+   "Compulsory Christmas Eve (24 Dec) and New Year's Eve (31 Dec) gala dinner supplements apply to adults and children, charged when confirming.",
+   "Rate includes all meals, unlimited drinks from the all-inclusive menu, Club InterContinental afternoon tea and aperitifs, and non-motorised water sports."
+  ],
+  "other_notes": [
+   "Includes VIP lounge access at the seaplane terminal and a free 30-minute photoshoot."
+  ]
+ },
+ "sirru-fen-fushi": {
+  "transfers": [
+   {
+    "mode": "shared seaplane",
+    "minutes": 55,
+    "adult_usd": 695,
+    "child_usd": 450,
+    "child_ages": null,
+    "infant_usd": 0,
+    "basis": "round trip per person",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "Reachable by shared seaplane, domestic flight or speedboat; the seaplane journey takes 55 minutes.",
+   "Airport representatives help with TMA check-in and guide guests to the seaplane lounge."
+  ],
+  "kids_notes": [
+   "From 20 Dec 2026, up to 2 children aged 12 or younger get free seaplane transfers on stays of 5+ nights; infants (0–2) always fly free."
+  ],
+  "other_notes": [
+   "Payment by bank transfer before arrival is required."
+  ]
+ },
+ "vilamendhoo": {
+  "transfers": [
+   {
+    "mode": "seaplane",
+    "minutes": null,
+    "adult_usd": 400.0,
+    "child_usd": 200.0,
+    "child_ages": "2–11.99",
+    "infant_usd": null,
+    "basis": "round trip per person, paid at the resort on arrival",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "Share flight details at least 3 days before arrival; adult rate applies from 12."
+  ],
+  "kids_notes": [
+   "Children under 2 eat free on the meal plan with an adult (alcohol excluded), up to 2 free children per paid unit."
+  ],
+  "meal_notes": [
+   "Mandatory gala dinner charges apply for nights of 24 and 31 December, not included in the booking and paid directly.",
+   "All-inclusive covers meals (Funama or Ahima depending on villa), snacks at Bonthi and Sunset bars, one bottle of bubbles per room per stay.",
+   "Also includes one sunset cruise, one Dhangethi excursion, group snorkel and windsurf lessons, kayaks and yoga."
+  ],
+  "other_notes": [
+   "A Green Tax of USD 12 per person per night applies in addition.",
+   "Honeymoon perks are valid within 1 year of the wedding, with a certificate.",
+   "Present the same credit card used to guarantee the booking; drones and model aircraft are prohibited."
+  ]
+ },
+ "w-maldives": {
+  "transfers": [
+   {
+    "mode": "seaplane",
+    "minutes": null,
+    "adult_usd": null,
+    "child_usd": 365,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per child",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "The child seaplane fee is charged separately from the booking price."
+  ],
+  "other_notes": [
+   "Payment by bank transfer before arrival is required.",
+   "Guests under 18 can only check in with a parent or official guardian."
+  ]
+ },
+ "park-hyatt-hadahaa": {
+  "transfers": [
+   {
+    "mode": "domestic flight + speedboat",
+    "minutes": null,
+    "adult_usd": 690,
+    "child_usd": 590,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "A 60-minute domestic flight to Kooddoo, then a 30-minute speedboat to the resort."
+  ],
+  "kids_notes": [
+   "A Green Tax of USD 12 per child per night also applies."
+  ],
+  "meal_notes": [
+   "Mandatory Christmas Eve Dinner (24 Dec): USD 450 per adult, USD 225 per child (6–12).",
+   "Mandatory New Year's Eve Gala Dinner (31 Dec): USD 1,100 per adult with alcohol, USD 800 without, USD 450 per child (6–12)."
+  ],
+  "other_notes": [
+   "The booking card name must match the guest; third-party bookings need an authorization form plus the cardholder's ID and card copy."
+  ]
+ },
+ "angsana-velavaru": {
+  "transfers": [
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 580,
+    "child_usd": 365,
+    "child_ages": "2–11.99",
+    "infant_usd": 0,
+    "basis": "per person, net",
+    "valid": "until 31 Dec 2026"
+   },
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 590,
+    "child_usd": 375,
+    "child_ages": "2–11.99",
+    "infant_usd": 0,
+    "basis": "per person, net",
+    "valid": "1 Jan 2027 – 31 Dec 2027"
+   }
+  ],
+  "transfer_notes": [
+   "Private seaplane (19 Jun 2025 – 31 Dec 2026): USD 6500 for the standard aircraft or USD 8500 for the VIP aircraft, listed per person (12+).",
+   "Arrivals must land in Malé before 15:30 for a same-day seaplane; flights before 09:00 mean a night in Malé or Hulhumalé.",
+   "Seaplane schedules are outside the resort's control and can change with the weather."
+  ],
+  "kids_notes": [
+   "A Green Tax of USD 12 per child per night applies; charged extra if not included by Booking.com."
+  ],
+  "meal_notes": [
+   "Mandatory Christmas Eve gala dinner (24 Dec 2026): USD 280 per adult, USD 140 per child (4–11).",
+   "Mandatory New Year's Eve gala dinner (31 Dec 2026): USD 400 per adult, USD 200 per child (4–11)."
+  ],
+  "other_notes": [
+   "Payment by bank transfer before arrival is required.",
+   "Present the same credit card used to guarantee the booking; drones and model aircraft are prohibited."
+  ]
+ },
+ "banyan-tree-vabbinfaru": {
+  "transfers": [
+   {
+    "mode": "speedboat",
+    "minutes": null,
+    "adult_usd": 300,
+    "child_usd": 150,
+    "child_ages": "4–11",
+    "infant_usd": 0,
+    "basis": "per person",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "The child transfer charge is added to the booking price and applies to arrivals from 24 Dec 2026; children 0–3 travel free.",
+   "Share flight details at least 2 days before arrival."
+  ],
+  "other_notes": [
+   "A Green Tax of USD 12 per person per night applies in addition; children under 2 are exempt.",
+   "A valid credit card in the booking name is required at check-in; payment by bank transfer before arrival is required.",
+   "Drones and model aircraft are prohibited."
+  ]
+ },
+ "anantara-dhigu": {
+  "transfers": [
+   {
+    "mode": "shared speedboat",
+    "minutes": 35,
+    "adult_usd": 354,
+    "child_usd": 176,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "until 7 Jan 2027"
+   },
+   {
+    "mode": "shared speedboat",
+    "minutes": 35,
+    "adult_usd": 373,
+    "child_usd": 187,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "8 Jan 2027 – 7 Jan 2028"
+   },
+   {
+    "mode": "private speedboat",
+    "minutes": 35,
+    "adult_usd": 1158,
+    "child_usd": 0,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "per boat, up to 6 people",
+    "valid": "until December 2027"
+   }
+  ],
+  "transfer_notes": [
+   "The transfer takes 35 minutes from Velana; transfer charges are added to the booking price.",
+   "The return transfer is shared with other hotel guests."
+  ],
+  "kids_notes": [
+   "Children may dine at sister properties only after 18:30.",
+   "Dhoni Bar and breakfast at Cumin are adults only; families can dine at Cumin, Origami and Baan Huraa for dinner."
+  ],
+  "meal_notes": [
+   "All-inclusive covers breakfast, lunch and dinner at set venues (or a USD 60 per adult dinner credit at Sea Fire Salt, Baan Huraa and Origami).",
+   "All-inclusive drinks are served 11:00 am–11:00 pm in restaurants and bars, plus a daily soft-drink minibar.",
+   "Half board includes daily breakfast and dinner; full board adds daily lunch."
+  ],
+  "other_notes": [
+   "Bookings of more than 7 rooms count as a group and need a signed group contract, or may be cancelled.",
+   "Drones and model aircraft are prohibited."
+  ]
+ },
+ "kuda-villingili": {
+  "transfers": [
+   {
+    "mode": "speedboat",
+    "minutes": 30,
+    "adult_usd": 310,
+    "child_usd": 0,
+    "child_ages": "under 12",
+    "infant_usd": null,
+    "basis": "per adult, stays under 3 nights",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "Speedboat transfers (30 minutes) are free for stays of at least three nights; children under 12 always travel free.",
+   "Share flight details at least three days before arrival."
+  ],
+  "kids_notes": [
+   "Children 0–5 dine free; ages 6–11 get free kids'-menu meals and 50% off the regular menu."
+  ],
+  "meal_notes": [
+   "Mandatory Christmas Eve (24 Dec) and New Year's Eve (31 Dec) dinner supplements apply; contact the resort for details."
+  ],
+  "other_notes": [
+   "Green Tax of USD 12 per person per night is paid directly to the resort, not included in the price.",
+   "Full payment is collected in advance; drones are prohibited."
+  ]
+ },
+ "six-senses-kanuhura": {
+  "transfers": [
+   {
+    "mode": "seaplane",
+    "minutes": null,
+    "adult_usd": 695,
+    "child_usd": 419,
+    "child_ages": "2–11",
+    "infant_usd": 0,
+    "basis": "round trip per person",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "Seaplanes fly in daylight only; same-day transfers are guaranteed for arrivals at Malé by 15:30 and departures after 9:30.",
+   "Share flight details at least 5 days before arrival; the child fare is charged on top of the booking price.",
+   "Manta Air cancellation or date-change charges apply with three days' notice or less."
+  ],
+  "meal_notes": [
+   "Dinner included in the rate covers two adults only."
+  ],
+  "other_notes": [
+   "Payment by bank transfer before arrival is required.",
+   "Guests under 18 can only check in with a parent or official guardian."
+  ]
+ },
+ "nova-maldives": {
+  "transfers": [
+   {
+    "mode": "shared seaplane",
+    "minutes": 25,
+    "adult_usd": 475,
+    "child_usd": 325,
+    "child_ages": "2–11.99",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "until 10 Jan 2027"
+   },
+   {
+    "mode": "shared seaplane",
+    "minutes": 25,
+    "adult_usd": 495,
+    "child_usd": 355,
+    "child_ages": "2–11.99",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "11 Jan 2027 – 7 Jan 2028"
+   },
+   {
+    "mode": "seaplane",
+    "minutes": 25,
+    "adult_usd": 525,
+    "child_usd": 350,
+    "child_ages": "2–11",
+    "infant_usd": 0,
+    "basis": "round trip per person",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "The fine print lists two different seaplane price sets (USD 475/495 shared, and USD 525 round trip) without reconciling them.",
+   "Private seaplane hire: USD 5500.00 per way to/from Velana, until 7 Jan 2028.",
+   "Seaplanes fly in daylight only and serve international arrivals landing before 15:00; flight takes 25 minutes.",
+   "Transfers cost extra, are paid at booking and arranged by a third party; share flight details at least 7 days ahead."
+  ],
+  "kids_notes": [
+   "A Green Tax of USD 12 per child per night applies in addition."
+  ],
+  "meal_notes": [
+   "Adult gala dinner supplements for 24 and 31 December are included in the price.",
+   "Full board includes three meals with unlimited soft drinks, juice, water, tea and coffee at mealtimes.",
+   "All-inclusive adds unlimited selected alcoholic and non-alcoholic drinks and free snorkel gear, kayaks and paddleboards."
+  ],
+  "other_notes": [
+   "The name on the booking credit card must match the staying guest."
+  ]
+ },
+ "oblu-select-lobigili": {
+  "other_notes": [
+   "Payment by bank transfer before arrival is required; the property sends instructions after booking."
+  ]
+ },
+ "le-meridien-maldives": {
+  "transfers": [
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 605,
+    "child_usd": 303,
+    "child_ages": "2–11",
+    "infant_usd": null,
+    "basis": "round trip per person",
+    "valid": null
+   }
+  ],
+  "other_notes": [
+   "Present the same credit card used to guarantee the booking; the property may verify the cardholder."
+  ]
+ },
+ "jumeirah-olhahali": {
+  "transfers": [
+   {
+    "mode": "shared luxury speedboat",
+    "minutes": null,
+    "adult_usd": 650,
+    "child_usd": 325,
+    "child_ages": "11 and below",
+    "infant_usd": 0,
+    "basis": "round trip per person",
+    "valid": null
+   },
+   {
+    "mode": "shared seaplane",
+    "minutes": null,
+    "adult_usd": 700,
+    "child_usd": 420,
+    "child_ages": "2–11.99",
+    "infant_usd": 0,
+    "basis": "round trip per person",
+    "valid": null
+   }
+  ],
+  "transfer_notes": [
+   "Infants under 1.99 years transfer free; transfers may be cancelled or delayed by weather.",
+   "Share flight details before arrival to secure seats."
+  ],
+  "kids_notes": [
+   "Children under 6 eat free on the meal plan with an adult (alcohol excluded), up to 1 free child per paid unit."
+  ],
+  "meal_notes": [
+   "Optional Christmas Eve Gala Dinner (24 Dec 2026): USD 485 per adult, USD 245 per child, not included in the rate.",
+   "Mandatory New Year Gala Dinner (31 Dec 2026): USD 1150 per adult, USD 575 per child, not included in the rate."
+  ],
+  "other_notes": [
+   "Payment by bank transfer before arrival is required.",
+   "Present the same credit card used to guarantee the booking; drones and model aircraft are prohibited."
+  ]
+ },
+ "westin-maldives-miriandhoo": {
+  "transfer_notes": [
+   "Standard transfer times are 06:30–23:00; a resort representative meets guests at the terminal exit.",
+   "Allow about 30 minutes for seaplane or domestic flight check-in; domestic flights land at Dharavandhoo, then a roughly 20-minute speedboat.",
+   "The resort is not responsible for transfer changes caused by aviation rules or weather; travel insurance is advised.",
+   "Don't carry alcohol, religious idols or pork products, which are prohibited items."
+  ],
+  "other_notes": [
+   "Present the same credit card used to guarantee the booking; drones and model aircraft are prohibited."
+  ]
+ },
+ "heritance-aarah": {
+  "transfers": [
+   {
+    "mode": "seaplane",
+    "minutes": null,
+    "adult_usd": 615,
+    "child_usd": 308,
+    "child_ages": null,
+    "infant_usd": null,
+    "basis": null,
+    "valid": "1 Nov 2026 – 31 Oct 2027"
+   },
+   {
+    "mode": "domestic flight",
+    "minutes": null,
+    "adult_usd": 525,
+    "child_usd": 263,
+    "child_ages": null,
+    "infant_usd": null,
+    "basis": null,
+    "valid": "1 Nov 2026 – 31 Oct 2027"
+   }
+  ],
+  "transfer_notes": [
+   "Share flight details at least 72 hours before arrival.",
+   "Arrivals before 15:30 transfer the same day; arrivals after 15:30 or departures before 09:10 need a night in Malé.",
+   "Transfer waits can be up to 3 hours depending on operations and weather."
+  ],
+  "other_notes": [
+   "A Green Tax of USD 12 per person per night applies to everyone above 1.9 years.",
+   "The full reservation amount is due before arrival.",
+   "Present the same credit card used to guarantee the booking; drones are not allowed."
+  ]
+ },
+ "kandima-maldives": {
+  "transfers": [
+   {
+    "mode": "domestic flight + speedboat (Comfort Class)",
+    "minutes": null,
+    "adult_usd": 414,
+    "child_usd": 300,
+    "child_ages": "2–11.99",
+    "infant_usd": 0,
+    "basis": "round trip per person",
+    "valid": null
+   },
+   {
+    "mode": "domestic flight + speedboat (Sapphire Class)",
+    "minutes": null,
+    "adult_usd": 610,
+    "child_usd": 480,
+    "child_ages": "2–11.99",
+    "infant_usd": 0,
+    "basis": "round trip per person",
+    "valid": null
+   },
+   {
+    "mode": "seaplane",
+    "minutes": null,
+    "adult_usd": 675,
+    "child_usd": 375,
+    "child_ages": "2–11.99",
+    "infant_usd": 0,
+    "basis": "round trip per person",
+    "valid": "until 10 Jan 2027"
+   },
+   {
+    "mode": "seaplane",
+    "minutes": null,
+    "adult_usd": 725,
+    "child_usd": 375,
+    "child_ages": "2–11.99",
+    "infant_usd": 0,
+    "basis": "round trip per person",
+    "valid": "from 11 Jan 2027"
+   }
+  ],
+  "transfer_notes": [
+   "Transfers are arranged by a third party, not included in the room rate, and must be paid before arrival.",
+   "Share flight details at least 7 days before arrival; infants (0–2) travel free."
+  ],
+  "kids_notes": [
+   "Children's (2–11.99) gala dinner supplements for 24 and 31 December are not included in the price.",
+   "A Green Tax of USD 12 per child per night applies in addition."
+  ],
+  "meal_notes": [
+   "B&B, half board and full board include unlimited house water, tea, coffee and soft drinks at the main buffet restaurants.",
+   "All-inclusive dinner can be buffet or a 3-course chef's menu at Smoked, Sea Dragon or Azure; reservations recommended.",
+   "All-inclusive drinks are by the glass at set bars and hours; food at Breeze bar and Beach Club, home delivery, deli and Aroma café are excluded."
+  ],
+  "other_notes": [
+   "Payment before arrival by bank transfer or credit card is required for both room and transfers.",
+   "The name on the booking credit card must match the staying guest."
+  ]
+ },
+ "huvafen-fushi": {
+  "other_notes": [
+   "The booking card name must match the guest; third-party bookings need an authorisation form plus the cardholder's ID and card copy."
+  ]
+ },
+ "hilton-maldives-amingiri": {
+  "transfers": [
+   {
+    "mode": "shared speedboat",
+    "minutes": 20,
+    "adult_usd": 386,
+    "child_usd": 193,
+    "child_ages": "6–12",
+    "infant_usd": null,
+    "basis": "per person",
+    "valid": "1 Jan 2026 – 31 Dec 2026"
+   },
+   {
+    "mode": "private speedboat",
+    "minutes": 20,
+    "adult_usd": 3860,
+    "child_usd": null,
+    "child_ages": null,
+    "infant_usd": null,
+    "basis": "per boat one way, up to 8 people",
+    "valid": "1 Jan 2026 – 31 Dec 2026"
+   }
+  ],
+  "transfer_notes": [
+   "A 20-minute speedboat ride from Velana; shared premium speedboats run 24/7 to match flight times.",
+   "Third-party transfers are not permitted; transfer charges are added to the booking price.",
+   "All listed prices exclude applicable taxes and service charges."
+  ],
+  "meal_notes": [
+   "Compulsory Christmas Eve Dinner (24 Dec 2026): USD 400 per adult, USD 200 per child.",
+   "Compulsory New Year's Eve Gala Dinner (31 Dec 2026): USD 600 per adult, USD 300 per child."
+  ]
+ },
+ "_meta": {
+  "captured": "2026-11-30",
+  "source": "Each resort's Booking.com listing (property fine print), paraphrased; amounts and dates as listed."
+ }
+}
