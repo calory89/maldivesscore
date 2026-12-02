@@ -1,7 +1,7 @@
 {
  "_meta": {
   "checked": "2026-12-01",
-  "note": "Spa, gym, yoga and wellness facts from official resort / hotel-group pages and PDFs only (Batch 33). Paraphrased; numbers as published. Resort superlatives and awards are left out. Batch 42 (2-dec-2026): 16 more resorts added."
+  "note": "Spa, gym, yoga and wellness facts from official resort / hotel-group pages and PDFs only (Batch 33). Paraphrased; numbers as published. Resort superlatives and awards are left out. Batch 42 (2-dec-2026): 16 more resorts added. Batch 43 (2-dec-2026): 14 more resorts added (ranks 49-62)."
  },
  "four-seasons-landaa-giraavaru": {
   "spa": "AyurMa has open-air garden pavilions and overwater treatment pavilions with ocean views; no room count is published.",
@@ -798,6 +798,264 @@
    "https://www.nivakurumba.com/spa-wellness/",
    "https://www.nivakurumba.com/experience/fitness-centre/",
    "https://www.nivakurumba.com/spa-and-wellness-category/mind-and-movement/"
+  ],
+  "checked": "2026-12-02"
+ },
+ "park-hyatt-hadahaa": {
+  "spa": "The Vidhun Spa is open daily from 9am to 9pm and includes an outdoor cabana and the Tranquility Pool. Its menu is built around the resort's own Evvaru rituals, which use flower and spice oil blends, along with Ayurveda therapies such as Shirodhara and Abhyanga, four-hands massage, and singing-bowl sound baths.",
+  "spa_features": [
+   "outdoor cabana",
+   "Tranquility Pool",
+   "Ayurveda therapies",
+   "sound bath",
+   "couples treatments"
+  ],
+  "gym": "A 24-hour fitness centre near the pool has two separate gyms, one for cardio and one for strength training.",
+  "yoga": "Weekly sessions include beachfront yoga, aqua yoga, breathwork and sound healing, and a singing-bowl evening is held each month at the full moon.",
+  "programmes": "Ufaa Days is a three-day series of Evvaru rituals, and Ayurveda treatments are offered as one-, five- and seven-day programmes.",
+  "src": [
+   "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa/spa-and-wellness"
+  ],
+  "checked": "2026-12-02"
+ },
+ "anantara-dhigu": {
+  "spa": "The Anantara Spa stands over the lagoon and is open from 10am to 7pm. It has six overwater treatment suites, two open-air overwater salas for Thai massage, a facial room and hair and beauty salons, and it uses Elemis for facials alongside the Anantara Signature Massage.",
+  "spa_features": [
+   "overwater treatment suites",
+   "open-air Thai massage salas",
+   "sauna",
+   "steam room",
+   "hot and cold plunge pools",
+   "Elemis"
+  ],
+  "gym": "The fitness centre is air-conditioned. The resort does not publish its hours or a list of equipment.",
+  "yoga": "Yoga and meditation take place at an oceanside pavilion.",
+  "sports": "Facilities include a tennis court, badminton, volleyball, table tennis and free bicycles, while Aquafanatics runs diving and watersports and Tropicsurf offers surf lessons all year.",
+  "programmes": "Spa wellness packages can include nutrition guidance and bespoke exercise plans. The full Ayurveda journeys take place at Balance Wellness on neighbouring Anantara Veli.",
+  "src": [
+   "https://www.anantara.com/dhigu-maldives/spa",
+   "https://www.anantara.com/uploads/minor/anantara/documents/anantara-dhigu-maldives-resort/hotel-info/anantara_dhigu_maldives_resort_trade_fact_sheet_june_2024.pdf"
+  ],
+  "checked": "2026-12-02"
+ },
+ "westin-maldives-miriandhoo": {
+  "spa": "Heavenly Spa by Westin uses products made only for Heavenly Spa, and appointments are required. One treatment suite for two has its own Jacuzzi and ocean views, and the signature treatment is the 90-minute Heavenly Sanctuary Ritual.",
+  "spa_features": [
+   "couples suite with Jacuzzi",
+   "sauna",
+   "steam room"
+  ],
+  "gym": "The WestinWORKOUT Fitness Studio is open 24/7 and is free for guests. It has cardio and strength machines, free weights and TRX equipment, and personal trainers lead private workouts, Zumba and yoga.",
+  "yoga": "An in-house instructor runs yoga for all levels, and guided meditation is held on the beach at night.",
+  "sports": "There is a tennis court with an in-house coach, and the Aqua centre runs scuba, snorkelling, kayaking, jet-ski and boat trips, including excursions to Hanifaru Bay.",
+  "programmes": "Westin's Sleep Well, Eat Well and Move Well programmes add a sleep menu, juices and daily workout sessions.",
+  "src": [
+   "https://www.marriott.com/en-us/hotels/mlewi-the-westin-maldives-miriandhoo-resort/experiences"
+  ],
+  "checked": "2026-12-02"
+ },
+ "finolhu": {
+  "spa": "Fehi Spa is on the ocean side of the island. Its menu covers massages for one or two people (also in-villa), facials, peels, body scrubs and wraps, manicures, pedicures and foot baths, and its holistic offer includes yoga.",
+  "spa_features": [
+   "couples massages",
+   "in-suite massages",
+   "body wraps",
+   "nail care"
+  ],
+  "gym": "The fitness centre has indoor and outdoor areas, is open 24/7 and is free for guests. It has ellipticals, bikes, rowing machines, treadmills and strength equipment.",
+  "yoga": "A free outdoor yoga pavilion is used for yoga, meditation and strength sessions.",
+  "sports": "A free Golf Studio has an indoor golf simulator, tennis is offered, and watersports include surfing, snorkelling, diving and deep-sea fishing.",
+  "src": [
+   "https://www.marriott.com/en-us/hotels/mlefb-seaside-finolhu-baa-atoll-maldives-a-member-of-design-hotels/experiences",
+   "https://www.marriott.com/en-us/hotels/mlefb-finolhu-a-seaside-collection-resort-a-member-of-design-hotels/overview/"
+  ],
+  "checked": "2026-12-02"
+ },
+ "constance-moofushi": {
+  "spa": "Constance Spa sits on a wooden jetty over the lagoon and is open from 9am to 9pm. It has eight treatment rooms (six single and two double) and uses the Constance Spa Classic range, made from natural products inspired by Indian Ocean plants. Signature treatments include a massage based on Maldivian techniques and a Honeymoon Ritual.",
+  "spa_features": [
+   "overwater treatment rooms",
+   "couples rooms",
+   "Spa Experience Card"
+  ],
+  "gym": "The indoor and outdoor gym is open from 7am to 8pm and is free for guests. It has cardio machines, free weights and strength machines.",
+  "yoga": "Sunrise yoga takes place in the resort's yoga pavilion. Some sessions are free and others are charged.",
+  "sports": "Free activities include beach volleyball, table football, kayaks, pedal boats, windsurfing and catamaran sailing, and a PADI dive centre runs diving trips.",
+  "programmes": "The spa offers wellness packages that range from mindfulness to detox.",
+  "src": [
+   "https://constancehotels.com/en/hotels-resorts/moofushi/spa",
+   "https://constancehotels.com/media/34314/moofushi-factsheet-en-01aug2024.pdf"
+  ],
+  "checked": "2026-12-02"
+ },
+ "banyan-tree-vabbinfaru": {
+  "spa": "Banyan Tree Spa is open from 11am to 8pm and uses Banyan Tree Essentials products along with botanicals grown locally. Signature treatments include the Royal Banyan, which uses a warm herbal pouch, the Island Sensation and a Master Therapist Experience, and the resident wellbeing practitioner offers acupuncture, cupping and sound healing.",
+  "spa_features": [
+   "Banyan Tree Essentials",
+   "acupuncture",
+   "cupping",
+   "sound healing",
+   "wellbeing studio"
+  ],
+  "gym": "The fitness centre is open 24 hours and looks out over the ocean.",
+  "yoga": "The daily wellbeing calendar includes sunrise and gentle yoga, partner yoga in the Wellbeing Studio, breathwork and floating therapy in the lagoon, and private yoga can be booked on the beach or indoors.",
+  "sports": "The watersports centre (8am to 5pm) offers windsurfing, catamaran sailing, wakeboarding, waterskiing and canoeing. The PADI dive centre visits the house reef, the Rannamaari wreck and more than 40 dive sites.",
+  "programmes": "Personalised wellbeing retreats start with a consultation based on the brand's eight pillars of wellbeing, and Banyan Tree Connections is a holistic journey for two.",
+  "src": [
+   "https://www.banyantree.com/maldives/vabbinfaru/spa/banyan-tree-spa-vabbinfaru",
+   "https://www.banyantree.com/maldives/vabbinfaru/experiences/wellbeing-retreats",
+   "https://www.banyantree.com/maldives/vabbinfaru/facilities"
+  ],
+  "checked": "2026-12-02"
+ },
+ "vilamendhoo": {
+  "spa": "Duniye Spa's signature treatments include Ocean Dreaming, a massage with warm ginger and lemongrass poultices, and Heaven on Earth, a face and body ritual that uses a Healing Earth facial and Tibetan singing bowls. A third, the Maldivian Serenity Ritual, is a coconut-based scrub, massage and hair treatment.",
+  "spa_features": [
+   "herbal poultice massage",
+   "singing bowls",
+   "coconut rituals"
+  ],
+  "gym": "The air-conditioned fitness centre is open daily from 6am to 12:30pm and from 2pm to 8pm. It has treadmills, exercise bikes, weight benches and weights, and guests must wear rubber-soled sports shoes.",
+  "yoga": "Yoga classes are taught by the Duniye Spa therapists.",
+  "sports": "Land sports include a tennis court, a padel court, an all-weather floodlit badminton court, volleyball, football, pétanque and a putting green.",
+  "src": [
+   "https://www.vilamendhoo.com/spa/spa-treatments.html",
+   "https://www.vilamendhoo.com/facilities/fitness-centre.html",
+   "https://www.vilamendhoo.com/things-to-do/land-sports.html",
+   "https://www.vilamendhoo.com/overview/faq.html"
+  ],
+  "checked": "2026-12-02"
+ },
+ "niva-velassaru": {
+  "spa": "LIME Wellbeing has 10 overwater treatment rooms, two of them for couples, and a hydro pool that stretches over the lagoon. It uses Elemis, Aromatherapy Associates and Margaret Dabbs products, and the menu includes a night spa and Elemis Biotec 2.0 facials.",
+  "spa_features": [
+   "overwater treatment rooms",
+   "hydro pool over the lagoon",
+   "steam room",
+   "night spa",
+   "Elemis",
+   "Aromatherapy Associates",
+   "Margaret Dabbs"
+  ],
+  "gym": "The fitness centre uses Kinesis equipment, and trainers offer personal training at all levels.",
+  "yoga": "Free sunset yoga is held on the beach three times a week from 5:30pm to 6:30pm, and a studio offers reformer Pilates and barre as group or private sessions.",
+  "sports": "There is a floodlit all-weather tennis court with a resident pro. The GLIDE water sports centre offers kayaking, Seabob, jet ski and flyboard, and IMMERSION runs PADI diving courses.",
+  "programmes": "Meditation, breathwork and reiki can be booked through the spa's Mind & Movement menu, and visiting wellness practitioners hold residencies.",
+  "src": [
+   "https://www.nivavelassaru.com/spa-wellness/",
+   "https://www.nivavelassaru.com/wp-content/uploads/2026/01/Niva-Velassaru-Maldives_Fact-Sheet.pdf",
+   "https://www.nivavelassaru.com/experience/fitness-centre-2/",
+   "https://www.nivavelassaru.com/spa-and-wellness-category/mind-and-movement/"
+  ],
+  "checked": "2026-12-02"
+ },
+ "bandos-maldives": {
+  "spa": "Orchid Spa sits in the middle of the island among tropical plants. It has nine couples treatment rooms, one of them for beauty care, and two private Jacuzzis, and its signature massage combines Indian head, Thai and Swedish techniques.",
+  "spa_features": [
+   "couples treatment rooms",
+   "private Jacuzzis",
+   "sauna",
+   "cool dip pool",
+   "salon"
+  ],
+  "gym": "The Clubhouse gym has modern fitness equipment, and a steam and sauna room is next to it.",
+  "yoga": "The spa menu offers 60-minute yoga sessions.",
+  "sports": "The Clubhouse has squash, badminton, tennis and table tennis. The watersports centre offers windsurfing, parasailing, jet skis and tube rides, and Dive Bandos has access to 40 dive sites.",
+  "src": [
+   "https://bandosmaldives.com/wp-content/uploads/2026/03/Digital_Bandos_Brochure.pdf",
+   "https://beta.bandosmaldives.com/wp-content/uploads/2024/07/Bandos-Spa-Menu-2024.pdf"
+  ],
+  "checked": "2026-12-02"
+ },
+ "angsana-velavaru": {
+  "spa": "Angsana Spa is open from 11am to 8pm and has eight outdoor treatment pavilions under the palms. Its treatments combine Asian wellness traditions with botanicals such as jasmine and frangipani.",
+  "spa_features": [
+   "outdoor treatment pavilions",
+   "singing-bowl sound baths"
+  ],
+  "gym": "The resort lists a fully equipped fitness centre in a bright, tropical space.",
+  "yoga": "Gentle yoga sessions overlook the ocean, and there are also singing-bowl sound bath sessions.",
+  "sports": "The watersports centre (9am to 5:30pm) offers windsurfing, catamaran sailing, wakeboarding, waterskiing and canoeing. The PADI dive centre (8am to 5pm) visits 30 sites around South Nilandhe Atoll.",
+  "src": [
+   "https://www.angsana.com/maldives/velavaru/spa",
+   "https://www.angsana.com/maldives/velavaru/facilities"
+  ],
+  "checked": "2026-12-02"
+ },
+ "centara-grand-island": {
+  "spa": "SPA Cenvaree is Centara's own spa brand, and its treatments are based on Thai traditions. It has indoor spa suites with couples rooms and an outdoor overwater venue near the beach.",
+  "spa_features": [
+   "couples treatment rooms",
+   "overwater venue",
+   "steam room",
+   "hot and cold plunge pools",
+   "Vichy treatments",
+   "in-villa massage"
+  ],
+  "gym": "The resort lists a fitness centre near the beach and the spa, but does not publish its hours or a list of equipment.",
+  "yoga": "Yoga sessions are held both barefoot outdoors and indoors.",
+  "sports": "One multipurpose court is used for tennis, volleyball and badminton. Free watersports include kayaks, pedalos, windsurfing, waterskiing and wakeboarding, and there is a PADI dive centre.",
+  "src": [
+   "https://www.centarahotelsresorts.com/centaragrand/cirm/spa",
+   "https://www.centarahotelsresorts.com/the-centara-collection/sites/centara-the-centara-collection/files/2025-01/CIRM_FactSheet_2025_Re01_Opt09.pdf"
+  ],
+  "checked": "2026-12-02"
+ },
+ "hurawalhi": {
+  "spa": "The resort's spa now appears as Sulha Spa (its web address still uses the old Duniye Spa name) and uses chemical-free organic products. Couples rituals combine massage, body polish, Indian head massage and a Healing Earth bath infusion.",
+  "spa_features": [
+   "couples rituals",
+   "organic products",
+   "sound healing",
+   "reiki"
+  ],
+  "gym": "The gym is in a two-storey building that looks over the atoll channel. It has treadmills, cardio machines and weights, has room for yoga and Pilates, and offers one-on-one personal training.",
+  "yoga": "Yoga, aqua fitness, circuit training and meditation are offered, and group yoga classes (asanas and yoga nidra) are included in the All Inclusive Plus package.",
+  "sports": "Tennis and padel courts are free to use, the sports ground also has futsal and badminton, and the watersports centre and Prodivers PADI centre cover diving, jet skis, parasailing and paddleboarding.",
+  "programmes": "Vitality Voyage is a four-day spa programme for stays of five nights or longer. It combines daily treatments with a private aerial yoga, vinyasa or meditation session.",
+  "src": [
+   "https://www.hurawalhi.com/recreation/",
+   "https://www.hurawalhi.com/recreation/fitness/",
+   "https://www.hurawalhi.com/downloads/Hurawalhi_Fact_Sheet.pdf",
+   "https://www.hurawalhi.com/latest/couples-romantic-spa-treatments/",
+   "https://www.hurawalhi.com/latest/vitality-voyage/"
+  ],
+  "checked": "2026-12-02"
+ },
+ "nova-maldives": {
+  "spa": "Eskape Spa stands over the lagoon and has three treatment rooms, a Thai sala, a relaxation room and a yoga pavilion. It uses organic products, and its signature treatment is Dhivehi Beys, a traditional Maldivian healing practice that uses native herbs and coconut oil.",
+  "spa_features": [
+   "overwater spa",
+   "Thai sala",
+   "yoga pavilion",
+   "Maldivian Dhivehi Beys healing"
+  ],
+  "gym": "The resort has a fully equipped gym, an outdoor training area and group fitness classes.",
+  "yoga": "Sunrise yoga is held daily at the spa's yoga pavilion, and private yoga, meditation or stretching sessions can be arranged.",
+  "sports": "Aquaholics runs the diving and watersports, including guided house-reef snorkelling, kayaks and paddleboards, and there is beach volleyball.",
+  "programmes": "Wellness Scuba Diving is a four-day retreat designed for two people.",
+  "src": [
+   "https://nova-maldives.com/things-to-do/spa/",
+   "https://nova-maldives.com/supernova",
+   "https://nova-maldives.com/faq/"
+  ],
+  "checked": "2026-12-02"
+ },
+ "kandima-maldives": {
+  "spa": "esKape Spa offers scrubs, full-body massages, healing therapies and express treatments, and it has its own steam room and plunge pool.",
+  "spa_features": [
+   "steam room",
+   "plunge pool",
+   "express treatments"
+  ],
+  "gym": "BURN Fitness Centre is open 24/7 and has its own pool. Trainers offer personal training and group classes including aqua fitness, Pilates, CrossFit, TRX, boxing and aerial yoga.",
+  "yoga": "Yoga and fitness sessions are scheduled daily, including aerial yoga at BURN.",
+  "sports": "The Sports Arena has tennis, badminton and beach volleyball courts and a full-size football field, and a resident tennis coach gives lessons and runs tournaments. Aquaholics runs diving and watersports.",
+  "programmes": "The spa offers wellness packages that guests can tailor to their needs.",
+  "src": [
+   "https://kandima.com/en/kool-places",
+   "https://kandima.com/index.php/en/kool-places/sports-arena",
+   "https://kandima.com/en/maldives-for-rest-and-rejuvenate"
   ],
   "checked": "2026-12-02"
  }

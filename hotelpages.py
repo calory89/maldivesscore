@@ -293,6 +293,7 @@ def build_all(B):
             body += (f'<div class="panel" id="family-neighbours"><h2>Family options near {n}</h2><p>{n} scores <b>{r["s"]["family"]}/10</b> for families in our method. '
                      + (f'The best-rated family resort among its five nearest neighbours is {E(_bf[0]["name"])} ({_bf[0]["s"]["family"]}/10, about {_bf[1]:.0f} km away)' + ('.' if _bf[0]["s"]["family"] > r["s"]["family"] else f', so {n} matches or beats everything close by.') if _bf else '')
                      + '</p><div class="tblwrap"><table class="cmptable"><thead><tr><th scope="col">Nearby resort</th><th scope="col">Distance</th><th scope="col">Family score</th><th scope="col">Kids&#39; club</th></tr></thead><tbody>' + _rows + '</tbody></table></div></div>')
+        body += FP.family_plan(r)  # Batch 43
         faq = [(f"Is {r['name']} good for families?", f"Family score {r['s']['family']}/10. " + (E(kc) if kc else "")), (f"Is {r['name']} adults-only?", "Yes." if r["adults"] else "No, children are welcome.")]
         urls.append(shell(r, "kids", f"{r['name']} with Kids: Kids' Club, Beds & Family Score ({B.YEAR})", f"Kids' club, child bed policies, family facilities and our family score for {r['name']}.", f"{n} with kids", body, faq))
 

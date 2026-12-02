@@ -323,3 +323,41 @@ def timeline(r):
     li = "".join(f'<li><span class="tl-i" aria-hidden="true">{i}</span><div><b>{E(h)}</b><p>{E(p)}</p></div></li>' for i, h, p in steps)
     return (f'<div class="panel" id="timeline"><h2>Your arrival, step by step</h2><ol class="tline">{li}</ol>'
             '<p class="muted">From the airport operator, Maldives Immigration and Trans Maldivian Airways rules; see the <a href="/blog/maldives-airport-guide/">Velana airport guide</a> and <a href="/blog/maldives-seaplane-guide/">seaplane guide</a>.</p></div>')
+
+
+def family_plan(r):
+    """Batch 43: kids-page planner built only from official facts already held (villas, transfer, meal plans, kids club)."""
+    f = get(r["slug"]); n = E(r["name"]); out = ""
+    vs = f.get("villas") or []
+    def _occ(v):
+        try: return int(v.get("max_occupancy"))
+        except (TypeError, ValueError): return 0
+    def _bd(v):
+        b = v.get("bedrooms")
+        return int(b) if isinstance(b, (int, float)) or (isinstance(b, str) and b.isdigit()) else 0
+    adult_only = [v for v in vs if re.search(r"adults?[ -]only|adults 1[2-8]\+|18\+|16\+", (v.get("occupancy_note") or "") + " " + (v.get("description") or ""), re.I)]
+    fam = [v for v in vs if v not in adult_only and (_occ(v) >= 4 or _bd(v) >= 2)]
+    if fam and not r.get("adults"):
+        fam.sort(key=lambda v: (_occ(v), _bd(v), v.get("size_m2") or 0))
+        rows = "".join(f'<tr><th scope="row">{E(v["name"])}</th><td>{_bd(v) or "—"}</td><td>{_occ(v) or "—"}</td><td>{E(str(v.get("size_m2") or "—"))}{" m²" if v.get("size_m2") else ""}</td><td>{"Yes" if v.get("private_pool") is True else "No"}</td><td style="min-width:16em">{E((v.get("occupancy_note") or "")[:120])}</td></tr>' for v in fam[:12])
+        small = min(fam, key=lambda v: (_occ(v), v.get("size_m2") or 9999)); big = max(fam, key=lambda v: (_occ(v), _bd(v)))
+        txt = (f'{len(fam)} of the {len(vs)} villa categories that {n} publishes sleep four or more people or have two or more bedrooms. '
+               f'The smallest family-capable option is the {E(small["name"])} (up to {_occ(small) or "?"} guests'
+               + (f', {small["size_m2"]} m²' if small.get("size_m2") else "") + f'); the largest is the {E(big["name"])} (up to {_occ(big) or "?"} guests'
+               + (f', {_bd(big)} bedrooms' if _bd(big) else "") + ').')
+        if adult_only: txt += f' Note that {len(adult_only)} categor{"y is" if len(adult_only) == 1 else "ies are"} adults-only: ' + ", ".join(E(v["name"]) for v in adult_only[:4]) + '.'
+        out += (f'<div class="panel" id="family-villas"><h2>Villas that fit a family at {n}</h2><p>{txt}</p><div class="tblwrap"><table class="cmptable"><thead><tr><th scope="col">Villa</th><th scope="col">Bedrooms</th><th scope="col">Max guests</th><th scope="col">Size</th><th scope="col">Private pool</th><th scope="col">Occupancy notes</th></tr></thead><tbody>{rows}</tbody></table></div>'
+                f'<p class="muted">Occupancy as published by the resort; children usually count towards the maximum, and extra-bed rules differ by villa. <a href="/resorts/{r["slug"]}/villas/">All villa categories →</a></p>{srcline(*fam[:3])}</div>')
+    t = f.get("transfer") or {}; mp = f.get("meal_plans") or {}
+    bits = []
+    if t.get("types"):
+        bits.append(f'<li><b>Transfer:</b> {E(_v(t["types"]))}' + (f', about {t["duration_min"]} minutes' if t.get("duration_min") else "") + '. Seaplanes fly in daylight only, so a late international arrival with children can mean a night in Malé or Hulhumalé first.</li>' if "seaplane" in _v(t["types"]).lower() else f'<li><b>Transfer:</b> {E(_v(t["types"]))}' + (f', about {t["duration_min"]} minutes' if t.get("duration_min") else "") + '.</li>')
+    if mp.get("offered"):
+        bits.append(f'<li><b>Meal plans:</b> {E(_v(mp["offered"]))}. With children, a board plan fixes the biggest variable cost; check whether kids eat free or at a reduced rate on your dates.</li>')
+    k = f.get("kids_club") or {}
+    if isinstance(k, dict) and k.get("ages"): bits.append(f'<li><b>Kids&#39; club ages:</b> {E(_v(k["ages"]))}' + (f'; hours {E(_v(k["hours"]))}' if k.get("hours") else "") + '.</li>')
+    if isinstance(k, dict) and k.get("babysitting") is not None: bits.append(f'<li><b>Babysitting:</b> {"offered (usually on request and charged)" if k.get("babysitting") is True else E(_v(k["babysitting"]))}.</li>')
+    if isinstance(k, dict) and k.get("teen_club"): bits.append(f'<li><b>Teens:</b> {E(_v(k["teen_club"]))}.</li>')
+    if bits and not r.get("adults"):
+        out += f'<div class="panel" id="family-checklist"><h2>Planning {n} with children: the practical facts</h2><ul class="ticks">{"".join(bits)}</ul>{srcline(t, mp)}</div>'
+    return out
