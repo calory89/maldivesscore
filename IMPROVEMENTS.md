@@ -874,3 +874,12 @@ Other page types:
 5. A resort only qualifies when its Booking.com facility list confirms the facility. Lists are ranked by sub-scores, with the official resort detail as the reason.
 6. Each list has ItemList + FAQ + breadcrumb schema, Booking photos and CJ buttons (sid top10-*).
 7. Nav: "Top 10" link. The header no longer overflows at any width from 821 to 1480 px.
+
+## 2-dec-2026 (b) — Videos, creators and the resort-partner programme
+Carlos: "haz esto dentro de la web para que nos inviten si o si". Built inside maldivesscore (no second domain):
+- **/resorts/<slug>/videos/** (63 pages, new 🎬 Videos tab on every resort page): "MaldivesScore Verified" slot on top (own video, not filmed yet, CTA to invite our team), official film, then up to 8 creator videos by views with views, likes, engagement, duration, channel and subscribers; VideoObject schema; click-to-play youtube-nocookie (no thumbnails hotlinked). 53 indexable, 10 thin → noindex.
+- **/videos/** hub: 24 most-watched Maldives resort videos + table by resort.
+- **/creators/**: top 100 independent creators ranked by views on Maldives resort videos (subscribers, videos, views, engagement, resorts filmed). Official resort/hotel-group channels excluded.
+- **/for-resorts/**: pitch (Verified video, dashboard, creator matching) + invite form → /api/partner (KV TIPS, key partner:<time>:<slug>).
+- **/partners/<slug>/** (noindex): rank, score, sub-scores, positions in best-for and top-10 lists, video coverage, live 30-day page views and Booking clicks (/api/hit beacon + /api/stats, KV QLOG keys h:v|c:<slug>:<day>; no personal data).
+- Data: data/yt_videos.json, data/yt_creators.json (YouTube Data API via Composio, public stats, checked 2-dec). Refresh is manual for now.

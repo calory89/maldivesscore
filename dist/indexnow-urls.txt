@@ -490,6 +490,9 @@ https://maldivesscore.com/top10/kids-clubs/
 https://maldivesscore.com/top10/snorkelling/
 https://maldivesscore.com/top10/water-sports/
 https://maldivesscore.com/top10/pools/
+https://maldivesscore.com/videos/
+https://maldivesscore.com/creators/
+https://maldivesscore.com/for-resorts/
 https://maldivesscore.com/data/transfer-times/
 https://maldivesscore.com/data/house-reef-ranking/
 https://maldivesscore.com/data/price-seasonality/
@@ -721,6 +724,7 @@ https://maldivesscore.com/resorts/soneva-fushi/facilities/
 https://maldivesscore.com/resorts/soneva-fushi/location/
 https://maldivesscore.com/resorts/soneva-fushi/alternatives/
 https://maldivesscore.com/resorts/soneva-fushi/faq/
+https://maldivesscore.com/resorts/soneva-fushi/videos/
 https://maldivesscore.com/resorts/soneva-jani/villas/
 https://maldivesscore.com/resorts/soneva-jani/restaurants/
 https://maldivesscore.com/resorts/soneva-jani/kids/
@@ -730,6 +734,7 @@ https://maldivesscore.com/resorts/soneva-jani/facilities/
 https://maldivesscore.com/resorts/soneva-jani/location/
 https://maldivesscore.com/resorts/soneva-jani/alternatives/
 https://maldivesscore.com/resorts/soneva-jani/faq/
+https://maldivesscore.com/resorts/soneva-jani/videos/
 https://maldivesscore.com/resorts/joali-maldives/villas/
 https://maldivesscore.com/resorts/joali-maldives/restaurants/
 https://maldivesscore.com/resorts/joali-maldives/spa-gym/
@@ -738,11 +743,13 @@ https://maldivesscore.com/resorts/joali-maldives/snorkelling-diving/
 https://maldivesscore.com/resorts/joali-maldives/location/
 https://maldivesscore.com/resorts/joali-maldives/alternatives/
 https://maldivesscore.com/resorts/joali-maldives/faq/
+https://maldivesscore.com/resorts/joali-maldives/videos/
 https://maldivesscore.com/resorts/velaa-private-island/villas/
 https://maldivesscore.com/resorts/velaa-private-island/spa-gym/
 https://maldivesscore.com/resorts/velaa-private-island/location/
 https://maldivesscore.com/resorts/velaa-private-island/alternatives/
 https://maldivesscore.com/resorts/velaa-private-island/faq/
+https://maldivesscore.com/resorts/velaa-private-island/videos/
 https://maldivesscore.com/resorts/six-senses-laamu/villas/
 https://maldivesscore.com/resorts/six-senses-laamu/restaurants/
 https://maldivesscore.com/resorts/six-senses-laamu/spa-gym/
@@ -754,6 +761,7 @@ https://maldivesscore.com/resorts/six-senses-laamu/facilities/
 https://maldivesscore.com/resorts/six-senses-laamu/location/
 https://maldivesscore.com/resorts/six-senses-laamu/alternatives/
 https://maldivesscore.com/resorts/six-senses-laamu/faq/
+https://maldivesscore.com/resorts/six-senses-laamu/videos/
 https://maldivesscore.com/resorts/waldorf-astoria-ithaafushi/villas/
 https://maldivesscore.com/resorts/waldorf-astoria-ithaafushi/restaurants/
 https://maldivesscore.com/resorts/waldorf-astoria-ithaafushi/spa-gym/
@@ -772,6 +780,7 @@ https://maldivesscore.com/resorts/gili-lankanfushi/facilities/
 https://maldivesscore.com/resorts/gili-lankanfushi/location/
 https://maldivesscore.com/resorts/gili-lankanfushi/alternatives/
 https://maldivesscore.com/resorts/gili-lankanfushi/faq/
+https://maldivesscore.com/resorts/gili-lankanfushi/videos/
 https://maldivesscore.com/resorts/amilla-maldives/villas/
 https://maldivesscore.com/resorts/amilla-maldives/restaurants/
 https://maldivesscore.com/resorts/amilla-maldives/spa-gym/
@@ -794,6 +803,7 @@ https://maldivesscore.com/resorts/sirru-fen-fushi/facilities/
 https://maldivesscore.com/resorts/sirru-fen-fushi/location/
 https://maldivesscore.com/resorts/sirru-fen-fushi/alternatives/
 https://maldivesscore.com/resorts/sirru-fen-fushi/faq/
+https://maldivesscore.com/resorts/sirru-fen-fushi/videos/
 https://maldivesscore.com/resorts/cheval-blanc-randheli/villas/
 https://maldivesscore.com/resorts/cheval-blanc-randheli/restaurants/
 https://maldivesscore.com/resorts/cheval-blanc-randheli/spa-gym/
@@ -805,6 +815,7 @@ https://maldivesscore.com/resorts/cheval-blanc-randheli/facilities/
 https://maldivesscore.com/resorts/cheval-blanc-randheli/location/
 https://maldivesscore.com/resorts/cheval-blanc-randheli/alternatives/
 https://maldivesscore.com/resorts/cheval-blanc-randheli/faq/
+https://maldivesscore.com/resorts/cheval-blanc-randheli/videos/
 https://maldivesscore.com/resorts/joali-being/villas/
 https://maldivesscore.com/resorts/joali-being/restaurants/
 https://maldivesscore.com/resorts/joali-being/spa-gym/
@@ -816,12 +827,14 @@ https://maldivesscore.com/resorts/joali-being/facilities/
 https://maldivesscore.com/resorts/joali-being/location/
 https://maldivesscore.com/resorts/joali-being/alternatives/
 https://maldivesscore.com/resorts/joali-being/faq/
+https://maldivesscore.com/resorts/joali-being/videos/
 https://maldivesscore.com/resorts/one-and-only-reethi-rah/villas/
 https://maldivesscore.com/resorts/one-and-only-reethi-rah/restaurants/
 https://maldivesscore.com/resorts/one-and-only-reethi-rah/snorkelling-diving/
 https://maldivesscore.com/resorts/one-and-only-reethi-rah/location/
 https://maldivesscore.com/resorts/one-and-only-reethi-rah/alternatives/
 https://maldivesscore.com/resorts/one-and-only-reethi-rah/faq/
+https://maldivesscore.com/resorts/one-and-only-reethi-rah/videos/
 https://maldivesscore.com/resorts/anantara-kihavah/villas/
 https://maldivesscore.com/resorts/anantara-kihavah/kids/
 https://maldivesscore.com/resorts/anantara-kihavah/snorkelling-diving/
@@ -831,6 +844,7 @@ https://maldivesscore.com/resorts/anantara-kihavah/facilities/
 https://maldivesscore.com/resorts/anantara-kihavah/location/
 https://maldivesscore.com/resorts/anantara-kihavah/alternatives/
 https://maldivesscore.com/resorts/anantara-kihavah/faq/
+https://maldivesscore.com/resorts/anantara-kihavah/videos/
 https://maldivesscore.com/resorts/kandolhu-maldives/restaurants/
 https://maldivesscore.com/resorts/kandolhu-maldives/snorkelling-diving/
 https://maldivesscore.com/resorts/kandolhu-maldives/getting-there/
@@ -838,6 +852,7 @@ https://maldivesscore.com/resorts/kandolhu-maldives/best-time/
 https://maldivesscore.com/resorts/kandolhu-maldives/location/
 https://maldivesscore.com/resorts/kandolhu-maldives/alternatives/
 https://maldivesscore.com/resorts/kandolhu-maldives/faq/
+https://maldivesscore.com/resorts/kandolhu-maldives/videos/
 https://maldivesscore.com/resorts/six-senses-kanuhura/villas/
 https://maldivesscore.com/resorts/six-senses-kanuhura/restaurants/
 https://maldivesscore.com/resorts/six-senses-kanuhura/spa-gym/
@@ -849,6 +864,7 @@ https://maldivesscore.com/resorts/six-senses-kanuhura/facilities/
 https://maldivesscore.com/resorts/six-senses-kanuhura/location/
 https://maldivesscore.com/resorts/six-senses-kanuhura/alternatives/
 https://maldivesscore.com/resorts/six-senses-kanuhura/faq/
+https://maldivesscore.com/resorts/six-senses-kanuhura/videos/
 https://maldivesscore.com/resorts/ritz-carlton-maldives-fari-islands/villas/
 https://maldivesscore.com/resorts/ritz-carlton-maldives-fari-islands/restaurants/
 https://maldivesscore.com/resorts/ritz-carlton-maldives-fari-islands/spa-gym/
@@ -871,6 +887,7 @@ https://maldivesscore.com/resorts/conrad-maldives-rangali/facilities/
 https://maldivesscore.com/resorts/conrad-maldives-rangali/location/
 https://maldivesscore.com/resorts/conrad-maldives-rangali/alternatives/
 https://maldivesscore.com/resorts/conrad-maldives-rangali/faq/
+https://maldivesscore.com/resorts/conrad-maldives-rangali/videos/
 https://maldivesscore.com/resorts/st-regis-vommuli/villas/
 https://maldivesscore.com/resorts/st-regis-vommuli/restaurants/
 https://maldivesscore.com/resorts/st-regis-vommuli/spa-gym/
@@ -882,6 +899,7 @@ https://maldivesscore.com/resorts/st-regis-vommuli/facilities/
 https://maldivesscore.com/resorts/st-regis-vommuli/location/
 https://maldivesscore.com/resorts/st-regis-vommuli/alternatives/
 https://maldivesscore.com/resorts/st-regis-vommuli/faq/
+https://maldivesscore.com/resorts/st-regis-vommuli/videos/
 https://maldivesscore.com/resorts/vakkaru-maldives/villas/
 https://maldivesscore.com/resorts/vakkaru-maldives/restaurants/
 https://maldivesscore.com/resorts/vakkaru-maldives/spa-gym/
@@ -893,6 +911,7 @@ https://maldivesscore.com/resorts/vakkaru-maldives/facilities/
 https://maldivesscore.com/resorts/vakkaru-maldives/location/
 https://maldivesscore.com/resorts/vakkaru-maldives/alternatives/
 https://maldivesscore.com/resorts/vakkaru-maldives/faq/
+https://maldivesscore.com/resorts/vakkaru-maldives/videos/
 https://maldivesscore.com/resorts/four-seasons-kuda-huraa/villas/
 https://maldivesscore.com/resorts/four-seasons-kuda-huraa/restaurants/
 https://maldivesscore.com/resorts/four-seasons-kuda-huraa/spa-gym/
@@ -913,6 +932,7 @@ https://maldivesscore.com/resorts/patina-maldives/facilities/
 https://maldivesscore.com/resorts/patina-maldives/location/
 https://maldivesscore.com/resorts/patina-maldives/alternatives/
 https://maldivesscore.com/resorts/patina-maldives/faq/
+https://maldivesscore.com/resorts/patina-maldives/videos/
 https://maldivesscore.com/resorts/the-nautilus/villas/
 https://maldivesscore.com/resorts/the-nautilus/restaurants/
 https://maldivesscore.com/resorts/the-nautilus/kids/
@@ -923,6 +943,7 @@ https://maldivesscore.com/resorts/the-nautilus/facilities/
 https://maldivesscore.com/resorts/the-nautilus/location/
 https://maldivesscore.com/resorts/the-nautilus/alternatives/
 https://maldivesscore.com/resorts/the-nautilus/faq/
+https://maldivesscore.com/resorts/the-nautilus/videos/
 https://maldivesscore.com/resorts/emerald-maldives/villas/
 https://maldivesscore.com/resorts/emerald-maldives/restaurants/
 https://maldivesscore.com/resorts/emerald-maldives/spa-gym/
@@ -934,6 +955,7 @@ https://maldivesscore.com/resorts/emerald-maldives/facilities/
 https://maldivesscore.com/resorts/emerald-maldives/location/
 https://maldivesscore.com/resorts/emerald-maldives/alternatives/
 https://maldivesscore.com/resorts/emerald-maldives/faq/
+https://maldivesscore.com/resorts/emerald-maldives/videos/
 https://maldivesscore.com/resorts/intercontinental-maamunagau/villas/
 https://maldivesscore.com/resorts/intercontinental-maamunagau/restaurants/
 https://maldivesscore.com/resorts/intercontinental-maamunagau/spa-gym/
@@ -955,6 +977,7 @@ https://maldivesscore.com/resorts/lily-beach/facilities/
 https://maldivesscore.com/resorts/lily-beach/location/
 https://maldivesscore.com/resorts/lily-beach/alternatives/
 https://maldivesscore.com/resorts/lily-beach/faq/
+https://maldivesscore.com/resorts/lily-beach/videos/
 https://maldivesscore.com/resorts/milaidhoo-maldives/villas/
 https://maldivesscore.com/resorts/milaidhoo-maldives/restaurants/
 https://maldivesscore.com/resorts/milaidhoo-maldives/snorkelling-diving/
@@ -964,22 +987,26 @@ https://maldivesscore.com/resorts/milaidhoo-maldives/facilities/
 https://maldivesscore.com/resorts/milaidhoo-maldives/location/
 https://maldivesscore.com/resorts/milaidhoo-maldives/alternatives/
 https://maldivesscore.com/resorts/milaidhoo-maldives/faq/
+https://maldivesscore.com/resorts/milaidhoo-maldives/videos/
 https://maldivesscore.com/resorts/raffles-meradhoo/villas/
 https://maldivesscore.com/resorts/raffles-meradhoo/restaurants/
 https://maldivesscore.com/resorts/raffles-meradhoo/snorkelling-diving/
 https://maldivesscore.com/resorts/raffles-meradhoo/location/
 https://maldivesscore.com/resorts/raffles-meradhoo/alternatives/
 https://maldivesscore.com/resorts/raffles-meradhoo/faq/
+https://maldivesscore.com/resorts/raffles-meradhoo/videos/
 https://maldivesscore.com/resorts/kuda-villingili/snorkelling-diving/
 https://maldivesscore.com/resorts/kuda-villingili/getting-there/
 https://maldivesscore.com/resorts/kuda-villingili/location/
 https://maldivesscore.com/resorts/kuda-villingili/alternatives/
+https://maldivesscore.com/resorts/kuda-villingili/videos/
 https://maldivesscore.com/resorts/kudadoo-private-island/restaurants/
 https://maldivesscore.com/resorts/kudadoo-private-island/spa-gym/
 https://maldivesscore.com/resorts/kudadoo-private-island/snorkelling-diving/
 https://maldivesscore.com/resorts/kudadoo-private-island/location/
 https://maldivesscore.com/resorts/kudadoo-private-island/alternatives/
 https://maldivesscore.com/resorts/kudadoo-private-island/faq/
+https://maldivesscore.com/resorts/kudadoo-private-island/videos/
 https://maldivesscore.com/resorts/como-maalifushi/villas/
 https://maldivesscore.com/resorts/como-maalifushi/restaurants/
 https://maldivesscore.com/resorts/como-maalifushi/spa-gym/
@@ -989,6 +1016,7 @@ https://maldivesscore.com/resorts/como-maalifushi/getting-there/
 https://maldivesscore.com/resorts/como-maalifushi/facilities/
 https://maldivesscore.com/resorts/como-maalifushi/alternatives/
 https://maldivesscore.com/resorts/como-maalifushi/faq/
+https://maldivesscore.com/resorts/como-maalifushi/videos/
 https://maldivesscore.com/resorts/constance-halaveli/villas/
 https://maldivesscore.com/resorts/constance-halaveli/restaurants/
 https://maldivesscore.com/resorts/constance-halaveli/spa-gym/
@@ -1011,6 +1039,7 @@ https://maldivesscore.com/resorts/le-meridien-maldives/facilities/
 https://maldivesscore.com/resorts/le-meridien-maldives/location/
 https://maldivesscore.com/resorts/le-meridien-maldives/alternatives/
 https://maldivesscore.com/resorts/le-meridien-maldives/faq/
+https://maldivesscore.com/resorts/le-meridien-maldives/videos/
 https://maldivesscore.com/resorts/baros-maldives/villas/
 https://maldivesscore.com/resorts/baros-maldives/restaurants/
 https://maldivesscore.com/resorts/baros-maldives/spa-gym/
@@ -1021,6 +1050,7 @@ https://maldivesscore.com/resorts/baros-maldives/facilities/
 https://maldivesscore.com/resorts/baros-maldives/location/
 https://maldivesscore.com/resorts/baros-maldives/alternatives/
 https://maldivesscore.com/resorts/baros-maldives/faq/
+https://maldivesscore.com/resorts/baros-maldives/videos/
 https://maldivesscore.com/resorts/sun-siyam-iru-fushi/villas/
 https://maldivesscore.com/resorts/sun-siyam-iru-fushi/restaurants/
 https://maldivesscore.com/resorts/sun-siyam-iru-fushi/spa-gym/
@@ -1032,6 +1062,7 @@ https://maldivesscore.com/resorts/sun-siyam-iru-fushi/facilities/
 https://maldivesscore.com/resorts/sun-siyam-iru-fushi/location/
 https://maldivesscore.com/resorts/sun-siyam-iru-fushi/alternatives/
 https://maldivesscore.com/resorts/sun-siyam-iru-fushi/faq/
+https://maldivesscore.com/resorts/sun-siyam-iru-fushi/videos/
 https://maldivesscore.com/resorts/cocoa-island-como/villas/
 https://maldivesscore.com/resorts/cocoa-island-como/restaurants/
 https://maldivesscore.com/resorts/cocoa-island-como/spa-gym/
@@ -1043,6 +1074,7 @@ https://maldivesscore.com/resorts/cocoa-island-como/facilities/
 https://maldivesscore.com/resorts/cocoa-island-como/location/
 https://maldivesscore.com/resorts/cocoa-island-como/alternatives/
 https://maldivesscore.com/resorts/cocoa-island-como/faq/
+https://maldivesscore.com/resorts/cocoa-island-como/videos/
 https://maldivesscore.com/resorts/ozen-reserve-bolifushi/villas/
 https://maldivesscore.com/resorts/ozen-reserve-bolifushi/restaurants/
 https://maldivesscore.com/resorts/ozen-reserve-bolifushi/spa-gym/
@@ -1053,6 +1085,7 @@ https://maldivesscore.com/resorts/ozen-reserve-bolifushi/facilities/
 https://maldivesscore.com/resorts/ozen-reserve-bolifushi/location/
 https://maldivesscore.com/resorts/ozen-reserve-bolifushi/alternatives/
 https://maldivesscore.com/resorts/ozen-reserve-bolifushi/faq/
+https://maldivesscore.com/resorts/ozen-reserve-bolifushi/videos/
 https://maldivesscore.com/resorts/lux-south-ari-atoll/villas/
 https://maldivesscore.com/resorts/lux-south-ari-atoll/restaurants/
 https://maldivesscore.com/resorts/lux-south-ari-atoll/spa-gym/
@@ -1064,6 +1097,7 @@ https://maldivesscore.com/resorts/lux-south-ari-atoll/facilities/
 https://maldivesscore.com/resorts/lux-south-ari-atoll/location/
 https://maldivesscore.com/resorts/lux-south-ari-atoll/alternatives/
 https://maldivesscore.com/resorts/lux-south-ari-atoll/faq/
+https://maldivesscore.com/resorts/lux-south-ari-atoll/videos/
 https://maldivesscore.com/resorts/w-maldives/kids/
 https://maldivesscore.com/resorts/w-maldives/snorkelling-diving/
 https://maldivesscore.com/resorts/w-maldives/getting-there/
@@ -1072,6 +1106,7 @@ https://maldivesscore.com/resorts/w-maldives/facilities/
 https://maldivesscore.com/resorts/w-maldives/location/
 https://maldivesscore.com/resorts/w-maldives/alternatives/
 https://maldivesscore.com/resorts/w-maldives/faq/
+https://maldivesscore.com/resorts/w-maldives/videos/
 https://maldivesscore.com/resorts/huvafen-fushi/villas/
 https://maldivesscore.com/resorts/huvafen-fushi/restaurants/
 https://maldivesscore.com/resorts/huvafen-fushi/spa-gym/
@@ -1082,6 +1117,7 @@ https://maldivesscore.com/resorts/huvafen-fushi/facilities/
 https://maldivesscore.com/resorts/huvafen-fushi/location/
 https://maldivesscore.com/resorts/huvafen-fushi/alternatives/
 https://maldivesscore.com/resorts/huvafen-fushi/faq/
+https://maldivesscore.com/resorts/huvafen-fushi/videos/
 https://maldivesscore.com/resorts/jumeirah-olhahali/villas/
 https://maldivesscore.com/resorts/jumeirah-olhahali/restaurants/
 https://maldivesscore.com/resorts/jumeirah-olhahali/spa-gym/
@@ -1110,6 +1146,7 @@ https://maldivesscore.com/resorts/kuramathi/snorkelling-diving/
 https://maldivesscore.com/resorts/kuramathi/location/
 https://maldivesscore.com/resorts/kuramathi/alternatives/
 https://maldivesscore.com/resorts/kuramathi/faq/
+https://maldivesscore.com/resorts/kuramathi/videos/
 https://maldivesscore.com/resorts/hilton-maldives-amingiri/villas/
 https://maldivesscore.com/resorts/hilton-maldives-amingiri/restaurants/
 https://maldivesscore.com/resorts/hilton-maldives-amingiri/spa-gym/
@@ -1121,6 +1158,7 @@ https://maldivesscore.com/resorts/hilton-maldives-amingiri/facilities/
 https://maldivesscore.com/resorts/hilton-maldives-amingiri/location/
 https://maldivesscore.com/resorts/hilton-maldives-amingiri/alternatives/
 https://maldivesscore.com/resorts/hilton-maldives-amingiri/faq/
+https://maldivesscore.com/resorts/hilton-maldives-amingiri/videos/
 https://maldivesscore.com/resorts/siyam-world/villas/
 https://maldivesscore.com/resorts/siyam-world/restaurants/
 https://maldivesscore.com/resorts/siyam-world/spa-gym/
@@ -1131,9 +1169,11 @@ https://maldivesscore.com/resorts/siyam-world/facilities/
 https://maldivesscore.com/resorts/siyam-world/location/
 https://maldivesscore.com/resorts/siyam-world/alternatives/
 https://maldivesscore.com/resorts/siyam-world/faq/
+https://maldivesscore.com/resorts/siyam-world/videos/
 https://maldivesscore.com/resorts/mirihi-island/snorkelling-diving/
 https://maldivesscore.com/resorts/mirihi-island/alternatives/
 https://maldivesscore.com/resorts/mirihi-island/faq/
+https://maldivesscore.com/resorts/mirihi-island/videos/
 https://maldivesscore.com/resorts/coco-bodu-hithi/villas/
 https://maldivesscore.com/resorts/coco-bodu-hithi/restaurants/
 https://maldivesscore.com/resorts/coco-bodu-hithi/spa-gym/
@@ -1145,6 +1185,7 @@ https://maldivesscore.com/resorts/coco-bodu-hithi/facilities/
 https://maldivesscore.com/resorts/coco-bodu-hithi/location/
 https://maldivesscore.com/resorts/coco-bodu-hithi/alternatives/
 https://maldivesscore.com/resorts/coco-bodu-hithi/faq/
+https://maldivesscore.com/resorts/coco-bodu-hithi/videos/
 https://maldivesscore.com/resorts/niva-kurumba/villas/
 https://maldivesscore.com/resorts/niva-kurumba/restaurants/
 https://maldivesscore.com/resorts/niva-kurumba/spa-gym/
@@ -1155,6 +1196,7 @@ https://maldivesscore.com/resorts/niva-kurumba/facilities/
 https://maldivesscore.com/resorts/niva-kurumba/location/
 https://maldivesscore.com/resorts/niva-kurumba/alternatives/
 https://maldivesscore.com/resorts/niva-kurumba/faq/
+https://maldivesscore.com/resorts/niva-kurumba/videos/
 https://maldivesscore.com/resorts/park-hyatt-hadahaa/villas/
 https://maldivesscore.com/resorts/park-hyatt-hadahaa/restaurants/
 https://maldivesscore.com/resorts/park-hyatt-hadahaa/spa-gym/
@@ -1166,6 +1208,7 @@ https://maldivesscore.com/resorts/park-hyatt-hadahaa/facilities/
 https://maldivesscore.com/resorts/park-hyatt-hadahaa/location/
 https://maldivesscore.com/resorts/park-hyatt-hadahaa/alternatives/
 https://maldivesscore.com/resorts/park-hyatt-hadahaa/faq/
+https://maldivesscore.com/resorts/park-hyatt-hadahaa/videos/
 https://maldivesscore.com/resorts/anantara-dhigu/villas/
 https://maldivesscore.com/resorts/anantara-dhigu/restaurants/
 https://maldivesscore.com/resorts/anantara-dhigu/spa-gym/
@@ -1177,6 +1220,7 @@ https://maldivesscore.com/resorts/anantara-dhigu/facilities/
 https://maldivesscore.com/resorts/anantara-dhigu/location/
 https://maldivesscore.com/resorts/anantara-dhigu/alternatives/
 https://maldivesscore.com/resorts/anantara-dhigu/faq/
+https://maldivesscore.com/resorts/anantara-dhigu/videos/
 https://maldivesscore.com/resorts/westin-maldives-miriandhoo/spa-gym/
 https://maldivesscore.com/resorts/westin-maldives-miriandhoo/kids/
 https://maldivesscore.com/resorts/westin-maldives-miriandhoo/snorkelling-diving/
@@ -1197,6 +1241,7 @@ https://maldivesscore.com/resorts/finolhu/facilities/
 https://maldivesscore.com/resorts/finolhu/location/
 https://maldivesscore.com/resorts/finolhu/alternatives/
 https://maldivesscore.com/resorts/finolhu/faq/
+https://maldivesscore.com/resorts/finolhu/videos/
 https://maldivesscore.com/resorts/constance-moofushi/restaurants/
 https://maldivesscore.com/resorts/constance-moofushi/spa-gym/
 https://maldivesscore.com/resorts/constance-moofushi/kids/
@@ -1207,6 +1252,7 @@ https://maldivesscore.com/resorts/constance-moofushi/facilities/
 https://maldivesscore.com/resorts/constance-moofushi/location/
 https://maldivesscore.com/resorts/constance-moofushi/alternatives/
 https://maldivesscore.com/resorts/constance-moofushi/faq/
+https://maldivesscore.com/resorts/constance-moofushi/videos/
 https://maldivesscore.com/resorts/banyan-tree-vabbinfaru/restaurants/
 https://maldivesscore.com/resorts/banyan-tree-vabbinfaru/spa-gym/
 https://maldivesscore.com/resorts/banyan-tree-vabbinfaru/kids/
@@ -1216,6 +1262,7 @@ https://maldivesscore.com/resorts/banyan-tree-vabbinfaru/facilities/
 https://maldivesscore.com/resorts/banyan-tree-vabbinfaru/location/
 https://maldivesscore.com/resorts/banyan-tree-vabbinfaru/alternatives/
 https://maldivesscore.com/resorts/banyan-tree-vabbinfaru/faq/
+https://maldivesscore.com/resorts/banyan-tree-vabbinfaru/videos/
 https://maldivesscore.com/resorts/vilamendhoo/restaurants/
 https://maldivesscore.com/resorts/vilamendhoo/spa-gym/
 https://maldivesscore.com/resorts/vilamendhoo/kids/
@@ -1226,39 +1273,48 @@ https://maldivesscore.com/resorts/vilamendhoo/facilities/
 https://maldivesscore.com/resorts/vilamendhoo/location/
 https://maldivesscore.com/resorts/vilamendhoo/alternatives/
 https://maldivesscore.com/resorts/vilamendhoo/faq/
+https://maldivesscore.com/resorts/vilamendhoo/videos/
 https://maldivesscore.com/resorts/niva-velassaru/spa-gym/
 https://maldivesscore.com/resorts/niva-velassaru/best-time/
 https://maldivesscore.com/resorts/niva-velassaru/location/
 https://maldivesscore.com/resorts/niva-velassaru/alternatives/
+https://maldivesscore.com/resorts/niva-velassaru/videos/
 https://maldivesscore.com/resorts/bandos-maldives/snorkelling-diving/
 https://maldivesscore.com/resorts/bandos-maldives/location/
 https://maldivesscore.com/resorts/bandos-maldives/alternatives/
+https://maldivesscore.com/resorts/bandos-maldives/videos/
 https://maldivesscore.com/resorts/angsana-velavaru/snorkelling-diving/
 https://maldivesscore.com/resorts/angsana-velavaru/getting-there/
 https://maldivesscore.com/resorts/angsana-velavaru/best-time/
 https://maldivesscore.com/resorts/angsana-velavaru/location/
 https://maldivesscore.com/resorts/angsana-velavaru/alternatives/
+https://maldivesscore.com/resorts/angsana-velavaru/videos/
 https://maldivesscore.com/resorts/centara-grand-island/snorkelling-diving/
 https://maldivesscore.com/resorts/centara-grand-island/location/
 https://maldivesscore.com/resorts/centara-grand-island/alternatives/
+https://maldivesscore.com/resorts/centara-grand-island/videos/
 https://maldivesscore.com/resorts/hurawalhi/spa-gym/
 https://maldivesscore.com/resorts/hurawalhi/snorkelling-diving/
 https://maldivesscore.com/resorts/hurawalhi/getting-there/
 https://maldivesscore.com/resorts/hurawalhi/location/
 https://maldivesscore.com/resorts/hurawalhi/alternatives/
+https://maldivesscore.com/resorts/hurawalhi/videos/
 https://maldivesscore.com/resorts/nova-maldives/spa-gym/
 https://maldivesscore.com/resorts/nova-maldives/snorkelling-diving/
 https://maldivesscore.com/resorts/nova-maldives/getting-there/
 https://maldivesscore.com/resorts/nova-maldives/best-time/
 https://maldivesscore.com/resorts/nova-maldives/location/
 https://maldivesscore.com/resorts/nova-maldives/alternatives/
+https://maldivesscore.com/resorts/nova-maldives/videos/
 https://maldivesscore.com/resorts/kandima-maldives/spa-gym/
 https://maldivesscore.com/resorts/kandima-maldives/snorkelling-diving/
 https://maldivesscore.com/resorts/kandima-maldives/getting-there/
 https://maldivesscore.com/resorts/kandima-maldives/best-time/
 https://maldivesscore.com/resorts/kandima-maldives/location/
 https://maldivesscore.com/resorts/kandima-maldives/alternatives/
+https://maldivesscore.com/resorts/kandima-maldives/videos/
 https://maldivesscore.com/resorts/oblu-select-lobigili/snorkelling-diving/
 https://maldivesscore.com/resorts/oblu-select-lobigili/best-time/
 https://maldivesscore.com/resorts/oblu-select-lobigili/location/
 https://maldivesscore.com/resorts/oblu-select-lobigili/alternatives/
+https://maldivesscore.com/resorts/oblu-select-lobigili/videos/

@@ -195,8 +195,8 @@ def foot():
     return BNAV + f'''</main><footer><div class="wrap"><div class="cols"><div><a class="logo" href="/" style="color:#fff;opacity:1"><span class="dot"><i style="background:var(--navy);color:#fff">92</i></span><span>Maldives<b>Score</b></span></a><p style="max-width:340px;opacity:.75">The independent, data-driven ranking of Maldives resorts. One score. No fluff. Pick the right island in minutes.</p>
 <p class="follow"><a href="/blog/feed.xml">📰 RSS feed of new guides</a><a href="/updates/">🛠 Public update log</a><a href="/updates/feed.xml">🔔 Updates feed</a><a href="/accessibility/">♿ Accessibility</a><a href="/es/" hreflang="es" lang="es">🇪🇸 En español</a><a href="/de/" hreflang="de" lang="de">🇩🇪 Auf Deutsch</a><a href="/it/" hreflang="it" lang="it">🇮🇹 In italiano</a></p></div>
 <div><h2 class="fh">Rankings</h2><a href="/#resorts">All resorts</a><a href="/best/honeymoon/">Honeymoon</a><a href="/best/families/">Families</a><a href="/best/snorkelling/">Snorkelling</a><a href="/best/diving/">Diving & marine life</a><a href="/best/overwater/">Overwater villas</a><a href="/best/value/">Best value</a><a href="/best/">All rankings →</a></div>
-<div><h2 class="fh">Plan</h2><a href="/expert/">🏝️ Ask the Maldives Expert (free)</a><a href="/when-to-go/">Month-by-month planner</a><a href="/map/">🗺️ Resort finder map</a><a href="/atolls/">Atoll map</a><a href="/vs/">Resort vs resort</a><a href="/blog/seaplane-vs-speedboat/">Seaplane vs speedboat</a><a href="/blog/maldives-on-a-budget/">Maldives on a budget</a><a href="/compare/">Compare resorts</a><a href="/data/">📊 Open data (CSV)</a></div>
-<div><h2 class="fh">MaldivesScore</h2><a href="/methodology/">How we score</a><a href="/about/">About us</a><a href="/editorial-standards/">Editorial standards</a><a href="/corrections/">Corrections</a><a href="/updates/">What&#39;s new</a><a href="/methodology/#money">How we make money</a><a href="/accessibility/">Accessibility</a><a href="/press/">Press &amp; data</a></div></div>
+<div><h2 class="fh">Plan</h2><a href="/expert/">🏝️ Ask the Maldives Expert (free)</a><a href="/when-to-go/">Month-by-month planner</a><a href="/map/">🗺️ Resort finder map</a><a href="/atolls/">Atoll map</a><a href="/vs/">Resort vs resort</a><a href="/blog/seaplane-vs-speedboat/">Seaplane vs speedboat</a><a href="/blog/maldives-on-a-budget/">Maldives on a budget</a><a href="/compare/">Compare resorts</a><a href="/data/">📊 Open data (CSV)</a><a href="/videos/">🎬 Resort videos</a><a href="/creators/">📹 Top Maldives creators</a></div>
+<div><h2 class="fh">MaldivesScore</h2><a href="/methodology/">How we score</a><a href="/about/">About us</a><a href="/editorial-standards/">Editorial standards</a><a href="/corrections/">Corrections</a><a href="/updates/">What&#39;s new</a><a href="/methodology/#money">How we make money</a><a href="/accessibility/">Accessibility</a><a href="/press/">Press &amp; data</a><a href="/for-resorts/">For resorts</a></div></div>
 <p class="ftrust" aria-label="Our promises"><span>✓ Same method for every resort</span><span>✓ No paid placements</span><span>✓ Facts traced to official sources</span><span>✓ Corrections logged in public</span></p>
 <p class="fpop"><b>Popular searches:</b> {" ".join(f'<a href="/search/?q={_q(p)}">{E(p)}</a>' for p in POPULAR[:8])}</p><p class="fmonths"><b>The Maldives by month:</b> {" ".join(f'<a href="/when-to-go/{m[0].lower()}/">{m[0][:3]}</a>' for m in MONTHS)}</p>
 <div class="legal">© {YEAR} MaldivesScore. Scores are independent editorial ratings. We may earn a commission when you book through our links — it never affects a score.</div></div></footer>
@@ -2058,6 +2058,7 @@ def build():
     open(f"{OUT}/assets/photos.json", "w").write(json.dumps({r["slug"]: dict(n=r["name"], p=BK[r["slug"]]["photos"], a=aff(r, "card-lightbox"), s=r["score"], g=bkd(r)["score"] if bkd(r) else None, c=BK[r["slug"]].get("reviews")) for r in RESORTS if photo(r, 0)}, separators=(",", ":")))
     open(f"{OUT}/assets/atolls.json", "w").write(json.dumps(amap_data(), separators=(",", ":")))
     import hotelpages, sys
+    import videos as _VID; _VID.register(sys.modules[__name__])  # 2-dec: per-resort Videos tab (must run before tabs are built)
     for r in RESORTS:
         tabs = '<nav class="rtabs" aria-label="' + E(r["name"]) + ' pages"><a href="/resorts/' + r["slug"] + '/" aria-current=page>Overview</a>' + "".join(f'<a href="/resorts/{r["slug"]}/{s_}/">{e_} {l_}</a>' for s_, l_, e_ in hotelpages.PAGES) + '</nav>'
         page = detail(r)
@@ -2093,6 +2094,7 @@ def build():
     open(f"{OUT}/sw.js", "w").write(SW_JS.replace("__V__", V))
     import expert; XURLS = expert.build(sys.modules[__name__])  # 30-nov: Maldives Expert (free AI guide)
     import top10; XURLS += top10.build(sys.modules[__name__])  # 2-dec: Top 10 lists by facility
+    XURLS += _VID.build(sys.modules[__name__])  # 2-dec: /videos/, /creators/, /for-resorts/, /partners/<slug>/
     import datapages; XURLS += datapages.build(sys.modules[__name__])  # Batch 20: open data assets
     import es as _ES; XURLS += _ES.build(sys.modules[__name__])  # Batch 30: Spanish edition /es/ + hreflang (ROADMAP 91, 83)
     import lang as _LG, lang_de, lang_it  # Batch 31: German /de/ + Italian /it/ editions (ROADMAP 92, 93) and the full hreflang cluster (83)

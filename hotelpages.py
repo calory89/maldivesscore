@@ -14,6 +14,7 @@ MLE = (4.1918, 73.5291)  # Velana International Airport
 
 MIN_WORDS = 600  # sub-page indexing threshold (ROADMAP, 30-nov audit)
 STATS = []
+EXTRA = []  # 2-dec: extra sub-page builders fn(r, shell) -> url (videos.py)
 HOOKS = {}  # Batch 29: sub-page slug -> [fn(r, B) -> html] appended to the page body
 PAGES = [  # slug, tab label, emoji
     ("villas", "Villas", "🏝️"), ("restaurants", "Restaurants", "🍽️"), ("spa-gym", "Spa & gym", "💆"),
@@ -435,6 +436,7 @@ def build_all(B):
         ]
         body = f'<div class="panel"><h2>{len(big)} answers about {n}</h2><p class="muted">Short, factual answers. Each one links to the page with the detail.</p><div class="tocs">' + " · ".join(f'<a href="/resorts/{r["slug"]}/{s}/">{e} {l}</a>' for s, l, e in PAGES if s != "faq") + '</div></div>'
         urls.append(shell(r, "faq", f"{r['name']} FAQ: {len(big)} Questions Answered ({B.YEAR})", f"Everything people ask about {r['name']}: transfer, check-in, villas, restaurants, kids' club, house reef, gym, best months and price.", f"{n}: frequently asked questions", body, big))
+        for fn in EXTRA: urls.append(fn(r, shell))
     return [u for u in urls if u]
 
 

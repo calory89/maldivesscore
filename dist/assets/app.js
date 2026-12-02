@@ -440,3 +440,34 @@ if (j.ok) f.reset();
 });
 }).catch(function () {});
 })();
+(function () {
+var m = location.pathname.match(/^\/resorts\/([a-z0-9-]+)\//), slug = m && m[1];
+function hit(s, k) { try { navigator.sendBeacon("/api/hit", JSON.stringify({ s: s, k: k })); } catch (e) {} }
+if (slug) hit(slug, "v");
+document.addEventListener("click", function (e) {
+var a = e.target.closest && e.target.closest('a[href*="kqzyfj.com"]');
+if (!a) return;
+var s = slug;
+if (!s) { var box = a.closest("li,article,tr,.panel,.card,.post") ; var l = box && box.querySelector('a[href^="/resorts/"]'); var mm = l && l.getAttribute("href").match(/^\/resorts\/([a-z0-9-]+)\//); s = mm && mm[1]; }
+if (s) hit(s, "c");
+}, true);
+var f = document.querySelector("form[data-pfind]");
+if (f) f.addEventListener("submit", function (e) { e.preventDefault(); if (f.s.value) location.href = "/partners/" + f.s.value + "/"; });
+var c = document.querySelector("[data-pstats]");
+if (c) fetch("/api/stats?s=" + encodeURIComponent(c.getAttribute("data-pstats"))).then(function (r) { return r.json(); }).then(function (d) {
+var days = d.days || [], mx = Math.max.apply(null, [1].concat(days.map(function (x) { return x.v; })));
+var tv = 0, tc = 0;
+c.innerHTML = days.map(function (x) { tv += x.v; tc += x.c; return '<i style="height:' + (x.v / mx * 100) + '%" title="' + x.d + ": " + x.v + " views, " + x.c + ' clicks"><em style="height:' + (x.v ? x.c / x.v * 100 : 0) + '%"></em></i>'; }).join("") || '<p class="muted">No data yet.</p>';
+document.querySelectorAll("[data-pst]").forEach(function (b) { b.textContent = (b.getAttribute("data-pst") === "v" ? tv : tc).toLocaleString(); });
+}).catch(function () { c.innerHTML = '<p class="muted">Live counters are not available right now.</p>'; });
+var p = document.querySelector("form[data-partner]");
+if (p) p.addEventListener("submit", function (e) {
+e.preventDefault();
+var o = {}, msg = p.querySelector(".pmsg"); new FormData(p).forEach(function (v, k) { if (k === "want") (o.want = o.want || []).push(v); else o[k] = v; });
+if (!o.name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(o.email || "")) { msg.textContent = "Please add your name and a valid work email."; return; }
+msg.textContent = "Sending…";
+fetch("/api/partner", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(o) }).then(function (r) { return r.json(); })
+.then(function (d) { msg.textContent = d.ok ? "Thanks — we will reply by email." : (d.error || "Could not send. Please try again."); if (d.ok) p.reset(); })
+.catch(function () { msg.textContent = "Could not send. Please try again."; });
+});
+})();

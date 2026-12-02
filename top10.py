@@ -65,13 +65,14 @@ def build(B):
     import json
     try: B.WELL = json.load(open("wellness.json"))
     except Exception: B.WELL = {}
-    E = B.E; urls = []
+    E = B.E; urls = []; B.T10POS = {}
     made = []
     for L in LISTS:
         pool = [r for r in B.RESORTS if HP.has_fac(r, L["need"]) and not (L["slug"] == "kids-clubs" and r["adults"])]
         top = sorted(pool, key=lambda r: L["key"](B, r), reverse=True)[:10]
         if len(top) < 5: continue
         made.append((L, top, len(pool)))
+        for i, r in enumerate(top): B.T10POS.setdefault(r["slug"], []).append((L, i + 1))  # used by /partners/ dashboards
         path = f"/top10/{L['slug']}/"
         items = "".join(f'''<li class="t10"><div class="t10n">{i+1}</div>{B.img(r, 0, "t10i", eager=(i < 2))}<div class="t10b"><h2><a href="/resorts/{r["slug"]}/">{E(r["name"])}</a></h2>
 <p class="muted">{E(r["atoll"])} Atoll · {E(r["transfer"])} ~{r["mins"]} min · MaldivesScore {r["score"]}/100{(" · Booking.com " + format(B.bkd(r)["score"], ".1f")) if B.bkd(r) else ""}</p>
