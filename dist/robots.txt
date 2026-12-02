@@ -44,4 +44,4 @@ User-agent: *
 Allow: /
 Disallow: /search/?
 
-Sitemap: https://maldivesscore.pages.dev/sitemap.xml
+Sitemap: https://maldivesscore.com/sitemap.xml

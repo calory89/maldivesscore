@@ -53,7 +53,7 @@ Facts checked on 30-nov: zero pages indexed yet (site: search returns nothing). 
 Ranked by impact. Batches 19–30 work through this list top-down; each batch ticks off items and logs them in IMPROVEMENTS.md.
 
 ### A. Indexing & authority (the blockers)
-1. Move to maldivesscore.com (Carlos buys it) + 301 every pages.dev URL — a pages.dev subdomain never ranks like a real domain ⏸ (needs Carlos)
+1. Move to maldivesscore.com (Carlos buys it) + 301 every pages.dev URL — a pages.dev subdomain never ranks like a real domain ✅ (done 2-dec: maldivesscore.com live, 301 from pages.dev)
 2. noindex,follow on thin sub-pages until each one passes 600 unique words; sitemap lists only indexable URLs ✅ (done 30-nov)
 3. Sitemap index split by type (resorts, sub-pages, guides, atolls, months, vs) with real lastmod per page ✅ (done 30-nov: 7 sitemaps + index, lastmod from content hash)
 4. Bing Webmaster verified + sitemap ✅ (done 1-dec: verified with the msvalidate meta tag under Carlos's Bing account, sitemap.xml submitted)

@@ -5,7 +5,7 @@
 // stores confirmed watches: alert:<slug>:<token> -> {email, slug, max, ci, co, lang}.
 const H = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const R = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: H });
-const SITE = "https://maldivesscore.pages.dev";
+const SITE = "https://maldivesscore.com";
 const seen = new Map();
 const on = env => !!(env.ALERTS && env.RESEND_API_KEY && env.ALERT_FROM);
 const page = (t, b) => new Response(`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${t} | MaldivesScore</title><body style="font:17px/1.5 system-ui,sans-serif;max-width:560px;margin:60px auto;padding:0 20px"><h1>${t}</h1><p>${b}</p><p><a href="/">← MaldivesScore</a></p></body></html>`, { headers: { "content-type": "text/html; charset=utf-8" } });

@@ -865,3 +865,12 @@ Other page types:
 4. Notes for later (names unchanged until confirmed): Centara's own spa page and 2025 fact sheet now call the resort "Machchafushi Island Resort & Spa Maldives, The Centara Collection"; Marriott lists Finolhu as "Finolhu, A Seaside Collection Resort"; velassaru.com redirects to nivavelassaru.com (spa now "LIME Wellbeing").
 5. Maldives Expert: when the question names one or two resorts, they go first and the detail context is cut from five resorts to three, and a named resort's official-facts block is passed in full (up to 12,000 characters instead of 4,000). Cause found in a live test: it wrongly said Vilamendhoo has no padel court because that fact sat past the 4,000-character cut. The model still missed it inside an 80,000-character context, so the sentences from a named resort's facts that contain the question's words now open the context as "Facts that match the question".
 6. Checks: build passes (links, a11y, SEO); headless Chrome at 390 px and 1366 px on home, two kids pages, a new spa-gym page, the wellness guide and /expert/: no overflow, no JS errors.
+
+## 2-dec: maldivesscore.com live + Top 10 lists
+1. Bought maldivesscore.com on Cloudflare Registrar ($11.17/yr, approved by Carlos) and added maldivesscore.com and www as custom domains of the Pages project.
+2. SITE = https://maldivesscore.com. Canonicals, sitemaps, schema, llms.txt and IndexNow all use the new domain.
+3. `functions/_middleware.js` 301-redirects *.pages.dev and www to the same path on the apex domain.
+4. New /top10/ hub with 10 lists: gym, tennis, diving, restaurants, spa, yoga, kids' clubs, snorkelling, water sports, pools.
+5. A resort only qualifies when its Booking.com facility list confirms the facility. Lists are ranked by sub-scores, with the official resort detail as the reason.
+6. Each list has ItemList + FAQ + breadcrumb schema, Booking photos and CJ buttons (sid top10-*).
+7. Nav: "Top 10" link. The header no longer overflows at any width from 821 to 1480 px.

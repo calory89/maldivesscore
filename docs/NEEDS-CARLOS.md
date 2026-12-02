@@ -2,7 +2,7 @@
 
 Nothing here has been bought, sent or signed up for. Each item is ready for you to act on.
 
-## 1. Domain move to maldivesscore.com (ROADMAP 1)
+## 1. Domain move to maldivesscore.com (ROADMAP 1) — ✅ DONE 2-dec: bought on Cloudflare Registrar ($11.17/yr, auto-renew), custom domains maldivesscore.com + www active, SITE switched, functions/_middleware.js 301s pages.dev and www
 1. Buy `maldivesscore.com` (any registrar; Cloudflare Registrar is at cost).
 2. Cloudflare dashboard → Workers & Pages → `maldivesscore` → Custom domains → add `maldivesscore.com` and `www.maldivesscore.com`.
 3. Tell the next batch "domain is live". The batch will then:
@@ -20,32 +20,32 @@ Nothing here has been bought, sent or signed up for. Each item is ready for you 
 
 ## 4. Bing Webmaster Tools (ROADMAP 4) — ✅ DONE 1-dec (verified with meta tag under Carlos's Bing account, sitemap submitted)
 1. Sign in at https://www.bing.com/webmasters with your Microsoft account.
-2. "Import from Google Search Console" (fastest) or add `https://maldivesscore.pages.dev/` and choose the HTML meta-tag method.
+2. "Import from Google Search Console" (fastest) or add `https://maldivesscore.com/` and choose the HTML meta-tag method.
 3. If you use the meta tag, paste the code into the chat; the batch adds it to `verif()` in build.py.
-4. Submit `https://maldivesscore.pages.dev/sitemap.xml`. (IndexNow pings already reach Bing on every deploy.)
+4. Submit `https://maldivesscore.com/sitemap.xml`. (IndexNow pings already reach Bing on every deploy.)
 
 ## 6. Request indexing in Google Search Console (ROADMAP 6) — in progress: home is indexed; daily request quota was used up on 1-dec, continue from /best/ on the next days
 URL Inspection → paste each URL → "Request indexing" (about 10 a day are allowed):
-- https://maldivesscore.pages.dev/
-- https://maldivesscore.pages.dev/best/
-- https://maldivesscore.pages.dev/best/honeymoon/
-- https://maldivesscore.pages.dev/best/families/
-- https://maldivesscore.pages.dev/best/snorkelling/
-- https://maldivesscore.pages.dev/expert/
-- https://maldivesscore.pages.dev/data/transfer-times/
-- https://maldivesscore.pages.dev/data/house-reef-ranking/
-- https://maldivesscore.pages.dev/resorts/four-seasons-landaa-giraavaru/
-- https://maldivesscore.pages.dev/resorts/soneva-fushi/
-- https://maldivesscore.pages.dev/resorts/soneva-jani/
-- https://maldivesscore.pages.dev/resorts/joali-maldives/
-- https://maldivesscore.pages.dev/resorts/velaa-private-island/
-- https://maldivesscore.pages.dev/resorts/six-senses-laamu/
-- https://maldivesscore.pages.dev/resorts/waldorf-astoria-ithaafushi/
-- https://maldivesscore.pages.dev/resorts/gili-lankanfushi/
-- https://maldivesscore.pages.dev/when-to-go/
-- https://maldivesscore.pages.dev/blog/best-time-to-visit-maldives/
-- https://maldivesscore.pages.dev/blog/maldives-honeymoon-guide/
-- https://maldivesscore.pages.dev/blog/seaplane-vs-speedboat/
+- https://maldivesscore.com/
+- https://maldivesscore.com/best/
+- https://maldivesscore.com/best/honeymoon/
+- https://maldivesscore.com/best/families/
+- https://maldivesscore.com/best/snorkelling/
+- https://maldivesscore.com/expert/
+- https://maldivesscore.com/data/transfer-times/
+- https://maldivesscore.com/data/house-reef-ranking/
+- https://maldivesscore.com/resorts/four-seasons-landaa-giraavaru/
+- https://maldivesscore.com/resorts/soneva-fushi/
+- https://maldivesscore.com/resorts/soneva-jani/
+- https://maldivesscore.com/resorts/joali-maldives/
+- https://maldivesscore.com/resorts/velaa-private-island/
+- https://maldivesscore.com/resorts/six-senses-laamu/
+- https://maldivesscore.com/resorts/waldorf-astoria-ithaafushi/
+- https://maldivesscore.com/resorts/gili-lankanfushi/
+- https://maldivesscore.com/when-to-go/
+- https://maldivesscore.com/blog/best-time-to-visit-maldives/
+- https://maldivesscore.com/blog/maldives-honeymoon-guide/
+- https://maldivesscore.com/blog/seaplane-vs-speedboat/
 
 ## 7. Earned links — outreach drafts (ROADMAP 7). Not sent.
 Send from your own address, one by one, to people who write about the Maldives. Never pay for a link.
@@ -56,17 +56,17 @@ Hi {name},
 
 I run MaldivesScore, an independent Maldives resort ranking (no paid placements). We have published two free tables that may be useful for your readers:
 
-- Transfer time from Malé airport for all 63 resorts we score, with seaplane/speedboat and the late-arrival rule: https://maldivesscore.pages.dev/data/transfer-times/
-- House reef ranking, with what each resort officially says about its reef: https://maldivesscore.pages.dev/data/house-reef-ranking/
+- Transfer time from Malé airport for all 63 resorts we score, with seaplane/speedboat and the late-arrival rule: https://maldivesscore.com/data/transfer-times/
+- House reef ranking, with what each resort officially says about its reef: https://maldivesscore.com/data/house-reef-ranking/
 
-Both are CC BY 4.0 with CSV downloads, so you can reuse them with a link. There is also a free "Maldives Expert" that answers questions only from this data: https://maldivesscore.pages.dev/expert/
+Both are CC BY 4.0 with CSV downloads, so you can reuse them with a link. There is also a free "Maldives Expert" that answers questions only from this data: https://maldivesscore.com/expert/
 
-If anything looks wrong, tell me and I will correct it publicly (https://maldivesscore.pages.dev/corrections/).
+If anything looks wrong, tell me and I will correct it publicly (https://maldivesscore.com/corrections/).
 
 Best, Carlos
 
 **Forum/Reddit version (only where self-promotion rules allow it, e.g. a weekly resources thread):**
-"I put together a free table of transfer times from Malé for 63 resorts (seaplane vs speedboat, which ones work for late arrivals) — CSV included, no sign-up: https://maldivesscore.pages.dev/data/transfer-times/. Corrections welcome."
+"I put together a free table of transfer times from Malé for 63 resorts (seaplane vs speedboat, which ones work for late arrivals) — CSV included, no sign-up: https://maldivesscore.com/data/transfer-times/. Corrections welcome."
 
 ## 95. Author page (ROADMAP 95)
 Needs your decision on what of your identity to publish (name, photo, background). The batches will not publish anything personal until you say so.

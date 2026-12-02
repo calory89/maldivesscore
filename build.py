@@ -4,7 +4,7 @@ from posts import POSTS
 from pillar import AI_PLANS, TAX_FAQ, SRC as PSRC
 
 OUT = "dist"
-SITE = "https://maldivesscore.pages.dev"  # live Cloudflare Pages URL (no custom domain yet)
+SITE = "https://maldivesscore.com"  # custom domain since 2-dec-2026 (pages.dev and www 301 to here via functions/_middleware.js)
 YEAR = 2026
 E = html.escape
 from urllib.parse import quote as _q
@@ -49,6 +49,7 @@ BKAVG = round(sum(b["score"] for b in BK.values() if b.get("score")) / max(1, su
 PRECONNECT = '<link rel="preconnect" href="https://q-xx.bstatic.com" crossorigin><link rel="dns-prefetch" href="https://q-xx.bstatic.com">'
 BY = {r["slug"]: r for r in RESORTS}
 TODAY = datetime.date.today().isoformat()
+def Q(s): return _q(s)
 V = hashlib.md5((open("assets/style.css").read()+open("assets/app.js").read()+open("assets/expert.js").read()+open("functions/_lib/retrieve.js").read()).encode()).hexdigest()[:8]
 def aslug(a): return a.lower().replace("é","e").replace(" ","-")
 ATOLLS = sorted({r["atoll"] for r in RESORTS})
@@ -186,7 +187,7 @@ def head(title, desc, path, extra="", og=None, robots="index,follow,max-image-pr
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-400-normal.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin-700-normal.woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v={V}">{PRECONNECT}{extra}<script type="speculationrules">{SPEC}</script></head><body><a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap"><a class="logo" href="/"><span class="dot"><i>92</i></span><span>Maldives<b>Score</b></span></a>
-<nav id="mainnav"><a href="/#resorts">Rankings</a><a href="/best/">Best for…</a><a href="/atolls/">Atolls</a><a href="/compare/">Compare</a><a href="/when-to-go/">When to go</a><a href="/blog/">Guides</a><a href="/expert/">Expert</a><a href="/methodology/">How we score</a></nav>
+<nav id="mainnav"><a href="/#resorts">Rankings</a><a href="/best/">Best for…</a><a href="/top10/">Top 10</a><a href="/atolls/">Atolls</a><a href="/compare/">Compare</a><a href="/when-to-go/">When to go</a><a href="/blog/">Guides</a><a href="/expert/">Expert</a><a href="/methodology/">How we score</a></nav>
 <a class="nsrch" href="/search/" data-search aria-label="Search MaldivesScore (Ctrl+K)" title="Search — press / or Ctrl+K"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Search</span></a><a class="navsl" href="/shortlist/" aria-label="Your shortlist">♥<span data-slc></span></a><a class="btn btn-primary" href="/#quiz" data-quiz>Find my resort</a><a class="mquiz" href="/#quiz" data-quiz aria-label="Find my resort quiz">✨<span> Quiz</span></a><button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mainnav">☰</button></div></header><main id="main" tabindex="-1">'''
 
 BNAV = '<nav class="bnav" aria-label="Quick links"><a href="/search/" data-search><span aria-hidden="true">🔍</span>Search</a><a href="/expert/"><span aria-hidden="true">🏝️</span>Expert</a><a href="/shortlist/"><span aria-hidden="true">♥</span>Shortlist <i data-slc></i></a><a href="/data/price-seasonality/"><span aria-hidden="true">💲</span>Prices</a></nav>'  # Batch 26: ROADMAP 73
@@ -2091,6 +2092,7 @@ def build():
     write("/map/", finder_page()); open(f"{OUT}/assets/finder.json", "w").write(json.dumps(finder_data(), separators=(",", ":")))  # Batch 28: ROADMAP 70 + 67 + 59
     open(f"{OUT}/sw.js", "w").write(SW_JS.replace("__V__", V))
     import expert; XURLS = expert.build(sys.modules[__name__])  # 30-nov: Maldives Expert (free AI guide)
+    import top10; XURLS += top10.build(sys.modules[__name__])  # 2-dec: Top 10 lists by facility
     import datapages; XURLS += datapages.build(sys.modules[__name__])  # Batch 20: open data assets
     import es as _ES; XURLS += _ES.build(sys.modules[__name__])  # Batch 30: Spanish edition /es/ + hreflang (ROADMAP 91, 83)
     import lang as _LG, lang_de, lang_it  # Batch 31: German /de/ + Italian /it/ editions (ROADMAP 92, 93) and the full hreflang cluster (83)

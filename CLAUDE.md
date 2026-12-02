@@ -1,6 +1,6 @@
 # MaldivesScore
 Static site. Edit source (data.py, posts.py, build.py, assets/), run `python3 build.py`, commit source AND dist/.
-Cloudflare Pages serves `dist/` (no build command). Push to `main` = live deploy on maldivesscore.pages.dev.
+Cloudflare Pages serves `dist/` (no build command). Push to `main` = live deploy on maldivesscore.com (maldivesscore.pages.dev and www 301 to it).
 Rules: English site. Facts about resorts must be stable/verifiable — never invent awards, prices or numbers; scores are editorial.
 Resort photos: ONLY the Booking.com photos in booking.json (Booking affiliate content, credited "Photos: Booking.com"); never other hotlinked photos. Keep the design system in assets/style.css. Test with headless Chrome before pushing.
 Log every batch in IMPROVEMENTS.md. Follow ROADMAP.md: every batch must improve EVERY page type against its quality bar, not just add new things.

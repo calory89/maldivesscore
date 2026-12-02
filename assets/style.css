@@ -975,3 +975,19 @@ html[data-theme=dark] .why{color:var(--muted)}html[data-theme=dark] .trustband{b
 .mini .btn.sm{align-self:flex-start;margin-top:4px;min-height:36px}
 .srh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .mini>div>a:not(.btn){display:block;min-height:24px;padding:2px 0}
+
+/* Top 10 lists (2-dec) */
+.t10l{list-style:none;padding:0;margin:18px 0;display:grid;gap:14px}
+.t10{display:grid;grid-template-columns:44px 220px 1fr;gap:14px;align-items:start;background:#fff;border:1px solid #dbe8ec;border-radius:16px;padding:12px}
+.t10n{font:700 28px Fraunces,serif;color:#0a7d72;text-align:center;padding-top:6px}
+.t10i{width:220px;height:150px;object-fit:cover;border-radius:12px;display:block}
+.t10b h2{margin:0 0 4px;font-size:20px}.t10b p{margin:4px 0}
+.t10grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.t10c{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;padding:0;overflow:hidden}
+.t10c div{padding:0 14px 14px;display:flex;flex-direction:column;gap:4px}.t10c b{font-size:18px}
+.t10hi{width:100%;height:150px;object-fit:cover;display:block}
+@media(max-width:640px){.t10{grid-template-columns:36px 1fr}.t10i{grid-column:1/-1;width:100%;height:180px;order:-1}.t10b{grid-column:1/-1}}
+@media(min-width:821px) and (max-width:1480px){.nav nav a[href="/methodology/"]{display:none}.nav nav{gap:12px}}
+@media(min-width:821px) and (max-width:1100px){.nav nav a[href="/compare/"]{display:none}}
+@media(min-width:821px) and (max-width:980px){.nav nav a[href="/when-to-go/"],.nav nav a[href="/atolls/"]{display:none}.nsrch{padding:8px 10px}}
+@media(min-width:821px) and (max-width:900px){.nav nav a[href="/blog/"]{display:none}.nav .btn{padding:10px 14px}}
