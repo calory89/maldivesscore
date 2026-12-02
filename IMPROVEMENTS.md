@@ -827,3 +827,7 @@ Other page types:
 1. Live home, /expert/ and /api/tip return 200; /api/tip reports enabled:true; live /api/ask answers grounded (Soneva Jani seaplane 40 min).
 2. ROADMAP 100 (moderated reader tips) marked ✅: the TIPS KV namespace is bound and the form is live; tips stay pending until reviewed.
 3. Nothing else left to improve without Carlos; the run tries again to switch the hourly task off.
+
+## Batch 38 (2-dec): re-check only — safety stop
+1. Live home, /expert/, /blog/ and /es/ return 200; live /api/ask answers grounded (Soneva Jani seaplane 40 min, cited resort page).
+2. No ROADMAP item left that does not need Carlos. Switching the hourly task off was refused again by the permission check; Carlos has to disable it himself.
