@@ -96,7 +96,18 @@ export async function onRequestPost({ request, env, waitUntil }) {
   if (named.length && named.length <= 2) ret.resorts = [...named, ...ret.resorts.filter(r => !named.includes(r))];
   if (!env.AI) return json({ answer: null, picks: ret.resorts.slice(0, 3).map(r => r.slug), src: "local" });
 
+  // Batch 43: sentences from the named resorts' facts that contain the question's words, put at the top of the context
+  // (a long context made the model miss facts it had, e.g. Vilamendhoo's padel court).
+  const qw = norm(q).split(" ").filter(w => w.length >= 4 && !/^(does|have|with|there|what|which|resort|maldives|about|their|this|that|from|good|many|much|long)$/.test(w));
+  const hits = [];
+  if (named.length && named.length <= 2 && qw.length) for (const r of named) {
+    const sents = [r.spa, r.gym, r.kc, r.reef, r.ai, r.tr, ...(r.vil || []), ...(r.rest || []), ...String(r.of || "").split(/(?<=[.;])\s+/)].filter(Boolean);
+    const rq = qw.filter(w => !norm(r.n).includes(w) && !r.slug.includes(w));
+    const sc = sents.map(x => [x, rq.filter(w => norm(x).includes(w)).length]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    if (sc.length) hits.push(`${r.n} (${r.u}): ` + sc.map(x => x[0]).join(" "));
+  }
   const context = [
+    hits.length ? "# Facts that match the question (from the resort details below)\n" + hits.join("\n") : "",
     "# All resorts we rank: rank. name|atoll|MaldivesScore /100|price level|transfer from Malé airport, minutes|adults-only or kids welcome|tags|Booking.com guest score /10|page",
     KB.resorts.map(line).join("\n"),
     "# Resort details",
