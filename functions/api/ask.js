@@ -24,7 +24,7 @@ function line(r) {
   return `${r.rk}. ${r.n}|${r.at}|${r.sc}|${r.pr}|${r.tr} ${r.m}m|${r.ad ? "adults" : "kids ok"}|${r.tags.join(",")}${r.gs ? `|${r.gs}` : ""}|${r.u}`;
 }
 
-function detail(r) {
+function detail(r, ofMax = 4000) {
   const s = r.s;
   return [
     `## ${r.n} (${r.u})`,
@@ -38,7 +38,7 @@ function detail(r) {
     `Gym/spa: ${r.gym}${r.spa ? " " + r.spa : ""}`,
     r.kc ? `Kids' club: ${r.kc}.` : "", r.kids && r.kids.length ? `Child beds: ${r.kids.join("; ")}.` : "",
     r.reef ? `House reef: ${r.reef}.` : "",
-    r.of ? `Official facts (resort website): ${r.of.slice(0, 4000)}` : "",
+    r.of ? `Official facts (resort website): ${r.of.slice(0, ofMax)}` : "",
     r.px ? `Price snapshot (snapshot, not a quote): ${r.px}` : "",
     r.pros.length ? `Pros: ${r.pros.join("; ")}.` : "", r.cons.length ? `Cons: ${r.cons.join("; ")}.` : "",
     r.ci ? `Check-in from ${r.ci}, check-out until ${r.co}.` : "",
@@ -100,7 +100,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
     "# All resorts we rank: rank. name|atoll|MaldivesScore /100|price level|transfer from Malé airport, minutes|adults-only or kids welcome|tags|Booking.com guest score /10|page",
     KB.resorts.map(line).join("\n"),
     "# Resort details",
-    ret.resorts.slice(0, nDetail).map(detail).join("\n\n"),
+    ret.resorts.slice(0, nDetail).map((r, i) => detail(r, nDetail === 3 && i < named.length ? 12000 : 4000)).join("\n\n"),
     "# Months (weather, season, crowds, marine life)",
     KB.months.map((m, i) => ret.months.includes(i) ? `${m.n} (${m.u}): ${m.wx}, ${m.season} season, crowds ${m.crowd}. ${m.d} Marine life: ${m.life}.` : `${m.n} (${m.u}): ${m.wx}, ${m.season}, crowds ${m.crowd}. ${m.life}.`).join("\n"),
     "# Atolls", KB.atolls.map(a => `${a.n} (${a.u}): ${a.rs.join(", ")}`).join("\n"),
