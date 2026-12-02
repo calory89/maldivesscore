@@ -847,3 +847,13 @@ Other page types:
 4. Emerald Maldives: the spa line said "nine treatment rooms", contradicting the official site (10 treatment bungalows); fixed to "ten treatment bungalows, sauna and Turkish bath".
 5. Indexable resort sub-pages: 444 → 460 of 819 (sitemap 1,134 → 1,150 URLs).
 6. Checks: build passes (links, a11y, SEO); headless Chrome at 390 px and 1366 px on the changed page types and home: no overflow, no JS errors.
+
+## Batch 42 (2-dec): official spa facts for 16 more resorts, transfer and family neighbours, 47 more sub-pages indexable
+1. Spa & gym sub-pages, resort pages, the wellness guide and the Maldives Expert: official spa, gym, yoga, sports and programme facts added for 16 more resorts (ranks 33–48: Le Méridien, Baros, Sun Siyam Iru Fushi, COMO Cocoa Island, OZEN RESERVE Bolifushi, LUX* South Ari, W Maldives, Huvafen Fushi, Jumeirah Olhahali, Heritance Aarah, Kuramathi, Hilton Amingiri, Siyam World, Mirihi, Coco Bodu Hithi, Niva Kurumba) from their own websites and fact sheets, with source URLs (wellness.json now 48 resorts). Awards, superlatives and prices left out. New "Sports & courts" row.
+2. Getting-there sub-pages: new "Transfers at the resorts closest to X" table (five nearest resorts, distance, official transfer type and time) with the quickest neighbour called out.
+3. Kids sub-pages: new "Family options near X" table (five nearest resorts, family score, kids' club). Kids pages still sit under 600 words and stay noindex.
+4. Wellness panel shows the real check date per resort (1 or 2 Dec 2026).
+5. build.py writes docs/subpage-words.tsv (word count per sub-page) so thin pages can be tracked batch to batch.
+6. Indexable resort sub-pages: 460 → 507 of 819 (getting-there 50 → 17 noindex, spa-gym 43 → 29). Sitemap 1,150 → 1,197 URLs.
+7. Notes for later: Mirihi now trades as "V Villas Maldives at Mirihi – MGallery" (official Accor pages); Kuramathi pages redirect to nivakuramathi.com (possible rebrand, not yet confirmed). Names on the site unchanged until verified.
+8. Checks: build passes (links, a11y, SEO); headless Chrome at 390 px and 1366 px on home, resort, spa-gym, getting-there, kids, wellness guide and /expert/: no overflow, no JS errors.

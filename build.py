@@ -2065,6 +2065,7 @@ def build():
         page = b29_resort(r, page)  # Batch 29: video, house-reef detail, accessibility
         write(f"/resorts/{r['slug']}/", page)
     SUBURLS = hotelpages.build_all(sys.modules[__name__])
+    open("docs/subpage-words.tsv", "w").write("".join(f"{p}\t{w}\n" for p, w in sorted(hotelpages.STATS)))  # Batch 42: thin-page tracking
     for b in BESTS: write(f"/best/{b['slug']}/", best_page(b))
     write("/best/", best_index())
     write("/compare/", compare())

@@ -76,7 +76,7 @@ def near_table(r, others, B):
 
 
 # ---------- wellness ----------
-ROWS = [("spa", "Spa"), ("gym", "Gym"), ("yoga", "Yoga & movement"), ("programmes", "Programmes")]
+ROWS = [("spa", "Spa"), ("gym", "Gym"), ("yoga", "Yoga & movement"), ("sports", "Sports & courts"), ("programmes", "Programmes")]
 
 
 def wellness_panel(r, B=None):
@@ -85,7 +85,7 @@ def wellness_panel(r, B=None):
     rows = "".join(f'<tr><th scope="row">{lab}</th><td>{E(w[k])}</td></tr>' for k, lab in ROWS if w.get(k))
     if w.get("spa_features"): rows += f'<tr><th scope="row">Facilities named</th><td>{E(", ".join(w["spa_features"]))}</td></tr>'
     return (f'<div class="panel" id="wellness-official"><h2>Spa, gym and yoga at {E(r["name"])}: what the resort publishes</h2>'
-            f'<p>Paraphrased from {E(r["name"])}\'s own website and fact sheets, checked 1 Dec 2026. Opening hours and programmes change; confirm before you book a treatment.</p>'
+            f'<p>Paraphrased from {E(r["name"])}\'s own website and fact sheets, checked {"2 Dec 2026" if w.get("checked") == "2026-12-02" else "1 Dec 2026"}. Opening hours and programmes change; confirm before you book a treatment.</p>'
             f'<div class="tblwrap"><table class="tbl"><tbody>{rows}</tbody></table></div>{_srcs(w.get("src") or [])}</div>')
 
 

@@ -1,33 +1,804 @@
-{"_meta":{"checked":"2026-12-01","note":"Spa, gym, yoga and wellness facts from official resort / hotel-group pages and PDFs only (Batch 33). Paraphrased; numbers as published. Resort superlatives and awards are left out."},
-"four-seasons-landaa-giraavaru":{"spa":"AyurMa has open-air garden pavilions and overwater treatment pavilions with ocean views; no room count is published.","spa_features":["overwater treatment pavilions","open-air garden pavilions","Rossano Ferretti Hairspa","nail salon","acupuncture and physiotherapy","Om Supti Night Spa Ritual"],"gym":"The fitness centre has floor-to-ceiling glass walls looking onto tropical foliage, with certified fitness trainers available.","yoga":"Daily morning sun salutations and evening meditation take place on an ocean-facing yoga platform; private sessions with a resident yogi, AntiGravity, Aqua Float and Aqua Yoga, and 3-5 day Yoga Therapy courses developed with S-VYASA are offered.","programmes":"Ayurvedic retreats run as 7, 14 and 21-night immersions, and Panchakarma is offered as an extended programme.","src":["https://press.fourseasons.com/maldiveslg/hotel-facts/"]},
-"soneva-fushi":{"spa":"Soneva Soul is open daily from 10:00 to 20:00, with treatment rooms, an advanced beauty room, an Ayurvedic consultation and treatment room and a flotation tank on the ground floor, and three more consultation and treatment rooms upstairs.","spa_features":["flotation tank","Ayurvedic consultation and treatment room","advanced beauty room","manicure and pedicure"],"gym":"Private Personal Movement Training sessions cover strength, endurance, joint pain relief and cardiovascular training.","yoga":"Private yoga takes place at the Yoga Pavilion, on the beach or in the villa, alongside daily yoga and breathwork.","programmes":"A resident Ayurvedic doctor gives complimentary consultations.","src":["https://soneva.com/wp-content/uploads/2021/12/Soneva-Soul-at-Soneva-Fushi-Spa-Menu.pdf","https://soneva.com/resorts/soneva-fushi/"]},
-"soneva-jani":{"spa":"Soneva Soul is open daily from 10:00 to 20:00 and includes a hair salon.","spa_features":["hair salon","herbal steam treatments","Pilates Reformer","aerial yoga"],"gym":"The spa menu lists personal training, Jungle CrossFit, private bootcamp, MetCon and equipment Pilates, plus open-air Natural Movement training at the island Jungle Gym.","yoga":"Yoga, Aerial Yoga and Sunrise and Sunset Yoga are led by ashram-trained yogis.","src":["https://soneva.com/wp-content/uploads/2024/03/20240312_SJR-Spa-Menu_2024.pdf","https://soneva.com/experience/soneva-soul-spa-soneva-jani/"]},
-"joali-maldives":{"spa":"The wellness centre, JOALI BEING Cure, is open daily from 09:00 to 21:00 with garden and overwater treatment rooms; each overwater room has a private steam and sauna.","spa_features":["overwater treatment rooms with private steam and sauna","hammam","dry sauna","steam room","Vitality Pool","Hair Lab","Margaret Dabbs manicures and pedicures"],"gym":"The indoor fitness centre has cardio, strength and functional areas and a Reformer Pilates studio, with personal training; an open-air gym uses natural-material equipment such as wooden dumbbells, logs and ropes.","yoga":"The Yoga Pavilion at the ocean's edge hosts group and private yoga, meditation and breathwork.","src":["https://www.joali.com/joali-maldives/spa-and-wellness/"]},
-"velaa-private-island":{"spa":"Velaa Spa sits over the water; no room count is published.","spa_features":["overwater spa","snow room","sauna and steam","beauty, body care and hair studio","Cloud 9 and Dream Pod experiences"],"gym":"The gym has Technogym equipment and InBody composition analysis, with personal training plus boxing, circuits, aqua training, spinning, TRX, Tabata and HIIT classes.","yoga":"A yoga and Pilates pavilion with a Pilates reformer studio opened in December 2022, led by the in-house yoga instructor.","programmes":"Tailored wellbeing plans combine Ayurvedic traditions with modern diagnostics, guided by resident Ayurvedic specialists.","src":["https://www.velaaprivateisland.com/spa","https://www.velaaprivateisland.com/wellbeing","https://www.velaaprivateisland.com/events-news/new-yoga-and-pilates-pavilion"]},
-"six-senses-laamu":{"spa":"Six Senses Laamu Wellness & Spa has nine Treatment Nests on the beach or among the greenery and is open daily from 9:00 to 21:00.","spa_features":["nine treatment nests","steam room","nail bar","biohacking area","Alchemy Bar","juice bar"],"gym":"The fitness centre has elliptical machines overlooking the ocean.","yoga":"There is a yoga studio and an open-air rooftop yoga pavilion.","programmes":"Four wellness programmes are offered: Sleep, Discover Yoga, Fitness and Detox.","src":["https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/wellness-spa/"]},
-"waldorf-astoria-ithaafushi":{"spa":"Waldorf Astoria Maldives Spa has private couples' treatment villas, some of them overwater.","spa_features":["overwater couples' treatment villas","Aqua Wellness Center hydrotherapy pool","ice fountain","steam room","sauna","salon"],"gym":"The fitness centre is open 24 hours with Technogym equipment, personal training, beach bootcamp, boxing, Pilates Reformer and private HIIT.","yoga":"Private sessions include sunrise yoga at the overwater pavilion and aerial yoga.","programmes":"Wellness programmes run 2, 5 or 7 days along Ayurveda, Detox & Slimming, Anti-Stress, Pain Relief and Beauty paths.","src":["https://www.waldorfastoriamaldives.com/wellness/","https://www.waldorfastoriamaldives.com/wellness/the-fitness-center/"]},
-"gili-lankanfushi":{"spa":"Meera Spa has overwater treatment rooms, and every session begins with a sea-salt foot bath.","spa_features":["overwater treatment rooms","Ayurvedic therapy","Tibetan singing bowls","reiki","detox seaweed baths"],"gym":"The glass-walled fitness centre has cardio and weight-training equipment for self-guided workouts.","yoga":"Complimentary daily sunrise yoga takes place in a seaside yoga champa, with private sessions on request.","src":["https://gili-lankanfushi.com/wellness/meera-spa-in-maldives/","https://gili-lankanfushi.com/wellness/wellbeing/"]},
-"amilla-maldives":{"spa":"Javvu Spa sits in the jungle with ten treatment pods and a Tranquillity Pool and is open daily from 9:00 to 20:00.","spa_features":["ten treatment pods","eucalyptus steam room","sauna","Tranquillity Pool","detox bath ceremonies"],"gym":"There is a zero-carbon Jungle Gym under a banyan tree, a cardio studio, a strength studio with a Smith machine and a 3 km island circuit track.","yoga":"Complimentary group yoga or private sessions take place at the Movement Pavilion.","programmes":"Personalised 3 to 5-day programmes and a 7-day wellness retreat are offered.","src":["https://amilla.com/luxury-spa-maldives/"]},
-"sirru-fen-fushi":{"spa":"Arufen Spa covers a 2,000 sqm wellness area with eight treatment rooms and is open from 9:00 to 21:00.","spa_features":["eight treatment rooms","IV drip therapy","Arufen Young Spa for younger guests"],"gym":"The gym is open 24 hours with cardio machines, free weights and strength equipment.","yoga":"Yoga and meditation are offered as mindful movement sessions.","programmes":"Four Complete Journeys run from 150 to 195 minutes: Breeze Release, Island Ground, Sun Revitalise and Sea Restore.","src":["https://sirrufenfushi.com/spa-wellness/"]},
-"cheval-blanc-randheli":{"spa":"Cheval Blanc Spa occupies its own island, offers Guerlain rituals and is open daily from 10:00 to 21:00.","spa_features":["spa island","Guerlain rituals","Hair Spa by Leonor Greyl","Spa Bar with infinity pool"],"yoga":"Yoga and meditation take place on the sand, in the jungle or in an overwater pavilion.","src":["https://www.chevalblanc.com/en/maison/randheli/wellness/cheval-blanc-spa-randheli/","https://www.chevalblanc.com/en/maison/randheli/wellness/"]},
-"joali-being":{"spa":"The wellbeing island has 37 treatment rooms across named spaces, including the AKTAR herbology space, the KAASHI hydrotherapy hall, the SEDA sound-therapy space and Ocean Sala, an open-air deck over the water.","spa_features":["37 treatment rooms","hydrotherapy hall with banya, sauna, Watsu pool and salt inhalation room","sauna and steam","sound therapy","overwater deck"],"gym":"CORE, the fitness zone, is open 24 hours, with specialists available from 7:00 to 20:00.","yoga":"LOTUS, a pyramid-shaped studio, hosts yoga and meditation; specialists teach yoga, Pilates, HIIT and Muay Thai.","programmes":"Programmes run five to ten nights around four pillars (Mind, Skin, Microbiome, Energy), and every guest gets a complimentary 30-minute consultation.","src":["https://www.joali.com/joali-being/wellbeing-approach/"]},
-"one-and-only-reethi-rah":{"spa":"One&Only Spa is open daily from 9:00 to 21:00 and has garden spa suites.","spa_features":["vitality pool","crystal steam rooms","saunas","oceanside Watsu pool","hair salon","manicure and pedicure studio"],"gym":"The fitness centre is open 24 hours, and personal training runs from 07:00 to 21:00.","programmes":"Ayurvedic-inspired, detox, contour and pregnancy programmes are offered, plus visiting practitioners.","src":["https://www.oneandonlyresorts.com/reethi-rah/experiences/spa"]},
-"anantara-kihavah":{"spa":"The spa is suspended above the sea, with six overwater treatment rooms.","spa_features":["six overwater treatment rooms","infrared sauna","Finnish sauna","steam room","cold and warm plunge pools","Studio Révérence by Bastien Gonzalez"],"yoga":"Yoga and meditation sessions are offered by Balance Wellness.","programmes":"Balance Wellness runs Digital Detox, Longevity and Optimise retreats of 3, 5 and 7 days.","src":["https://www.anantara.com/en/kihavah-maldives/spa","https://www.anantara.com/uploads/minor/anantara/documents/anantara-kihavah-maldives-villas/spa/anantara-kihavah---balance-wellness_jan2025.pdf"]},
-"kandolhu-maldives":{"spa":"Varu Spa is set back from the shoreline among the trees and welcomes guests aged 12 and above.","spa_features":["sauna","steam room","pools of varying temperature","relaxation terrace","Margaret Dabbs hand and foot salon"],"gym":"The gym has free weights and machines, with towels and water provided.","src":["https://www.kandolhu.com/varu-spa/spa-facilities.html","https://www.kandolhu.com/kandolhu-maldives/facilties/"]},
-"six-senses-kanuhura":{"spa":"Six Senses Spa Kanuhura has eight treatment rooms, including a couple's suite and a VIP suite, and is open daily from 9:00 to 21:00.","spa_features":["eight treatment rooms","separate female and male heat and water areas with hot and cold pools","Biohacking Recovery Lounge","Alchemy Bar","nail bar"],"gym":"The resort lists a gym alongside tennis and squash courts.","yoga":"There is a yoga studio and an outdoor beachfront yoga pavilion.","programmes":"Four core programmes are offered: Discover Yoga, Sleep, Detox and Fitness.","src":["https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/wellness-spa/"]},
-"ritz-carlton-maldives-fari-islands":{"spa":"The Ritz-Carlton Spa sits in a ring-shaped overwater structure with nine treatment rooms, including a spa suite with its own lounge, plus a salon; it is open daily from 9:00 to 21:00.","spa_features":["overwater spa","nine treatment rooms","spa suite","steam room","salon","Bamford products"],"gym":"The gym is open 24/7 with cardio and strength equipment, free weights, rowing machines, sauna and steam rooms, personal training and classes such as HIIT and Fit Boxing.","yoga":"The gym includes a yoga studio, and sunrise and aerial yoga are on the activity list.","src":["https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/spa/","https://www.ritzcarlton.com/en/hotels/maldives-fari-islands/spa/fitness-center"]},
-"conrad-maldives-rangali":{"spa":"The Spa Retreat stands 100 metres off the tip of Rangalifinolhu Island, with glass-floored treatment rooms over the ocean, including nine couple's rooms.","spa_features":["glass-floored treatment rooms","nine couple's treatment rooms","private steam, sauna and jet bath in many rooms","Vichy shower","hair and nail salon"],"gym":"Two 24-hour fitness centres, one on each island, have specialists from 7:00 to 20:00, daily classes and personal training.","yoga":"A resident instructor runs daily yoga sessions and 60-minute private sessions.","src":["https://www.hilton.com/en/hotels/mlehici-conrad-maldives-rangali-island/things-to-do/spa/","https://www.conradmaldives.com/wellness/fitness-and-yoga/"]},
-"st-regis-vommuli":{"spa":"The overwater Iridium Spa covers 1,850 square metres with six treatment suites, two of them Ayurvedic suites with private steam rooms.","spa_features":["overwater spa","Blue Hole hydrotherapy pool","steam rooms","saunas","cold-drench showers","glass-floored treatment room","Biologique Recherche products","salon"],"gym":"The free fitness centre has TechnoGym cardio and strength equipment and free weights; personal training costs extra.","yoga":"The Yogasala is an open-air pavilion for up to eight guests, with yoga and anti-gravity yoga.","programmes":"Yoga wellness packages run three, five or seven days.","src":["https://www.marriott.com/en-gb/hotels/mlexr-the-st-regis-maldives-vommuli-resort/iridium-spa","https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/experiences/"]},
-"vakkaru-maldives":{"spa":"Merana Spa holds treatments in overwater pavilions above the lagoon, with an ocean-facing relaxation deck.","spa_features":["overwater treatment pavilions","sauna","steam room","Jacuzzi","cold plunge pool","Natura Bissé rituals"],"gym":"The air-conditioned fitness centre beside the spa has Technogym equipment, free weights and personal training, including Pilates, HIIT and strength sessions.","yoga":"A Yoga Pavilion hosts guided yoga for beginners and experienced practitioners.","src":["https://www.vakkarumaldives.com/spa","https://www.vakkarumaldives.com/experiences/fitness-center"]},
-"four-seasons-kuda-huraa":{"spa":"ŪRJĀ Naturopathy Island is a separate spa island two minutes away by boat, with 7 thatched treatment pavilions and a floor portal under each massage bed for watching marine life.","spa_features":["spa island","7 treatment rooms","floor portals under massage beds","Night Spa Ritual","hair salon","complimentary 45-minute naturopathy consultation"],"gym":"The 150 sq m fitness centre is on the sunrise side overlooking the infinity pool, and a jogging trail runs through the palms.","yoga":"Daily group yoga takes place on an ocean-facing platform; private sessions, SUP yoga and AntiGravity yoga are offered.","programmes":"Four naturopathy pathways (Rest and Rebalance, Cleanse, Nourish, Reconnect) and a programme for teens aged 12 to 17.","src":["https://press.fourseasons.com/maldiveskh/hotel-facts","https://fourseasons.com/maldiveskh/spa"]},
-"patina-maldives":{"spa":"Flow is a 1,500 sqm island spa, open 10:00 to 20:00 by reservation.","spa_features":["Watsu water therapy","floatation tank","HydraFacial","meditation spaces"],"gym":"The gym is open 24 hours, with in-house personal coaches.","src":["https://patinahotels.com/maldives-fari-islands/wellbeing","https://patinahotels.com/holistic-renewal"]},
-"the-nautilus":{"spa":"Solasta Spa has three glass-bottomed overwater treatment pavilions, available at any hour, and two overwater relaxation lounges.","spa_features":["three glass-bottomed overwater pavilions","sauna","steam bath","open-air bath","in-villa treatments"],"gym":"The gym is open 24 hours, and an instructor leads 45-60 minute sessions for all levels.","yoga":"An overwater yoga pavilion offers Hatha, Ashtanga, Vinyasa, Yin and Aerial yoga, with free daily yoga and meditation sessions.","src":["https://www.thenautilusmaldives.com/spa-wellness","https://www.thenautilusmaldives.com/facilities"]},
-"emerald-maldives":{"spa":"The Emerald Spa sits in the island's greenery with 10 private treatment bungalows for Thai and Indonesian-inspired treatments.","spa_features":["10 treatment bungalows","Jacuzzi","Turkish bath","sauna","beauty salon","Ayurvedic Abhyanga and Shirodhara"],"gym":"The resort lists a Gym & Sports Center.","src":["https://www.emerald-maldives.com/news/harmony-balance-body-soul","https://www.emerald-maldives.com/blog-posts/emerald-maldives-resort-spa-blog-enhancing-your-holiday-at-the-emerald-spa"]},
-"intercontinental-maamunagau":{"spa":"Avi Spa stands on stilts over the lagoon, with six overwater treatment villas.","spa_features":["six overwater treatment villas","Biologique Recherche and The Organic Pharmacy products"],"gym":"The ocean-view fitness centre has free weights, cardio equipment, Smith and cable machines and kettlebells, with personal trainers and TRX and boot-camp workouts.","yoga":"An ocean-facing yoga pavilion hosts scheduled and private sessions, including Hatha, Aerial and Aqua Yoga and Floating Sound Therapy.","programmes":"A Visiting Practitioner Programme brings guest practitioners to the resort.","src":["https://maldives.intercontinental.com/spa","https://maldives.intercontinental.com/spawellness/yoga/","https://maldives.intercontinental.com/leisure/"]},
-"lily-beach":{"spa":"Tamara Spa is an overwater spa with glass floors and seven double treatment rooms, plus a manicure and pedicure room.","spa_features":["overwater spa","glass floor","outdoor Jacuzzi in each treatment villa","salon","nail bar"],"gym":"The gym is part of the Sports Complex, with a floodlit tennis court, a football pitch and beach volleyball.","yoga":"Daily Hatha and Vinyasa morning classes and Yin evening sessions, plus private classes, mainly at the spa lounge or the Yoga Pavilion.","src":["https://www.lilybeachmaldives.com/maldives-spa/","https://www.lilybeachmaldives.com/sports-recreation/","https://www.lilybeachmaldives.com/yoga/"]},
-"milaidhoo-maldives":{"spa":"Serenity Spa sits above the lagoon with four overwater treatment suites.","spa_features":["four overwater treatment suites","Natura Bissé and Aromatherapy Associates products","Margaret Dabbs nail services"],"gym":"The resort has a 24-hour gym.","yoga":"An oceanfront yoga pavilion hosts group yoga every morning, free for guests who book direct.","src":["https://www.milaidhoo.com/wellbeing.html","https://www.milaidhoo.com/faq.html"]},
-"raffles-meradhoo":{"spa":"Raffles Spa has three overwater couples treatment rooms and an overwater VIP couples suite, open daily 9:00 to 21:00.","spa_features":["three overwater couples rooms","overwater VIP couples suite","salon","in-villa treatments"],"gym":"The fitness centre is open 24 hours with personal training.","yoga":"Sunrise yoga takes place daily on an ocean-view yoga deck.","src":["https://raffles.com/maldives/spa/"]},
-"kuda-villingili":{"spa":"The Spa is set on its own island, with eight treatment villas over the water.","spa_features":["eight overwater treatment villas","spa island","four-hand signature massage","Ayurvedic shirodhara and kizhi"],"gym":"The fitness centre has trainers and a range of training classes.","yoga":"Daily yoga, Zumba and boxing sessions are offered, plus Pilates and aquatic exercise.","src":["https://www.kudavillingili.com/wellness/the-spa/","https://www.kudavillingili.com/wellness/"]},
-"kudadoo-private-island":{"spa":"Sulha Spa is suspended over the ocean, and guests can use it without limit as part of their stay.","spa_features":["overwater spa","unlimited treatments","Himalayan salt chamber","sauna","steam room"],"gym":"The gym has a Fitness Coordinator and a personal trainer on hand.","yoga":"Guided yoga and meditation can be arranged anywhere on the island at any time.","programmes":"A Wellness Ambassador builds customised programmes around each guest's goals.","src":["https://www.kudadoo.com/spa/","https://www.kudadoo.com/wellness/"]},
-"como-maalifushi":{"spa":"COMO Shambhala Retreat has overwater treatment rooms, eight of them double rooms.","spa_features":["overwater treatment rooms","eight double treatment rooms","steam rooms","nail care"],"gym":"The gym offers personalised fitness programmes including functional training.","yoga":"There is an open-air yoga pavilion and a yoga studio, and each room has a yoga mat.","programmes":"A daily schedule of wellness activities plus visiting-practitioner programmes.","src":["https://www.comohotels.com/maldives/como-maalifushi/wellness","https://www.comohotels.com/maldives/como-maalifushi/facilities-and-services"]},
-"constance-halaveli":{"spa":"Constance Spa stands on stilts above the ocean with single and double treatment rooms; it is open 9:00 to 20:00.","spa_features":["overwater spa","steam room","sauna","hot and cold plunge pools","beauty salon","Sisley treatments","couple treatment suite"],"gym":"The fitness centre is open 24/7 by keycard, with personal or group coaching in functional training, HIIT, boxing and aqua aerobics.","yoga":"The spa includes a yoga studio with guided yoga and Pilates sessions.","src":["https://www.constancehotels.com/en/hotels-resorts/halaveli/spa"]}}
+{
+ "_meta": {
+  "checked": "2026-12-01",
+  "note": "Spa, gym, yoga and wellness facts from official resort / hotel-group pages and PDFs only (Batch 33). Paraphrased; numbers as published. Resort superlatives and awards are left out. Batch 42 (2-dec-2026): 16 more resorts added."
+ },
+ "four-seasons-landaa-giraavaru": {
+  "spa": "AyurMa has open-air garden pavilions and overwater treatment pavilions with ocean views; no room count is published.",
+  "spa_features": [
+   "overwater treatment pavilions",
+   "open-air garden pavilions",
+   "Rossano Ferretti Hairspa",
+   "nail salon",
+   "acupuncture and physiotherapy",
+   "Om Supti Night Spa Ritual"
+  ],
+  "gym": "The fitness centre has floor-to-ceiling glass walls looking onto tropical foliage, with certified fitness trainers available.",
+  "yoga": "Daily morning sun salutations and evening meditation take place on an ocean-facing yoga platform; private sessions with a resident yogi, AntiGravity, Aqua Float and Aqua Yoga, and 3-5 day Yoga Therapy courses developed with S-VYASA are offered.",
+  "programmes": "Ayurvedic retreats run as 7, 14 and 21-night immersions, and Panchakarma is offered as an extended programme.",
+  "src": [
+   "https://press.fourseasons.com/maldiveslg/hotel-facts/"
+  ]
+ },
+ "soneva-fushi": {
+  "spa": "Soneva Soul is open daily from 10:00 to 20:00, with treatment rooms, an advanced beauty room, an Ayurvedic consultation and treatment room and a flotation tank on the ground floor, and three more consultation and treatment rooms upstairs.",
+  "spa_features": [
+   "flotation tank",
+   "Ayurvedic consultation and treatment room",
+   "advanced beauty room",
+   "manicure and pedicure"
+  ],
+  "gym": "Private Personal Movement Training sessions cover strength, endurance, joint pain relief and cardiovascular training.",
+  "yoga": "Private yoga takes place at the Yoga Pavilion, on the beach or in the villa, alongside daily yoga and breathwork.",
+  "programmes": "A resident Ayurvedic doctor gives complimentary consultations.",
+  "src": [
+   "https://soneva.com/wp-content/uploads/2021/12/Soneva-Soul-at-Soneva-Fushi-Spa-Menu.pdf",
+   "https://soneva.com/resorts/soneva-fushi/"
+  ]
+ },
+ "soneva-jani": {
+  "spa": "Soneva Soul is open daily from 10:00 to 20:00 and includes a hair salon.",
+  "spa_features": [
+   "hair salon",
+   "herbal steam treatments",
+   "Pilates Reformer",
+   "aerial yoga"
+  ],
+  "gym": "The spa menu lists personal training, Jungle CrossFit, private bootcamp, MetCon and equipment Pilates, plus open-air Natural Movement training at the island Jungle Gym.",
+  "yoga": "Yoga, Aerial Yoga and Sunrise and Sunset Yoga are led by ashram-trained yogis.",
+  "src": [
+   "https://soneva.com/wp-content/uploads/2024/03/20240312_SJR-Spa-Menu_2024.pdf",
+   "https://soneva.com/experience/soneva-soul-spa-soneva-jani/"
+  ]
+ },
+ "joali-maldives": {
+  "spa": "The wellness centre, JOALI BEING Cure, is open daily from 09:00 to 21:00 with garden and overwater treatment rooms; each overwater room has a private steam and sauna.",
+  "spa_features": [
+   "overwater treatment rooms with private steam and sauna",
+   "hammam",
+   "dry sauna",
+   "steam room",
+   "Vitality Pool",
+   "Hair Lab",
+   "Margaret Dabbs manicures and pedicures"
+  ],
+  "gym": "The indoor fitness centre has cardio, strength and functional areas and a Reformer Pilates studio, with personal training; an open-air gym uses natural-material equipment such as wooden dumbbells, logs and ropes.",
+  "yoga": "The Yoga Pavilion at the ocean's edge hosts group and private yoga, meditation and breathwork.",
+  "src": [
+   "https://www.joali.com/joali-maldives/spa-and-wellness/"
+  ]
+ },
+ "velaa-private-island": {
+  "spa": "Velaa Spa sits over the water; no room count is published.",
+  "spa_features": [
+   "overwater spa",
+   "snow room",
+   "sauna and steam",
+   "beauty, body care and hair studio",
+   "Cloud 9 and Dream Pod experiences"
+  ],
+  "gym": "The gym has Technogym equipment and InBody composition analysis, with personal training plus boxing, circuits, aqua training, spinning, TRX, Tabata and HIIT classes.",
+  "yoga": "A yoga and Pilates pavilion with a Pilates reformer studio opened in December 2022, led by the in-house yoga instructor.",
+  "programmes": "Tailored wellbeing plans combine Ayurvedic traditions with modern diagnostics, guided by resident Ayurvedic specialists.",
+  "src": [
+   "https://www.velaaprivateisland.com/spa",
+   "https://www.velaaprivateisland.com/wellbeing",
+   "https://www.velaaprivateisland.com/events-news/new-yoga-and-pilates-pavilion"
+  ]
+ },
+ "six-senses-laamu": {
+  "spa": "Six Senses Laamu Wellness & Spa has nine Treatment Nests on the beach or among the greenery and is open daily from 9:00 to 21:00.",
+  "spa_features": [
+   "nine treatment nests",
+   "steam room",
+   "nail bar",
+   "biohacking area",
+   "Alchemy Bar",
+   "juice bar"
+  ],
+  "gym": "The fitness centre has elliptical machines overlooking the ocean.",
+  "yoga": "There is a yoga studio and an open-air rooftop yoga pavilion.",
+  "programmes": "Four wellness programmes are offered: Sleep, Discover Yoga, Fitness and Detox.",
+  "src": [
+   "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/laamu/wellness-spa/"
+  ]
+ },
+ "waldorf-astoria-ithaafushi": {
+  "spa": "Waldorf Astoria Maldives Spa has private couples' treatment villas, some of them overwater.",
+  "spa_features": [
+   "overwater couples' treatment villas",
+   "Aqua Wellness Center hydrotherapy pool",
+   "ice fountain",
+   "steam room",
+   "sauna",
+   "salon"
+  ],
+  "gym": "The fitness centre is open 24 hours with Technogym equipment, personal training, beach bootcamp, boxing, Pilates Reformer and private HIIT.",
+  "yoga": "Private sessions include sunrise yoga at the overwater pavilion and aerial yoga.",
+  "programmes": "Wellness programmes run 2, 5 or 7 days along Ayurveda, Detox & Slimming, Anti-Stress, Pain Relief and Beauty paths.",
+  "src": [
+   "https://www.waldorfastoriamaldives.com/wellness/",
+   "https://www.waldorfastoriamaldives.com/wellness/the-fitness-center/"
+  ]
+ },
+ "gili-lankanfushi": {
+  "spa": "Meera Spa has overwater treatment rooms, and every session begins with a sea-salt foot bath.",
+  "spa_features": [
+   "overwater treatment rooms",
+   "Ayurvedic therapy",
+   "Tibetan singing bowls",
+   "reiki",
+   "detox seaweed baths"
+  ],
+  "gym": "The glass-walled fitness centre has cardio and weight-training equipment for self-guided workouts.",
+  "yoga": "Complimentary daily sunrise yoga takes place in a seaside yoga champa, with private sessions on request.",
+  "src": [
+   "https://gili-lankanfushi.com/wellness/meera-spa-in-maldives/",
+   "https://gili-lankanfushi.com/wellness/wellbeing/"
+  ]
+ },
+ "amilla-maldives": {
+  "spa": "Javvu Spa sits in the jungle with ten treatment pods and a Tranquillity Pool and is open daily from 9:00 to 20:00.",
+  "spa_features": [
+   "ten treatment pods",
+   "eucalyptus steam room",
+   "sauna",
+   "Tranquillity Pool",
+   "detox bath ceremonies"
+  ],
+  "gym": "There is a zero-carbon Jungle Gym under a banyan tree, a cardio studio, a strength studio with a Smith machine and a 3 km island circuit track.",
+  "yoga": "Complimentary group yoga or private sessions take place at the Movement Pavilion.",
+  "programmes": "Personalised 3 to 5-day programmes and a 7-day wellness retreat are offered.",
+  "src": [
+   "https://amilla.com/luxury-spa-maldives/"
+  ]
+ },
+ "sirru-fen-fushi": {
+  "spa": "Arufen Spa covers a 2,000 sqm wellness area with eight treatment rooms and is open from 9:00 to 21:00.",
+  "spa_features": [
+   "eight treatment rooms",
+   "IV drip therapy",
+   "Arufen Young Spa for younger guests"
+  ],
+  "gym": "The gym is open 24 hours with cardio machines, free weights and strength equipment.",
+  "yoga": "Yoga and meditation are offered as mindful movement sessions.",
+  "programmes": "Four Complete Journeys run from 150 to 195 minutes: Breeze Release, Island Ground, Sun Revitalise and Sea Restore.",
+  "src": [
+   "https://sirrufenfushi.com/spa-wellness/"
+  ]
+ },
+ "cheval-blanc-randheli": {
+  "spa": "Cheval Blanc Spa occupies its own island, offers Guerlain rituals and is open daily from 10:00 to 21:00.",
+  "spa_features": [
+   "spa island",
+   "Guerlain rituals",
+   "Hair Spa by Leonor Greyl",
+   "Spa Bar with infinity pool"
+  ],
+  "yoga": "Yoga and meditation take place on the sand, in the jungle or in an overwater pavilion.",
+  "src": [
+   "https://www.chevalblanc.com/en/maison/randheli/wellness/cheval-blanc-spa-randheli/",
+   "https://www.chevalblanc.com/en/maison/randheli/wellness/"
+  ]
+ },
+ "joali-being": {
+  "spa": "The wellbeing island has 37 treatment rooms across named spaces, including the AKTAR herbology space, the KAASHI hydrotherapy hall, the SEDA sound-therapy space and Ocean Sala, an open-air deck over the water.",
+  "spa_features": [
+   "37 treatment rooms",
+   "hydrotherapy hall with banya, sauna, Watsu pool and salt inhalation room",
+   "sauna and steam",
+   "sound therapy",
+   "overwater deck"
+  ],
+  "gym": "CORE, the fitness zone, is open 24 hours, with specialists available from 7:00 to 20:00.",
+  "yoga": "LOTUS, a pyramid-shaped studio, hosts yoga and meditation; specialists teach yoga, Pilates, HIIT and Muay Thai.",
+  "programmes": "Programmes run five to ten nights around four pillars (Mind, Skin, Microbiome, Energy), and every guest gets a complimentary 30-minute consultation.",
+  "src": [
+   "https://www.joali.com/joali-being/wellbeing-approach/"
+  ]
+ },
+ "one-and-only-reethi-rah": {
+  "spa": "One&Only Spa is open daily from 9:00 to 21:00 and has garden spa suites.",
+  "spa_features": [
+   "vitality pool",
+   "crystal steam rooms",
+   "saunas",
+   "oceanside Watsu pool",
+   "hair salon",
+   "manicure and pedicure studio"
+  ],
+  "gym": "The fitness centre is open 24 hours, and personal training runs from 07:00 to 21:00.",
+  "programmes": "Ayurvedic-inspired, detox, contour and pregnancy programmes are offered, plus visiting practitioners.",
+  "src": [
+   "https://www.oneandonlyresorts.com/reethi-rah/experiences/spa"
+  ]
+ },
+ "anantara-kihavah": {
+  "spa": "The spa is suspended above the sea, with six overwater treatment rooms.",
+  "spa_features": [
+   "six overwater treatment rooms",
+   "infrared sauna",
+   "Finnish sauna",
+   "steam room",
+   "cold and warm plunge pools",
+   "Studio Révérence by Bastien Gonzalez"
+  ],
+  "yoga": "Yoga and meditation sessions are offered by Balance Wellness.",
+  "programmes": "Balance Wellness runs Digital Detox, Longevity and Optimise retreats of 3, 5 and 7 days.",
+  "src": [
+   "https://www.anantara.com/en/kihavah-maldives/spa",
+   "https://www.anantara.com/uploads/minor/anantara/documents/anantara-kihavah-maldives-villas/spa/anantara-kihavah---balance-wellness_jan2025.pdf"
+  ]
+ },
+ "kandolhu-maldives": {
+  "spa": "Varu Spa is set back from the shoreline among the trees and welcomes guests aged 12 and above.",
+  "spa_features": [
+   "sauna",
+   "steam room",
+   "pools of varying temperature",
+   "relaxation terrace",
+   "Margaret Dabbs hand and foot salon"
+  ],
+  "gym": "The gym has free weights and machines, with towels and water provided.",
+  "src": [
+   "https://www.kandolhu.com/varu-spa/spa-facilities.html",
+   "https://www.kandolhu.com/kandolhu-maldives/facilties/"
+  ]
+ },
+ "six-senses-kanuhura": {
+  "spa": "Six Senses Spa Kanuhura has eight treatment rooms, including a couple's suite and a VIP suite, and is open daily from 9:00 to 21:00.",
+  "spa_features": [
+   "eight treatment rooms",
+   "separate female and male heat and water areas with hot and cold pools",
+   "Biohacking Recovery Lounge",
+   "Alchemy Bar",
+   "nail bar"
+  ],
+  "gym": "The resort lists a gym alongside tennis and squash courts.",
+  "yoga": "There is a yoga studio and an outdoor beachfront yoga pavilion.",
+  "programmes": "Four core programmes are offered: Discover Yoga, Sleep, Detox and Fitness.",
+  "src": [
+   "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/maldives/kanuhura/wellness-spa/"
+  ]
+ },
+ "ritz-carlton-maldives-fari-islands": {
+  "spa": "The Ritz-Carlton Spa sits in a ring-shaped overwater structure with nine treatment rooms, including a spa suite with its own lounge, plus a salon; it is open daily from 9:00 to 21:00.",
+  "spa_features": [
+   "overwater spa",
+   "nine treatment rooms",
+   "spa suite",
+   "steam room",
+   "salon",
+   "Bamford products"
+  ],
+  "gym": "The gym is open 24/7 with cardio and strength equipment, free weights, rowing machines, sauna and steam rooms, personal training and classes such as HIIT and Fit Boxing.",
+  "yoga": "The gym includes a yoga studio, and sunrise and aerial yoga are on the activity list.",
+  "src": [
+   "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/spa/",
+   "https://www.ritzcarlton.com/en/hotels/maldives-fari-islands/spa/fitness-center"
+  ]
+ },
+ "conrad-maldives-rangali": {
+  "spa": "The Spa Retreat stands 100 metres off the tip of Rangalifinolhu Island, with glass-floored treatment rooms over the ocean, including nine couple's rooms.",
+  "spa_features": [
+   "glass-floored treatment rooms",
+   "nine couple's treatment rooms",
+   "private steam, sauna and jet bath in many rooms",
+   "Vichy shower",
+   "hair and nail salon"
+  ],
+  "gym": "Two 24-hour fitness centres, one on each island, have specialists from 7:00 to 20:00, daily classes and personal training.",
+  "yoga": "A resident instructor runs daily yoga sessions and 60-minute private sessions.",
+  "src": [
+   "https://www.hilton.com/en/hotels/mlehici-conrad-maldives-rangali-island/things-to-do/spa/",
+   "https://www.conradmaldives.com/wellness/fitness-and-yoga/"
+  ]
+ },
+ "st-regis-vommuli": {
+  "spa": "The overwater Iridium Spa covers 1,850 square metres with six treatment suites, two of them Ayurvedic suites with private steam rooms.",
+  "spa_features": [
+   "overwater spa",
+   "Blue Hole hydrotherapy pool",
+   "steam rooms",
+   "saunas",
+   "cold-drench showers",
+   "glass-floored treatment room",
+   "Biologique Recherche products",
+   "salon"
+  ],
+  "gym": "The free fitness centre has TechnoGym cardio and strength equipment and free weights; personal training costs extra.",
+  "yoga": "The Yogasala is an open-air pavilion for up to eight guests, with yoga and anti-gravity yoga.",
+  "programmes": "Yoga wellness packages run three, five or seven days.",
+  "src": [
+   "https://www.marriott.com/en-gb/hotels/mlexr-the-st-regis-maldives-vommuli-resort/iridium-spa",
+   "https://www.marriott.com/en-us/hotels/mlexr-the-st-regis-maldives-vommuli-resort/experiences/"
+  ]
+ },
+ "vakkaru-maldives": {
+  "spa": "Merana Spa holds treatments in overwater pavilions above the lagoon, with an ocean-facing relaxation deck.",
+  "spa_features": [
+   "overwater treatment pavilions",
+   "sauna",
+   "steam room",
+   "Jacuzzi",
+   "cold plunge pool",
+   "Natura Bissé rituals"
+  ],
+  "gym": "The air-conditioned fitness centre beside the spa has Technogym equipment, free weights and personal training, including Pilates, HIIT and strength sessions.",
+  "yoga": "A Yoga Pavilion hosts guided yoga for beginners and experienced practitioners.",
+  "src": [
+   "https://www.vakkarumaldives.com/spa",
+   "https://www.vakkarumaldives.com/experiences/fitness-center"
+  ]
+ },
+ "four-seasons-kuda-huraa": {
+  "spa": "ŪRJĀ Naturopathy Island is a separate spa island two minutes away by boat, with 7 thatched treatment pavilions and a floor portal under each massage bed for watching marine life.",
+  "spa_features": [
+   "spa island",
+   "7 treatment rooms",
+   "floor portals under massage beds",
+   "Night Spa Ritual",
+   "hair salon",
+   "complimentary 45-minute naturopathy consultation"
+  ],
+  "gym": "The 150 sq m fitness centre is on the sunrise side overlooking the infinity pool, and a jogging trail runs through the palms.",
+  "yoga": "Daily group yoga takes place on an ocean-facing platform; private sessions, SUP yoga and AntiGravity yoga are offered.",
+  "programmes": "Four naturopathy pathways (Rest and Rebalance, Cleanse, Nourish, Reconnect) and a programme for teens aged 12 to 17.",
+  "src": [
+   "https://press.fourseasons.com/maldiveskh/hotel-facts",
+   "https://fourseasons.com/maldiveskh/spa"
+  ]
+ },
+ "patina-maldives": {
+  "spa": "Flow is a 1,500 sqm island spa, open 10:00 to 20:00 by reservation.",
+  "spa_features": [
+   "Watsu water therapy",
+   "floatation tank",
+   "HydraFacial",
+   "meditation spaces"
+  ],
+  "gym": "The gym is open 24 hours, with in-house personal coaches.",
+  "src": [
+   "https://patinahotels.com/maldives-fari-islands/wellbeing",
+   "https://patinahotels.com/holistic-renewal"
+  ]
+ },
+ "the-nautilus": {
+  "spa": "Solasta Spa has three glass-bottomed overwater treatment pavilions, available at any hour, and two overwater relaxation lounges.",
+  "spa_features": [
+   "three glass-bottomed overwater pavilions",
+   "sauna",
+   "steam bath",
+   "open-air bath",
+   "in-villa treatments"
+  ],
+  "gym": "The gym is open 24 hours, and an instructor leads 45-60 minute sessions for all levels.",
+  "yoga": "An overwater yoga pavilion offers Hatha, Ashtanga, Vinyasa, Yin and Aerial yoga, with free daily yoga and meditation sessions.",
+  "src": [
+   "https://www.thenautilusmaldives.com/spa-wellness",
+   "https://www.thenautilusmaldives.com/facilities"
+  ]
+ },
+ "emerald-maldives": {
+  "spa": "The Emerald Spa sits in the island's greenery with 10 private treatment bungalows for Thai and Indonesian-inspired treatments.",
+  "spa_features": [
+   "10 treatment bungalows",
+   "Jacuzzi",
+   "Turkish bath",
+   "sauna",
+   "beauty salon",
+   "Ayurvedic Abhyanga and Shirodhara"
+  ],
+  "gym": "The resort lists a Gym & Sports Center.",
+  "src": [
+   "https://www.emerald-maldives.com/news/harmony-balance-body-soul",
+   "https://www.emerald-maldives.com/blog-posts/emerald-maldives-resort-spa-blog-enhancing-your-holiday-at-the-emerald-spa"
+  ]
+ },
+ "intercontinental-maamunagau": {
+  "spa": "Avi Spa stands on stilts over the lagoon, with six overwater treatment villas.",
+  "spa_features": [
+   "six overwater treatment villas",
+   "Biologique Recherche and The Organic Pharmacy products"
+  ],
+  "gym": "The ocean-view fitness centre has free weights, cardio equipment, Smith and cable machines and kettlebells, with personal trainers and TRX and boot-camp workouts.",
+  "yoga": "An ocean-facing yoga pavilion hosts scheduled and private sessions, including Hatha, Aerial and Aqua Yoga and Floating Sound Therapy.",
+  "programmes": "A Visiting Practitioner Programme brings guest practitioners to the resort.",
+  "src": [
+   "https://maldives.intercontinental.com/spa",
+   "https://maldives.intercontinental.com/spawellness/yoga/",
+   "https://maldives.intercontinental.com/leisure/"
+  ]
+ },
+ "lily-beach": {
+  "spa": "Tamara Spa is an overwater spa with glass floors and seven double treatment rooms, plus a manicure and pedicure room.",
+  "spa_features": [
+   "overwater spa",
+   "glass floor",
+   "outdoor Jacuzzi in each treatment villa",
+   "salon",
+   "nail bar"
+  ],
+  "gym": "The gym is part of the Sports Complex, with a floodlit tennis court, a football pitch and beach volleyball.",
+  "yoga": "Daily Hatha and Vinyasa morning classes and Yin evening sessions, plus private classes, mainly at the spa lounge or the Yoga Pavilion.",
+  "src": [
+   "https://www.lilybeachmaldives.com/maldives-spa/",
+   "https://www.lilybeachmaldives.com/sports-recreation/",
+   "https://www.lilybeachmaldives.com/yoga/"
+  ]
+ },
+ "milaidhoo-maldives": {
+  "spa": "Serenity Spa sits above the lagoon with four overwater treatment suites.",
+  "spa_features": [
+   "four overwater treatment suites",
+   "Natura Bissé and Aromatherapy Associates products",
+   "Margaret Dabbs nail services"
+  ],
+  "gym": "The resort has a 24-hour gym.",
+  "yoga": "An oceanfront yoga pavilion hosts group yoga every morning, free for guests who book direct.",
+  "src": [
+   "https://www.milaidhoo.com/wellbeing.html",
+   "https://www.milaidhoo.com/faq.html"
+  ]
+ },
+ "raffles-meradhoo": {
+  "spa": "Raffles Spa has three overwater couples treatment rooms and an overwater VIP couples suite, open daily 9:00 to 21:00.",
+  "spa_features": [
+   "three overwater couples rooms",
+   "overwater VIP couples suite",
+   "salon",
+   "in-villa treatments"
+  ],
+  "gym": "The fitness centre is open 24 hours with personal training.",
+  "yoga": "Sunrise yoga takes place daily on an ocean-view yoga deck.",
+  "src": [
+   "https://raffles.com/maldives/spa/"
+  ]
+ },
+ "kuda-villingili": {
+  "spa": "The Spa is set on its own island, with eight treatment villas over the water.",
+  "spa_features": [
+   "eight overwater treatment villas",
+   "spa island",
+   "four-hand signature massage",
+   "Ayurvedic shirodhara and kizhi"
+  ],
+  "gym": "The fitness centre has trainers and a range of training classes.",
+  "yoga": "Daily yoga, Zumba and boxing sessions are offered, plus Pilates and aquatic exercise.",
+  "src": [
+   "https://www.kudavillingili.com/wellness/the-spa/",
+   "https://www.kudavillingili.com/wellness/"
+  ]
+ },
+ "kudadoo-private-island": {
+  "spa": "Sulha Spa is suspended over the ocean, and guests can use it without limit as part of their stay.",
+  "spa_features": [
+   "overwater spa",
+   "unlimited treatments",
+   "Himalayan salt chamber",
+   "sauna",
+   "steam room"
+  ],
+  "gym": "The gym has a Fitness Coordinator and a personal trainer on hand.",
+  "yoga": "Guided yoga and meditation can be arranged anywhere on the island at any time.",
+  "programmes": "A Wellness Ambassador builds customised programmes around each guest's goals.",
+  "src": [
+   "https://www.kudadoo.com/spa/",
+   "https://www.kudadoo.com/wellness/"
+  ]
+ },
+ "como-maalifushi": {
+  "spa": "COMO Shambhala Retreat has overwater treatment rooms, eight of them double rooms.",
+  "spa_features": [
+   "overwater treatment rooms",
+   "eight double treatment rooms",
+   "steam rooms",
+   "nail care"
+  ],
+  "gym": "The gym offers personalised fitness programmes including functional training.",
+  "yoga": "There is an open-air yoga pavilion and a yoga studio, and each room has a yoga mat.",
+  "programmes": "A daily schedule of wellness activities plus visiting-practitioner programmes.",
+  "src": [
+   "https://www.comohotels.com/maldives/como-maalifushi/wellness",
+   "https://www.comohotels.com/maldives/como-maalifushi/facilities-and-services"
+  ]
+ },
+ "constance-halaveli": {
+  "spa": "Constance Spa stands on stilts above the ocean with single and double treatment rooms; it is open 9:00 to 20:00.",
+  "spa_features": [
+   "overwater spa",
+   "steam room",
+   "sauna",
+   "hot and cold plunge pools",
+   "beauty salon",
+   "Sisley treatments",
+   "couple treatment suite"
+  ],
+  "gym": "The fitness centre is open 24/7 by keycard, with personal or group coaching in functional training, HIIT, boxing and aqua aerobics.",
+  "yoga": "The spa includes a yoga studio with guided yoga and Pilates sessions.",
+  "src": [
+   "https://www.constancehotels.com/en/hotels-resorts/halaveli/spa"
+  ]
+ },
+ "le-meridien-maldives": {
+  "spa": "Explore Spa by Le Méridien sits above the lagoon and has six treatment rooms, two of them for couples. Each room has a clear-panelled floor looking into the coral gardens below and a private outdoor bathroom.",
+  "spa_features": [
+   "six overwater treatment rooms",
+   "two couples' rooms",
+   "glass floor panels",
+   "hair and beauty room",
+   "relaxation lounge",
+   "kids' treatments"
+  ],
+  "gym": "The free fitness centre at the Waves Lifestyle Hub looks out over the Indian Ocean and has treadmills, cross trainers, rowers and cardio bikes. It also runs weekly classes, and certified trainers lead private sessions in weight training, boxing, TRX and BOSU.",
+  "yoga": "Yoga classes are held in the fitness centre. Private yoga and meditation sessions can be booked as single 60-minute sessions or as 4-day and 7-day packages.",
+  "programmes": "Spa treatments draw on Ayurvedic principles and are matched to each guest's dosha. A 10-night padel retreat with Juani Mieres is also offered.",
+  "src": [
+   "https://marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/spa",
+   "https://www.marriott.com/en-us/hotels/mlemd-le-meridien-maldives-resort-and-spa/overview/"
+  ],
+  "checked": "2026-12-02"
+ },
+ "baros-maldives": {
+  "spa": "Serenity Spa is reached by a sandy path into the jungle at the island's centre, and its thatched treatment pavilions stand in a tropical garden. The menu lists more than 30 therapies, including Natura Bissé body treatments, and treatments can also be given in the villa.",
+  "spa_features": [
+   "thatched garden treatment pavilions",
+   "steam room",
+   "Natura Bissé treatments",
+   "couples' treatments",
+   "in-villa treatments"
+  ],
+  "gym": "The resort has a fitness centre.",
+  "yoga": "A resident yogi leads free morning yoga classes on the Lighthouse deck. Group classes of 30, 45 or 60 minutes cover several styles, including Vinyasa Flow and Gentle Yoga, plus meditation and pranayama.",
+  "programmes": "Seven daily wellbeing programmes (Rejuvenate, Relax, Revive, Refresh, Realign, Release and Renew) combine at least three treatments. There is also guided forest bathing in the Baros Tree Garden.",
+  "src": [
+   "https://www.baros.com/the-spa",
+   "https://baros.com/wp-content/uploads/2025/04/Baros-Factsheet.pdf",
+   "https://www.baros.com/wp-content/uploads/2023/12/Spa-Brochure.pdf"
+  ],
+  "checked": "2026-12-02"
+ },
+ "sun-siyam-iru-fushi": {
+  "spa": "The Spa by Thalgo at Iru Fushi is open daily from 9:00 to 21:00 and lists more than 165 treatments. Spa guests can use the hydrotherapy area, with a sauna, a steam room and hot and cold plunge pools.",
+  "spa_features": [
+   "sauna",
+   "steam room",
+   "hot and cold plunge pools",
+   "beauty salon",
+   "seashore spa on the beach",
+   "Sweet Pea kids' spa"
+  ],
+  "gym": "There is a fully equipped gym open 24 hours.",
+  "yoga": "Yoga, Pilates, pranayama and meditation are offered.",
+  "sports": "Tennis and badminton courts.",
+  "programmes": "Ayurveda, Traditional Chinese Medicine and naturopathy practitioners work on site. The Ayurveda packages run from 3 to 14 days.",
+  "src": [
+   "https://sunsiyam.com/sun-siyam-iru-fushi/spa-wellness",
+   "https://sunsiyam.com/media/buzebcad/sun-siyam-iru-fushi-factsheet-2025.pdf"
+  ],
+  "checked": "2026-12-02"
+ },
+ "cocoa-island-como": {
+  "spa": "COMO Shambhala Retreat has four massage pavilions, three of them for couples, with outdoor garden showers and tubs. The two-level wellness building also has a hydrotherapy pool with high-pressure jets and a steam room.",
+  "spa_features": [
+   "four massage pavilions",
+   "three couples' pavilions",
+   "hydrotherapy pool",
+   "steam room",
+   "Pilates studio"
+  ],
+  "gym": "The fully equipped gym on the lower floor has cardio and strength-training equipment. Personal training and wellness consultations can be arranged.",
+  "yoga": "An open-air yoga pavilion is on the top floor of the wellness building, with daily group classes for all levels and private sessions by the ocean. The Pilates studio has a reformer, Cadillac, ladder barrel and combo chair.",
+  "programmes": "Wellness offerings include barefoot walking meditation on a sandbank, visiting practitioners and four-day, three-night cleanse menus from COMO Shambhala Kitchen.",
+  "src": [
+   "https://www.comohotels.com/maldives/como-cocoa-island/wellness"
+  ],
+  "checked": "2026-12-02"
+ },
+ "ozen-reserve-bolifushi": {
+  "spa": "ELE|NA Elements of Nature gives treatments in overwater and garden suites. Signature treatments include the Coral Calm Massage and a detoxifying seaweed bath by Voya.",
+  "spa_features": [
+   "overwater treatment suites",
+   "garden treatment suites",
+   "Voya seaweed bath"
+  ],
+  "gym": "The resort has an overwater gym with daily guided group sessions such as aqua aerobics, and personal training can be booked.",
+  "yoga": "There is a yoga pavilion with daily group yoga, and private yoga and guided meditation can be booked. Wellness activities also include tai chi and sound healing.",
+  "programmes": "The Wellness Your Way programme has three journeys: Wellness Seeker, Wellness Rendezvous and Wellness Rejuvenation. A certified in-house wellness practitioner gives personal guidance.",
+  "src": [
+   "https://theozencollection.com/bolifushi/ele-na-spa",
+   "https://theozencollection.com/ozenreserve-bolifushi/?p=840"
+  ],
+  "checked": "2026-12-02"
+ },
+ "lux-south-ari-atoll": {
+  "spa": "LUX* ME Spa is set between the lagoon and the tropical gardens. It offers treatments, hair consultations and workshops, and has a separate treatment menu for children.",
+  "spa_features": [
+   "Araamu Dhathuru signature massage with raw baby coconut",
+   "Reiki energy healing",
+   "kids' spa menu",
+   "bridal and beauty services"
+  ],
+  "gym": "The gym can be used on your own or with a personal trainer.",
+  "yoga": "Beach yoga is led by resident instructors, and the class programme includes floating yoga and meditation. Fitness and yoga classes run weekly.",
+  "sports": "Tennis, volleyball, badminton and table tennis.",
+  "programmes": "The spa offers individual consultations and tailored programmes. Wellness packages combine expert advice, spa treatments, mindfulness and personal training.",
+  "src": [
+   "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/wellness-fitness",
+   "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll/sports-leisure"
+  ],
+  "checked": "2026-12-02"
+ },
+ "w-maldives": {
+  "spa": "AWAY Spa is the resort's spa.",
+  "gym": "The fitness centre (FIT) is free for hotel guests. It has treadmills, elliptical machines, exercise bikes, stair climbers, weight machines and free weights.",
+  "spa_features": [
+   "AWAY Spa",
+   "complimentary fitness centre",
+   "whirlpool"
+  ],
+  "src": [
+   "https://www.marriott.com/en-us/hotels/mlewh-w-maldives/experiences/"
+  ],
+  "checked": "2026-12-02"
+ },
+ "huvafen-fushi": {
+  "spa": "Huvafen Spa has an underwater treatment room among the reef's marine life, plus treatment pavilions above the water. The therapists are trained by massage specialist Beata Aleksandrowicz.",
+  "spa_features": [
+   "underwater treatment room",
+   "overwater treatment pavilions",
+   "Underwater Dream and Underwater Rendezvous treatments",
+   "Margaret Dabbs and Natura Bissé treatments"
+  ],
+  "gym": "The gym overlooks the Indian Ocean and is open 24 hours.",
+  "yoga": "Instructors teach traditional Indian Hatha yoga, including private classes and personalised programmes. Sessions last about an hour and take place on the beach or in an overwater pavilion.",
+  "programmes": "A four-day Journey of Inspirational Wellbeing combines breathwork and meditation, Yoga Nidra, personalised yoga sessions and massages, including the Underwater Dream massage.",
+  "src": [
+   "https://www.huvafenfushi.com/spa",
+   "https://www.huvafenfushi.com/spa-wellness/signature-underwater",
+   "https://www.huvafenfushi.com/wp-content/uploads/2026/09/Inspirational-Wellbeing-Journey-2026.pdf"
+  ],
+  "checked": "2026-12-02"
+ },
+ "jumeirah-olhahali": {
+  "spa": "Talise Spa is an overwater spa with treatment rooms facing the horizon, open daily from 09:00 to 20:00. When we checked (December 2026) the official page said treatments were temporarily being given in a Two-Bedroom Beach Residence.",
+  "spa_features": [
+   "overwater spa",
+   "horizon-facing treatment rooms",
+   "sauna room",
+   "couples and prenatal massage"
+  ],
+  "gym": "Talise Fitness is a 24-hour overwater fitness centre, and personal training is available.",
+  "yoga": "Yoga is offered through the Oceanic Yoga Retreat experience.",
+  "programmes": "Experiences include facial collections, fitness programmes, family wellness, the Coconut Renewal Ritual and the Golden Hour Healing Journey.",
+  "src": [
+   "https://www.jumeirah.com/en/rejuvenate/maldives/jumeirah-maldives/talise-spa"
+  ],
+  "checked": "2026-12-02"
+ },
+ "heritance-aarah": {
+  "spa": "IASO Medi Spa has six treatment rooms set over the lagoon, looking out at the island's eastern coast, and a steam room. A wellness coach can put together a personalised plan.",
+  "spa_features": [
+   "six treatment rooms over the lagoon",
+   "steam room",
+   "oceanfront hair salon and nail services",
+   "medical health assessment"
+  ],
+  "gym": "The resort has an equipped gym, and racquet sports are listed among its facilities.",
+  "programmes": "IASO's programmes cover weight loss, fitness stays with fitness assessments, integrative nutrition with cooking classes, medical assessments and aesthetic or anti-ageing treatments.",
+  "src": [
+   "https://www.heritancehotels.com/aarah/iaso-spa",
+   "https://www.heritancehotels.com/aarah/facilities/",
+   "https://www.heritancehotels.com/aarah/facilities/fully-equipped-gymnasium/"
+  ],
+  "checked": "2026-12-02"
+ },
+ "kuramathi": {
+  "spa": "Kuramathi Spa has single and couples treatment rooms, both on land and over the water. Its treatments draw on rituals from Europe, India, Thailand and Indonesia.",
+  "spa_features": [
+   "overwater treatment rooms",
+   "separate men's and women's wet areas",
+   "steam room",
+   "sauna",
+   "icy plunge pool",
+   "rainfall shower"
+  ],
+  "gym": "The Sports Centre has a fully equipped gym.",
+  "sports": "A floodlit tennis court at the Sports Centre.",
+  "src": [
+   "https://www.kuramathi.com/2016/wp-content/uploads/2024/11/Kuramathi-Factsheet-2024.pdf"
+  ],
+  "checked": "2026-12-02"
+ },
+ "hilton-maldives-amingiri": {
+  "spa": "Amingiri Spa & Hammam offers hammam rituals based on traditional Turkish baths, signature massages and wraps, facials, in-villa bath rituals (book ahead) and a salon. Express 30-minute treatments are given on the Skye Deck, an outdoor deck overlooking the Indian Ocean.",
+  "spa_features": [
+   "hammam rituals",
+   "in-villa bath rituals",
+   "salon and grooming",
+   "Skye Deck for express outdoor treatments",
+   "Young Zen spa and fitness programme for ages 5 to 18"
+  ],
+  "gym": "The fitness centre is open 24 hours, with optional personal training. Classes include aqua aerobics, HIIT, Pilates and Tabata.",
+  "yoga": "The yoga pavilion is also open 24 hours, with sunrise and sunset yoga, private aerial yoga and in-villa yoga.",
+  "sports": "A seaside padel court and a multi-purpose court for tennis, badminton, volleyball and basketball.",
+  "programmes": "A Sleep Wellness menu includes in-villa guided meditation and breathwork, alongside sound-healing baths and evening tea meditation ceremonies.",
+  "src": [
+   "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/spa",
+   "https://www.hilton.com/en/hotels/mleaihi-hilton-maldives-amingiri-resort-and-spa/things-to-do/"
+  ],
+  "checked": "2026-12-02"
+ },
+ "siyam-world": {
+  "spa": "Veyo Spa sits inland in the island's tropical jungle rather than over the water. It offers Gua Sha, cupping, reflexology, facials, body wraps and therapeutic massages.",
+  "spa_features": [
+   "hydrotherapy facilities",
+   "beauty salon",
+   "self-service healing bar",
+   "spa boutique",
+   "kids' spa menu"
+  ],
+  "gym": "The resort lists a gym among its leisure facilities.",
+  "sports": "Padel, tennis, basketball and badminton courts and a full-size football field.",
+  "yoga": "Kids' yoga and kids' zumba are offered through the Kidz World club for ages 3 to 11.",
+  "src": [
+   "https://www.sunsiyam.com/media/ofahluyo/factsheet-siyam-world-2026.pdf",
+   "https://sunsiyam.com/spa-wellness"
+  ],
+  "checked": "2026-12-02"
+ },
+ "mirihi-island": {
+  "spa": "Mirihi Spa is a beachfront pavilion among the trees with two private treatment suites. Treatments include couples' rituals, Balinese massage, body polishes, aromatherapy and facials, built around a five-elements philosophy. The resort now trades as V Villas Maldives at Mirihi (MGallery Collection), and these facts come from its official Accor pages.",
+  "spa_features": [
+   "two private treatment rooms",
+   "beachfront pavilion",
+   "sound-healing sessions"
+  ],
+  "gym": "The indoor-outdoor gym has Technogym equipment, free weights and functional training stations, with outdoor training areas using ropes, stairs and suspension systems.",
+  "yoga": "Yoga and guided breathing are held at the Bageechaa Pavilion, an open-air studio inspired by traditional Maldivian architecture. Mornings start with sunrise salutations, and aerial yoga is also offered.",
+  "src": [
+   "https://mgallery.accor.com/en/hotels/C4Z3/wellness/wellness-spa.html",
+   "https://mgallery.accor.com/en/hotels/C4Z3/wellness.html"
+  ],
+  "checked": "2026-12-02"
+ },
+ "coco-bodu-hithi": {
+  "spa": "Coco Spa is an overwater spa with eight rooms, each named after a part of the coconut palm. Its treatments draw on Indonesian, Thai and Indian techniques, and the spa menu gives treatment hours of 10:00 to 21:00 daily.",
+  "spa_features": [
+   "eight rooms",
+   "overwater",
+   "jacuzzi",
+   "cold plunge pool",
+   "sauna",
+   "steam room",
+   "boutique"
+  ],
+  "gym": "The overwater fitness centre looks out over the lagoon, has cardio and weight-training equipment, and is open from 08:00 to 20:00.",
+  "yoga": "The yoga pavilion has two huts and a large deck, where a resident yogi teaches from 08:00 to 19:00. Styles include Hatha, Sivananda, Pranayama and Yoga Nidra.",
+  "sports": "A tennis court.",
+  "src": [
+   "https://www.cococollection.com/en/bodu-hithi/coco-spa",
+   "https://www.cococollection.com/images/uploads/downloads/CBH_Factsheet.pdf",
+   "https://www.cococollection.com/images/uploads/downloads/Spa_cbh.pdf"
+  ],
+  "checked": "2026-12-02"
+ },
+ "niva-kurumba": {
+  "spa": "LIME is the resort spa, using Aromatherapy Associates, Obsidian and Margaret Dabbs London products. Signature Maldivian Remedies use local herbs, sand poultices and island-made coconut oil, and the Under the Stars ritual is a couples treatment on the beach.",
+  "spa_features": [
+   "beachside couples ritual",
+   "men's treatments",
+   "hands and feet care",
+   "junior spa"
+  ],
+  "gym": "The fitness centre is open 24/7, with floor-to-ceiling windows facing the pool and garden. It has LifeFitness treadmills, bikes and ellipticals, plate-loaded machines, free weights, punching bags, TRX and personal trainers.",
+  "yoga": "Yoga runs from sunrise flows to gentle Hatha, with private yoga and meditation, Pranayama breathwork and Tibetan singing-bowl sessions.",
+  "programmes": "Packages include a 3-Day Yoga and Wellness Escape, a 5-Day Inner Balance Package and a three-day Pampering Package.",
+  "src": [
+   "https://www.nivakurumba.com/spa-wellness/",
+   "https://www.nivakurumba.com/experience/fitness-centre/",
+   "https://www.nivakurumba.com/spa-and-wellness-category/mind-and-movement/"
+  ],
+  "checked": "2026-12-02"
+ }
+}

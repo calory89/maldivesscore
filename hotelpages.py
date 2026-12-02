@@ -285,6 +285,14 @@ def build_all(B):
                 + (f'<div class="panel"><h2>Child policies & beds</h2>{ul(pol["beds"])}<p class="muted">Minimum check-in age: {pol["age"] or "not stated"}. From the Booking.com listing — prices for extra beds vary by villa and season.</p></div>' if pol["beds"] else "")
                 + (f'<div class="panel"><h2>Kids&#39; facilities listed</h2><div class="vtags">{"".join(f"<span>{E(x)}</span>" for x in kidf)}</div></div>' if kidf else "")
                 + f'<div class="panel"><h2>Family score compared</h2>{B.rank_table(sorted([r] + [x for x, _ in nb[:4]], key=lambda x: -x["s"]["family"]), "family", where="sub-kids-table")}<p><a href="/best/families/">Best family resorts</a> · <a href="/blog/maldives-with-a-baby-or-toddler/">With a baby or toddler</a> · <a href="/blog/maldives-with-kids/">Maldives with kids guide</a></p></div>')
+        if c:  # Batch 42: family neighbours — kids' clubs and family scores at the five nearest resorts
+            _nb = near(r, 5)
+            _kc = lambda x: (x["d"].get("kids_club") or ("Adults only" if x["adults"] else "—"))
+            _rows = "".join(f'<tr><th scope="row"><a href="/resorts/{x["slug"]}/kids/">{E(x["name"])}</a></th><td>{dk:.0f} km</td><td>{x["s"]["family"]}/10</td><td>{E(_kc(x)[:110])}</td></tr>' for x, dk in _nb)
+            _bf = max(_nb, key=lambda t: (t[0]["s"]["family"], -t[1])) if _nb else None
+            body += (f'<div class="panel" id="family-neighbours"><h2>Family options near {n}</h2><p>{n} scores <b>{r["s"]["family"]}/10</b> for families in our method. '
+                     + (f'The best-rated family resort among its five nearest neighbours is {E(_bf[0]["name"])} ({_bf[0]["s"]["family"]}/10, about {_bf[1]:.0f} km away)' + ('.' if _bf[0]["s"]["family"] > r["s"]["family"] else f', so {n} matches or beats everything close by.') if _bf else '')
+                     + '</p><div class="tblwrap"><table class="cmptable"><thead><tr><th scope="col">Nearby resort</th><th scope="col">Distance</th><th scope="col">Family score</th><th scope="col">Kids&#39; club</th></tr></thead><tbody>' + _rows + '</tbody></table></div></div>')
         faq = [(f"Is {r['name']} good for families?", f"Family score {r['s']['family']}/10. " + (E(kc) if kc else "")), (f"Is {r['name']} adults-only?", "Yes." if r["adults"] else "No, children are welcome.")]
         urls.append(shell(r, "kids", f"{r['name']} with Kids: Kids' Club, Beds & Family Score ({B.YEAR})", f"Kids' club, child bed policies, family facilities and our family score for {r['name']}.", f"{n} with kids", body, faq))
 
@@ -318,6 +326,15 @@ def build_all(B):
                 + f'<dt>Late arrivals</dt><dd>{"Usually fine" if ok else "Plan ahead"}</dd></dl><p>{E(B.transfer_txt(r))}</p>' + ('' if 'daylight' in B.transfer_txt(r) else f'<p>{E(why)}</p>')
                 + (ul(r["extra"]) if r.get("extra") else "") + '</div>' + FP.timeline(r) + FP.transfer(r)
                 + f'<div class="panel"><h2>Seaplane or speedboat?</h2><p>Read our <a href="/blog/seaplane-vs-speedboat/">seaplane vs speedboat guide</a>, the <a href="/blog/maldives-seaplane-guide/">seaplane rules (luggage, daylight, check-in)</a>, the <a href="/blog/maldives-airport-guide/">Velana airport guide</a>, the <a href="/blog/maldives-packing-list/">packing list</a> and the <a href="/best/no-seaplane/">best resorts with no seaplane</a>.</p></div>')
+        if c:  # Batch 42: transfer neighbours — the five nearest resorts we score, with their official transfer type and time
+            _nb = near(r, 5)
+            _rows = "".join(f'<tr><th scope="row"><a href="/resorts/{x["slug"]}/getting-there/">{E(x["name"])}</a></th><td>{dk:.0f} km</td><td>{E(x["transfer"])}</td><td>~{x["mins"]} min</td></tr>' for x, dk in _nb)
+            _fast = min(_nb, key=lambda t: t[0]["mins"]) if _nb else None
+            _same = sum(1 for x, _ in _nb if x["transfer"] == r["transfer"])
+            body += (f'<div class="panel" id="transfer-neighbours"><h2>Transfers at the resorts closest to {n}</h2><p>{n} is reached by {E(r["transfer"].lower())} in about {r["mins"]} minutes. '
+                     + (f'{_same} of its five nearest neighbours use the same kind of transfer. ' if _nb else '')
+                     + (f'The quickest of them is {E(_fast[0]["name"])} (~{_fast[0]["mins"]} min by {E(_fast[0]["transfer"].lower())}, about {_fast[1]:.0f} km away)' + (f', so if a short arrival matters more than this resort&#39;s strengths, compare the two.' if _fast[0]["mins"] < r["mins"] else f', and {n} is as quick or quicker.') if _fast else '')
+                     + '</p><div class="tblwrap"><table class="cmptable"><thead><tr><th scope="col">Nearby resort</th><th scope="col">Distance</th><th scope="col">Transfer</th><th scope="col">Time</th></tr></thead><tbody>' + _rows + '</tbody></table></div><p class="muted">Distances are straight lines between listing coordinates; transfer times are as published by each resort and vary with weather and seaplane routing.</p></div>')
         faq = [(f"How long is the transfer to {r['name']}?", f"About {r['mins']} minutes by {r['transfer'].lower()}."), (f"Can I arrive at night at {r['name']}?", E(why))]
         urls.append(shell(r, "getting-there", f"How to Get to {r['name']}: Transfer Time & Tips", f"Transfer type, time and distance from Malé airport to {r['name']}, plus late-arrival rules.", f"Getting to {n}", body, faq))
 
