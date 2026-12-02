@@ -835,3 +835,7 @@ Other page types:
 ## Batch 39 (2-dec): re-check only — safety stop
 1. Live home, /expert/, /blog/, /es/ and a resort page return 200; live /api/ask answers grounded (Soneva Jani seaplane 40 min, cited resort page).
 2. No ROADMAP item left that does not need Carlos. Switching the hourly task off was refused again by the permission check; Carlos has to disable it himself.
+
+## Batch 40 (2-dec): re-check only — safety stop
+1. Live home, /expert/, /blog/ and /es/ return 200; live /api/ask answers grounded (Soneva Jani seaplane 40 min, cited resort page).
+2. No ROADMAP item left that does not need Carlos. Switching the hourly task off was refused again by the permission check; Carlos has to disable it himself.
