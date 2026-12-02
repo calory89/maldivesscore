@@ -315,7 +315,7 @@ def build_all(B):
         ok, why = B.late_ok(r); dist = km(c, MLE) if c else None
         body = (f'<div class="panel"><h2>From Malé to {n}</h2><dl class="kv"><dt>Transfer</dt><dd>{E(r["transfer"])}</dd><dt>Time</dt><dd>~{r["mins"]} min</dd>'
                 + (f'<dt>Straight-line distance</dt><dd>{dist:.0f} km from Velana International Airport</dd>' if dist else "")
-                + f'<dt>Late arrivals</dt><dd>{"Usually fine" if ok else "Plan ahead"}</dd></dl><p>{E(B.transfer_txt(r))}</p><p>{E(why)}</p>'
+                + f'<dt>Late arrivals</dt><dd>{"Usually fine" if ok else "Plan ahead"}</dd></dl><p>{E(B.transfer_txt(r))}</p>' + ('' if 'daylight' in B.transfer_txt(r) else f'<p>{E(why)}</p>')
                 + (ul(r["extra"]) if r.get("extra") else "") + '</div>' + FP.timeline(r) + FP.transfer(r)
                 + f'<div class="panel"><h2>Seaplane or speedboat?</h2><p>Read our <a href="/blog/seaplane-vs-speedboat/">seaplane vs speedboat guide</a>, the <a href="/blog/maldives-seaplane-guide/">seaplane rules (luggage, daylight, check-in)</a>, the <a href="/blog/maldives-airport-guide/">Velana airport guide</a>, the <a href="/blog/maldives-packing-list/">packing list</a> and the <a href="/best/no-seaplane/">best resorts with no seaplane</a>.</p></div>')
         faq = [(f"How long is the transfer to {r['name']}?", f"About {r['mins']} minutes by {r['transfer'].lower()}."), (f"Can I arrive at night at {r['name']}?", E(why))]
@@ -343,7 +343,7 @@ def build_all(B):
         fh = "".join(f'<div class="panel"><h2>{E(gname)}</h2><div class="vtags">{"".join(f"<span>{E(x)}</span>" for x in items)}</div></div>' for gname, items in groups)
         prow = [("Check-in from", pol["ci"]), ("Check-out by", pol["co"]), ("Minimum check-in age", pol["age"]), ("Pets", {"no": "Not allowed", "yes": "Allowed", "upon_request": "On request"}.get(pol["pets"], pol["pets"]) if pol["pets"] else None)]
         ptab = '<dl class="kv">' + "".join(f"<dt>{a}</dt><dd>{E(str(b))}</dd>" for a, b in prow if b) + '</dl>'
-        body = (FP.sustain(r) + f'<div class="panel"><h2>Key policies</h2>{ptab if any(b for _, b in prow) else "<p>Policies not available from Booking.com for this resort — check with the resort.</p>"}'
+        body = (FP.glance(r) + FP.sustain(r) + f'<div class="panel"><h2>Key policies</h2>{ptab if any(b for _, b in prow) else "<p>Policies not available from Booking.com for this resort — check with the resort.</p>"}'
                 + (ul(pol["beds"]) if pol["beds"] else "") + '</div>' + (fh or '<div class="panel"><p>No facilities list available for this resort yet.</p></div>')
                 + '<p class="muted">Facilities and policies from the resort&#39;s Booking.com listing; they can change — confirm before booking.</p>')
         nf = sum(len(i) for _, i in groups)

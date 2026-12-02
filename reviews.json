@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "captured": "2026-12-01",
-  "source": "Booking.com connector (answer_property_qa_by_ids_v2): themes summarised from the Booking.com guest reviews available to the connector, then paraphrased by MaldivesScore. Not a full review analysis; read with the Booking score and review count. Resorts where the connector had too few reviews to find themes are left out."
+  "captured": "2026-12-02",
+  "source": "Booking.com connector (answer_property_qa_by_ids_v2): themes summarised from the Booking.com guest reviews available to the connector, then paraphrased by MaldivesScore. Not a full review analysis; read with the Booking score and review count. Resorts where the connector had too few reviews to find themes are left out. Expanded on 2026-12-02 to 43 resorts."
  },
  "four-seasons-landaa-giraavaru": {
   "praise": [
@@ -108,6 +108,405 @@
   "complaints": [
    "prices (one review)",
    "food that could have been better (one review)"
+  ]
+ },
+ "emerald-maldives": {
+  "praise": [
+   "attentive service, including the villa hosts",
+   "the food, choice of restaurants and drinks",
+   "the island, white sand and clear water",
+   "spacious villas with private pools",
+   "the range and quality of the all-inclusive"
+  ],
+  "complaints": []
+ },
+ "lily-beach": {
+  "praise": [
+   "friendly, attentive staff",
+   "the house reef, snorkelling and beaches",
+   "the buffet and restaurant variety",
+   "a peaceful island and private, spacious villas"
+  ],
+  "complaints": [
+   "some rooms feel dated (two reviews)",
+   "limited evening music (one review)",
+   "tax added on spa prices (one review)"
+  ]
+ },
+ "milaidhoo-maldives": {
+  "praise": [
+   "personalised service from the island hosts",
+   "excellent food",
+   "the island, reef and marine life",
+   "private villas with their own pools"
+  ],
+  "complaints": []
+ },
+ "patina-maldives": {
+  "praise": [
+   "caring, attentive staff",
+   "the food, especially the Chinese restaurant and Go Go Burger",
+   "modern villa design",
+   "the kids' club activities and staff (one review)"
+  ],
+  "complaints": [
+   "villa and pool smaller than at other resorts (one review)",
+   "sand-fly bites (one review)",
+   "construction next to a villa (one review)"
+  ]
+ },
+ "four-seasons-kuda-huraa": {
+  "praise": [
+   "friendly service and hospitality",
+   "a beautiful, well-kept island",
+   "the food (one review)"
+  ],
+  "complaints": [
+   "the price (one review)"
+  ]
+ },
+ "anantara-kihavah": {
+  "praise": [
+   "the facilities and overall stay",
+   "the island, reef and quiet setting",
+   "overwater villas with private pools and big bathrooms",
+   "friendly villa hosts"
+  ],
+  "complaints": [
+   "costly food, drinks and activities (one review)",
+   "seaplane waiting times (one review)",
+   "extra charges for some activities (one review)"
+  ]
+ },
+ "como-maalifushi": {
+  "praise": [
+   "a peaceful island setting",
+   "attentive, friendly service",
+   "spacious villas",
+   "house-reef snorkelling and marine life",
+   "the children's club (one review)"
+  ],
+  "complaints": [
+   "a room that needed renovation (one review)",
+   "repetitive live music on a long stay (one review)"
+  ]
+ },
+ "baros-maldives": {
+  "praise": [
+   "an intimate, private island with lush gardens",
+   "the house reef and easy snorkelling",
+   "attentive staff",
+   "high-quality dining"
+  ],
+  "complaints": [
+   "limited pool loungers and towels (one review)",
+   "paying for drinking water at dinner (one review)"
+  ]
+ },
+ "constance-halaveli": {
+  "praise": [
+   "friendly, helpful staff",
+   "excellent food",
+   "comfortable, private villas",
+   "excursions, including manta snorkelling (one review)"
+  ],
+  "complaints": [
+   "expensive, though felt worth it (one review)"
+  ]
+ },
+ "sun-siyam-iru-fushi": {
+  "praise": [
+   "the island's natural beauty",
+   "spacious villas",
+   "friendly staff",
+   "range and quality of dining",
+   "honeymoon stays"
+  ],
+  "complaints": [
+   "no air conditioning in the main restaurant (one review)"
+  ]
+ },
+ "cocoa-island-como": {
+  "praise": [
+   "attentive management and staff",
+   "a quiet atmosphere"
+  ],
+  "complaints": [
+   "views depend on the villa's position (one review)"
+  ]
+ },
+ "ozen-reserve-bolifushi": {
+  "praise": [
+   "friendly, attentive service",
+   "food and drinks",
+   "villas, scenery and facilities",
+   "children's activities (one review)"
+  ],
+  "complaints": [
+   "construction visible from a villa (one review)",
+   "a slightly worn villa (one review)",
+   "mosquitoes and flies (one review)",
+   "the price (one review)"
+  ]
+ },
+ "lux-south-ari-atoll": {
+  "praise": [
+   "friendly, helpful staff",
+   "the setting and facilities",
+   "food and restaurant variety",
+   "water villas, activities and spa"
+  ],
+  "complaints": [
+   "infrequent buggies (one review)",
+   "a tired-looking room (one review)",
+   "billing difficulties (one review)"
+  ]
+ },
+ "siyam-world": {
+  "praise": [
+   "the large choice of restaurants, bars and activities",
+   "villas and surroundings",
+   "friendly staff",
+   "beaches, pools and family facilities"
+  ],
+  "complaints": [
+   "not premium for the price (one review)",
+   "limited wine choice (one review)",
+   "restaurant bookings filling early (one review)"
+  ]
+ },
+ "coco-bodu-hithi": {
+  "praise": [
+   "the natural setting and marine life (one review)",
+   "villas, staff and food (one review)"
+  ],
+  "complaints": []
+ },
+ "constance-moofushi": {
+  "praise": [
+   "warm, helpful staff",
+   "food and drinks",
+   "the reef and snorkelling",
+   "a relaxed atmosphere with plenty to do"
+  ],
+  "complaints": [
+   "extras such as laundry, massages and excursions are expensive",
+   "beach villas darkened by foliage (one review)"
+  ]
+ },
+ "niva-velassaru": {
+  "praise": [
+   "courteous, attentive staff",
+   "beaches and views",
+   "spacious villas",
+   "good food"
+  ],
+  "complaints": [
+   "expensive activities (one review)"
+  ]
+ },
+ "hurawalhi": {
+  "praise": [
+   "excellent food, including the underwater restaurant",
+   "villas and setting",
+   "snorkelling and marine life",
+   "friendly staff"
+  ],
+  "complaints": [
+   "some restaurants and activities cost extra even on all-inclusive and need booking ahead",
+   "flight communication (one review)"
+  ]
+ },
+ "niva-kurumba": {
+  "praise": [
+   "beaches and island scenery",
+   "friendly staff",
+   "food and breakfast",
+   "the short speedboat transfer"
+  ],
+  "complaints": [
+   "no sauna or steam room in the spa (one review)",
+   "expensive activities (one review)"
+  ]
+ },
+ "finolhu": {
+  "praise": [
+   "the island, beaches and sea",
+   "attentive staff",
+   "quality food",
+   "activities and children's facilities"
+  ],
+  "complaints": [
+   "no bicycles for guests (one review)"
+  ]
+ },
+ "angsana-velavaru": {
+  "praise": [
+   "friendly staff",
+   "the island and villas",
+   "private pools",
+   "house-reef snorkelling"
+  ],
+  "complaints": [
+   "food or breakfast choice felt ordinary in some reviews",
+   "parts of rooms could be updated",
+   "coral makes reef shoes useful (one review)"
+  ]
+ },
+ "banyan-tree-vabbinfaru": {
+  "praise": [
+   "the island's beauty and atmosphere",
+   "welcoming staff",
+   "villas, food and sunset views"
+  ],
+  "complaints": [
+   "compulsory Christmas Eve gala dinner cost (one review)",
+   "service details slipped for a returning guest (one review)"
+  ]
+ },
+ "vilamendhoo": {
+  "praise": [
+   "the island, beaches and house reef",
+   "snorkelling and diving",
+   "food and comfortable beds",
+   "relaxed atmosphere"
+  ],
+  "complaints": [
+   "open-air bathrooms not to everyone's taste",
+   "slower bar service in some reviews",
+   "loud evening music (one review)"
+  ]
+ },
+ "oblu-select-lobigili": {
+  "praise": [
+   "warm, attentive staff",
+   "food and the all-inclusive selection",
+   "well-designed villas and sea views"
+  ],
+  "complaints": [
+   "a neighbour overlooking a pool deck (one review)",
+   "little night-time entertainment (one review)",
+   "expensive spa and water sports (one review)"
+  ]
+ },
+ "kuda-villingili": {
+  "praise": [
+   "welcoming service",
+   "excellent food and restaurant choice",
+   "spacious villas and sea views",
+   "pools, yoga, library and surf access (one review)"
+  ],
+  "complaints": []
+ },
+ "anantara-dhigu": {
+  "praise": [
+   "food, breakfast and restaurant choice",
+   "clear water, beaches and sunsets",
+   "friendly staff",
+   "family facilities such as the kids' club"
+  ],
+  "complaints": [
+   "air conditioning failures, fixed quickly (one review)",
+   "construction on neighbouring islands (one review)"
+  ]
+ },
+ "nova-maldives": {
+  "praise": [
+   "friendly staff",
+   "the house reef, with turtles, sharks and rays",
+   "food and villa design",
+   "activities and gym"
+  ],
+  "complaints": [
+   "limited food variety (two reviews)",
+   "expensive water activities and massages (two reviews)",
+   "machinery noise near a beach villa (one review)"
+  ]
+ },
+ "le-meridien-maldives": {
+  "praise": [
+   "helpful staff",
+   "food and breakfast",
+   "house-reef snorkelling and villas",
+   "kids' club (one review)"
+  ],
+  "complaints": [
+   "high prices for activities (two reviews)",
+   "buggy noise near overwater villas (one review)",
+   "all-inclusive limits on the Japanese restaurant (one review)"
+  ]
+ },
+ "westin-maldives-miriandhoo": {
+  "praise": [
+   "friendly, attentive staff",
+   "spacious overwater villas and views",
+   "good food",
+   "reef encounters with sharks, rays and turtles (one review)"
+  ],
+  "complaints": [
+   "expensive water sports (one review)",
+   "few activities for non-divers (one review)"
+  ]
+ },
+ "heritance-aarah": {
+  "praise": [
+   "exceptional, attentive staff",
+   "quality and variety of food and drinks in the all-inclusive",
+   "comfortable villas"
+  ],
+  "complaints": [
+   "expensive, though felt worth it (one review)"
+  ]
+ },
+ "kandima-maldives": {
+  "praise": [
+   "friendly, warm staff",
+   "food variety",
+   "spacious, clean rooms",
+   "beaches and lagoon",
+   "the kids' club and play centre"
+  ],
+  "complaints": [
+   "the indoor dining system (one review)",
+   "small housekeeping details missed (one review)"
+  ]
+ },
+ "huvafen-fushi": {
+  "praise": [
+   "personalised service from butlers",
+   "excellent food",
+   "a peaceful island",
+   "snorkelling and diving",
+   "the spa"
+  ],
+  "complaints": [
+   "slow restaurant service (one review)",
+   "limited menu choice (one review)",
+   "reef damage (one review)"
+  ]
+ },
+ "hilton-maldives-amingiri": {
+  "praise": [
+   "kind, professional staff",
+   "spacious, clean villas",
+   "food and dining",
+   "beaches and facilities"
+  ],
+  "complaints": [
+   "extra costs for taxes, food, drinks and activities (more than one review)"
+  ]
+ },
+ "jumeirah-olhahali": {
+  "praise": [
+   "tailored, professional service",
+   "spacious, private overwater villas",
+   "food",
+   "help with family occasions (one review)"
+  ],
+  "complaints": [
+   "expensive transfers (one review)",
+   "water-villa pool not fully private (one review)",
+   "small island with no bicycles (one review)"
   ]
  }
 }

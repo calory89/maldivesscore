@@ -839,3 +839,11 @@ Other page types:
 ## Batch 40 (2-dec): re-check only — safety stop
 1. Live home, /expert/, /blog/ and /es/ return 200; live /api/ask answers grounded (Soneva Jani seaplane 40 min, cited resort page).
 2. No ROADMAP item left that does not need Carlos. Switching the hourly task off was refused again by the permission check; Carlos has to disable it himself.
+
+## Batch 41 (2-dec): guest-review themes for 43 resorts, data fixes, 16 more sub-pages indexable
+1. Reviews sub-pages and resort pages: "What Booking.com guests say" themes expanded from 9 to 43 resorts (Booking.com connector, answer_property_qa_by_ids_v2, captured 2 Dec 2026), paraphrased; single-review points are labelled "(one review)". Resorts whose connector data had no review text (Six Senses Laamu, Ritz-Carlton, The Nautilus, InterContinental, W) or very small samples are left out. The themes flow into kb.json for the Maldives Expert.
+2. Facilities sub-pages: the official "facts at a glance" summary (villa sizes and pools, dining venues, kids' club, dive centre) now opens every facilities page with links to the deeper sub-pages; 22 more facilities pages pass the 600-word bar.
+3. Getting-there sub-pages: removed the duplicated "seaplanes fly in daylight only" sentence (shown twice on 44 seaplane resorts). Six pages fell back under 600 words and honestly return to noindex.
+4. Emerald Maldives: the spa line said "nine treatment rooms", contradicting the official site (10 treatment bungalows); fixed to "ten treatment bungalows, sauna and Turkish bath".
+5. Indexable resort sub-pages: 444 → 460 of 819 (sitemap 1,134 → 1,150 URLs).
+6. Checks: build passes (links, a11y, SEO); headless Chrome at 390 px and 1366 px on the changed page types and home: no overflow, no JS errors.
