@@ -86,13 +86,21 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const pm = String(body.page || "").match(/^\/resorts\/([a-z0-9-]+)\//);
   const here = pm && KB.resorts.find(r => r.slug === pm[1]);
   if (here) ret.resorts = [here, ...ret.resorts.filter(r => r !== here)];
+  // Batch 43: a resort named in the question goes first and the detail block is cut to it plus two others,
+  // so a small model does not miss a fact (e.g. a padel court) buried among five long resort blocks.
+  const nqq = " " + norm(q) + " ";
+  const tok = {};
+  for (const r of KB.resorts) for (const w of new Set(r.slug.split("-"))) if (w.length >= 5) (tok[w] = tok[w] || []).push(r);
+  const named = KB.resorts.filter(r => nqq.includes(" " + norm(r.n) + " ") || r.slug.split("-").some(w => w.length >= 5 && tok[w].length === 1 && nqq.includes(" " + w + " ")));
+  const nDetail = named.length && named.length <= 2 ? 3 : 5;
+  if (named.length && named.length <= 2) ret.resorts = [...named, ...ret.resorts.filter(r => !named.includes(r))];
   if (!env.AI) return json({ answer: null, picks: ret.resorts.slice(0, 3).map(r => r.slug), src: "local" });
 
   const context = [
     "# All resorts we rank: rank. name|atoll|MaldivesScore /100|price level|transfer from Malé airport, minutes|adults-only or kids welcome|tags|Booking.com guest score /10|page",
     KB.resorts.map(line).join("\n"),
     "# Resort details",
-    ret.resorts.slice(0, 5).map(detail).join("\n\n"),
+    ret.resorts.slice(0, nDetail).map(detail).join("\n\n"),
     "# Months (weather, season, crowds, marine life)",
     KB.months.map((m, i) => ret.months.includes(i) ? `${m.n} (${m.u}): ${m.wx}, ${m.season} season, crowds ${m.crowd}. ${m.d} Marine life: ${m.life}.` : `${m.n} (${m.u}): ${m.wx}, ${m.season}, crowds ${m.crowd}. ${m.life}.`).join("\n"),
     "# Atolls", KB.atolls.map(a => `${a.n} (${a.u}): ${a.rs.join(", ")}`).join("\n"),
